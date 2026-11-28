@@ -1510,5 +1510,108 @@
   "flags": [
    "SDSU has no ED; no international aid information found"
   ]
+ },
+ {
+  "name": "Catawba College",
+  "unitid": 198215,
+  "state": "NC",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.catawba.edu/media/catawba-college/site-assets/pdf/CDS_2025-2026-PDF.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Check boxes (C21/C22 yes-no, H6 policy, H7 forms) are not in the text layer; required fees blank in G1."
+  },
+  "c1": {
+   "total_applied": 3094,
+   "total_admitted": 2434,
+   "intl_applied": 246,
+   "intl_admitted": 31,
+   "intl_enrolled": 19,
+   "intl_admit_rate": 0.126,
+   "overall_admit_rate": 0.7867,
+   "note": "Residency-table totals; 2,253 + 595 + 246 = 3,094. Only 31 international admits against 19 enrolled."
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": "BLANK IN CDS",
+   "ed_admits": "BLANK IN CDS",
+   "ed_admit_rate": null,
+   "note": "ED dates and counts blank in CDS; EA closing 11/15. Website lists only Early Action (Nov 15) and Regular Decision (Feb 1), so no ED is inferred."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": 84,
+   "avg_award": 38972,
+   "total_aid": 3273650,
+   "h7_forms": [],
+   "note": "Policy check boxes and H7 forms not extractable. 84 nonresidents received institutional aid."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 35990,
+   "fees": "BLANK IN CDS",
+   "room_board": 14000,
+   "coa": null,
+   "gap": null,
+   "note": "Required fees left blank in G1; COA not computed."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Non-U.S. Citizens are eligible for all merit or talent based Catawba College scholarships, such as the Presidential or Trustee Scholarships, Access Grants, and Socratic Scholarships.",
+     "url": "https://www.catawba.edu/international/"
+    }
+   ],
+   "note": "International page describes merit/talent scholarships only and asks for a bank statement and Declaration of Finances; no need-based aid promise found. Financial aid page is FAFSA-based."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "applies_to": "all internationals",
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "No ED; no statement on rounds for aided internationals. International deadlines on the international page are term-based (July 1 for fall). Not an ED II option."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "November 15",
+   "rd": "February 1 (general); July 1 (international fall, per international page)",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "Declaration of Finances / Bank Statement"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Action Deadline (non-binding): November 15",
+     "url": "https://www.catawba.edu/admissions/dates--deadlines/"
+    }
+   ],
+   "note": "Pages are not dated to a cycle."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.catawba.edu/ir/",
+   "https://www.catawba.edu/media/catawba-college/site-assets/pdf/CDS_2025-2026-PDF.pdf",
+   "https://www.catawba.edu/admissions/dates--deadlines/",
+   "https://www.catawba.edu/international/",
+   "https://www.catawba.edu/finaid/"
+  ],
+  "flags": [
+   "Catawba has no ED; international aid appears merit-only"
+  ]
  }
 ]
