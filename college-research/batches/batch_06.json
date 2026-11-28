@@ -121,5 +121,770 @@
    "CDS G1 blank",
    "CDS says no EA but website lists EA"
   ]
+ },
+ {
+  "name": "Saint Anselm College",
+  "unitid": 183239,
+  "state": "NH",
+  "cds": {
+   "year": "NOT FOUND",
+   "url": "https://www.anselm.edu/about/offices-centers-institutes/academic-affairs/institutional-research/common-data-set",
+   "status": "NOT FOUND",
+   "section_urls": [],
+   "note": "The IR page describes the CDS but posts no file; the legacy page returned HTTP 502; search found no Saint Anselm CDS PDF. Per the IR page, CDS copies are available only by emailing the IR office."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": "No CDS available."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": "From the website deadlines page, not the CDS: ED (binding, Dec 1) and EA (non-binding, Nov 15); no ED II listed."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [
+    "CSS Profile",
+    "International Verification of Income"
+   ],
+   "note": "No CDS. H7-type forms from the catalog financial aid page."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "No CDS."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Financial aid is limited for international students",
+     "url": "https://catalog.anselm.edu/content.php?catoid=8&navoid=280"
+    }
+   ],
+   "note": "The page says aid is limited for internationals; no need-blind/need-aware wording found."
+  },
+  "round_guidance": {
+   "category": "AIDED_INTL_NOT_CONSIDERED_IN_ED",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": true,
+   "rounds_covered": [
+    "ED (unspecified)"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "International applicants who need financial aid are not eligible to apply using the Early Decision plan.",
+     "url": "https://catalog.anselm.edu/content.php?catoid=13&navoid=435"
+    },
+    {
+     "text": "International applicants who need financial aid are precluded from applying for the Early Action or Early Decision programs.",
+     "url": "https://catalog.anselm.edu/content.php?catoid=8&navoid=280"
+    }
+   ],
+   "summary": "The 2026-27 catalog bars internationals who need aid from Early Decision; an older catalog edition also barred Early Action. Saint Anselm has no ED II in any case. Not a viable ED II choice."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "December 1",
+   "ed2": "NONE",
+   "ea": "November 15",
+   "rd": "February 1",
+   "aid_deadline_ed2": "NOT APPLICABLE",
+   "aid_forms": [
+    "CSS Profile",
+    "Certification of Finances"
+   ],
+   "css_code": "3748",
+   "quotes": [
+    {
+     "text": "The financial aid deadline for International Applicants is February 1.",
+     "url": "https://www.anselm.edu/admission/tuition-aid/new-students"
+    }
+   ],
+   "note": "Year on deadline page not stated explicitly (no 2026/2027 dates shown). Catalog says internationals must complete both processes by February 15; the new-students page says Feb 1 (conflict). The deadlines page lists no ED II."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.anselm.edu/about/offices-centers-institutes/academic-affairs/institutional-research/common-data-set",
+   "https://legacyweb.anselm.edu/About-Saint-Anselm/Leadership-and-Initiatives/Institutional-Research/Facts-and-Figures/Common-Data-Set.html",
+   "https://catalog.anselm.edu/content.php?catoid=13&navoid=456",
+   "https://catalog.anselm.edu/content.php?catoid=13&navoid=435",
+   "https://catalog.anselm.edu/content.php?catoid=8&navoid=280",
+   "https://www.anselm.edu/about/information/prospective-students/discover-saint-anselm/when-are-deadlines",
+   "https://www.anselm.edu/admission/tuition-aid/new-students",
+   "https://www.anselm.edu/admission/apply/international-applicants/international-first-year-applicants",
+   "https://www.anselm.edu/sites/default/files/Documents/Financial%20Aid/Financial_Aid_Guide_StAnselm.pdf"
+  ],
+  "flags": [
+   "No CDS publicly available",
+   "Older catalog (catoid=8) says aided internationals cannot use EA or ED; 2026-27 catalog says only ED",
+   "Internationals aid deadline conflict Feb 1 vs Feb 15",
+   "Old aid guide (2016-17) said internationals need aid were eligible for ED/EA; superseded"
+  ]
+ },
+ {
+  "name": "Colorado College",
+  "unitid": 126678,
+  "state": "CO",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.coloradocollege.edu/offices/ipe/documents/CDS-2025-2026_PDF_Final.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "IR page lists three 2025-26 PDFs; the 'Final' one was read. C21 ED counts are labelled 'Fall 2024 entering class' in this CDS."
+  },
+  "c1": {
+   "total_applied": 8822,
+   "total_admitted": 1949,
+   "intl_applied": 2370,
+   "intl_admitted": 164,
+   "intl_enrolled": 38,
+   "intl_admit_rate": 0.0692,
+   "overall_admit_rate": 0.2209,
+   "note": "Residency table, International column."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 764,
+   "ed_admits": 272,
+   "ed_admit_rate": 0.356,
+   "note": "ED closing dates 11/1 and 1/15; counts combine ED I + ED II and are labelled for the Fall 2024 entering class."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 73,
+   "avg_award": 52713,
+   "total_aid": 5113171,
+   "h7_forms": [
+    "Institution's own financial aid form",
+    "CSS Profile"
+   ],
+   "note": "Nonresident degree-seeking undergraduates."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 75702,
+   "fees": 528,
+   "room_board": 17360,
+   "coa": 93590,
+   "gap": 40877,
+   "note": "CDS lists housing only 9616 and food only 7744 separately; room_board is their sum. Direct costs only.",
+   "room_board_parts": [
+    9616,
+    7744
+   ]
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "CC is one of only 85 colleges nationwide that meets 100% of every student’s demonstrated financial need.",
+     "url": "https://www.coloradocollege.edu/admission/cost-and-aid/index.html"
+    },
+    {
+     "text": "International applicants seeking financial aid comprise our most competitive group of applicants each year. We are only able to fully fund a handful of students out of thousands of applicants.",
+     "url": "https://www.coloradocollege.edu/admission/for-students/admission-requirements/international-students/"
+    }
+   ],
+   "note": "The 100% claim is general ('every student'). The international page says only a handful of aided internationals can be fully funded, which suggests need-aware treatment, but the words need-aware/need-blind were not found."
+  },
+  "round_guidance": {
+   "category": "FAVORS_EA_OR_RD",
+   "applies_to": "all aid applicants",
+   "recommends_rd_over_ed2": true,
+   "rounds_covered": [
+    "ED I",
+    "ED II"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "If you or your family have concerns about affordability after reviewing these estimates or meeting with Student Financial Services, we recommend that you consider applying Early Action or Regular Action rather than the binding Early Decision route.",
+     "url": "https://www.coloradocollege.edu/admission/for-students/admission-requirements/first-year-students/early.html"
+    },
+    {
+     "text": "Should you apply for financial aid and not be offered an award that makes attendance possible, you may decline the offer of admission and be released from the Early Decision commitment.",
+     "url": "https://www.coloradocollege.edu/admission/for-students/admission-requirements/first-year-students/early.html"
+    }
+   ],
+   "summary": "CC advises anyone worried about affordability to choose EA or RD rather than binding ED, though it releases aided ED admits whose award is inadequate. General to all aid applicants, not internationals specifically; the international page separately warns aided internationals are its most competitive group."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1",
+   "ed2": "January 15",
+   "ea": "November 1",
+   "rd": "January 15",
+   "aid_deadline_ed2": "January 15",
+   "aid_forms": [
+    "CSS Profile",
+    "Colorado College ISFAA"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Financial aid deadlines mirror the admission application deadlines.",
+     "url": "https://www.coloradocollege.edu/admission/financialaid/prospective-student-deadlines/"
+    },
+    {
+     "text": "2027-28 Financial Aid Application Timeline",
+     "url": "https://www.coloradocollege.edu/admission/financialaid/prospective-student-deadlines/"
+    }
+   ],
+   "note": "Aid page timeline (2027-28) shows ED I Nov 1, EA Nov 1, ED II Jan 15, Regular Action Jan 15; dates are written without a year."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.coloradocollege.edu/offices/ipe/common-data-set.html",
+   "https://www.coloradocollege.edu/offices/ipe/documents/CDS-2025-2026_PDF_Final.pdf",
+   "https://www.coloradocollege.edu/admission/for-students/admission-requirements/international-students/",
+   "https://www.coloradocollege.edu/admission/apply/international-students.html",
+   "https://www.coloradocollege.edu/admission/financialaid/prospective-student-deadlines/",
+   "https://www.coloradocollege.edu/admission/for-students/admission-requirements/first-year-students/early.html",
+   "https://www.coloradocollege.edu/admission/cost-and-aid/index.html",
+   "https://www.coloradocollege.edu/admission/apply/index.html"
+  ],
+  "flags": [
+   "ED counts in CDS labelled Fall 2024 entering class",
+   "Round advice is general (all aid applicants), not international-specific"
+  ]
+ },
+ {
+  "name": "Rhodes College",
+  "unitid": 221351,
+  "state": "TN",
+  "cds": {
+   "year": "2026-27",
+   "url": "https://www.rhodes.edu/sites/default/files/2026-11/CDS_2026-2027.xlsx",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Newest Rhodes CDS (XLSX, posted 2026-11; C1 is for Fall 2026 entering class). The 2025-26 XLSX and 2024-25 PDF also exist but were not used. Residency table label is 'Nonresidents' (taken as International)."
+  },
+  "c1": {
+   "total_applied": 5663,
+   "total_admitted": 2790,
+   "intl_applied": 2141,
+   "intl_admitted": 257,
+   "intl_enrolled": 26,
+   "intl_admit_rate": 0.12,
+   "overall_admit_rate": 0.4927,
+   "note": "Fall 2026 entering class; residency row 'Nonresidents'."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 398,
+   "ed_admits": 177,
+   "ed_admit_rate": 0.4447,
+   "note": "Two ED plans (closing 11/1 and 1/15); counts combine ED I + ED II, Fall 2026 entering class."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 154,
+   "avg_award": 51370,
+   "total_aid": 7910968,
+   "h7_forms": [],
+   "note": "Nonresident degree-seeking undergraduates. H7 form boxes not readable in the XLSX text; website says CSS Profile is not required for internationals (Non-Citizen Financial Supplement instead)."
+  },
+  "g1": {
+   "year_of_costs": "2027-28",
+   "tuition": 60240,
+   "fees": 820,
+   "room_board": 15196,
+   "coa": 76256,
+   "gap": 24886,
+   "note": "CDS G1 header says the FULL 2027-2028 academic year. Direct costs only."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Rhodes meets demonstrated need for admitted international students on student visas, often through a combination of merit scholarships, institutional financial aid, and work study. Our international admission process is need-aware and admission is extremely competitive for international students seeking significant financial aid.",
+     "url": "https://www.rhodes.edu/admission-aid/international-student-admission/international-student-financial-aid"
+    }
+   ],
+   "note": ""
+  },
+  "round_guidance": {
+   "category": "FAVORS_ED_FOR_AIDED_INTL",
+   "applies_to": "all applicants",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "Early Decision applicants will have priority consideration for admission, scholarships, and financial aid.",
+     "url": "https://www.rhodes.edu/admission-aid/apply-rhodes/early-decision"
+    },
+    {
+     "text": "Rhodes offers an additional $3,000 Early Decision Grant to admitted ED students.",
+     "url": "https://www.rhodes.edu/admission-aid/apply-rhodes/early-decision"
+    }
+   ],
+   "summary": "Rhodes gives all ED applicants priority consideration for admission, scholarships and aid, plus a $3,000 ED grant. Stated for all applicants, not just aided internationals; the international page says aided internationals face a need-aware, very competitive process."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1",
+   "ed2": "January 15",
+   "ea": "November 15",
+   "rd": "January 15",
+   "aid_deadline_ed2": "January 15",
+   "aid_forms": [
+    "Rhodes Non-Citizen Financial Supplement",
+    "Bank statement"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision II Deadline: January 15",
+     "url": "https://www.rhodes.edu/admission-aid/apply-rhodes/early-decision"
+    }
+   ],
+   "note": "Dates on the page carry no year. Early-decision page says need-based applicants must complete the FAFSA by the ED deadlines (CSS accepted); the international aid page says internationals instead submit the Non-Citizen Financial Supplement and a bank statement, and CSS is not required."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.rhodes.edu/common-data-set",
+   "https://www.rhodes.edu/sites/default/files/2026-11/CDS_2026-2027.xlsx",
+   "https://www.rhodes.edu/admission-aid/international-student-admission/international-student-financial-aid",
+   "https://www.rhodes.edu/admission-aid/apply-rhodes/early-decision",
+   "https://www.rhodes.edu/admission-aid/international-student-admission"
+  ],
+  "flags": [
+   "Used 2026-27 CDS (newest posted); G1 costs are labelled 2027-28",
+   "ED priority statement is for all applicants, not international-specific"
+  ]
+ },
+ {
+  "name": "Albion College",
+  "unitid": 168546,
+  "state": "MI",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.albion.edu/wp-content/uploads/2026/04/UPDATED-4-13-26-FINAL-CDS-FALL-2025.xlsx",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "XLSX from the registrar's Institutional Data page. Residency row 'Nonresidents' taken as International."
+  },
+  "c1": {
+   "total_applied": 8048,
+   "total_admitted": 5985,
+   "intl_applied": 1063,
+   "intl_admitted": 507,
+   "intl_enrolled": 22,
+   "intl_admit_rate": 0.477,
+   "overall_admit_rate": 0.7436,
+   "note": "Fall 2025. Admit rate is high because Albion uses rolling admission."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 324,
+   "ed_admits": 160,
+   "ed_admit_rate": 0.4938,
+   "note": "Only one ED closing date (11/1); the 'other early decision' date is blank. EA closing 12/1."
+  },
+  "h6": {
+   "need_based_available": false,
+   "non_need_available": true,
+   "aided_count": 74,
+   "avg_award": 46849,
+   "total_aid": 3466800,
+   "h7_forms": [],
+   "note": "H6 marks only institutional NON-need-based aid as available for nonresidents (need-based box is not marked). H7 answer is NONE."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 59620,
+   "fees": 825,
+   "room_board": 13210,
+   "coa": 73655,
+   "gap": 26806,
+   "note": "First-year column. Direct costs only; international students must also buy health insurance (about 1,600 a year per the international aid page)."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "All admitted international students are eligible for awards covering approximately 60% of expenses.",
+     "url": "https://www.albion.edu/admission/international-students/financial-aid"
+    },
+    {
+     "text": "In general, families must be able to contribute most of the cost of attendance from sources outside of Albion College.",
+     "url": "https://www.albion.edu/admission/international-students/financial-aid"
+    }
+   ],
+   "note": "Awards are merit-based scholarships set at admission; no promise to meet full need. An older catalog page says awards are capped at 50 percent of cost of attendance, which conflicts with the 60% figure."
+  },
+  "round_guidance": {
+   "category": "FAVORS_EA_OR_RD",
+   "applies_to": "all applicants",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "EA"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "As an Early Action candidate, you’ll receive priority consideration for admission and scholarships.",
+     "url": "https://www.albion.edu/admission/international/"
+    },
+    {
+     "text": "As part of this binding commitment, you will be automatically considered for merit based scholarships and scholarship award notifications will be included with the offer of admission.",
+     "url": "https://www.albion.edu/admission/international/"
+    }
+   ],
+   "summary": "Albion gives EA applicants priority for admission and scholarships and tells ED applicants they are automatically considered for merit scholarships with the offer. No ED II exists, and no statement about need-based aid by round."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "November 1",
+   "ed2": "NONE",
+   "ea": "December 1",
+   "rd": "Rolling",
+   "aid_deadline_ed2": "NOT APPLICABLE",
+   "aid_forms": [
+    "Statement of Financial Support (after admission)"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "You must submit your Early Decision application and all supporting documents by November 1.",
+     "url": "https://www.albion.edu/admission/international/"
+    }
+   ],
+   "note": "No ED II. The page gives dates without a year. The aid page says the Statement of Financial Support is due June 1 for fall entry."
+  },
+  "min_family_contribution": {
+   "amount": "Up to $30,000 per year after scholarship (stated)",
+   "quotes": [
+    {
+     "text": "International students can expect to contribute up to $30,000 per year toward their education after their scholarship has applied.",
+     "url": "https://www.albion.edu/admission/international-students/financial-aid"
+    }
+   ]
+  },
+  "sources_checked": [
+   "https://www.albion.edu/offices/registrar/institutional-data/",
+   "https://www.albion.edu/wp-content/uploads/2026/04/UPDATED-4-13-26-FINAL-CDS-FALL-2025.xlsx",
+   "https://www.albion.edu/admission/international/",
+   "https://www.albion.edu/admission/first-year/",
+   "https://www.albion.edu/offices/financial-aid/apply-for-aid/",
+   "https://www.albion.edu/admission/international-students/financial-aid",
+   "https://www.albion.edu/admission/international/international-admission-faq/",
+   "https://catalog.albion.edu/content.php?catoid=15&navoid=387"
+  ],
+  "flags": [
+   "Aid for internationals is merit-based scholarship, not need-based; H6 need-based box unmarked",
+   "No ED II",
+   "50% cap (old catalog) vs approximately 60% (current page)"
+  ]
+ },
+ {
+  "name": "University of Portland",
+  "unitid": 209825,
+  "state": "OR",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.up.edu/office-directory/_documents/institutional-research/cds-2025-2026.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Linked from the IR data page."
+  },
+  "c1": {
+   "total_applied": 7686,
+   "total_admitted": 7054,
+   "total_applied_parts": [
+    2582,
+    5094,
+    10
+   ],
+   "total_admitted_parts": [
+    2397,
+    4648,
+    9
+   ],
+   "intl_applied": 306,
+   "intl_admitted": 235,
+   "intl_enrolled": 15,
+   "intl_admit_rate": 0.768,
+   "overall_admit_rate": 0.9177,
+   "note": "Residency table International column; very high admit rates."
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "NOT REPORTED",
+   "ed_admits": "NOT REPORTED",
+   "ed_admit_rate": null,
+   "note": "CDS C21 marks No for early decision. EA closing date 12/1."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 78,
+   "avg_award": 59163,
+   "total_aid": 4614733,
+   "h7_forms": [
+    "Financial Guarantee Form with International Student Services"
+   ],
+   "note": "Nonresident degree-seeking undergraduates. H7 'Other' is the Financial Guarantee Form; no CSS Profile or own form checked."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 61000,
+   "fees": 1625,
+   "room_board": 18650,
+   "room_board_parts": [
+    11500,
+    7150
+   ],
+   "coa": 81275,
+   "gap": 22112,
+   "note": "First-year column. CDS gives housing only 11500 and food only 7150; room_board is their sum. Direct costs only."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "The International Student Scholarship is the only scholarship available to international students through the University.",
+     "url": "https://ww1.up.edu/iss/international-student-resources/index.html"
+    }
+   ],
+   "note": "The international resources page names a single international scholarship and says internationals are ineligible for US federal loans; no need-blind/need-aware or full-need statement found. CDS H6 nevertheless ticks need-based aid as available."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "all applicants",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "EA",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "At University of Portland, students who submit their application and all required materials by the Early Action deadline of December 1 receive an admissions decision within four weeks",
+     "url": "https://www.up.edu/admissions-aid/first-year-students/index.html"
+    }
+   ],
+   "summary": "UP has no Early Decision. Pages read give no guidance on rounds for aided internationals; only that EA applicants get a fast decision."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "NONE",
+   "ed2": "NONE",
+   "ea": "December 1",
+   "rd": "February 15",
+   "aid_deadline_ed2": "NOT APPLICABLE",
+   "aid_forms": [
+    "Financial Guarantee Form (International Student Services)"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "The Early Action deadline is December 1.",
+     "url": "https://www.up.edu/admissions-aid/faqs.html"
+    }
+   ],
+   "note": "No ED I or ED II. Applicant cannot use UP as an ED II school."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.up.edu/office-directory/institutional-research/ir-data.html",
+   "https://www.up.edu/office-directory/_documents/institutional-research/cds-2025-2026.pdf",
+   "https://www.up.edu/admissions-aid/first-year-students/index.html",
+   "https://ww1.up.edu/iss/international-student-resources/index.html",
+   "https://www.up.edu/admissions-aid/faqs.html",
+   "https://www.up.edu/admissions-aid/office-of-financial-aid/deadlines/index.html",
+   "https://ww1.up.edu/admissions/apply/index.html"
+  ],
+  "flags": [
+   "No Early Decision at UP",
+   "Admit rate about 92% overall"
+  ]
+ },
+ {
+  "name": "Hampshire College",
+  "unitid": 166018,
+  "state": "MA",
+  "cds": {
+   "year": "2021-22",
+   "url": "https://www.hampshire.edu/sites/default/files/2023-03/CDS%202021-2022%20Final.pdf",
+   "status": "PARTIAL",
+   "section_urls": [],
+   "note": "The IR page lists CDS files only back from 2021-22; nothing newer found (searched). All CDS figures are 2021-22 (Fall 2021 entering class) and costs are for 2022-23, so they are stale."
+  },
+  "c1": {
+   "total_applied": 1337,
+   "total_admitted": 1005,
+   "total_applied_parts": [
+    548,
+    789
+   ],
+   "total_admitted_parts": [
+    370,
+    635
+   ],
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.7517,
+   "note": "No residency table in this CDS. Fall 2021 cohort."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 15,
+   "ed_admits": 13,
+   "ed_admit_rate": 0.8667,
+   "note": "Fall 2021 entering class; ED closing 11/15 and 1/1 (counts combine both)."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 28,
+   "avg_award": 39833,
+   "total_aid": 1115331,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": "2021-22 CDS: nonresident aliens."
+  },
+  "g1": {
+   "year_of_costs": "2022-23",
+   "tuition": 52714,
+   "fees": 2098,
+   "room_board": 14432,
+   "room_board_parts": [
+    8520,
+    5912
+   ],
+   "coa": 69244,
+   "gap": 29411,
+   "note": "CDS header says FULL 2022-2023 year. Room only 8520 plus board only 5912. Stale; not current costs."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Hampshire College offers merit scholarships to international and undocumented applicants, as well as a limited amount of financial aid (grant) assistance to applicants who demonstrate significant financial need.",
+     "url": "https://www.hampshire.edu/offices/financial-services/financial-aid/apply-financial-aid/applying-financial-aid/international"
+    }
+   ],
+   "note": "Need-based grants for internationals are described as limited; no need-blind/need-aware wording found."
+  },
+  "round_guidance": {
+   "category": "AID_SAME_ALL_ROUNDS",
+   "applies_to": "all applicants",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II",
+    "EA"
+   ],
+   "ed2_specific": true,
+   "quotes": [
+    {
+     "text": "You will receive our best possible financial aid package, no matter what application deadline you use, provided you submit all financial aid forms by the deadline.",
+     "url": "https://www.hampshire.edu/admissions/apply-hampshire/faq-prospective-students"
+    }
+   ],
+   "summary": "Hampshire says the aid package is its best possible whichever deadline is used, if forms are on time. FAQ is general (not international-specific); the international aid page says need-based grants for internationals are limited and only given at admission."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "November 15",
+   "ed2": "January 1",
+   "ea": "December 1",
+   "rd": "January 15",
+   "aid_deadline_ed2": "January 1",
+   "aid_forms": [
+    "CSS Profile"
+   ],
+   "css_code": "3447",
+   "quotes": [
+    {
+     "text": "First-Year Early Decision II January 1",
+     "url": "https://www.hampshire.edu/admissions/apply-hampshire"
+    }
+   ],
+   "note": "Page lists Fall 2026 dates. International aid page says the CSS Profile is due by the same dates as the admission rounds ('due dates listed above')."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.hampshire.edu/offices/office-dean-faculty/office-institutional-research/common-data-set",
+   "https://www.hampshire.edu/sites/default/files/2023-03/CDS%202021-2022%20Final.pdf",
+   "https://www.hampshire.edu/offices/financial-services/financial-aid/apply-financial-aid/applying-financial-aid/international",
+   "https://www.hampshire.edu/admissions/financial-aid-tuition/international-students",
+   "https://www.hampshire.edu/admissions/apply-hampshire",
+   "https://www.hampshire.edu/offices/financial-services/financial-aid/aid-policies",
+   "https://www.hampshire.edu/admissions/apply-hampshire/faq-prospective-students"
+  ],
+  "flags": [
+   "CDS is 2021-22 (newest posted); data stale",
+   "International aid page: aid only available if awarded at admission"
+  ]
  }
 ]

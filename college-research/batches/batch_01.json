@@ -838,5 +838,515 @@
   "flags": [
    "haverford.edu pages blocked by Cloudflare; policy, round guidance and deadlines need a manual check. User note 'aid is the same in every round' unverified (search snippet only)."
   ]
+ },
+ {
+  "name": "Rice University",
+  "unitid": 227757,
+  "state": "TX",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://ideas.rice.edu/wp-content/uploads/2026/08/CDS_2025-26_WEBSITE_Updated_8-3-2026.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "File name learned from the Esslo summary page; the PDF itself is Rice's own (ideas.rice.edu), updated 8-3-2026. G1 has two tuition columns (entered 2024 & later / entered before 2024); the 2024-and-later column is used because a Fall 2027 entrant is in that group."
+  },
+  "c1": {
+   "total_applied": 36791,
+   "total_admitted": 2948,
+   "intl_applied": 8791,
+   "intl_admitted": 332,
+   "intl_enrolled": 164,
+   "intl_admit_rate": 0.0378,
+   "overall_admit_rate": 0.0801,
+   "note": "Residency rows: In-State 10,610/847/447; Out-of-State 17,390/1,769/652; International 8,791/332/164."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 5748,
+   "ed_admits": 647,
+   "ed_admit_rate": 0.1126,
+   "note": "Closing dates 1-Nov and 4-Jan. Counts combine ED I + ED II for Fall 2025; 629 ED admits enrolled."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 164,
+   "avg_award": 79444,
+   "total_aid": 13028832,
+   "h7_forms": [
+    "CSS Profile",
+    "Other: Foreign Tax Return"
+   ],
+   "note": "H6 covers all undergraduate nonresidents; Rice also gives merit awards."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 71170,
+   "fees": 984,
+   "room_board": 20530,
+   "coa": 92684,
+   "gap": 13240,
+   "note": "Uses the 'UG entered 2024 & later' column (pre-2024 entrants pay $65,280 tuition). Excludes books, travel, personal expenses."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Rice considers international applicants on a need-aware basis and offers need-based financial aid to a limited number of international first-year applicants.",
+     "url": "https://admission.rice.edu/apply/first-year-international-applicants"
+    },
+    {
+     "text": "This means when the Admission Committee evaluates international applications, the amount of financial aid a family might need is taken into consideration.",
+     "url": "https://admission.rice.edu/apply/first-year-international-applicants"
+    }
+   ],
+   "note": "Rice's financial aid site (financialaid.rice.edu) returned 406 and ga.rice.edu returned 502, so no page confirming 'meets 100% of need for internationals' was fetched. The CDS-implied gap is about $13K vs average COA."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "The international admission page is explicitly need-aware with limited aid but gives no advice on which round aided internationals should use; it only notes that ED deferrals go to the RD pool. The only aid-comparability statement found (QuestBridge applicants considered for a comparable aid package in ED/RD) is for domestic QuestBridge students. Rice financial aid FAQ pages could not be fetched."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1, 2026",
+   "ed2": "January 4, 2027",
+   "ea": "None",
+   "rd": "January 4, 2027",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [
+    "CSS Profile",
+    "International Student Financial Statement",
+    "Foreign Tax Return (per CDS H7)"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Students who apply Early Decision I must submit their materials by November 1, while students who apply Early Decision II must submit their materials by January 4.",
+     "url": "https://admission.rice.edu/apply/first-year-international-applicants"
+    }
+   ],
+   "note": "Page shows 2026-2027 essay prompts and interview cycle, so dates are for Fall 2027 entry; the year of each date is inferred. RD deadline Jan 4 from the same page's deadline table ('Jan. 4'). Aid deadlines are on the blocked financial aid site (reported elsewhere as Nov 15 ED I, Jan 5 ED II, Feb 1 RD: unverified)."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://ideas.rice.edu/wp-content/uploads/2026/08/CDS_2025-26_WEBSITE_Updated_8-3-2026.pdf",
+   "https://admission.rice.edu/",
+   "https://admission.rice.edu/apply/first-year-international-applicants",
+   "https://admission.rice.edu/apply/first-year-domestic-applicants",
+   "https://enrollment.rice.edu/frequently-asked-questions",
+   "https://admission.rice.edu/apply/questbridge-applicants",
+   "https://oiss.rice.edu/cost-attendance",
+   "https://financialaid.rice.edu/forms-resources/frequently-asked-questions",
+   "https://ga.rice.edu/undergraduate-students/student-services-organizations/financial-aid/",
+   "https://ga.rice.edu/undergraduate-students/academic-policies-procedures/admission"
+  ],
+  "flags": [
+   "Rice is need-aware for internationals with limited aid; aid deadlines and any ED-specific aid statement are on financialaid.rice.edu, which could not be fetched (406)."
+  ]
+ },
+ {
+  "name": "Columbia University in the City of New York",
+  "unitid": 190150,
+  "state": "NY",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://opir.columbia.edu/sites/opir.columbia.edu/files/content/Common%20Data%20Set/2025-26_Columbia_College_and_Columbia_Enginnering_CDS.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Columbia publishes two CDS files; this is the Columbia College + Columbia Engineering one (the file name really spells 'Enginnering'). The separate General Studies CDS was not used. The residency table has no column labels in extraction; the three numbers sum to the total, in the order In-State / Out-of-State / International."
+  },
+  "c1": {
+   "total_applied": 59611,
+   "total_admitted": 2946,
+   "intl_applied": 15380,
+   "intl_admitted": 407,
+   "intl_enrolled": 275,
+   "intl_admit_rate": 0.0265,
+   "overall_admit_rate": 0.0494,
+   "note": "Residency: 8,882 / 35,349 / 15,380 applied (sum 59,611); 447 / 2,092 / 407 admitted (sum 2,946); 294 / 1,228 / 275 enrolled (sum 1,797)."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 5868,
+   "ed_admits": 819,
+   "ed_admit_rate": 0.1396,
+   "note": "Only one ED round (Nov 1, notification Dec 15). EA: No."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 248,
+   "avg_award": 92699,
+   "total_aid": 22989258,
+   "h7_forms": [
+    "CSS Profile",
+    "Other: Parent and student income tax forms"
+   ],
+   "note": "H6 covers all undergraduate nonresidents. Columbia's international aid page quotes a different average ($79,375)."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 72800,
+   "fees": 4160,
+   "room_board": 19650,
+   "coa": 96610,
+   "gap": 3911,
+   "note": "First-year column (undergraduates column: fees 3,430, food and housing 21,500). Excludes books, travel, personal expenses."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "international students are evaluated in a need-aware manner.",
+     "url": "https://undergrad.admissions.columbia.edu/node/1434"
+    },
+    {
+     "text": "For admitted international students, Columbia will meet 100% of a family's demonstrated need, based on the information provided in the financial aid application.",
+     "url": "https://undergrad.admissions.columbia.edu/node/1434"
+    }
+   ],
+   "note": "International applicants must say at application that they are seeking aid; no later change is allowed."
+  },
+  "round_guidance": {
+   "category": "AIDED_INTL_NOT_CONSIDERED_IN_ED",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": true,
+   "rounds_covered": [
+    "ED I"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "International students are welcome to apply Early Decision. However, even very competitive international candidates who are applying for financial aid and fall out of the “need-blind” category may be deferred to Regular Decision so the Committee on Admissions can review the entire global applicant pool.",
+     "url": "https://undergrad.admissions.columbia.edu/node/1065"
+    },
+    {
+     "text": "The same financial aid is available to students whether they are admitted through our Early Decision or Regular Decision program.",
+     "url": "https://undergrad.admissions.columbia.edu/early-decision"
+    }
+   ],
+   "summary": "Columbia says aid-seeking internationals may be deferred from ED to RD even if very competitive, so ED is a disadvantage for this group; aid amounts are the same in either round if admitted. Columbia has no ED II. Marked recommends_rd_over_ed2 because the school says aided internationals can be deferred out of ED, not because it states a direct 'apply RD' instruction."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1, 2026",
+   "ed2": "None",
+   "ea": "None",
+   "rd": "January 1, 2027",
+   "aid_deadline_ed2": "None (no ED II); ED aid deadline November 15, 2026",
+   "aid_forms": [
+    "CSS Profile",
+    "Tax documents",
+    "CSS Profile fee waiver via ugrad-finaid@columbia.edu"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Admissions application: Sunday, November 1, 2026",
+     "url": "https://undergrad.admissions.columbia.edu/"
+    },
+    {
+     "text": "Financial aid application: Sunday, November 15, 2026",
+     "url": "https://undergrad.admissions.columbia.edu/"
+    },
+    {
+     "text": "Admissions application: Friday, January 1, 2027",
+     "url": "https://undergrad.admissions.columbia.edu/"
+    },
+    {
+     "text": "Financial aid application: Monday, February 15, 2027",
+     "url": "https://undergrad.admissions.columbia.edu/"
+    }
+   ],
+   "note": "CSS code not captured from any cached page."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://opir.columbia.edu/sites/opir.columbia.edu/files/content/Common%20Data%20Set/2025-26_Columbia_College_and_Columbia_Enginnering_CDS.pdf",
+   "https://opir.columbia.edu/cds",
+   "https://undergrad.admissions.columbia.edu/node/1065",
+   "https://undergrad.admissions.columbia.edu/node/1434",
+   "https://undergrad.admissions.columbia.edu/early-decision",
+   "https://cc-seas.financialaid.columbia.edu/faq/prospective",
+   "https://undergrad.admissions.columbia.edu/",
+   "https://undergrad.admissions.columbia.edu/apply/firstyear",
+   "https://undergrad.admissions.columbia.edu/sites/default/files/2025-10/Columbia%20Financial%20Aid.pdf"
+  ],
+  "flags": [
+   "Columbia has no ED II: an ED II-seeking applicant cannot use it.",
+   "Columbia says aid-seeking internationals may be deferred from ED to RD."
+  ]
+ },
+ {
+  "name": "Amherst College",
+  "unitid": 164465,
+  "state": "MA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.amherst.edu/about/facts/common_data_sets/2025#sections-C-and-H",
+   "status": "PARTIAL",
+   "section_urls": [
+    "https://www.amherst.edu/system/files/C.%20First-Time%20First-Year%20Admission%202025-26_0.pdf",
+    "https://www.amherst.edu/system/files/H.%20Financial%20Aid%202025-26.pdf"
+   ],
+   "note": "Amherst publishes its CDS as separate per-section PDFs (landing page https://www.amherst.edu/about/facts/common_data_sets/2025). I fetched section C (admission) and section H (financial aid) and joined them in the cache under the url above (the '#sections-C-and-H' suffix is a label, not a real fragment). The 2025-26 section G (annual expenses) file could not be located (guessed file names 404; search returned only the 2024-25 G file), so G1 is NOT FOUND. The C file's early-decision lines are headed 'Fall 2024 entering class' even in the 2025-26 document, so the ED counts may be one year old."
+  },
+  "c1": {
+   "total_applied": 15819,
+   "total_admitted": 1222,
+   "intl_applied": 6346,
+   "intl_admitted": 92,
+   "intl_enrolled": 41,
+   "intl_admit_rate": 0.0145,
+   "overall_admit_rate": 0.0772,
+   "note": "Residency columns: In-State 1061/123/62, Out-of-State 8412/1007/382, International 6346/92/41; totals 15819/1222/485."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 971,
+   "ed_admits": 216,
+   "ed_admit_rate": 0.2224,
+   "note": "Single ED round (closing 7-Nov, notification 15-Dec); no other ED date. ED count header says 'Fall 2024 entering class'."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 204,
+   "avg_award": 84590,
+   "total_aid": 17256307,
+   "h7_forms": [
+    "CSS Profile",
+    "Other: Income documentation"
+   ],
+   "note": "H6 covers all undergraduate nonresidents."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "Section G PDF for 2025-26 not located. For reference only (not CDS): Amherst's costs page lists 2026-27 charges; see https://www.amherst.edu/offices/financialaid/international_students/costs_amherst."
+  },
+  "policy": {
+   "need_status": "need-blind",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "As a college that follows a need-blind policy in admission for international students and awards financial aid to international students on the same need-basis as domestic students",
+     "url": "https://www.amherst.edu/admission/apply/international"
+    },
+    {
+     "text": "will meet 100% of your calculated financial need",
+     "url": "https://www.amherst.edu/offices/financialaid/international_students"
+    }
+   ],
+   "note": "Need-blind for internationals, full calculated need met, no initially packaged loans."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "No page advises aided internationals on which round to use. Because admission is need-blind for internationals, aid status does not enter the admission decision in any round. Amherst has only one ED round (no ED II). The aid FAQ notes ED aid offers are finalized in late March after costs are set."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 9, 2026",
+   "ed2": "None",
+   "ea": "None",
+   "rd": "January 5, 2027",
+   "aid_deadline_ed2": "None (no ED II); ED aid deadline November 13, 2026",
+   "aid_forms": [
+    "CSS Profile",
+    "ISFAA (if Profile fee is a serious hardship)",
+    "income documentation"
+   ],
+   "css_code": "3003",
+   "quotes": [
+    {
+     "text": "Early Decision - Deadline is Nov. 9, 2026",
+     "url": "https://www.amherst.edu/admission/apply/firstyear"
+    },
+    {
+     "text": "Regular Decision - Deadline is Jan. 5, 2027",
+     "url": "https://www.amherst.edu/admission/apply/firstyear"
+    },
+    {
+     "text": "Early Decision November 13, 2026",
+     "url": "https://www.amherst.edu/offices/financialaid/international_students/appleton"
+    },
+    {
+     "text": "Amherst College's CSS Profile code number is 3003.",
+     "url": "https://www.amherst.edu/offices/financialaid/international_students/appleton"
+    }
+   ],
+   "note": "RD aid deadline January 15, 2027."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.amherst.edu/about/facts/common_data_sets/2025",
+   "https://www.amherst.edu/system/files/C.%20First-Time%20First-Year%20Admission%202025-26_0.pdf",
+   "https://www.amherst.edu/system/files/H.%20Financial%20Aid%202025-26.pdf",
+   "https://www.amherst.edu/admission/apply/international",
+   "https://www.amherst.edu/admission/apply/firstyear",
+   "https://www.amherst.edu/offices/financialaid/international_students",
+   "https://www.amherst.edu/offices/financialaid/international_students/appleton",
+   "https://www.amherst.edu/offices/financialaid/international_students/faq",
+   "https://www.amherst.edu/offices/financialaid/international_students/costs_amherst",
+   "https://www.amherst.edu/admission/financial_aid"
+  ],
+  "flags": [
+   "Amherst has no ED II.",
+   "CDS section G (costs) for 2025-26 not found; G1 left NOT FOUND."
+  ]
+ },
+ {
+  "name": "Cornell University",
+  "unitid": 190415,
+  "state": "NY",
+  "cds": {
+   "year": "2025-26",
+   "url": "http://irp.cornell.edu/wp-content/uploads/2026/09/Cornell-Common-Data-Set-2025-26.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Linked as 'Common Data Set Fall 2025 (pdf), (xls)' from https://irp.cornell.edu/common-data-set. The residency table columns are unlabeled in extraction; values 12978 / 40979 / 18566 / 0 / 72523 are read as In-State / Out-of-State / International / Unknown / Total (the first four sum to the total)."
+  },
+  "c1": {
+   "total_applied": 72523,
+   "total_admitted": 6077,
+   "intl_applied": 18566,
+   "intl_admitted": 664,
+   "intl_enrolled": 389,
+   "intl_admit_rate": 0.0358,
+   "overall_admit_rate": 0.0838,
+   "note": "Admits by residency 1720 / 3693 / 664 / 0 = 6077; enrolled 1190 / 2248 / 389 / 0 = 3827."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 10057,
+   "ed_admits": 1889,
+   "ed_admit_rate": 0.1878,
+   "note": "Single ED round (closing 11/1, notification 12/15). The ED count block is headed 'Fall 2024 entering class' in this 2025-26 file, so those counts may be a year old."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 318,
+   "avg_award": 88263,
+   "total_aid": 28067649,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": "H6 covers all undergraduate nonresidents."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 73946,
+   "fees": 1024,
+   "room_board": 21348,
+   "coa": 96318,
+   "gap": 8055,
+   "note": "First-year column (same as undergraduates). Cornell charges differ by college (statutory colleges are priced differently for NY residents); this is the single figure the CDS reports. Excludes books, travel, personal expenses."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Cornell’s undergraduate admission process for international students* is \"need-aware\", meaning interest in or need for financial aid is one factor amongst many considered when making admission decisions.",
+     "url": "https://finaid.cornell.edu/first-year-and-transfer-students-international"
+    },
+    {
+     "text": "Cornell meets 100 percent of admitted international undergraduates’ demonstrated financial need with annual aid offers that include Cornell grants, an annual work-study award, and reasonable student loans depending on total family income.",
+     "url": "https://finaid.cornell.edu/first-year-and-transfer-students-international"
+    }
+   ],
+   "note": "Aid offers can include 'reasonable student loans', so need is met with loans and work-study as well as grants."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "Cornell says internationals are welcome in ED and its CSS Profile deadline is the same date as the ED application deadline, but no page tells aided internationals to prefer or avoid any round. Admissions is need-aware in every round. Cornell has no ED II."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1, 2026",
+   "ed2": "None",
+   "ea": "None",
+   "rd": "January 2, 2027",
+   "aid_deadline_ed2": "None (no ED II); ED CSS Profile deadline November 1, 2026",
+   "aid_forms": [
+    "CSS Profile"
+   ],
+   "css_code": "2098",
+   "quotes": [
+    {
+     "text": "Early Decision: November 1, 2026",
+     "url": "https://finaid.cornell.edu/first-year-and-transfer-students-international"
+    },
+    {
+     "text": "Regular Decision: January 2, 2027",
+     "url": "https://finaid.cornell.edu/first-year-and-transfer-students-international"
+    },
+    {
+     "text": "use code 2098",
+     "url": "https://finaid.cornell.edu/first-year-and-transfer-students-international"
+    }
+   ],
+   "note": "Aid page header: 'For applicants starting Fall 2027'. The enrollment FAQ also says international first-years may apply ED (deadline November 1) or RD (deadline January 2)."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://irp.cornell.edu/common-data-set",
+   "http://irp.cornell.edu/wp-content/uploads/2026/09/Cornell-Common-Data-Set-2025-26.pdf",
+   "https://admissions.cornell.edu/how-to-apply/first-year-international-applicants",
+   "https://admissions.cornell.edu/how-to-apply/first-year-applicants",
+   "https://finaid.cornell.edu/first-year-and-transfer-students-international",
+   "https://finaid.cornell.edu/frequently-asked-questions-about-international-financial-aid",
+   "https://faq.enrollment.cornell.edu/kb/article/298-can-international-students-apply-under-the-early-decision-plan"
+  ],
+  "flags": [
+   "Cornell has no ED II.",
+   "Aid packages for internationals can include student loans (the page says 'reasonable student loans')."
+  ]
  }
 ]

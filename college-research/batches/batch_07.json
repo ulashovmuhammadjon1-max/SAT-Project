@@ -1,0 +1,710 @@
+[
+ {
+  "name": "Gettysburg College",
+  "unitid": 212674,
+  "state": "PA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://cglink.me/2fU/d614c2deac02267213743aac66122c3cf29e146c965dd6b72ef6a2986df6c71ae",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Direct /pdfs/2026/CDS_2025-2026.pdf URL 404s; PDF reached through the cglink on the IR page https://www.gettysburg.edu/offices/institutional-research/common-data-set"
+  },
+  "c1": {
+   "total_applied": 7928,
+   "total_admitted": 3178,
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.4009,
+   "note": "Residency table left blank."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 774,
+   "ed_admits": 292,
+   "ed_admit_rate": 0.3773,
+   "note": "ED counts combine ED I + ED II. CDS other ED closing date 15-Jan."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 345,
+   "avg_award": 61565,
+   "total_aid": 21240026,
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
+   "note": "H7 checks only the institution's own form; the international aid page says CSS Profile is not required for internationals."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 71730,
+   "fees": 0,
+   "room_board": 17340,
+   "coa": 89070,
+   "gap": 27505,
+   "note": "Required fees $0 in CDS."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "PARTIAL",
+   "quotes": [
+    {
+     "text": "We strive to meet the demonstrated financial need for all admitted international students; however, the financial aid process is highly competitive and funds are limited.",
+     "url": "https://www.gettysburg.edu/admissions-aid/applying-for-financial-aid/international-students"
+    }
+   ],
+   "note": "No explicit need-blind/need-aware statement found on the international admissions, aid or international-aid pages. Meets-need is only an aspiration (strive), not a guarantee."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "Applicants will receive a financial aid decision with their admissions acceptance letter as long as the required financial aid documents have been submitted on time to the College.",
+     "url": "https://www.gettysburg.edu/admissions-aid/applying-for-financial-aid/international-students"
+    }
+   ],
+   "summary": "No statement on which round aided internationals should use; aid decision comes with admission letter if forms are on time, in any round.",
+   "applies_to": "all internationals"
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "November 1",
+   "ed2": "January 20 (admissions page) vs January 15 (aid page)",
+   "ea": "November 15 (admissions page) / December 1 (aid page)",
+   "rd": "January 15",
+   "aid_deadline_ed2": "January 15",
+   "aid_forms": [
+    "International Student Financial Statement",
+    "Financial Aid Application for International Students"
+   ],
+   "css_code": "NOT REQUIRED for internationals",
+   "quotes": [
+    {
+     "text": "Early Decision II: January 20",
+     "url": "https://www.gettysburg.edu/admissions-aid/admissions/international"
+    },
+    {
+     "text": "Early Decision II: January 15",
+     "url": "https://www.gettysburg.edu/admissions-aid/applying-for-financial-aid/international-students"
+    }
+   ],
+   "note": "Gettysburg's own pages disagree on ED/EA dates (admissions page ED I Nov 1, EA Nov 15, ED II Jan 20; aid page ED I Nov 15, EA Dec 1, ED II Jan 15). Verify with admissions office."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.gettysburg.edu/offices/institutional-research/common-data-set",
+   "https://cglink.me/2fU/d614c2deac02267213743aac66122c3cf29e146c965dd6b72ef6a2986df6c71ae",
+   "https://www.gettysburg.edu/admissions-aid/admissions/international",
+   "https://www.gettysburg.edu/admissions-aid/financial-aid",
+   "https://www.gettysburg.edu/admissions-aid/applying-for-financial-aid/international-students"
+  ],
+  "flags": [
+   "Deadline dates conflict between Gettysburg admissions and aid pages (ED II Jan 20 vs Jan 15)"
+  ]
+ },
+ {
+  "name": "Emory University",
+  "unitid": 139658,
+  "state": "GA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://provost.emory.edu/planning-administration/_includes/documents/sections/institutional-data/emory-common-date-set-2025-2026.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "University-wide (Emory College + Oxford College)."
+  },
+  "c1": {
+   "total_applied": 37561,
+   "total_admitted": 3869,
+   "intl_applied": 9207,
+   "intl_admitted": 576,
+   "intl_enrolled": 198,
+   "intl_admit_rate": 0.0626,
+   "overall_admit_rate": 0.103,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 4728,
+   "ed_admits": 1049,
+   "ed_admit_rate": 0.2219,
+   "note": "ED counts combine ED I + ED II."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 101,
+   "avg_award": 62950,
+   "total_aid": 6357902,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": ""
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 70300,
+   "fees": 1148,
+   "room_board": 22406,
+   "coa": 93854,
+   "gap": 30904,
+   "note": ""
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Each year we offer need-based financial aid packages to a select group of international students.",
+     "url": "https://studentaid.emory.edu/undergraduate/apply/new-students/international.html"
+    },
+    {
+     "text": "We offer need-based financial aid to a select group of international students each year.",
+     "url": "https://apply.emory.edu/apply/international"
+    }
+   ],
+   "note": "No explicit need-aware wording found; classified need-aware because aid goes only to a 'select group' and the aid page steers aid seekers to RD. Full need for internationals not promised."
+  },
+  "round_guidance": {
+   "category": "RECOMMENDS_RD",
+   "recommends_rd_over_ed2": true,
+   "applies_to": "aided internationals",
+   "rounds_covered": [
+    "ED I",
+    "ED II"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "To be considered for need-based financial aid, please apply under our Regular Decision plan.",
+     "url": "https://studentaid.emory.edu/undergraduate/apply/new-students/international.html"
+    }
+   ],
+   "summary": "Emory's international aid page tells internationals who want need-based aid to apply Regular Decision, which effectively excludes ED I/ED II for aid seekers."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1",
+   "ed2": "January 1",
+   "ea": "None",
+   "rd": "January 1",
+   "aid_deadline_ed2": "January 7 (ED page) / January 6 (plans table)",
+   "aid_forms": [
+    "CSS Profile",
+    "IDOC",
+    "Documentation of Finances"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision II is a binding program that allows you to learn of your admission decision by February 15.",
+     "url": "https://apply.emory.edu/apply/plans-deadlines/early-decision"
+    }
+   ],
+   "note": "ED II application deadline January 1 per plans pages (table). International aid page asks for CSS Profile and IDOC before February 5 (RD timeline). Emory's own pages differ on ED II aid deadline (Jan 6 vs Jan 7)."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://provost.emory.edu/planning-administration/_includes/documents/sections/institutional-data/emory-common-date-set-2025-2026.pdf",
+   "https://apply.emory.edu/apply/international",
+   "https://studentaid.emory.edu/undergraduate/apply/new-students/international.html",
+   "https://apply.emory.edu/apply/plans-deadlines",
+   "https://apply.emory.edu/apply/plans-deadlines/early-decision",
+   "https://apply.emory.edu/why-emory/student-profile"
+  ],
+  "flags": [
+   "Emory ED II aid deadline differs between plans-deadlines page (Jan 6) and early-decision page (Jan 7)"
+  ]
+ },
+ {
+  "name": "Reed College",
+  "unitid": 209922,
+  "state": "OR",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.reed.edu/ir/cds/cds2526/CDS_secC_202526.pdf",
+   "status": "FOUND",
+   "section_urls": [
+    "https://www.reed.edu/ir/cds/cds2526/CDS_secG_202526_20260511.pdf",
+    "https://www.reed.edu/ir/cds/cds2526/CDS_secH_202526.pdf"
+   ],
+   "note": "Section files; C21 ED counts left blank. G1 states costs for the FULL 2025-2026 year."
+  },
+  "c1": {
+   "total_applied": 9606,
+   "total_admitted": 2804,
+   "intl_applied": 4485,
+   "intl_admitted": 295,
+   "intl_enrolled": 32,
+   "intl_admit_rate": 0.0658,
+   "overall_admit_rate": 0.2919,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "BLANK IN CDS",
+   "ed_admits": "BLANK IN CDS",
+   "ed_admit_rate": null,
+   "note": "Number of ED applications/admits left empty in C21."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 71,
+   "avg_award": 65475,
+   "total_aid": 4648738,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": ""
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 73960,
+   "fees": 310,
+   "room_board": 18470,
+   "coa": 92740,
+   "gap": 27265,
+   "note": "CDS lists housing $9,720 and food $8,750 separately; room_board is their sum. Costs are the 2025-26 year as the Reed section G states.",
+   "room_board_parts": [
+    9720,
+    8750
+   ]
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "If you apply for need-based aid, meet all published deadlines, and we offer you admission, we are committed to meeting 100% of your demonstrated financial aid. For this reason, our process is need-sensitive.",
+     "url": "https://reed.edu/admission-aid/costs-and-financial-aid/financial-aid/international-applicants/faqs.html"
+    }
+   ],
+   "note": "Reed calls its process need-sensitive for international applicants (limited funds, must indicate aid need at application)."
+  },
+  "round_guidance": {
+   "category": "AID_SAME_ALL_ROUNDS",
+   "recommends_rd_over_ed2": false,
+   "applies_to": "all aid applicants",
+   "rounds_covered": [
+    "ED I",
+    "ED II",
+    "EA",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "In every admission round, Reed’s commitment is the same: we meet 100% of demonstrated financial need.",
+     "url": "https://www.reed.edu/admission-aid/how-to-apply/early-decision/early-decision-financial-aid.html"
+    },
+    {
+     "text": "ED applicants are twice as likely to be admitted.",
+     "url": "https://www.reed.edu/admission-aid/how-to-apply/early-decision.html"
+    }
+   ],
+   "summary": "Reed says its aid commitment (100% of demonstrated need) is the same in every round, offers an Early Decision Aid Review giving an estimated package before committing, and says ED applicants are twice as likely to be admitted. No international-specific round statement."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1",
+   "ed2": "January 15",
+   "ea": "November 1",
+   "rd": "January 15",
+   "aid_deadline_ed2": "January 15",
+   "aid_forms": [
+    "CSS Profile",
+    "ISFAA (hardship alternative)"
+   ],
+   "css_code": "4654",
+   "quotes": [
+    {
+     "text": "Early Decision Application Deadlines ... Early Decision II ... November 1 ... January 15",
+     "url": "https://www.reed.edu/admission-aid/how-to-apply/early-decision.html"
+    }
+   ],
+   "note": "CSS Profile due Jan 15 for ED II per dates-and-deadlines page; optional Early Decision Aid Review for ED II submit by January 8, estimate by January 15. International aid applicants not required to submit IDOC or noncustodial parent profile."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.reed.edu/admission-aid/how-to-apply/international.html",
+   "https://www.reed.edu/admission-aid/costs-and-financial-aid/financial-aid/international.html",
+   "https://reed.edu/admission-aid/costs-and-financial-aid/financial-aid/international-applicants/faqs.html",
+   "https://www.reed.edu/admission-aid/how-to-apply/early-decision.html",
+   "https://www.reed.edu/admission-aid/how-to-apply/early-decision/early-decision-financial-aid.html",
+   "https://www.reed.edu/admission-aid/how-to-apply/first-year.html",
+   "https://www.reed.edu/admission-aid/costs-and-financial-aid/financial-aid/dates-and-deadlines.html"
+  ],
+  "flags": []
+ },
+ {
+  "name": "Knox College",
+  "unitid": 146427,
+  "state": "IL",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.knox.edu/documents/OIRA/CDS_2025-2026_PDF.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "G1 cost rows are empty in the PDF text."
+  },
+  "c1": {
+   "total_applied": 4469,
+   "total_admitted": 3450,
+   "intl_applied": 1351,
+   "intl_admitted": 625,
+   "intl_enrolled": 87,
+   "intl_admit_rate": 0.4626,
+   "overall_admit_rate": 0.772,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "BLANK IN CDS",
+   "ed_admits": "BLANK IN CDS",
+   "ed_admit_rate": null,
+   "note": "Knox answers No to C21 (no Early Decision plan at all, so no ED II). EA closing date 11/1 in CDS (EA I Nov 1, EA II Dec 1 on website)."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 323,
+   "avg_award": 46793,
+   "total_aid": 15114324,
+   "h7_forms": [
+    "International Student's Financial Aid Application",
+    "International Student's Certification of Finances"
+   ],
+   "note": ""
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": "BLANK IN CDS",
+   "fees": "BLANK IN CDS",
+   "room_board": "BLANK IN CDS",
+   "coa": null,
+   "gap": null,
+   "note": "G1 rows empty in the CDS file."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "As a need-aware school, Knox College requires all applicants to complete the Knox Affidavit of Support",
+     "url": "https://www.knox.edu/admission/apply-to-knox/international-applicants"
+    },
+    {
+     "text": "The ability to afford a Knox education may be a factor in determining the admission of international students who are academically qualified, but do not meet financial qualifications.",
+     "url": "https://www.knox.edu/admission/apply-to-knox/international-applicants/financial-aid-and-visa-information"
+    }
+   ],
+   "note": "Pages stress merit scholarships for internationals; no promise to meet full need."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "applies_to": "all internationals",
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "Knox has several application options for international students.",
+     "url": "https://www.knox.edu/admission/apply-to-knox/international-applicants/when-to-apply"
+    }
+   ],
+   "summary": "Knox has no Early Decision, so it cannot serve as an ED II school; international rounds are EA I, EA II and RD, with no statement about which round aided internationals should use."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "November 1 (EA I); December 1 (EA II)",
+   "rd": "January 15",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "Knox Affidavit of Support",
+    "bank statement",
+    "International Student's Financial Aid Application"
+   ],
+   "css_code": "NOT REQUIRED",
+   "quotes": [
+    {
+     "text": "Complete your application by November 1 (Early Action I), and we'll send an admission decision by mid-December.",
+     "url": "https://www.knox.edu/admission/apply-to-knox/international-applicants/when-to-apply"
+    }
+   ],
+   "note": "No ED plan."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.knox.edu/documents/OIRA/CDS_2025-2026_PDF.pdf",
+   "https://www.knox.edu/admission/apply-to-knox/international-applicants",
+   "https://www.knox.edu/admission/apply-to-knox/international-applicants/when-to-apply",
+   "https://www.knox.edu/admission/apply-to-knox/international-applicants/financial-aid-and-visa-information",
+   "https://www.knox.edu/admission/cost-and-financial-aid/how-to-apply-for-financial-aid",
+   "https://www.knox.edu/admission/cost-and-financial-aid/understanding-costs-for-international-students"
+  ],
+  "flags": [
+   "Knox offers no Early Decision, so it cannot be the ED II pick"
+  ]
+ },
+ {
+  "name": "Queens University of Charlotte",
+  "unitid": 199412,
+  "state": "NC",
+  "cds": {
+   "year": "NOT FOUND",
+   "url": "https://www.queens.edu/president/?p=163",
+   "status": "UNREADABLE",
+   "section_urls": [],
+   "note": "2025-26 CDS is linked only on a Queens SharePoint site that redirects to a Microsoft login (not publicly readable; not bypassed). The public Fall-2024 CDS PDF (queens.edu/president/wp-content/uploads/.../Fall-2024-CDS.pdf) is a form-field PDF whose text extraction has no labels, so no figure could be attributed to a CDS question. All CDS numbers therefore NOT FOUND."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": "CDS unreadable."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": "From website, not CDS: single binding ED round (Nov 15) and EA (Dec 1); no ED II listed. EA restrictiveness not stated; 'NO' is inferred from the page description (decision before year end), unverified."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": "CDS unreadable."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "CDS unreadable."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [],
+   "note": "No international-specific aid page found; admissions pages mention only merit scholarships; the FAFSA is the need-based route, which internationals cannot use. Pages: international applicants listed only for English-proficiency and translation rules."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "applies_to": "all applicants",
+   "rounds_covered": [
+    "ED (unspecified)"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "All applicants who apply by November 15, including early decision applicants, will be considered for our merit scholarships.",
+     "url": "https://www.queens.edu/admissions/"
+    }
+   ],
+   "summary": "No statement on rounds for aided internationals; merit scholarship consideration is open to all who apply by Nov 15 including ED. Queens has one binding ED round only, so it is not an ED II option."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15",
+   "ed2": "None",
+   "ea": "December 1",
+   "rd": "February 14, 2027",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "NOT FOUND"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "November 15 – Early Decision Deadline (binding)",
+     "url": "https://www.queens.edu/admissions/high-school-admission-process/"
+    }
+   ],
+   "note": "No ED II; scholarship deadline December 15."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.queens.edu/president/?p=163",
+   "https://www.queens.edu/president/wp-content/uploads/sites/18/1749/15/Fall-2024-CDS.pdf",
+   "https://www.queens.edu/afford/",
+   "https://www.queens.edu/admissions/",
+   "https://www.queens.edu/admissions/high-school-admission-process/"
+  ],
+  "flags": [
+   "CDS 2025-26 behind Microsoft login; no CDS numbers recorded",
+   "No ED II at Queens"
+  ]
+ },
+ {
+  "name": "Beloit College",
+  "unitid": 238333,
+  "state": "WI",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.beloit.edu/live/files/1104-common-data-set-cds-2025-26",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "G1 lists both 2025-26 and 2026-27; 2026-27 values recorded."
+  },
+  "c1": {
+   "total_applied": 4674,
+   "total_admitted": 3290,
+   "intl_applied": 1880,
+   "intl_admitted": 735,
+   "intl_enrolled": 27,
+   "intl_admit_rate": 0.391,
+   "overall_admit_rate": 0.7039,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "BLANK IN CDS",
+   "ed_admits": "BLANK IN CDS",
+   "ed_admit_rate": null,
+   "note": "No Early Decision plan at all (C21 = No), so no ED II."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 123,
+   "avg_award": 49714,
+   "total_aid": 6114821,
+   "h7_forms": [
+    "Beloit College International Student Financial Aid Application",
+    "CSS Profile",
+    "International ACAC International Student Financial Aid Application"
+   ],
+   "note": "H7 'Other' lists three accepted forms."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 63792,
+   "fees": 544,
+   "room_board": 13196,
+   "coa": 77532,
+   "gap": 27818,
+   "note": ""
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Beloit College practices a need-aware admission policy.",
+     "url": "https://www.beloit.edu/admission/tuition-aid/international-student-aid/"
+    },
+    {
+     "text": "Admitted international students with demonstrated financial need that is not covered by merit scholarships may be offered loans through Beloit College to help manage the cost of attendance.",
+     "url": "https://www.beloit.edu/admission/tuition-aid/international-student-aid/"
+    }
+   ],
+   "note": "Need-aware; aid for internationals is mainly merit scholarships (avg ~$35,000), full need not promised."
+  },
+  "round_guidance": {
+   "category": "AID_SAME_ALL_ROUNDS",
+   "recommends_rd_over_ed2": false,
+   "applies_to": "all applicants",
+   "rounds_covered": [
+    "EA I",
+    "EA II",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "Beloit does not offer binding or restrictive application options and no application round confers an advantage in the review process.",
+     "url": "https://www.beloit.edu/admission/apply/application-deadlines/"
+    }
+   ],
+   "summary": "Beloit has no ED; it says no round confers an advantage and aid consideration is equal regardless of when applying. Not an ED II option."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "November 1 (EA I); December 1 (EA II)",
+   "rd": "January 15",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "Beloit College International Student Financial Aid Application",
+    "CSS Profile",
+    "ACAC International Student Financial Aid Application"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Beloit does not offer binding or restrictive application options",
+     "url": "https://www.beloit.edu/admission/apply/application-deadlines/"
+    }
+   ],
+   "note": "No ED rounds. Financial forms due by or shortly after the application deadline."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.beloit.edu/live/files/1104-common-data-set-cds-2025-26",
+   "https://www.beloit.edu/admission/apply/application-deadlines/",
+   "https://www.beloit.edu/admission/apply/international-applicants/",
+   "https://www.beloit.edu/admission/tuition-aid/",
+   "https://www.beloit.edu/admission/tuition-aid/international-student-aid/"
+  ],
+  "flags": [
+   "Beloit offers no Early Decision, so it cannot be the ED II pick"
+  ]
+ }
+]

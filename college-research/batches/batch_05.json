@@ -140,5 +140,783 @@
    "Barnard has no ED II; applicant cannot use it as ED II choice",
    "CDS ED counts are for Fall 2024 entering class"
   ]
+ },
+ {
+  "name": "Centre College",
+  "unitid": 156408,
+  "state": "KY",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.centre.edu/documents/2025-2026-common-data",
+   "status": "UNREADABLE",
+   "section_urls": [],
+   "note": "Centre's CDS page lists a 2025-2026 CDS, but the file URL is behind a CloudFront WAF challenge (HTTP 202, empty body) for curl and the headless browser; Wayback returned 502; 2022-23 CDS has the same block. I did not try to bypass the challenge."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": "CDS unreadable."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": "ED I, ED II and EA plans per centre.edu deadlines page (not CDS); EA described as non-binding, no restriction seen."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": "CDS unreadable. Website says need-based grants and merit scholarships ($20,000-$45,000) are available to internationals."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "CDS unreadable. For reference only, the international page lists 2026-27 tuition $57,500, housing $7,870, food $7,870, student fee $750, total $73,990 (not CDS-verified)."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Need-based financial aid grants and merit scholarships are available to highly qualified students.",
+     "url": "https://www.centre.edu/admission-aid/international-applicants/international-student-financial-aid"
+    },
+    {
+     "text": "International students should be prepared to contribute approximately $25,000 per year toward the cost of attendance.",
+     "url": "https://www.centre.edu/admission-aid/international-applicants/international-student-financial-aid"
+    }
+   ],
+   "note": "The early-decision page says Centre meets 100% of demonstrated need, but the international page expects ~$25,000 family contribution and does not say need-blind/aware. FAQ item 'Will my financial situation affect my chances of admission?' is collapsed and unread."
+  },
+  "round_guidance": {
+   "category": "FAVORS_EA_OR_RD",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": true,
+   "rounds_covered": [
+    "EA",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "We recommend that international applicants who need significant financial aid should apply through our Early Action or Regular Decision application plans to allow appropriate time to apply separately for scholarship programs.",
+     "url": "https://www.centre.edu/admission-aid/international-applicants/international-student-financial-aid"
+    }
+   ],
+   "summary": "User note confirmed: Centre recommends EA or RD (not ED) to internationals needing significant aid, citing time to apply for scholarship programs such as Lincoln Scholars. Elsewhere Centre says it gives equal consideration to both ED plans."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1",
+   "ed2": "January 15",
+   "ea": "November 15",
+   "rd": "February 1",
+   "aid_deadline_ed2": "January 15",
+   "aid_forms": [
+    "FAFSA",
+    "CSS Profile"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision II\tJanuary 15\tFebruary 15",
+     "url": "https://www.centre.edu/apply/deadlines-important-dates"
+    },
+    {
+     "text": "We require the FAFSA and CSS Profile to be considered for financial aid.",
+     "url": "https://www.centre.edu/apply/deadlines-important-dates"
+    }
+   ],
+   "note": "Page lists month/day without year; assumed current cycle. FAFSA/CSS requirement is stated generally; the international FAQ reportedly waives CSS for internationals (collapsed text not read)."
+  },
+  "min_family_contribution": {
+   "amount": "approximately $25,000 per year",
+   "quotes": [
+    {
+     "text": "International students should be prepared to contribute approximately $25,000 per year toward the cost of attendance.",
+     "url": "https://www.centre.edu/admission-aid/international-applicants/international-student-financial-aid"
+    }
+   ]
+  },
+  "sources_checked": [
+   "https://www.centre.edu/admission-aid/international-applicants",
+   "https://www.centre.edu/admission-aid/international-applicants/international-student-financial-aid",
+   "https://www.centre.edu/apply/deadlines-important-dates",
+   "https://www.centre.edu/early-decision",
+   "https://www.centre.edu/about/college-policies-initiatives/common-data-set",
+   "https://www.centre.edu/documents/2025-2026-common-data"
+  ],
+  "flags": [
+   "CDS unreadable (WAF); no CDS numbers",
+   "Applicant expected to contribute ~$25,000/yr: above the family's $4-25K range",
+   "Early Decision page says Centre gives $5,000 extra scholarship for ED and 'meets 100% of demonstrated need'"
+  ]
+ },
+ {
+  "name": "Emory University-Oxford College",
+  "unitid": 487092,
+  "state": "GA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://provost.emory.edu/planning-administration/_includes/documents/sections/institutional-data/emory-common-date-set-2025-2026.pdf",
+   "status": "PARTIAL",
+   "section_urls": [],
+   "note": "Emory publishes ONE CDS for the whole university (Atlanta campus + Oxford College). No Oxford-only CDS found. All CDS numbers below are university-wide, not Oxford-specific."
+  },
+  "c1": {
+   "total_applied": 37561,
+   "total_admitted": 3869,
+   "intl_applied": 9207,
+   "intl_admitted": 576,
+   "intl_enrolled": 198,
+   "intl_admit_rate": 0.0626,
+   "overall_admit_rate": 0.103,
+   "note": "Emory University-wide (Emory College + Oxford + Goizueta + Nursing applicants), Fall 2025."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 4728,
+   "ed_admits": 1049,
+   "ed_admit_rate": 0.2219,
+   "note": "University-wide; ED counts combine ED I + ED II, Fall 2025 entering class."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 101,
+   "avg_award": 62950,
+   "total_aid": 6357902,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": "University-wide nonresident undergraduates."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 70300,
+   "fees": 1148,
+   "room_board": 22406,
+   "coa": 93854,
+   "gap": 30904,
+   "note": "University-wide CDS figures (Atlanta); Oxford College's own tuition/housing may differ. Direct costs only."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Each year we offer need-based financial aid packages to a select group of international students.",
+     "url": "https://studentaid.emory.edu/undergraduate/apply/new-students/international.html"
+    },
+    {
+     "text": "Emory meets 100 percent of demonstrated need for all admitted domestic students.",
+     "url": "https://apply.emory.edu/apply/faqs"
+    }
+   ],
+   "note": "The 100%-of-need promise is stated only for domestic students; international aid goes to a select group. No page I read says need-blind or need-aware for internationals."
+  },
+  "round_guidance": {
+   "category": "RECOMMENDS_RD",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": true,
+   "rounds_covered": [
+    "ED I",
+    "ED II"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "To be considered for need-based financial aid, please apply under our Regular Decision plan.",
+     "url": "https://studentaid.emory.edu/undergraduate/apply/new-students/international.html"
+    },
+    {
+     "text": "If your ability to enroll depends on receiving a specific amount of merit scholarships or need-based financial aid, we strongly encourage you to apply Regular Decision.",
+     "url": "https://apply.emory.edu/apply/faqs"
+    }
+   ],
+   "summary": "Emory's international aid page tells internationals to apply RD to be considered for need-based aid, and the FAQ strongly encourages RD if enrollment depends on aid. Applies to Emory College and Oxford (same application); ED II is not named explicitly."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1, 2026",
+   "ed2": "January 1, 2027",
+   "ea": "None",
+   "rd": "January 1, 2027",
+   "aid_deadline_ed2": "January 6, 2027",
+   "aid_forms": [
+    "CSS Profile",
+    "IDOC",
+    "Documentation of Finances"
+   ],
+   "css_code": "001564",
+   "quotes": [
+    {
+     "text": "Early Decision II ... January 1",
+     "url": "https://apply.emory.edu/apply/plans-deadlines"
+    }
+   ],
+   "note": "Plans page table lists ED II application deadline January 1 and aid deadline January 6 (year not printed; Emory's international aid page says CSS Profile and IDOC before February 5 for RD). Oxford's own admission page still shows 2024-25 dates."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://provost.emory.edu/planning-administration/_includes/documents/sections/institutional-data/emory-common-date-set-2025-2026.pdf",
+   "https://studentaid.emory.edu/undergraduate/apply/new-students/international.html",
+   "https://apply.emory.edu/apply/plans-deadlines",
+   "https://apply.emory.edu/apply/international",
+   "https://apply.emory.edu/apply/faqs",
+   "https://apply.emory.edu/financial-aid",
+   "https://oxford.emory.edu/admission/index.html"
+  ],
+  "flags": [
+   "CDS is Emory University-wide; no Oxford-specific CDS",
+   "Emory tells aid-seeking internationals to apply RD; ED II is a poor fit"
+  ]
+ },
+ {
+  "name": "Oberlin College",
+  "unitid": 204501,
+  "state": "OH",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.oberlin.edu/index.php/media/37695/download",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Oberlin College and Conservatory; CDS covers both divisions."
+  },
+  "c1": {
+   "total_applied": 11732,
+   "total_admitted": 3873,
+   "intl_applied": 4015,
+   "intl_admitted": 446,
+   "intl_enrolled": 97,
+   "intl_admit_rate": 0.1111,
+   "overall_admit_rate": 0.3301,
+   "note": "Totals from the residency table; men+women+unknown rows sum to 11738 applied (6 higher than the table total)."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 668,
+   "ed_admits": 263,
+   "ed_admit_rate": 0.3937,
+   "note": "ED counts combine ED I (11/1) and ED II (1/5); Fall 2025 entering class."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 292,
+   "avg_award": 51631,
+   "total_aid": 15076286,
+   "h7_forms": [
+    "Institution's own financial aid form",
+    "CSS Profile"
+   ],
+   "note": "Nonresident undergraduates."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 70320,
+   "fees": 1142,
+   "room_board": 20096,
+   "coa": 91558,
+   "gap": 39927,
+   "note": "Direct costs only."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "As a need-aware institution, Oberlin considers a student’s financial circumstances when making admissions decisions. Applying for need-based financial aid places you in Oberlin’s most competitive applicant pool.",
+     "url": "https://www.oberlin.edu/admissions-and-aid/financial-aid/applying-aid-international-students"
+    },
+    {
+     "text": "Oberlin provides grants, scholarships, loans, and on-campus employment to meet 100% of calculated financial need for all international students who apply for financial aid.",
+     "url": "https://www.oberlin.edu/admissions-and-aid/financial-aid/applying-aid-international-students"
+    }
+   ],
+   "note": "Page says applicants who can contribute at least $35,000 USD per year are the most competitive; international admit rate ~8% for fall 2026 entrants."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "all applicants",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II"
+   ],
+   "ed2_specific": true,
+   "quotes": [
+    {
+     "text": "Oberlin has two rounds of Early Decision that are given equal consideration.",
+     "url": "https://www.oberlin.edu/admissions-and-aid/arts-and-sciences/early-decision"
+    },
+    {
+     "text": "Submit your Early Decision application to Oberlin (you can wait to submit the binding ED agreement until after you receive your estimate)",
+     "url": "https://www.oberlin.edu/admissions-and-aid/arts-and-sciences/early-decision"
+    }
+   ],
+   "summary": "No statement aimed at aided internationals about which round to use. ED I and ED II get equal consideration, and applicants can see an aid estimate before submitting the binding ED agreement. Intl page warns aid applicants are in the most competitive pool and $35,000/yr contributors are most competitive."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1, 2026",
+   "ed2": "January 5, 2027",
+   "ea": "November 1, 2026",
+   "rd": "January 15, 2027",
+   "aid_deadline_ed2": "January 5, 2027",
+   "aid_forms": [
+    "CSS Profile",
+    "ISAFA (if CSS fee is a burden)",
+    "Certification of Finances"
+   ],
+   "css_code": "1587",
+   "quotes": [
+    {
+     "text": "Early Decision II ... January 5",
+     "url": "https://www.oberlin.edu/admissions-and-aid/arts-and-sciences/early-decision"
+    }
+   ],
+   "note": "Tables give month/day only; year assumed for the current cycle. Aid deadline row for ED II: January 5."
+  },
+  "min_family_contribution": {
+   "amount": "$35,000 USD per year makes applicants most competitive (not a formal minimum)",
+   "quotes": [
+    {
+     "text": "Applicants who can contribute at least $35,000 USD per year towards their educational expenses are the most competitive for admission.",
+     "url": "https://www.oberlin.edu/admissions-and-aid/financial-aid/applying-aid-international-students"
+    }
+   ]
+  },
+  "sources_checked": [
+   "https://www.oberlin.edu/index.php/media/37695/download",
+   "https://www.oberlin.edu/admissions-and-aid/financial-aid/applying-aid-international-students",
+   "https://www.oberlin.edu/admissions-and-aid/arts-and-sciences/international-applicants",
+   "https://www.oberlin.edu/admissions-and-aid/arts-and-sciences/early-decision",
+   "https://www.oberlin.edu/admissions-and-aid/international-students"
+  ],
+  "flags": [
+   "Need-aware; aided internationals need ~$35K/yr contribution to be most competitive, above the applicant's $4K-25K range",
+   "International admit rate ~8% (page) vs 11.1% (CDS fall 2025)",
+   "Checker false FAIL: tools/cds.py section finder latches onto the table of contents (C1/C21 lines at pp.15/25), so C1 and C21 numbers are reported 'appears elsewhere in the document'; all values verified by hand in the actual C1 and C21 text of the CDS."
+  ]
+ },
+ {
+  "name": "Occidental College",
+  "unitid": 120254,
+  "state": "CA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.oxy.edu/sites/default/files/assets/Institutional_Research/CDS_C_2526_0.pdf",
+   "status": "FOUND",
+   "section_urls": [
+    "https://www.oxy.edu/sites/default/files/assets/Institutional_Research/CDS_C_2526_0.pdf",
+    "https://www.oxy.edu/sites/default/files/assets/Institutional_Research/CDS_G_2526.pdf",
+    "https://www.oxy.edu/sites/default/files/assets/Institutional_Research/CDS_H_2526.pdf"
+   ],
+   "note": "Section-by-section CDS: C, G, H are separate PDFs."
+  },
+  "c1": {
+   "total_applied": 7490,
+   "total_admitted": 3359,
+   "intl_applied": 1542,
+   "intl_admitted": 249,
+   "intl_enrolled": 25,
+   "intl_admit_rate": 0.1615,
+   "overall_admit_rate": 0.4485,
+   "note": "International enrolled = full-time row (25); the part-time row's single enrollee sits in the Out-of-State column."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "BLANK IN CDS",
+   "ed_admits": "BLANK IN CDS",
+   "ed_admit_rate": null,
+   "note": "ED I closing 11/1, other ED closing 1/10; the application/admit count rows have no values in the PDF text."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 51,
+   "avg_award": 36111,
+   "total_aid": 1841686,
+   "h7_forms": [
+    "International Student's Financial Aid Application",
+    "International Student's Certification of Finances"
+   ],
+   "note": "Nonresident undergrads; need-based and non-need-based combined (many are merit awards)."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 70492,
+   "fees": 611,
+   "room_board": 21022,
+   "coa": 92125,
+   "gap": 56014,
+   "note": "Direct costs only."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Need-based financial aid is available to a small number of international students each year—typically no more than a handful of students.",
+     "url": "https://www.oxy.edu/admission-aid/costs-financial-aid/international-students"
+    },
+    {
+     "text": "Aid packages for non-U.S. citizens are not guaranteed to meet full demonstrated need.",
+     "url": "https://www.oxy.edu/admission-aid/costs-financial-aid/international-students"
+    },
+    {
+     "text": "Occidental is committed to meeting 100% of the demonstrated financial need for all admitted U.S. citizens and permanent residents.",
+     "url": "https://www.oxy.edu/admission-aid/first-year"
+    }
+   ],
+   "note": "Contradicts the Step 1 screen: the 100% promise is for US citizens/PRs only. 'Need-aware' is my inference: no page I read uses the term, but need-based aid is capped at a handful of internationals and the page says need-based aid is extremely limited and competitive."
+  },
+  "round_guidance": {
+   "category": "AID_SAME_ALL_ROUNDS",
+   "applies_to": "all aid applicants",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II",
+    "EA",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "But if you’re still exploring your options or need to compare financial aid offers, Early Action and Regular Decision offer more flexibility. Either way, you’ll be considered for admission and financial aid with the same level of care and attention.",
+     "url": "https://www.oxy.edu/admission-aid/first-year"
+    }
+   ],
+   "summary": "General statement, not aimed at internationals: EA and RD give flexibility for comparing aid, but all rounds get the same care. Separately, need-based aid for internationals is extremely limited in any round."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1",
+   "ed2": "January 10",
+   "ea": "November 1",
+   "rd": "January 10",
+   "aid_deadline_ed2": "January 10",
+   "aid_forms": [
+    "International Student Financial Form",
+    "Certification of Finances"
+   ],
+   "css_code": "NOT APPLICABLE (CSS not required for internationals)",
+   "quotes": [
+    {
+     "text": "Early Decision II ... January 10",
+     "url": "https://www.oxy.edu/admission-aid/international-students"
+    }
+   ],
+   "note": "Page gives month/day only; year assumed 2027 for ED II/RD, 2026 for ED I/EA."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.oxy.edu/sites/default/files/assets/Institutional_Research/CDS_C_2526_0.pdf",
+   "https://www.oxy.edu/sites/default/files/assets/Institutional_Research/CDS_G_2526.pdf",
+   "https://www.oxy.edu/sites/default/files/assets/Institutional_Research/CDS_H_2526.pdf",
+   "https://www.oxy.edu/admission-aid/costs-financial-aid/international-students",
+   "https://www.oxy.edu/admission-aid/international-students",
+   "https://www.oxy.edu/admission-aid/first-year"
+  ],
+  "flags": [
+   "Step 1 screen said Oxy meets full need for internationals; official pages say it does NOT (handful of need-based awards, not guaranteed full need)",
+   "Early Decision commitment scholarship min $20,000/yr is first-year page claim"
+  ]
+ },
+ {
+  "name": "University of Chicago",
+  "unitid": 144050,
+  "state": "IL",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://data.uchicago.edu/files/2026/08/CDS_2025-2026_to_publish-1.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Title says 2025-2026, but page footers inside still read 'Common Data Set 2024-2025'. Fall 2025 cohort and 2026-27 costs confirm it is the 2025-26 edition."
+  },
+  "c1": {
+   "total_applied": 45533,
+   "total_admitted": 2039,
+   "total_applied_parts": [
+    19929,
+    24578,
+    1026
+   ],
+   "total_admitted_parts": [
+    1169,
+    870,
+    0
+   ],
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.0448,
+   "note": "Residency table left blank. No total row in C1: sums of male+female+unknown rows."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "BLANK IN CDS",
+   "ed_admits": "BLANK IN CDS",
+   "ed_admit_rate": null,
+   "note": "ED closing dates and counts are blank in the CDS text; ED II inferred from website. EA is non-restrictive per C22."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 269,
+   "avg_award": 74765,
+   "total_aid": 20111859,
+   "h7_forms": [
+    "International Student's Financial Aid Application",
+    "International Student's Certification of Finances"
+   ],
+   "note": "Nonresident undergrads. CDS H7 lists Certification of Finances, but the aid page says it need not accompany the aid application."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 75960,
+   "fees": 2715,
+   "room_board": 21414,
+   "coa": 100089,
+   "gap": 25324,
+   "note": "First-year required fees ($2,715). Direct costs only."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "We are committed to meeting 100% of your demonstrated need with a loan-free financial aid package if you are admitted and applied for funding.",
+     "url": "https://collegeadmissions.uchicago.edu/financial-support/international-financial-aid/"
+    },
+    {
+     "text": "International students are eligible for financial aid only if they apply for funding during the admissions process, and will not be eligible for financial aid after receiving their admissions decision or during their four years in the College.",
+     "url": "https://collegeadmissions.uchicago.edu/financial-support/international-financial-aid/"
+    }
+   ],
+   "note": "No readable official page states need-blind vs need-aware for internationals (FAQ accordions are collapsed in rendered text). Third-party sites conflict; a search snippet cited an official PDF calling it 'need-sensitive' but I could not open it (404)."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "all applicants",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II",
+    "EA",
+    "RD"
+   ],
+   "ed2_specific": true,
+   "quotes": [
+    {
+     "text": "To be eligible for institutional need-based financial aid, students must submit a complete financial aid application by the deadline associated with their application round.",
+     "url": "https://collegeadmissions.uchicago.edu/financial-support/applying-for-aid/"
+    },
+    {
+     "text": "Your application will go through the same careful review process no matter which of these plans you choose",
+     "url": "https://collegeadmissions.uchicago.edu/apply/application/"
+    }
+   ],
+   "summary": "No statement about which round aided internationals should use. Aid applications are due by each round's own aid deadline and 100% of need is promised if admitted and applied for aid. Accordion FAQs on international page were not readable."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 2, 2026",
+   "ed2": "January 4, 2027",
+   "ea": "November 2, 2026",
+   "rd": "January 4, 2027",
+   "aid_deadline_ed2": "January 15, 2027",
+   "aid_forms": [
+    "Student Financial Aid Worksheet",
+    "Documentation of family income",
+    "Asset Verification Form"
+   ],
+   "css_code": "NOT APPLICABLE (international aid applicants should not submit CSS Profile or FAFSA)",
+   "quotes": [
+    {
+     "text": "Early Decision II ... Jan 4, 2027",
+     "url": "https://collegeadmissions.uchicago.edu/apply/application/"
+    },
+    {
+     "text": "Early Decision II January 15th*",
+     "url": "https://collegeadmissions.uchicago.edu/financial-support/financial-overview/"
+    }
+   ],
+   "note": "Application page: ED I and EA Nov 2, 2026; ED II and RD Jan 4, 2027. Aid deadlines are separate (ED I/EA Nov 15, ED II Jan 15)."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://data.uchicago.edu/files/2026/08/CDS_2025-2026_to_publish-1.pdf",
+   "https://data.uchicago.edu/common-data-set/",
+   "https://collegeadmissions.uchicago.edu/financial-support/international-financial-aid/",
+   "https://collegeadmissions.uchicago.edu/apply/international-applicants/",
+   "https://collegeadmissions.uchicago.edu/financial-support/financial-overview/",
+   "https://collegeadmissions.uchicago.edu/financial-support/applying-for-aid/",
+   "https://collegeadmissions.uchicago.edu/apply/application/",
+   "https://financialaid.uchicago.edu/undergraduate/the-application-process/international/"
+  ],
+  "flags": [
+   "Need-blind/aware status for internationals could not be confirmed from readable official text"
+  ]
+ },
+ {
+  "name": "Bucknell University",
+  "unitid": 211291,
+  "state": "PA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.bucknell.edu/sites/default/files/institutional-research/common_data_set_2025-26.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "File is posted as the 2025-26 CDS but its page headers read 'Common Data Set 2024-2025'; content is Fall 2025 cohort and 2026-27 costs, so it is the 2025-26 edition."
+  },
+  "c1": {
+   "total_applied": 11561,
+   "total_admitted": 3723,
+   "intl_applied": 2631,
+   "intl_admitted": 156,
+   "intl_enrolled": 42,
+   "intl_admit_rate": 0.0593,
+   "overall_admit_rate": 0.322,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 1200,
+   "ed_admits": 656,
+   "ed_admit_rate": 0.5467,
+   "note": "ED counts combine ED I (11/1) + ED II (1/10), Fall 2025 entering class."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 130,
+   "avg_award": 71387,
+   "total_aid": 9280357,
+   "h7_forms": [],
+   "note": "Checkbox marks for H6/H7 do not survive PDF text extraction; availability flags taken from website (need-based aid plus a few partial merit scholarships). Website: ISAFA required, CSS Profile accepted but not required."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 72600,
+   "fees": 900,
+   "room_board": 18380,
+   "coa": 91880,
+   "gap": 20493,
+   "note": "Direct costs only. Bucknell's international page states a Fall 2025/Spring 2026 comprehensive fee of $96,822."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Bucknell is currently not \"need-blind\" for international students.",
+     "url": "https://www.bucknell.edu/admissions-aid/tuition-fees-financial-aid/apply-financial-aid/financial-aid-international-students"
+    },
+    {
+     "text": "However, Bucknell financial aid for international students is limited. In each class, we consider all applicants for financial assistance, but only a small number of highly qualified international applicants are ultimately chosen to receive financial assistance.",
+     "url": "https://www.bucknell.edu/admissions-aid/tuition-fees-financial-aid/apply-financial-aid/financial-aid-international-students"
+    }
+   ],
+   "note": "Competition is higher for applicants with higher financial need. No statement that internationals' full need is met."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II",
+    "RD"
+   ],
+   "ed2_specific": true,
+   "quotes": [
+    {
+     "text": "All forms and bank statements should be received by the application deadlines of Nov. 1 for Early Decision I or Jan. 10 for Early Decision II or Regular Decision.",
+     "url": "https://www.bucknell.edu/admissions-aid/apply-bucknell/undergraduate-admission-requirements/admission-requirements-international-students"
+    }
+   ],
+   "summary": "Pages read (international aid, international requirements, catalog decision plans) contain no statement on which round aided internationals should choose; aid forms are due with each round's application deadline. Need-aware and limited aid apply in every round."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1, 2026",
+   "ed2": "January 10, 2027",
+   "ea": "None",
+   "rd": "January 10, 2027",
+   "aid_deadline_ed2": "January 10, 2027",
+   "aid_forms": [
+    "ISAFA",
+    "Bank statement or Financial Certification Document",
+    "CSS Profile (optional)"
+   ],
+   "css_code": "NOT APPLICABLE (CSS not required for internationals)",
+   "quotes": [
+    {
+     "text": "Early Decision II and Regular Decision deadline: Jan. 10",
+     "url": "https://www.bucknell.edu/admissions-aid/tuition-fees-financial-aid/apply-financial-aid/financial-aid-international-students"
+    }
+   ],
+   "note": "Pages give month/day without year."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.bucknell.edu/sites/default/files/institutional-research/common_data_set_2025-26.pdf",
+   "https://www.bucknell.edu/admissions-aid/tuition-fees-financial-aid/apply-financial-aid/financial-aid-international-students",
+   "https://coursecatalog.bucknell.edu/admissions/decisionplans/",
+   "https://www.bucknell.edu/admissions-aid/apply-bucknell/undergraduate-admission-requirements/admission-requirements-international-students",
+   "https://www.bucknell.edu/admissions-aid/tuition-fees-financial-aid/financial-aid-policies-faq",
+   "https://www.bucknell.edu/episode-12-guide-early-decision-and-early-action"
+  ],
+  "flags": [
+   "Not need-blind for internationals; only a small number of highly qualified aided internationals are chosen"
+  ]
  }
 ]
