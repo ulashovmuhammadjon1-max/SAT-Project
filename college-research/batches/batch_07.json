@@ -1299,5 +1299,118 @@
   "flags": [
    "Wabash gives internationals no need-based aid; no ED II"
   ]
+ },
+ {
+  "name": "University of New Hampshire-Main Campus",
+  "unitid": 183044,
+  "state": "NH",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.unh.edu/institutional-research/sites/default/files/media/2026-09/CDS%202025-2026%20UNH%20Published%209.2.26.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Check boxes (C21/C22 yes-no, H6 policy, H7 forms) are not in the text layer. G1 tuition rows are the public-institution nonresident rows."
+  },
+  "c1": {
+   "total_applied": 21567,
+   "total_admitted": 19224,
+   "intl_applied": 498,
+   "intl_admitted": 425,
+   "intl_enrolled": 34,
+   "intl_admit_rate": 0.8534,
+   "overall_admit_rate": 0.8914,
+   "note": "Residency-table totals; 4,548 + 16,521 + 498 = 21,567."
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": "BLANK IN CDS",
+   "ed_admits": "BLANK IN CDS",
+   "ed_admit_rate": null,
+   "note": "ED closing/notification dates and counts are blank in the CDS; EA closing date 11/15. The website lists only Early Action (Nov 15) and Regular Decision (Feb 1), so no ED is inferred."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": 90,
+   "avg_award": 39852,
+   "total_aid": 3586723,
+   "h7_forms": [],
+   "note": "Policy check boxes and H7 forms not extractable from the PDF. 90 nonresidents received institutional aid."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 37996,
+   "fees": 3868,
+   "room_board": 15034,
+   "coa": 56898,
+   "gap": 17046,
+   "note": "Nonresident (out-of-state) tuition. Direct costs only."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "The International Engagement and Service Scholarship (IESS) support high-achieving international undergraduate students with financial need. The scholarship covers partial tuition and is renewable for up to eight semesters.",
+     "url": "https://www.unh.edu/admissions-aid/international-students"
+    }
+   ],
+   "note": "Only partial-tuition need-linked scholarship (IESS) and merit scholarships are described for internationals; no promise to meet need and no need-blind/need-aware label found."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "applies_to": "all applicants",
+   "rounds_covered": [
+    "EA"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "First-year students applying for fall admission should complete their applications by November 15 to receive priority consideration for the full range of UNH merit scholarships",
+     "url": "https://www.unh.edu/financialaid/types-aid/scholarships"
+    }
+   ],
+   "summary": "UNH has no ED; the only round advice is that applying by Nov 15 (EA) gives priority for merit scholarships. Not an ED II option."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "November 15",
+   "rd": "February 1",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "NOT FOUND"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Nov. 15 - Early Action Deadline",
+     "url": "https://admissions.unh.edu/apply"
+    },
+    {
+     "text": "Feb. 1 - Regular Decision Deadline",
+     "url": "https://admissions.unh.edu/apply"
+    }
+   ],
+   "note": "No ED."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.unh.edu/institutional-research/sites/default/files/media/2026-09/CDS%202025-2026%20UNH%20Published%209.2.26.pdf",
+   "https://www.unh.edu/admissions-aid/international-students",
+   "https://www.unh.edu/financialaid/types-aid/scholarships",
+   "https://admissions.unh.edu/apply"
+  ],
+  "flags": [
+   "UNH offers no ED; international need-linked aid is partial-tuition only"
+  ]
  }
 ]

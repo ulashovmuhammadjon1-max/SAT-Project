@@ -1,0 +1,122 @@
+[
+ {
+  "name": "Dickinson College",
+  "unitid": 212009,
+  "state": "PA",
+  "cds": {
+   "year": "2024-25",
+   "url": "https://www.dickinson.edu/download/downloads/id/17136/cds_2024-25.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "2025-26 CDS not posted as of Nov 2026 (statistics page lists nothing newer); 2024-25 used. CDS G1 lists 2025-26 costs."
+  },
+  "c1": {
+   "total_applied": 7258,
+   "total_admitted": 3055,
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.4209,
+   "note": "Residency table only has in-state/out-of-state columns; no international column."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 545,
+   "ed_admits": 280,
+   "ed_admit_rate": 0.5138,
+   "note": "CDS 2024-25 says no EA, but the current how-to-apply page lists an Early Action row (Nov 15). ED counts combine ED I and ED II."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 268,
+   "avg_award": 53650,
+   "total_aid": 14378151,
+   "h7_forms": [
+    "International Student's Financial Aid Application",
+    "International Student's Certification of Finances"
+   ],
+   "note": "H7 lists only ISFAA and Certification of Finances; the current page prefers CSS Profile."
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 68030,
+   "fees": 575,
+   "room_board": 17850,
+   "coa": 86455,
+   "gap": 32805,
+   "note": "First-year column."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Dickinson College is need-aware in the admission of international students and applicants’ ability to provide funding for their Dickinson education is considered in our admission decisions.",
+     "url": "https://www.dickinson.edu/info/20045/admissions/1179/international_student_financial_aid"
+    },
+    {
+     "text": "Please be aware that the amount of available need-based financial aid is limited, and students will be expected to contribute to their educational expenses.",
+     "url": "https://www.dickinson.edu/info/20045/admissions/1179/international_student_financial_aid"
+    }
+   ],
+   "note": "No statement that full need is met for internationals; aid is described as limited."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all applicants",
+   "quotes": [
+    {
+     "text": "Admitted students are notified of any merit and/or need-based financial aid award with their offer of admission.",
+     "url": "https://www.dickinson.edu/info/20045/admissions/1179/international_student_financial_aid"
+    }
+   ],
+   "summary": "No statement on which round aided internationals should use. Need-aware for all internationals; ED offers a guaranteed $20k scholarship (minimum, not stacked) and an early aid estimate, for all ED applicants."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15, 2026",
+   "ed2": "January 15, 2027",
+   "ea": "November 15, 2026",
+   "rd": "January 15, 2027",
+   "aid_deadline_ed2": "Same as admission deadline (January 15)",
+   "aid_forms": [
+    "CSS Profile (or ISFAA if unable)",
+    "International Certification of Finances"
+   ],
+   "css_code": "2186",
+   "quotes": [
+    {
+     "text": "Early Decision II ... January 15",
+     "url": "https://www.dickinson.edu/info/20081/financial_aid/1116/how_to_apply"
+    },
+    {
+     "text": "The CSS Profile deadline is the same as the application deadline.",
+     "url": "https://www.dickinson.edu/info/20045/admissions/1179/international_student_financial_aid"
+    }
+   ],
+   "note": "Dates and CSS code 2186 are from the domestic aid page that mentions 2027-28 Profile; no year printed on the ED dates themselves."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.dickinson.edu/info/20045/admissions/1179/international_student_financial_aid",
+   "https://www.dickinson.edu/info/20045/admissions/1176/international_student_admissions_information",
+   "https://www.dickinson.edu/homepage/1512/international_student_faq",
+   "https://www.dickinson.edu/earlydecision",
+   "https://www.dickinson.edu/homepage/1659/application_information",
+   "https://www.dickinson.edu/info/20081/financial_aid/1116/how_to_apply",
+   "https://www.dickinson.edu/info/20084/institutional_research/3487/statistics"
+  ],
+  "flags": []
+ }
+]

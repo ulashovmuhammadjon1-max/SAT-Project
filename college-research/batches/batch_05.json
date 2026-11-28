@@ -1522,5 +1522,123 @@
    "No ED II at Northwestern",
    "Need-aware for internationals: aid request makes admission more competitive"
   ]
+ },
+ {
+  "name": "Villanova University",
+  "unitid": 216597,
+  "state": "PA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.villanova.edu/content/dam/villanova/provost/decision_support/CDS-2025-2026-v3.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": ""
+  },
+  "c1": {
+   "total_applied": 25841,
+   "total_admitted": 7272,
+   "intl_applied": 1542,
+   "intl_admitted": 174,
+   "intl_enrolled": 39,
+   "intl_admit_rate": 0.1128,
+   "overall_admit_rate": 0.2814,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 1680,
+   "ed_admits": 1005,
+   "ed_admit_rate": 0.5982,
+   "note": "ED counts combine ED I (11/1) and ED II (1/15). EA closes 11/1, non-restrictive."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 82,
+   "avg_award": 67815,
+   "total_aid": 5560824,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": "Nonresident undergrads."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 72990,
+   "fees": 1024,
+   "room_board": 19354,
+   "coa": 93368,
+   "gap": 25553,
+   "note": "Direct costs only."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Admission for first-year international students is need-aware, which means your family's ability to pay for your education may be a factor in your admission decision.",
+     "url": "https://www.villanova.edu/university/office-of-financial-assistance/financial-aid-process/international-students.html"
+    },
+    {
+     "text": "Although a student applying for aid may be academically admissible, not all students will be awarded financial aid due to the limited availability of funding.",
+     "url": "https://www.villanova.edu/university/office-of-financial-assistance/financial-aid-process/international-students.html"
+    }
+   ],
+   "note": "Need-based aid for internationals is described as limited; no full-need promise."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "all internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "EA",
+    "ED I",
+    "ED II"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "International students are encouraged to apply early to Villanova.",
+     "url": "https://www.villanova.edu/university/undergraduate-admission/international-prospective-students.html"
+    }
+   ],
+   "summary": "No statement about which round aided internationals should use. The admissions page only says internationals are encouraged to apply early (not aid-specific). Need-aware in all rounds; aid forms due with each round's priority date."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1",
+   "ed2": "January 15",
+   "ea": "November 1",
+   "rd": "January 15",
+   "aid_deadline_ed2": "January 15",
+   "aid_forms": [
+    "CSS Profile",
+    "Certificate of Finances with bank letter"
+   ],
+   "css_code": "2959",
+   "quotes": [
+    {
+     "text": "Early Decision II: January 15",
+     "url": "https://www.villanova.edu/university/office-of-financial-assistance/financial-aid-process/international-students.html"
+    }
+   ],
+   "note": "Priority dates listed under the financial-aid page; month/day only (no year printed). CSS fee waiver available on request after the application is complete."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.villanova.edu/content/dam/villanova/provost/decision_support/CDS-2025-2026-v3.pdf",
+   "https://www.villanova.edu/university/office-of-financial-assistance/financial-aid-process/international-students.html",
+   "https://www.villanova.edu/university/undergraduate-admission/international-prospective-students.html",
+   "https://www1.villanova.edu/university/undergraduate-admission/applying-to-villanova/first-year-applicants.html"
+  ],
+  "flags": [
+   "Need-aware; limited aid for internationals, no 100% need promise stated"
+  ]
  }
 ]
