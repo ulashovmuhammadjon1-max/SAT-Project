@@ -201,5 +201,355 @@
    "deadlines"
   ],
   "notes": "Need-blind for internationals is confirmed, verbatim on the live international page: 'Bowdoin College is need blind for international students' and it 'meets the full calculated need of every student we admit, including international students'. The student-aid FAQ lists waitlisted and transfer admits as need-aware exceptions. No round statement for aided internationals on any page, so NEUTRAL_NO_STATEMENT stands. For the Class of 2031, internationals (excluding Canadians) send aid materials only after admission, within 7 days, and get the aid decision 7 days later. An ED II admit is therefore bound before seeing the aid offer, though full need is promised. Minor wording clash: the admissions FAQ says Bowdoin 'no longer accept[s] the ISFAA', while the student-aid international page still allows the ISFAA if the CSS Profile is impossible. Deadlines confirmed: ED 1 Nov 15, ED 2 and RD Jan 5, CSS code 3089. CDS 2025-26 re-fetched, right row/column: Intl 6041/76/37 of 14045/957; ED 1985/296; H6 102 / $84,882 / $8,657,920. G1 71,070 / 670 / 19,560 is printed as 'the current 2025-26 year'."
+ },
+ {
+  "unitid": 216287,
+  "name": "Swarthmore College",
+  "picked_because": "top-5 ED II candidate (full need, many aided internationals): confirm no missed round statement",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers (sex parts; residency blank)",
+   "c21-c22",
+   "h6 incl. checkboxes",
+   "h7",
+   "g1 (2025-26 note)",
+   "international admissions page (full)",
+   "international aid section + common aid topics FAQ",
+   "financial aid deadlines",
+   "application materials & deadlines"
+  ],
+  "corrections": [
+   {
+    "path": "h6.need_based_available",
+    "old": null,
+    "new": true,
+    "evidence": "Re-fetched 2025-26 CDS H6 reads '✔ Institutional need-based scholarship or grant aid is available'."
+   },
+   {
+    "path": "h6.non_need_available",
+    "old": null,
+    "new": false,
+    "evidence": "Same H6 block: '☐ Institutional non-need-based scholarship or grant aid is available' (unchecked)."
+   },
+   {
+    "path": "h6.h7_forms",
+    "old": [],
+    "new": [
+     "CSS Profile",
+     "Other: Foreign Tax Return and Income Statement from Employer and International Student's Financial Aid Application"
+    ],
+    "evidence": "H7 reads '✔ CSS Profile' and '✔ Other (specify): Foreign Tax Return and Income Statement from Employer and International Student’s Financial Aid Application'."
+   }
+  ],
+  "notes": "NEUTRAL_NO_STATEMENT stands: the international admissions page, aid FAQ and deadline pages give no ED vs RD guidance for aided internationals. Need-aware and loan-free full need are confirmed verbatim. Process detail confirmed: internationals mark aid intent on the admission application but file the CSS Profile and ISAFA only after the decision, within 7 days. So an ED admit sees the aid offer only after being admitted, though 100% of need is promised. Deadlines confirmed: Fall ED Nov 15; Winter ED (ED II) and RD Jan 4; the deadline page names the 2026-2027 admissions cycle, i.e. Fall 2027 entry. CDS numbers re-checked: 5709+7286 / 472+505; ED 1281/228; H6 75 / $87,434 / $6,557,536; G1 68,766 / 460 / 21,466, flagged in the CDS itself as 2025-2026 figures."
+ },
+ {
+  "unitid": 130590,
+  "name": "Trinity College",
+  "picked_because": "top-5 ED II candidate (full need, many aided internationals): confirm no missed round statement",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers (International column)",
+   "c21-c22",
+   "h6",
+   "g1 (year printed)",
+   "international aid page (full)",
+   "international admissions page (full)",
+   "aid FAQ",
+   "first-year aid page",
+   "early decision page",
+   "application process page",
+   "bulletin admission + aid pages",
+   "site: search need-aware / early decision + international"
+  ],
+  "corrections": [
+   {
+    "path": "deadlines.aid_deadline_ed2",
+    "old": "January 15",
+    "new": "January 15 (aid FAQ); the first-year aid page says January 17 -- file by January 15",
+    "evidence": "Aid FAQ: 'Incoming Early Decision 2 January 15'. First-year students aid page 'Important Dates' table: 'Early Decision 2 January 17 Mid-February' (also RD January 17). Two official aid pages disagree by two days."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "deadlines.quotes",
+    "text": "Incoming Early Decision 2 January 15",
+    "url": "https://www.trincoll.edu/admissions/finaid/faq/"
+   },
+   {
+    "path": "deadlines.quotes",
+    "text": "Early Decision 2 January 17 Mid-February",
+    "url": "https://www.trincoll.edu/admissions/finaid/first-year-students/"
+   }
+  ],
+  "notes": "NEUTRAL_NO_STATEMENT is right. The international aid page, international admissions page, aid FAQ, ED page, application page and Bulletin say nothing about rounds for aided internationals; they only say full demonstrated need is met 'if you are admitted'. Need status for internationals is still stated only generically: the DACA page's 'need-aware in its admissions practice' is worded for all applicants, and the Bulletin says need-based aid goes 'to a limited number of students'. There is no explicit international need-aware sentence. The Bulletin also says ED candidates can be deferred under either option. ED II app deadline Jan 15 confirmed (2026-27 Deadlines table; the CDS's 1/12 is old). CSS code 3899, the same number shown as the CEEB code. CDS 2025-26 re-fetched, right row/column: Intl 3348/167/47 of 7273/2148; ED 643/261; H6 295 / $70,437 / $20,779,007; G1 72,820 / 3,330 / 20,330, correctly labelled 2025-26 as printed."
+ },
+ {
+  "unitid": 195030,
+  "name": "University of Rochester",
+  "picked_because": "round statement: AID_SAME_ALL_ROUNDS",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers (International column)",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote + category + context",
+   "international admissions page",
+   "international FAQ",
+   "international financial aid page",
+   "deadlines"
+  ],
+  "corrections": [
+   {
+    "path": "deadlines.rd",
+    "old": "NOT FOUND",
+    "new": "January 5",
+    "evidence": "Dates & deadlines page: 'RD: January 5' (the deadline table also lists Regular decision (RD)* January 5)."
+   },
+   {
+    "path": "deadlines.aid_deadline_ed2",
+    "old": "January 15 (supplemental materials for ED II); FAFSA and CSS Profile by December 1 for ED students",
+    "new": "January 5 (CSS Profile, international ED II applicants)",
+    "evidence": "The international undergraduate aid page says, under 'Early Decision II and Regular decision students (applying for fall 2027) / International Students': 'Submit the CSS Profile by January 5'. The January 15 date on the admissions page is for 'other application materials', not aid. The December 1 FAFSA/CSS line is for ED I; that page gives ED I internationals November 1."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "deadlines.quotes",
+    "text": "Early Decision II and Regular decision students (applying for fall 2027)...Submit the CSS Profile by January 5, 12:00 am (midnight) ET.",
+    "url": "https://www.rochester.edu/financial-aid/international-undergraduates/"
+   },
+   {
+    "path": "deadlines.quotes",
+    "text": "RD: January 5",
+    "url": "https://admissions.rochester.edu/applying/dates-and-deadlines/"
+   }
+  ],
+  "notes": "AID_SAME_ALL_ROUNDS with applies_to 'all aid applicants' is right. The quote sits under 'Financial aid and early decision' on the dates page and is general, not about internationals. The international page adds that need 'is a contributing factor' for internationals, so admission is 'highly selective for students with financial need'. A caveat the record omits: 'highest scholarship consideration' (merit) goes to complete applications by December 1, and an ED II application on Jan 5 misses that. CDS 2025-26 re-fetched, right row/column: Intl 7998/1453/253 of 21609/9056; ED 1129/472 (other ED 1/5); H6 510 / $40,057 / $20,428,748; G1 71,750 / 1,622 / 21,572 for 2026-27."
+ },
+ {
+  "unitid": 165334,
+  "name": "Clark University",
+  "picked_because": "round statement: AID_SAME_ALL_ROUNDS; random 20% sample",
+  "verdict": "CORRECTED",
+  "checked": [
+   "cds re-fetch 2024-25",
+   "search + URL try for 2025-26 CDS (404, no link on STAIR pages)",
+   "c1 parts",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quotes + category + context",
+   "international admissions page",
+   "international aid page",
+   "ED page",
+   "deadlines"
+  ],
+  "corrections": [
+   {
+    "path": "g1.coa",
+    "old": "NOT FOUNDNOT FOUNDNOT FOUND",
+    "new": null,
+    "evidence": "String-concatenation artifact. The G1 tuition, fees and food-and-housing cells are empty in the 2024-25 CDS text, so coa should be null."
+   },
+   {
+    "path": "round_guidance.rounds_covered",
+    "old": [
+     "ED I",
+     "ED II"
+    ],
+    "new": [
+     "ED (unspecified)",
+     "EA",
+     "RD"
+    ],
+    "evidence": "The ED page FAQ compares ED with not-ED: 'If I apply Early Decision, will I get less aid? No – you will receive the same amount of aid... We also automatically consider all students for merit scholarships whether they apply ED or not.' It does not single out ED I or ED II."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "round_guidance.quotes",
+    "text": "If you’re still unable to afford a Clark education after working with the Office of Financial Assistance, you may ask to be released from the binding agreement.",
+    "url": "https://www.clarku.edu/undergraduate-admissions/apply/early-decision/"
+   }
+  ],
+  "notes": "AID_SAME_ALL_ROUNDS with applies_to 'all applicants' is right in context. The 'same amount of aid' FAQ is general, and the international page only says internationals may use RD, EA or ED on the same deadlines. For this applicant the policy lines matter more and are confirmed live. Admission is need-aware, and Clark will 'deny an application on financial grounds' if need exceeds what it can give. It says 'we can't offer admission to international students who require full funding', and 'Typically, international students pay around $40,000 per year'. Still no 2025-26 CDS: the guessed URL 404s and the STAIR pages carry no CDS link. 2024-25 numbers re-checked: C1 parts 5087/6339/26 and 1737/2776/15; ED closing 11/1 and 1/15, counts blank; H6 113 / $31,085 / $3,503,433, with all three H6 boxes marked X; G1 blank."
+ },
+ {
+  "unitid": 202523,
+  "name": "Denison University",
+  "picked_because": "random 20% sample",
+  "verdict": "CORRECTED",
+  "checked": [
+   "IR page for newer CDS (2024-25 still newest)",
+   "c1 parts",
+   "c21-c22",
+   "h6",
+   "h7",
+   "g1",
+   "international applicants page",
+   "international aid page incl. FAQ",
+   "general aid FAQ",
+   "deadlines"
+  ],
+  "corrections": [
+   {
+    "path": "policy.need_status",
+    "old": "NOT FOUND",
+    "new": "need-aware",
+    "evidence": "The international applicant aid page's FAQ 'Is Denison need-aware for international students?' answers 'Denison is need-aware in the application process as this allows us to meet 100% of demonstrated need for all admitted students.'"
+   },
+   {
+    "path": "deadlines.aid_forms",
+    "old": [
+     "Denison Certification of Finances",
+     "CSS Profile (domestic page)"
+    ],
+    "new": [
+     "Denison Certification of Finances"
+    ],
+    "evidence": "Same page: 'Denison does not require, or accept, the CSS Profile for international students. Denison requires the Denison Certification of Finances from all international applicants, which is free to submit.'"
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "policy.quotes",
+    "text": "Is Denison need-aware for international students?...Denison is need-aware in the application process as this allows us to meet 100% of demonstrated need for all admitted students.",
+    "url": "https://denison.edu/campus/admission/international-applicant-financial-aid"
+   },
+   {
+    "path": "deadlines.quotes",
+    "text": "Denison does not require, or accept, the CSS Profile for international students. Denison requires the Denison Certification of Finances from all international applicants, which is free to submit.",
+    "url": "https://denison.edu/campus/admission/international-applicant-financial-aid"
+   }
+  ],
+  "notes": "NEUTRAL_NO_STATEMENT is right. The only round wording, 'A higher percentage of students are admitted through our early decision rounds', is about all applicants and not about aid; aid deadlines match each round's admission deadline. The IR page still lists 2024-25 as the newest CDS. Its numbers re-checked: C1 7494+7518 / 1197+1414, residency table 0; ED 1941/356 (other ED closes 1/15); H6 400 / $51,633 / $20,653,300; H7 only 'Other: Certification of Finances'; G1 71,000 / 0 / 17,400. G1's year digits are garbled in the PDF; 2025-26 follows from the template year. Deadlines ED 1 Nov 15, ED 2 and RD Jan 15 confirmed."
+ },
+ {
+  "unitid": 131159,
+  "name": "American University",
+  "picked_because": "random 20% sample",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "c1 numbers (International column)",
+   "c21-c22",
+   "h6 incl. checkboxes",
+   "h7",
+   "g1",
+   "international admissions page (still 403)",
+   "2027-28 financing guide PDF"
+  ],
+  "notes": "CDS 2025-26 re-fetched, right row/column throughout. C1 International 1297/655/36 of 20960/13741. ED 392/316, other ED closing 1/15, EA 11/1 non-restrictive. H6: the need-based box is unchecked and only non-need is checked, 56 / $35,353 / $2,050,501. H7: own form plus 'Other: ... AU CFIS form'. G1: 62,680 / 1,972, housing-only 13,112 and food-only 6,584 with no combined line, so NOT REPORTED is right. The international admissions page still returns 403 to fetch.py (browser fallback too). Per rule 7 I did not work around it, so the record's NEUTRAL_NO_STATEMENT is a 'could not read' and not a finding, as the record itself says. The readable 2027-28 'Investing in Your Future' PDF gives aid deadlines (ED I Nov 15, ED II Feb 1, RD Feb 15) and CSS code 5007. It is written for CSS/FAFSA need-based applicants and says nothing about internationals, who per H6 get no need-based aid, so I did not move those dates into the record."
+ },
+ {
+  "unitid": 136950,
+  "name": "Rollins College",
+  "picked_because": "random 20% sample",
+  "verdict": "FLAGGED",
+  "checked": [
+   "Rollins CDS page (browser render)",
+   "search for 2025-26 CDS",
+   "c1 numbers (International column)",
+   "c21-c22",
+   "h6",
+   "h7",
+   "g1",
+   "international FAQ",
+   "international applicants page",
+   "ED page",
+   "deadlines"
+  ],
+  "new_quotes": [
+   {
+    "path": "round_guidance.quotes",
+    "text": "Applying Early Decision also comes with a host of benefits that range from priority consideration for admission, scholarships, and housing",
+    "url": "https://www.rollins.edu/apply/early-decision/"
+   }
+  ],
+  "notes": "FLAG (CDS year): rendered in a browser, Rollins' own CDS page now lists '2025-26' above 2024-25. The year labels are script-driven and give no extractable link, so a 2025-26 CDS probably exists and the record's 'No 2025-26 CDS found' is likely out of date. The record's numbers come from a third-party archive copy (collegedata.fyi) of the 2024-25 file, which itself only covers 2018-2024. A human should open the 2025-26 link on rollins.edu. That 2024-25 copy reads correctly: International column 1860/322/55 of 8860/4213 (column order Total, In-State, Out-of-State, International); ED 548/222; H6 168 / $36,627 / $6,153,339; H7 own form; G1 62,950 / 0 / 17,990 first-year. The round wording is general, not aid-specific for internationals: ED brings 'priority consideration for admission, scholarships' and only ED I by Nov 15 gets 'the full range of available scholarships'. So NEUTRAL_NO_STATEMENT with applies_to 'all applicants' holds, but ED II merit consideration may be narrower. The need-aware FAQ is confirmed. Deadlines confirmed on the international page: ED 1 and EA Nov 15, ED 2 Jan 5, RD Feb 1; the international aid priority date is Feb 1."
+ },
+ {
+  "unitid": 188641,
+  "name": "Alfred University",
+  "picked_because": "random 20% sample",
+  "verdict": "CORRECTED",
+  "checked": [
+   "IR CDS page (2023-24 newest)",
+   "c1 incl. residency table (garbled font, normalised)",
+   "c21-c22 (not in text)",
+   "h6",
+   "h7",
+   "g1",
+   "international FAQ",
+   "first-year deadlines page"
+  ],
+  "corrections": [
+   {
+    "path": "c1.intl_applied",
+    "old": "NOT REPORTED",
+    "new": 2346,
+    "evidence": "The 2023-24 CDS does have the residency table ('If available, please provide residency breakdowns ... Fall 2023', columns IN-STATE / OUT-OF-STATE / INTERNATIONAL / TOTAL). Applied row reads 3,739 / 1,690 / 2,346 / 7,775, which sums to the total. The font is letter-spaced and garbled, so the row is easy to miss."
+   },
+   {
+    "path": "c1.intl_admitted",
+    "old": "NOT REPORTED",
+    "new": 336,
+    "evidence": "Same table, admitted row: 2,286 / 1,133 / 336 / 3,755."
+   },
+   {
+    "path": "c1.intl_enrolled",
+    "old": "NOT REPORTED",
+    "new": 35,
+    "evidence": "Same table, enrolled row: 312 / 89 / 35 / 436."
+   },
+   {
+    "path": "c1.intl_admit_rate",
+    "old": null,
+    "new": 0.1432,
+    "evidence": "336 / 2346 = 0.1432."
+   },
+   {
+    "path": "c1.note",
+    "old": "Fall 2023 first-year applicants and admits, taken from the '(degree-seeking)' total rows. No residency/international breakdown in this CDS edition.",
+    "new": "Fall 2023. Totals from the '(degree-seeking)' rows; international figures from the residency table (In-State / Out-of-State / International / Total), which is present but in a garbled letter-spaced font.",
+    "evidence": "See the residency rows above."
+   },
+   {
+    "path": "deadlines.rd",
+    "old": "NOT FOUND",
+    "new": "February 1 (preferred)",
+    "evidence": "First-year page: 'Fall Regular Decision: February 1 (Preferred)'."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "deadlines.quotes",
+    "text": "Fall Regular Decision: February 1 (Preferred)",
+    "url": "https://www.alfred.edu/admissions/undergraduate/first-year.cfm"
+   }
+  ],
+  "notes": "The main error was the residency table, which the record said did not exist: International 2346 applied / 336 admitted / 35 enrolled, an admit rate of 14.3% against 48.3% overall. The other CDS numbers re-check: totals 7,775 / 3,755; H6 129 / $25,387 / $3,274,900; H7 'Other: Certified Bank Statement, Financial Certification Form'; G1 40,180 / 1,320 / 15,136. The C21/C22 block and the H6 checkbox marks are not in the extracted text. Round guidance confirmed: only one binding ED (Nov 1), no ED II, so NEUTRAL_NO_STATEMENT stands. The international FAQ describes merit scholarships of 50-75% of tuition only, and still quotes 2021-22 costs."
+ },
+ {
+  "unitid": 217536,
+  "name": "Salve Regina University",
+  "picked_because": "random 20% sample",
+  "verdict": "CORRECTED",
+  "checked": [
+   "search for any Salve CDS (none; only 'University Profile' fact sheets)",
+   "international applicants page (browser; aid accordion collapsed)",
+   "first-year deadlines",
+   "round quote + category"
+  ],
+  "corrections": [
+   {
+    "path": "g1.coa",
+    "old": "NOT FOUNDNOT FOUNDNOT FOUND",
+    "new": null,
+    "evidence": "String-concatenation artifact; no CDS exists and all G1 inputs are NOT FOUND, so coa should be null."
+   }
+  ],
+  "notes": "Record otherwise confirmed. A fresh search again finds only Salve's annual 'University Profile' fact sheets (Fall 2009-2025) and no Common Data Set, so CDS NOT FOUND is right. The first-year page confirms Nov 1 for EA I and the single binding ED, Jan 5 for EA II, and Feb 1 for RD. There is no ED II, so NEUTRAL_NO_STATEMENT and 'no ED II' are right for this applicant. The international page's Financial Aid accordion renders collapsed ('CLICK TO OPEN') with no readable text, so international aid policy is still NOT FOUND."
  }
 ]

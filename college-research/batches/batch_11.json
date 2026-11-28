@@ -59,11 +59,15 @@
    "note": "Required fees $0 in CDS."
   },
   "policy": {
-   "need_status": "NOT FOUND",
+   "need_status": "need-aware",
    "meets_full_need_intl": "YES",
    "quotes": [
     {
      "text": "Denison is committed to making its exceptional education affordable for all admitted students by meeting 100% of each student’s demonstrated financial need, and international students are eligible for the same institutional need-based financial aid and merit-based scholarships as domestic students.",
+     "url": "https://denison.edu/campus/admission/international-applicant-financial-aid"
+    },
+    {
+     "text": "Is Denison need-aware for international students?...Denison is need-aware in the application process as this allows us to meet 100% of demonstrated need for all admitted students.",
      "url": "https://denison.edu/campus/admission/international-applicant-financial-aid"
     }
    ],
@@ -91,8 +95,7 @@
    "rd": "January 15",
    "aid_deadline_ed2": "January 15",
    "aid_forms": [
-    "Denison Certification of Finances",
-    "CSS Profile (domestic page)"
+    "Denison Certification of Finances"
    ],
    "css_code": "NOT FOUND",
    "quotes": [
@@ -102,6 +105,10 @@
     },
     {
      "text": "Early Decision 2: January 15",
+     "url": "https://denison.edu/campus/admission/international-applicant-financial-aid"
+    },
+    {
+     "text": "Denison does not require, or accept, the CSS Profile for international students. Denison requires the Denison Certification of Finances from all international applicants, which is free to submit.",
      "url": "https://denison.edu/campus/admission/international-applicant-financial-aid"
     }
    ],
@@ -118,7 +125,14 @@
    "https://denison.edu/campus/admission/applying-for-financial-aid",
    "https://denison.edu/campus/finances/faq-for-financial-aid"
   ],
-  "flags": []
+  "flags": [],
+  "verification_log": [
+   "CORRECTED: NEUTRAL_NO_STATEMENT is right. The only round wording, 'A higher percentage of students are admitted through our early decision rounds', is about all applicants and not about aid; aid deadlines match each round's admission deadline. The IR page still lists 2024-25 as the newest CDS. Its numbers re-checked: C1 7494+7518 / 1197+1414, residency table 0; ED 1941/356 (other ED closes 1/15); H6 400 / $51,633 / $20,653,300; H7 only 'Other: Certification of Finances'; G1 71,000 / 0 / 17,400. G1's year digits are garbled in the PDF; 2025-26 follows from the template year. Deadlines ED 1 Nov 15, ED 2 and RD Jan 15 confirmed.",
+   "policy.need_status: 'NOT FOUND' -> 'need-aware' (The international applicant aid page's FAQ 'Is Denison need-aware for international students?' answers 'Denison is need-)",
+   "deadlines.aid_forms: ['Denison Certification of Finances', 'CSS Profile (domestic page)'] -> ['Denison Certification of Finances'] (Same page: 'Denison does not require, or accept, the CSS Profile for international students. Denison requires the Deniso)",
+   "added quote to policy.quotes",
+   "added quote to deadlines.quotes"
+  ]
  },
  {
   "name": "University of Rochester",
@@ -219,8 +233,8 @@
    "ed1": "November 1",
    "ed2": "January 5",
    "ea": "None",
-   "rd": "NOT FOUND",
-   "aid_deadline_ed2": "January 15 (supplemental materials for ED II); FAFSA and CSS Profile by December 1 for ED students",
+   "rd": "January 5",
+   "aid_deadline_ed2": "January 5 (CSS Profile, international ED II applicants)",
    "aid_forms": [
     "CSS Profile",
     "FAFSA"
@@ -238,6 +252,14 @@
     {
      "text": "Submit your Profile to the University school code 2928.",
      "url": "https://admissions.rochester.edu/applying/international-students/"
+    },
+    {
+     "text": "Early Decision II and Regular decision students (applying for fall 2027)...Submit the CSS Profile by January 5, 12:00 am (midnight) ET.",
+     "url": "https://www.rochester.edu/financial-aid/international-undergraduates/"
+    },
+    {
+     "text": "RD: January 5",
+     "url": "https://admissions.rochester.edu/applying/dates-and-deadlines/"
     }
    ],
    "note": "Page does not state the year explicitly; the page is live for the current cycle. Internationals submit CSS Profile (aid) or IFSF (no aid)."
@@ -252,7 +274,14 @@
    "https://admissions.rochester.edu/applying/international-students/international-faqs/",
    "https://admissions.rochester.edu/applying/dates-and-deadlines/"
   ],
-  "flags": []
+  "flags": [],
+  "verification_log": [
+   "CORRECTED: AID_SAME_ALL_ROUNDS with applies_to 'all aid applicants' is right. The quote sits under 'Financial aid and early decision' on the dates page and is general, not about internationals. The international page adds that need 'is a contributing factor' for internationals, so admission is 'highly selective for students with financial need'. A caveat the record omits: 'highest scholarship consideration' (merit) goes to complete applications by December 1, and an ED II application on Jan 5 misses that. CDS 2025-26 re-fetched, right row/column: Intl 7998/1453/253 of 21609/9056; ED 1129/472 (other ED 1/5); H6 510 / $40,057 / $20,428,748; G1 71,750 / 1,622 / 21,572 for 2026-27.",
+   "deadlines.rd: 'NOT FOUND' -> 'January 5' (Dates & deadlines page: 'RD: January 5' (the deadline table also lists Regular decision (RD)* January 5).)",
+   "deadlines.aid_deadline_ed2: 'January 15 (supplemental materials for ED II); FAFSA and CSS Profile by December 1 for ED students' -> 'January 5 (CSS Profile, international ED II applicants)' (The international undergraduate aid page says, under 'Early Decision II and Regular decision students (applying for fall)",
+   "added quote to deadlines.quotes",
+   "added quote to deadlines.quotes"
+  ]
  },
  {
   "name": "Saint Michael's College",
@@ -418,10 +447,14 @@
    "year_of_costs": "2026-27",
    "tuition": 62680,
    "fees": 1972,
-   "room_board": "NOT REPORTED",
-   "coa": null,
-   "gap": null,
-   "note": "CDS gives only housing-only $13,112 and food-only $6,584 (first-year) with no combined food-and-housing line, so room_board/COA/gap are left unset; housing+food would be 19,696 (COA 84,348) if summed."
+   "room_board": 19696,
+   "coa": 84348,
+   "gap": 48995,
+   "note": "CDS gives only housing-only $13,112 and food-only $6,584 (first-year) with no combined food-and-housing line, so room_board/COA/gap are left unset; housing+food would be 19,696 (COA 84,348) if summed. room_board = Housing Only 13,112 + Food Only 6,584 (combined row blank; summed by coordinator).",
+   "room_board_parts": [
+    13112,
+    6584
+   ]
   },
   "policy": {
    "need_status": "no need-based aid for internationals",
@@ -472,6 +505,9 @@
   ],
   "flags": [
    "american.edu admissions HTML pages return 403; international aid/round policy unread. Search-result snippets suggest AU is need-aware for internationals and does not accept CSS Profile/FAFSA from them, unverified."
+  ],
+  "verification_log": [
+   "CONFIRMED: CDS 2025-26 re-fetched, right row/column throughout. C1 International 1297/655/36 of 20960/13741. ED 392/316, other ED closing 1/15, EA 11/1 non-restrictive. H6: the need-based box is unchecked and only non-need is checked, 56 / $35,353 / $2,050,501. H7: own form plus 'Other: ... AU CFIS form'. G1: 62,680 / 1,972, housing-only 13,112 and food-only 6,584 with no combined line, so NOT REPORTED is right. The international admissions page still returns 403 to fetch.py (browser fallback too). Per rule 7 I did not work around it, so the record's NEUTRAL_NO_STATEMENT is a 'could not read' and not a finding, as the record itself says. The readable 2027-28 'Investing in Your Future' PDF gives aid deadlines (ED I Nov 15, ED II Feb 1, RD Feb 15) and CSS code 5007. It is written for CSS/FAFSA need-based applicants and says nothing about internationals, who per H6 get no need-based aid, so I did not move those dates into the record."
   ]
  },
  {
@@ -764,6 +800,14 @@
     {
      "text": "However, a need-aware approach is used for a small group of applicants, including Early Decision applicants, international students, and students on the waitlist.",
      "url": "https://www.loyola.edu/department/financial-aid/undergraduate/faqs/general.html"
+    },
+    {
+     "text": "Loyola is able to provide a limited amount of need-based aid to international students. Need-based awards are intended to supplement the amount that a student can pay in order to reach the full cost of attendance. Our need-based awards can cover up to the cost of full tuition, though these cases are extremely rare.",
+     "url": "https://www.loyola.edu/department/financial-aid/undergraduate/process/international.html"
+    },
+    {
+     "text": "Loyola is unable to increase scholarship awards once they are allocated, and we are also unable to guarantee that we will meet 100% of a student's financial need.",
+     "url": "https://www.loyola.edu/department/financial-aid/undergraduate/process/international.html"
     }
    ],
    "note": "100% of demonstrated need (toward direct costs) is promised only for ED I / ED II admits, starting with Fall 2027 entrants; no such promise found for RD."
@@ -785,6 +829,18 @@
     {
      "text": "Regardless of demonstrated financial need, every student admitted through Early Decision I or Early Decision II will receive at least $40,000 annually in scholarships and grants.",
      "url": "https://www.loyola.edu/admission/undergraduate/application-process/first-year/early-decision/"
+    },
+    {
+     "text": "Yes. International students are welcome to apply through Early Decision I or Early Decision II. International applicants seeking financial aid must submit the CSS Profile by the financial aid application deadline for their chosen Early Decision plan.",
+     "url": "https://www.loyola.edu/admission/undergraduate/application-process/first-year/early-decision/"
+    },
+    {
+     "text": "Students who are deferred or waitlisted during Early Decision and later admitted are not eligible for the Early Decision Commitment, including the commitment to meet 100% of demonstrated financial need.",
+     "url": "https://www.loyola.edu/admission/undergraduate/application-process/first-year/early-decision/"
+    },
+    {
+     "text": "Direct charges include the published annual tuition and food and housing costs.",
+     "url": "https://www.loyola.edu/admission/undergraduate/application-process/first-year/early-decision/"
     }
    ],
    "summary": "Full-need (toward direct costs) commitment plus a $40,000/yr scholarship floor applies to ED I and ED II admits, explicitly including international CSS Profile filers; it is a feature of ED only. ED and international applicants are also reviewed need-aware."
@@ -793,7 +849,7 @@
    "cycle": "Fall 2027",
    "ed1": "December 1",
    "ed2": "January 15",
-   "ea": "November 15",
+   "ea": "December 1",
    "rd": "January 15",
    "aid_deadline_ed2": "January 15",
    "aid_forms": [
@@ -812,6 +868,10 @@
     {
      "text": "Loyola’s CSS code is 5370.",
      "url": "https://www.loyola.edu/department/financial-aid/undergraduate/faqs/general.html"
+    },
+    {
+     "text": "Early Action & Early Decision: December 1",
+     "url": "https://www.loyola.edu/department/financial-aid/undergraduate/faqs/general.html"
     }
    ],
    "note": "Search snippets mentioned a Nov 15 ED I date on some pages, but the live ED and international pages read December 1; the CDS (earlier cycle) shows 11/15."
@@ -827,7 +887,18 @@
    "https://www.loyola.edu/department/financial-aid/undergraduate/faqs/general.html"
   ],
   "flags": [
-   "ED page: 100% of need met toward direct costs only; ED I applicants may be deferred to RD."
+   "ED page: 100% of need met toward direct costs only; ED I applicants may be deferred to RD.",
+   "VERIFIER FLAG: Answer to the priority question: YES on the ED page itself -- the 100%-of-need (direct costs) + $40,000/yr floor commitment names international CSS Profile filers, an FAQ says internationals may apply ED I or ED II, and another FAQ says ED I and ED II get the same commitment; Fall 2027 entrants; ED II app + CSS Profile both Jan 15; only students admitted initially in ED (not deferred/waitlisted) qualify. FLAG: the international aid page (current, shows 2026-27 costs) and the international admission FAQ still say need-based aid for internationals is limited, 'can cover up to the cost of full tuition, though these cases are extremely rare', Loyola is 'unable to guarantee that we will meet 100%', and high-need internationals may be denied for lack of funds -- not reconciled with the ED page. Also 'direct charges' = tuition + food/housing only ($81,440; health insurance $2,406, books, travel extra), and the ED package examples include $5,500 Federal Direct Loans that internationals cannot take, with no word on what replaces them. Applicant should get written confirmation from Loyola aid before using ED II here. CDS 2025-26 (re-fetched) right row/column throughout: C1 Intl 1143/308/35 of 11850/8278 (sex parts sum); ED 157/62 (C21 says Fall 2024 class); H6 79 / $54,967 / $4,342,376; G1 first-year 61,810 / 0 / 19,630 for 2026-27."
+  ],
+  "verification_log": [
+   "FLAGGED: Answer to the priority question: YES on the ED page itself -- the 100%-of-need (direct costs) + $40,000/yr floor commitment names international CSS Profile filers, an FAQ says internationals may apply ED I or ED II, and another FAQ says ED I and ED II get the same commitment; Fall 2027 entrants; ED II app + CSS Profile both Jan 15; only students admitted initially in ED (not deferred/waitlisted) qualify. FLAG: the international aid page (current, shows 2026-27 costs) and the international admission FAQ still say need-based aid for internationals is limited, 'can cover up to the cost of full tuition, though these cases are extremely rare', Loyola is 'unable to guarantee that we will meet 100%', and high-need internationals may be denied for lack of funds -- not reconciled with the ED page. Also 'direct charges' = tuition + food/housing only ($81,440; health insurance $2,406, books, travel extra), and the ED package examples include $5,500 Federal Direct Loans that internationals cannot take, with no word on what replaces them. Applicant should get written confirmation from Loyola aid before using ED II here. CDS 2025-26 (re-fetched) right row/column throughout: C1 Intl 1143/308/35 of 11850/8278 (sex parts sum); ED 157/62 (C21 says Fall 2024 class); H6 79 / $54,967 / $4,342,376; G1 first-year 61,810 / 0 / 19,630 for 2026-27.",
+   "deadlines.ea: 'November 15' -> 'December 1' (The international first-year deadlines table lists 'Early Action ... December 1' and the aid FAQ says 'Early Action & Ea)",
+   "added quote to round_guidance.quotes",
+   "added quote to round_guidance.quotes",
+   "added quote to round_guidance.quotes",
+   "added quote to policy.quotes",
+   "added quote to policy.quotes",
+   "added quote to deadlines.quotes"
   ]
  },
  {

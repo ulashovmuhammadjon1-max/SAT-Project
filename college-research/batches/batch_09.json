@@ -1276,10 +1276,14 @@
    "year_of_costs": "2026-27",
    "tuition": 61004,
    "fees": 204,
-   "room_board": "BLANK IN CDS",
-   "coa": null,
-   "gap": null,
-   "note": "Combined food-and-housing row is blank; housing only $8,796 and food only $5,644 are given separately, so COA left null rather than summed."
+   "room_board": 14440,
+   "coa": 75648,
+   "gap": 31310,
+   "note": "Combined food-and-housing row is blank; housing only $8,796 and food only $5,644 are given separately, so COA left null rather than summed. room_board = Housing Only 8,796 + Food Only 5,644 (combined row blank; summed by coordinator).",
+   "room_board_parts": [
+    8796,
+    5644
+   ]
   },
   "policy": {
    "need_status": "need-aware",
@@ -1629,10 +1633,14 @@
    "year_of_costs": "2026-27",
    "tuition": 46655,
    "fees": 3058,
-   "room_board": "BLANK IN CDS",
-   "coa": null,
-   "gap": null,
-   "note": "Out-of-state/nonresident tuition. Combined food-and-housing blank; housing only $9,614 and food only $5,040 listed."
+   "room_board": 14654,
+   "coa": 64367,
+   "gap": 24712,
+   "note": "Out-of-state/nonresident tuition. Combined food-and-housing blank; housing only $9,614 and food only $5,040 listed. room_board = Housing Only 9,614 + Food Only 5,040 (combined row blank; summed by coordinator).",
+   "room_board_parts": [
+    9614,
+    5040
+   ]
   },
   "policy": {
    "need_status": "need-blind",

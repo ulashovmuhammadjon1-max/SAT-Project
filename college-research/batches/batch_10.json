@@ -159,10 +159,14 @@
    "year_of_costs": "2025-26",
    "tuition": 58482,
    "fees": 312,
-   "room_board": "NOT REPORTED",
-   "coa": null,
-   "gap": null,
-   "note": "Combined Food and Housing row is blank; CDS gives housing only $6,840 and food only $6,132 (sum 12,972). Implied COA = 71,766 and gap vs avg award 40,919 = 30,847, not stored because the checker cannot verify a summed value."
+   "room_board": 12972,
+   "coa": 71766,
+   "gap": 30847,
+   "note": "Combined Food and Housing row is blank; CDS gives housing only $6,840 and food only $6,132 (sum 12,972). Implied COA = 71,766 and gap vs avg award 40,919 = 30,847, not stored because the checker cannot verify a summed value. room_board = Housing Only 6,840 + Food Only 6,132 (combined row blank; summed by coordinator).",
+   "room_board_parts": [
+    6840,
+    6132
+   ]
   },
   "policy": {
    "need_status": "need-aware",

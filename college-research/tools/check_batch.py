@@ -157,6 +157,10 @@ def check_school(r):
     if all(is_num(p) for p in parts) and is_num(g.get('coa')):
         if abs(sum(parts) - g['coa']) > 2: errs.append(f'g1.coa={g["coa"]} but tuition+fees+room_board={sum(parts)}')
     chk('g1.gap', g.get('gap'), g.get('coa'), r['h6'].get('avg_award'), '-')
+    for k in ('coa', 'gap'):
+        if g.get(k) is not None and not is_num(g.get(k)): errs.append(f'g1.{k} must be a number or null, got {g.get(k)!r}')
+    for blk, k in (('c1', 'intl_admit_rate'), ('c1', 'overall_admit_rate'), ('c21_c22', 'ed_admit_rate')):
+        if r[blk].get(k) is not None and not is_num(r[blk].get(k)): errs.append(f'{blk}.{k} must be a number or null')
     # categories
     pol, rg = r['policy'], r['round_guidance']
     if pol.get('need_status') not in NEED_STATUS: errs.append(f'policy.need_status {pol.get("need_status")!r} not in {sorted(NEED_STATUS)}')

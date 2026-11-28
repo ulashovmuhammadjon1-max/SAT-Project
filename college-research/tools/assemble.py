@@ -15,17 +15,23 @@ A_CATS = {'FAVORS_ED_FOR_AIDED_INTL', 'ED_SMALL_EDGE_FOR_AIDED_INTL'}
 B_CATS = {'RECOMMENDS_RD', 'FAVORS_EA_OR_RD', 'AIDED_INTL_NOT_CONSIDERED_IN_ED', 'ED_NO_ADVANTAGE'}
 
 
+def _real(v):
+    return isinstance(v, (int, float)) and not isinstance(v, bool) and v == v
+
+
 def money(v):
-    return f'${v:,.0f}' if isinstance(v, (int, float)) and not isinstance(v, bool) else (v if v not in (None, '') else '—')
+    if _real(v): return f'${v:,.0f}'
+    return '—' if v in (None, '') or (isinstance(v, float) and v != v) else v
 
 
 def pct(v):
-    return f'{v:.1%}' if isinstance(v, (int, float)) and not isinstance(v, bool) else '—'
+    return f'{v:.1%}' if _real(v) else '—'
 
 
 def val(v):
     if isinstance(v, bool): return 'yes' if v else 'no'
-    if isinstance(v, (int, float)): return f'{v:,}' if float(v).is_integer() else str(v)
+    if isinstance(v, float) and v != v: return '—'
+    if isinstance(v, (int, float)): return f'{int(v):,}' if float(v).is_integer() else str(v)
     return v if v not in (None, '') else '—'
 
 
@@ -91,7 +97,12 @@ def _get(d, ks):
 
 def section_row(r):
     return (f"| {r['name']} | {pct(r['intl_admit_rate'])} | {val(r['h6_aided_count'])} | {money(r['h6_avg_award'])} | "
-            f"{money(r['coa_tuition_fees_rb'])} | {money(r['gap_coa_minus_avg_h6'])} | {val(r['ed2_offered'])} | {r['ed2_deadline'] or '—'} |")
+            f"{money(r['coa_tuition_fees_rb'])} | {money(r['gap_coa_minus_avg_h6'])} | {val(r['ed2_offered'])} | {dl(r['ed2_deadline'])} |")
+
+
+def dl(v):
+    if v is None or (isinstance(v, float) and v != v) or str(v).strip().upper() in ('NONE', 'N/A', ''): return '—'
+    return str(v)
 
 
 def quote_block(r):
@@ -115,8 +126,15 @@ def main():
     for r in rd2.to_dict('records'):
         L.append(f"- **{r['name']}** ({r['round_category']}; about: {r['round_applies_to']}; rounds: {r['rounds_covered'] or '—'}). {r['round_summary']}\n{quote_block(r)}")
     df['closing'] = df['flags'].str.contains('IS CLOSING', na=False)
-    g_ed2 = (df.round_category == 'AID_GUARANTEE_ONLY_IN_CERTAIN_ROUNDS') & df.rounds_covered.str.contains('ED II', na=False)
-    g_not = (df.round_category == 'AID_GUARANTEE_ONLY_IN_CERTAIN_ROUNDS') & ~df.rounds_covered.str.contains('ED II', na=False)
+    # "aid only in certain rounds": favours ED II only if ED II is covered and RD is not; neutral for the ED II choice
+    # if both ED and RD are covered (Babson: ED or RD, only EA excluded); against ED II if ED II is not covered.
+    g = df.round_category == 'AID_GUARANTEE_ONLY_IN_CERTAIN_ROUNDS'
+    rc = df.rounds_covered.fillna('')
+    covers_ed = rc.str.contains('ED II') | rc.str.contains('ED \\(unspecified\\)')
+    covers_rd = rc.str.contains('RD')
+    g_ed2 = g & covers_ed & ~covers_rd
+    g_neutral = g & covers_ed & covers_rd
+    g_not = g & ~covers_ed
     A = df[(df.round_category.isin(A_CATS) | g_ed2) & ~df.closing]
     B = df[(df.round_category.isin(B_CATS) | g_not) & ~df.closing]
     CF = df[df.round_category == 'CONFLICT']
@@ -129,13 +147,15 @@ def main():
         for r in part.to_dict('records'):
             L.append(f"**{r['name']}** — `{r['round_category']}` (about: {r['round_applies_to']}), rounds: {r['rounds_covered'] or '—'}; need: {r['need_status_intl']}, "
                      f"meets full need: {r['meets_full_need_intl']}. {r['round_summary']}\n{quote_block(r)}\n")
-    C = df[df.round_category.isin({'AID_SAME_ALL_ROUNDS', 'NEUTRAL_NO_STATEMENT'}) & ~df.closing]
+    C = df[(df.round_category.isin({'AID_SAME_ALL_ROUNDS', 'NEUTRAL_NO_STATEMENT'}) | g_neutral) & ~df.closing]
     X = df[df.closing]
     L.append(f'\n## (C) Schools that are neutral or say nothing\n\n{len(C)} schools. "Same" = the school says aid is the same in every round.\n')
     L.append('| School | Stance | H6 aided | H6 avg award | Gap | Need policy | Full need? | ED II? |\n|---|---|---|---|---|---|---|---|')
     for r in C.sort_values('h6_avg_award', key=lambda s: pd.to_numeric(s, errors='coerce'), ascending=False).to_dict('records'):
-        st = 'same in all rounds' if r['round_category'] == 'AID_SAME_ALL_ROUNDS' else 'no statement'
-        ed2 = 'yes' if str(r['ed2_offered']).upper().startswith('YES') else 'no'
+        st = {'AID_SAME_ALL_ROUNDS': 'same in all rounds', 'AID_GUARANTEE_ONLY_IN_CERTAIN_ROUNDS': 'aid in ED or RD, not EA'}.get(r['round_category'], 'no statement')
+        d2 = str(r['ed2_deadline'] or '').strip().upper()
+        has_dl = d2 not in ('', 'NAN', 'NONE', 'N/A') and not d2.startswith(('NOT', 'NO ', 'NONE'))
+        ed2 = 'yes' if str(r['ed2_offered']).upper().startswith('YES') or has_dl else 'no'
         L.append(f"| {r['name']} | {st} | {val(r['h6_aided_count'])} | {money(r['h6_avg_award'])} | {money(r['gap_coa_minus_avg_h6'])} | {r['need_status_intl']} | {r['meets_full_need_intl']} | {ed2} |")
     if len(X):
         L.append(f'\n**Removed — closing, no Fall 2027 entry:** ' + ', '.join(X.name) + '.\n')

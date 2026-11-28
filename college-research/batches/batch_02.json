@@ -170,12 +170,15 @@
    "ed_admit_rate": 0.178
   },
   "h6": {
-   "need_based_available": null,
-   "non_need_available": null,
+   "need_based_available": true,
+   "non_need_available": false,
    "aided_count": 75,
    "avg_award": 87434,
    "total_aid": 6557536,
-   "h7_forms": [],
+   "h7_forms": [
+    "CSS Profile",
+    "Other: Foreign Tax Return and Income Statement from Employer and International Student's Financial Aid Application"
+   ],
    "note": "Policy checkboxes and H7 forms not legible in extracted text; per the school's pages, CSS Profile and ISAFA are required."
   },
   "g1": {
@@ -250,7 +253,13 @@
    "https://www.swarthmore.edu/admissions-aid/application-materials-deadlines",
    "https://www.swarthmore.edu/financial-aid/financial-aid-deadlines"
   ],
-  "flags": []
+  "flags": [],
+  "verification_log": [
+   "CORRECTED: NEUTRAL_NO_STATEMENT stands: the international admissions page, aid FAQ and deadline pages give no ED vs RD guidance for aided internationals. Need-aware and loan-free full need are confirmed verbatim. Process detail confirmed: internationals mark aid intent on the admission application but file the CSS Profile and ISAFA only after the decision, within 7 days. So an ED admit sees the aid offer only after being admitted, though 100% of need is promised. Deadlines confirmed: Fall ED Nov 15; Winter ED (ED II) and RD Jan 4; the deadline page names the 2026-2027 admissions cycle, i.e. Fall 2027 entry. CDS numbers re-checked: 5709+7286 / 472+505; ED 1281/228; H6 75 / $87,434 / $6,557,536; G1 68,766 / 460 / 21,466, flagged in the CDS itself as 2025-2026 figures.",
+   "h6.need_based_available: None -> True (Re-fetched 2025-26 CDS H6 reads '✔ Institutional need-based scholarship or grant aid is available'.)",
+   "h6.non_need_available: None -> False (Same H6 block: '☐ Institutional non-need-based scholarship or grant aid is available' (unchecked).)",
+   "h6.h7_forms: [] -> ['CSS Profile', \"Other: Foreign Tax Return and Income Statement from Employer and International Student's Financial Aid Application\"] (H7 reads '✔ CSS Profile' and '✔ Other (specify): Foreign Tax Return and Income Statement from Employer and International)"
+  ]
  },
  {
   "name": "Stanford University",
@@ -1158,6 +1167,9 @@
   ],
   "flags": [
    "CDS header years inconsistent (Fall 2025 cohort, some pages say 2024-2025)."
+  ],
+  "verification_log": [
+   "CONFIRMED: NEUTRAL_NO_STATEMENT stands. Live pages say only 'We are need aware in our admission of international students' and that aid must be requested with the application. The full-need line is confirmed. Nothing compares ED with RD for aided internationals. A search snippet attributes 'applying Early Decision has no impact on how Middlebury assesses a family's need and calculates an aid package' to an old Admission Options page, but that URL (college/node/36) now returns 404, so the line is not quotable or current. Deadlines confirmed from the live table: ED I Nov 2 (aid Nov 15); ED II Jan 4 with aid also due Jan 4; RD Jan 4 (aid Feb 1). The 2027-28 aid page requires the online CSS Profile (code 3526), with no ISFAA. CDS re-fetched: C1 5311/6506/14 and 775/734/2 (September-only admits); ED 1179/460; H6 198 / $83,697 / $16,572,104; G1 70,120 / 520 / 20,116. G1 is correctly labelled 2025-26, because this Fall-2025 CDS uses the older template year."
   ]
  },
  {
@@ -1500,10 +1512,14 @@
    "year_of_costs": "2026-27",
    "tuition": 75210,
    "fees": 750,
-   "room_board": "BLANK IN CDS",
-   "note": "Combined food and housing row is blank; CDS gives housing only 10,540 and food only 8,750 (sum 19,290), so COA/gap not computed.",
-   "coa": null,
-   "gap": null
+   "room_board": 19290,
+   "note": "Combined food and housing row is blank; CDS gives housing only 10,540 and food only 8,750 (sum 19,290), so COA/gap not computed. room_board = Housing Only 10,540 + Food Only 8,750 (combined row blank; summed by coordinator).",
+   "coa": 95250,
+   "gap": 20850,
+   "room_board_parts": [
+    10540,
+    8750
+   ]
   },
   "policy": {
    "need_status": "need-aware",

@@ -1,0 +1,94 @@
+[
+ {
+  "name": "Duke University",
+  "unitid": 198419,
+  "state": "NC",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://ir.provost.duke.edu/sites/default/files/CDS_PDF_2025-2026-20260622-website-published-version.pdf",
+   "status": "FOUND",
+   "note": ""
+  },
+  "c1": {
+   "total_applied": 55541,
+   "total_admitted": 2915,
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.0525,
+   "note": "Duke reports only by sex: 25,641 men + 29,900 women applied",
+   "total_applied_parts": [
+    25641,
+    29900
+   ],
+   "total_admitted_parts": [
+    1390,
+    1525
+   ]
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "NO",
+   "ed_applicants": "BLANK IN CDS",
+   "ed_admits": "BLANK IN CDS",
+   "ed_admit_rate": null,
+   "note": ""
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 215,
+   "avg_award": 87841,
+   "total_aid": 18885746,
+   "note": ""
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 73740,
+   "fees": 2635,
+   "room_board": 20222,
+   "coa": 96597,
+   "gap": 8756,
+   "note": ""
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "If you are a current international student already receiving need-based aid from Duke, read on",
+     "url": "https://financialaid.duke.edu/international-students/"
+    }
+   ]
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "quotes": [],
+   "summary": "",
+   "applies_to": "aided internationals"
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "",
+   "ed2": "",
+   "ea": "",
+   "rd": "",
+   "aid_deadline_ed2": "",
+   "aid_forms": [],
+   "css_code": "",
+   "quotes": []
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://ir.provost.duke.edu/sites/default/files/CDS_PDF_2025-2026-20260622-website-published-version.pdf",
+   "https://financialaid.duke.edu/international-students/"
+  ],
+  "flags": []
+ }
+]

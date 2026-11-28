@@ -894,7 +894,7 @@
    "ed2": "January 15",
    "ea": "None",
    "rd": "January 15",
-   "aid_deadline_ed2": "January 15",
+   "aid_deadline_ed2": "January 15 (aid FAQ); the first-year aid page says January 17 -- file by January 15",
    "aid_forms": [
     "CSS Profile",
     "Noncustodial Profile (if applicable)"
@@ -904,6 +904,14 @@
     {
      "text": "Early Decision II January 15 Mid-February",
      "url": "https://www.trincoll.edu/admissions/undergraduate-admissions/application-process/"
+    },
+    {
+     "text": "Incoming Early Decision 2 January 15",
+     "url": "https://www.trincoll.edu/admissions/finaid/faq/"
+    },
+    {
+     "text": "Early Decision 2 January 17 Mid-February",
+     "url": "https://www.trincoll.edu/admissions/finaid/first-year-students/"
     }
    ],
    "note": "Application page header reads 2026-27 Deadlines. CDS ED II date is 1/12. The aid page's school code 3899 is described as the CSS code; the same number is the CEEB code on the application page. Search snippet said 6831; not found on any fetched Trinity page."
@@ -926,6 +934,12 @@
    "CDS ED II closing date 1/12 vs website January 15.",
    "Need-aware wording found only on the DACA page; international page says full demonstrated need met if admitted.",
    "Intl admit rate 167/3348 = 5.0% vs overall 29.5%."
+  ],
+  "verification_log": [
+   "CORRECTED: NEUTRAL_NO_STATEMENT is right. The international aid page, international admissions page, aid FAQ, ED page, application page and Bulletin say nothing about rounds for aided internationals; they only say full demonstrated need is met 'if you are admitted'. Need status for internationals is still stated only generically: the DACA page's 'need-aware in its admissions practice' is worded for all applicants, and the Bulletin says need-based aid goes 'to a limited number of students'. There is no explicit international need-aware sentence. The Bulletin also says ED candidates can be deferred under either option. ED II app deadline Jan 15 confirmed (2026-27 Deadlines table; the CDS's 1/12 is old). CSS code 3899, the same number shown as the CEEB code. CDS 2025-26 re-fetched, right row/column: Intl 3348/167/47 of 7273/2148; ED 643/261; H6 295 / $70,437 / $20,779,007; G1 72,820 / 3,330 / 20,330, correctly labelled 2025-26 as printed.",
+   "deadlines.aid_deadline_ed2: 'January 15' -> 'January 15 (aid FAQ); the first-year aid page says January 17 -- file by January 15' (Aid FAQ: 'Incoming Early Decision 2 January 15'. First-year students aid page 'Important Dates' table: 'Early Decision 2)",
+   "added quote to deadlines.quotes",
+   "added quote to deadlines.quotes"
   ]
  },
  {
@@ -1144,9 +1158,9 @@
   "deadlines": {
    "cycle": "Fall 2027",
    "ed1": "November 15",
-   "ed2": "January 4",
+   "ed2": "January 4, 2027",
    "ea": "None",
-   "rd": "NOT FOUND",
+   "rd": "January 11, 2027",
    "aid_deadline_ed2": "Same as admission deadline (January 4)",
    "aid_forms": [
     "Financial Verification Form (all internationals)",
@@ -1162,6 +1176,14 @@
     {
      "text": "Deadline: January 4",
      "url": "https://www.davidson.edu/admission-and-financial-aid/apply/early-decision"
+    },
+    {
+     "text": "January 4 Early Decision II Admission & Aid Application Deadline",
+     "url": "https://www.davidson.edu/admission-and-financial-aid/admission-aid-timeline"
+    },
+    {
+     "text": "January 11 Regular Decision Admission & Aid Application Deadline",
+     "url": "https://www.davidson.edu/admission-and-financial-aid/admission-aid-timeline"
     }
    ],
    "note": "ED page gives ED II Deadline: January 4 (year not printed); CDS 2025-26 lists 1/5. RD date and CSS code not captured."
@@ -1172,6 +1194,10 @@
     {
      "text": "If your family's financial contribution for your education will be less than $5,000 per year, you will have access to an alternative form on your Davidson admission portal.",
      "url": "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/international-students"
+    },
+    {
+     "text": "No, we do not offer CSS Profile waivers; however, we do accept the International Financial Verification Form as an alternative form. If your total financial contribution is less than USD $5,000 per year, the form, available on your application portal, will expand with additional questions, which we will accept in place of the CSS Profile.",
+     "url": "https://www.davidson.edu/admission-and-financial-aid/admission-process-help/frequently-asked-questions/international-admission-aid-faqs"
     }
    ]
   },
@@ -1189,6 +1215,14 @@
    "Family contribution under $5,000/yr is explicitly accommodated with an alternative aid form (applicant's $4,000 case).",
    "ED II date: website January 4 vs CDS 1/5.",
    "Intl admit rate 85/3574 = 2.4% vs overall 12.6%."
+  ],
+  "verification_log": [
+   "CORRECTED: NEUTRAL_NO_STATEMENT is right. The full international aid page and the full international FAQ only say aid 'is available for Early Decision and Regular Decision applicants', with aid documents due by that round's deadline. They say nothing about ED helping, hurting or matching RD. Need-aware and 100%-of-need are confirmed by both quoted pages. Alternative form confirmed: under $5,000/yr the Financial Verification Form on the portal expands and replaces the CSS Profile. For this family that means no CSS Profile is needed. CDS 2025-26 re-fetched, right row/column: International 3574/85/52 of 8933/1127; ED 1232/358 (other ED closes 1/5 in CDS); H6 201 / $60,298 / $12,246,462; G1 first-year 73,090 / 900 / 18,780.",
+   "deadlines.rd: 'NOT FOUND' -> 'January 11, 2027' (Admission & Aid Timeline, Regular Decision '2027 Dates & Deadlines': 'January 11 Regular Decision Admission & Aid Applic)",
+   "deadlines.ed2: 'January 4' -> 'January 4, 2027' (Admission & Aid Timeline lists 'January 4 Early Decision II Admission & Aid Application Deadline' under '2027 Dates & De)",
+   "added quote to deadlines.quotes",
+   "added quote to deadlines.quotes",
+   "added quote to min_family_contribution.quotes"
   ]
  },
  {

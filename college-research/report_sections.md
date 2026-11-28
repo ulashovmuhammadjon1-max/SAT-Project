@@ -74,10 +74,10 @@
 
 | School | Intl admit rate | Intl aided (H6) | Avg H6 award | COA (tuition+fees+R&B) | Gap | ED II? | ED II deadline |
 |---|---|---|---|---|---|---|---|
-| Augustana College | 50.7% | 506 | $39,902 | $66,208 | $26,306 | NO | None |
+| Augustana College | 50.7% | 506 | $39,902 | $66,208 | $26,306 | NO | — |
 | Lewis & Clark College | 22.1% | 126 | $53,236 | $87,983 | $34,747 | YES | January 15 |
 | Loyola University Maryland | 27.0% | 79 | $54,967 | $81,440 | $26,473 | YES | January 15 |
-| Macalester College | nan% | 287 | $59,839 | $87,338 | $27,499 | YES | January 1, 2027 |
+| Macalester College | — | 287 | $59,839 | $87,338 | $27,499 | YES | January 1, 2027 |
 | Occidental College | 16.2% | 51 | $36,111 | $92,125 | $56,014 | YES | January 10 |
 | Rhodes College | 12.0% | 154 | $51,370 | $76,256 | $24,886 | YES | January 15 |
 | The College of Wooster | 26.0% | 181 | $43,844 | $82,340 | $38,496 | YES | January 15, 2027 |
@@ -104,6 +104,12 @@
   > "Beginning with students entering Loyola in Fall 2027, Loyola will meet 100% of demonstrated financial need for students admitted through Early Decision I or Early Decision II who submit the FAFSA (or CSS Profile for international students) and all required financial aid materials by the published deadlines."  
   > — https://www.loyola.edu/admission/undergraduate/application-process/first-year/early-decision/
   > "Regardless of demonstrated financial need, every student admitted through Early Decision I or Early Decision II will receive at least $40,000 annually in scholarships and grants."  
+  > — https://www.loyola.edu/admission/undergraduate/application-process/first-year/early-decision/
+  > "Yes. International students are welcome to apply through Early Decision I or Early Decision II. International applicants seeking financial aid must submit the CSS Profile by the financial aid application deadline for their chosen Early Decision plan."  
+  > — https://www.loyola.edu/admission/undergraduate/application-process/first-year/early-decision/
+  > "Students who are deferred or waitlisted during Early Decision and later admitted are not eligible for the Early Decision Commitment, including the commitment to meet 100% of demonstrated financial need."  
+  > — https://www.loyola.edu/admission/undergraduate/application-process/first-year/early-decision/
+  > "Direct charges include the published annual tuition and food and housing costs."  
   > — https://www.loyola.edu/admission/undergraduate/application-process/first-year/early-decision/
 
 **Macalester College** — `ED_SMALL_EDGE_FOR_AIDED_INTL` (about: aided internationals), rounds: ED I; ED II; need: need-aware, meets full need: YES. User note confirmed: Macalester's international FAQ says it has given extra consideration to internationals needing significant aid who apply ED, a small edge. It says 'an Early Decision round' without naming ED I or ED II.
@@ -147,32 +153,25 @@
 
 ## (B) Schools that favor RD / EA, or say ED does not help aided internationals
 
-16 schools.
+15 schools.
 
 | School | Intl admit rate | Intl aided (H6) | Avg H6 award | COA (tuition+fees+R&B) | Gap | ED II? | ED II deadline |
 |---|---|---|---|---|---|---|---|
-| Babson College | nan% | NOT FOUND | NOT FOUND | — | — | NOT FOUND | January 4 |
-| Bard College | nan% | 211 | $58,322 | $83,542 | $25,220 | YES | January 15 (international page); January 1 on aid page for international regular decision |
+| Bard College | — | 211 | $58,322 | $83,542 | $25,220 | YES | January 15 (international page); January 1 on aid page for international regular decision |
 | Carleton College | 4.0% | 63 | $81,596 | $94,986 | $13,390 | YES | January 15, 2027 |
-| Centre College | nan% | NOT FOUND | NOT FOUND | — | — | YES | January 15 |
+| Centre College | — | NOT FOUND | NOT FOUND | — | — | YES | January 15 |
 | Colorado College | 6.9% | 73 | $52,713 | $93,590 | $40,877 | YES | January 15 |
-| Columbia University in the City of New York | 2.6% | 248 | $92,699 | $96,610 | $3,911 | NO | None |
-| Earlham College | 39.9% | 120 | $42,042 | $73,526 | $31,484 | NO | None |
+| Columbia University in the City of New York | 2.6% | 248 | $92,699 | $96,610 | $3,911 | NO | — |
+| Earlham College | 39.9% | 120 | $42,042 | $73,526 | $31,484 | NO | — |
 | Elon University | 63.9% | BLANK IN CDS | BLANK IN CDS | $68,495 | — | YES | January 15 |
 | Emory University | 6.3% | 101 | $62,950 | $93,854 | $30,904 | YES | January 1 |
 | Emory University-Oxford College | 6.3% | 101 | $62,950 | $93,854 | $30,904 | YES | January 1, 2027 |
-| Randolph-Macon College | 53.6% | 16 | $32,525 | $65,930 | $33,405 | NO | NONE |
-| Saint Anselm College | nan% | NOT FOUND | NOT FOUND | — | — | NO | NONE |
-| University of Miami | nan% | NOT FOUND | NOT FOUND | — | — | YES | January 5, 2027 |
+| Randolph-Macon College | 53.6% | 16 | $32,525 | $65,930 | $33,405 | NO | — |
+| Saint Anselm College | — | NOT FOUND | NOT FOUND | — | — | NO | — |
+| University of Miami | — | NOT FOUND | NOT FOUND | — | — | YES | January 5, 2027 |
 | University of Richmond | 6.8% | 187 | $67,911 | $89,540 | $21,629 | YES | January 1, 2027 |
 | Wesleyan University | 4.9% | 91 | $96,349 | $93,796 | $-2,553 | YES | January 1, 2027 |
 | Whitman College | 7.8% | 201 | $51,730 | — | — | YES | January 5 |
-
-**Babson College** — `AID_GUARANTEE_ONLY_IN_CERTAIN_ROUNDS` (about: aided internationals), rounds: ED (unspecified); RD; need: need-aware, meets full need: PARTIAL. Need-based aid for internationals goes only through Global Scholars, which requires applying ED or RD (not EA). It does not say ED II specifically, nor that one round is better.
-  > "Students interested in the Global Scholars Program must apply for admission through either Early Decision or Regular Decision."  
-  > — https://www.babson.edu/undergraduate/admission/tuition-and-financial-aid/international-students/
-  > "International students who wish to be considered for need-based aid should apply for the Global Scholars Program."  
-  > — https://babson.edu/undergraduate/tuition-and-financial-aid/how-to-apply-for-aid/
 
 **Bard College** — `AID_GUARANTEE_ONLY_IN_CERTAIN_ROUNDS` (about: all applicants), rounds: ED I; Immediate Decision Plan; EA; need: need-aware, meets full need: PARTIAL. User note confirmed: full need is guaranteed only for ED I, the Immediate Decision Plan and EA; ED II and RD have no guarantee. ED II is therefore a risky round for an aid-dependent applicant (binding, no full-need promise). ED I (Nov 1, 2026) has already passed.
   > "Bard guarantees to meet full demonstrated financial need for all students admitted via the Early Decision I, the Immediate Decision Plan or the Early Action application rounds, regardless of citizenship."  
@@ -287,7 +286,7 @@
 
 ## (C) Schools that are neutral or say nothing
 
-142 schools. "Same" = the school says aid is the same in every round.
+143 schools. "Same" = the school says aid is the same in every round.
 
 | School | Stance | H6 aided | H6 avg award | Gap | Need policy | Full need? | ED II? |
 |---|---|---|---|---|---|---|---|
@@ -320,9 +319,9 @@
 | Princeton University | no statement | 551 | $75,600 | — | need-blind | YES | no |
 | Georgetown University | no statement | 48 | $75,050 | $21,862 | NOT FOUND | NO | no |
 | University of Chicago | no statement | 269 | $74,765 | $25,324 | NOT FOUND | YES | yes |
-| Hamilton College | same in all rounds | 71 | $74,400 | — | need-aware | YES | yes |
+| Hamilton College | same in all rounds | 71 | $74,400 | $20,850 | need-aware | YES | yes |
 | Northwestern University | same in all rounds | 297 | $74,186 | $21,817 | need-aware | YES | no |
-| Pomona College | no statement | NOT REPORTED | $74,000 | $21,670 | need-aware | YES | no |
+| Pomona College | no statement | NOT REPORTED | $74,000 | $21,670 | need-aware | YES | yes |
 | Kenyon College | same in all rounds | 149 | $73,082 | — | NOT FOUND | NOT STATED | yes |
 | Bryn Mawr College | no statement | 99 | $72,352 | — | need-aware | YES | yes |
 | Claremont McKenna College | no statement | 50 | $72,273 | $26,717 | need-aware | YES | yes |
@@ -341,7 +340,7 @@
 | Furman University | same in all rounds | 140 | $61,462 | $19,814 | no need-based aid for internationals | NO | yes |
 | Scripps College | no statement | 15 | $60,832 | $30,356 | need-aware | NOT STATED | yes |
 | Davidson College | no statement | 201 | $60,298 | $32,472 | need-aware | YES | yes |
-| Hobart William Smith Colleges | no statement | 104 | $60,266 | NOT FOUND | need-aware | NOT STATED | yes |
+| Hobart William Smith Colleges | no statement | 104 | $60,266 | — | need-aware | NOT STATED | yes |
 | University of Portland | no statement | 78 | $59,163 | $22,112 | NOT FOUND | NO | no |
 | Brandeis University | no statement | 146 | $57,906 | $36,482 | NOT FOUND | NOT STATED | yes |
 | Texas Christian University | no statement | 419 | $57,638 | $27,752 | NOT FOUND | NO | yes |
@@ -355,7 +354,7 @@
 | Dickinson College | no statement | 268 | $53,650 | $32,805 | need-aware | NO | yes |
 | Ithaca College | no statement | 96 | $53,020 | $23,565 | NOT FOUND | NOT STATED | no |
 | Westmont College | no statement | 23 | $52,980 | $23,320 | NOT FOUND | NOT STATED | no |
-| Denison University | no statement | 400 | $51,633 | $36,767 | NOT FOUND | YES | yes |
+| Denison University | no statement | 400 | $51,633 | $36,767 | need-aware | YES | yes |
 | Oberlin College | no statement | 292 | $51,631 | $39,927 | need-aware | YES | yes |
 | Saint Mary's College of California | no statement | 64 | $51,482 | $23,921 | NOT FOUND | NOT STATED | no |
 | St Lawrence University | same in all rounds | 191 | $51,198 | $36,767 | NOT FOUND | NO | yes |
@@ -374,29 +373,29 @@
 | Michigan Technological University | no statement | 48 | $45,456 | $15,541 | NOT FOUND | NOT STATED | no |
 | Southern Methodist University | no statement | 198 | $45,354 | $47,412 | no need-based aid for internationals | NO | yes |
 | Wabash College | no statement | 67 | $44,685 | $25,415 | no need-based aid for internationals | NO | no |
-| Illinois Wesleyan University | no statement | 72 | $44,338 | — | need-aware | NO | no |
+| Illinois Wesleyan University | no statement | 72 | $44,338 | $31,310 | need-aware | NO | no |
 | Saint Michael's College | no statement | 40 | $43,399 | $27,591 | no need-based aid for internationals | NO | no |
-| Case Western Reserve University | no statement | 275 | $43,200 | NOT FOUND | NOT FOUND | NOT STATED | yes |
+| Case Western Reserve University | no statement | 275 | $43,200 | — | NOT FOUND | NOT STATED | yes |
 | St. Mary's University | no statement | 55 | $42,263 | $11,057 | NOT FOUND | NOT STATED | no |
 | Alma College | no statement | 62 | $41,505 | $27,807 | NOT FOUND | NOT STATED | no |
 | Creighton University | no statement | 75 | $41,313 | $26,519 | no need-based aid for internationals | NO | no |
 | DePauw University | no statement | 385 | $41,241 | — | need-aware | PARTIAL | yes |
-| Lawrence University | no statement | 153 | $40,919 | — | need-aware | NOT STATED | yes |
+| Lawrence University | no statement | 153 | $40,919 | $30,847 | need-aware | NOT STATED | yes |
 | University of Rochester | same in all rounds | 510 | $40,057 | $54,887 | need-aware | YES | yes |
 | University of New Hampshire-Main Campus | no statement | 90 | $39,852 | $17,046 | NOT FOUND | NO | no |
-| University of Vermont | no statement | 119 | $39,655 | — | need-blind | NO | yes |
+| University of Vermont | no statement | 119 | $39,655 | $24,712 | need-blind | NO | yes |
 | George Washington University | no statement | 157 | $39,344 | $51,586 | no need-based aid for internationals | NO | yes |
 | Catawba College | no statement | 84 | $38,972 | — | NOT FOUND | NOT STATED | no |
 | Bradley University | no statement | 79 | $37,680 | $17,980 | no need-based aid for internationals | NO | no |
 | Rollins College | no statement | 168 | $36,627 | $44,313 | need-aware | NO | yes |
 | Agnes Scott College | no statement | 12 | $36,568 | $31,367 | no need-based aid for internationals | NO | no |
-| New York University | no statement | 342 | $36,562 | NOT FOUND | NOT FOUND | NOT STATED | yes |
+| New York University | no statement | 342 | $36,562 | — | NOT FOUND | NOT STATED | yes |
 | Lake Forest College | no statement | 362 | $35,840 | $38,862 | need-aware | NOT STATED | yes |
-| American University | no statement | 56 | $35,353 | — | no need-based aid for internationals | NO | yes |
+| American University | no statement | 56 | $35,353 | $48,995 | no need-based aid for internationals | NO | yes |
 | Mercer University | no statement | 60 | $34,375 | $24,540 | no need-based aid for internationals | NO | no |
-| Trinity University | no statement | 109 | $33,971 | NOT FOUND | need-aware | NO | yes |
+| Trinity University | no statement | 109 | $33,971 | — | need-aware | NO | yes |
 | The University of Alabama | no statement | 213 | $33,933 | $15,025 | no need-based aid for internationals | NO | no |
-| Clark University | same in all rounds | 113 | $31,085 | NOT FOUND | need-aware | NO | yes |
+| Clark University | same in all rounds | 113 | $31,085 | — | need-aware | NO | yes |
 | San Diego State University | no statement | 73 | $29,537 | $19,004 | NOT FOUND | NOT STATED | no |
 | Calvin University | no statement | 478 | $29,234 | $25,966 | need-blind | NOT STATED | no |
 | University of Mississippi | no statement | 167 | $28,611 | — | no need-based aid for internationals | NO | no |
@@ -406,8 +405,9 @@
 | University of Dayton | no statement | 97 | $18,607 | $51,093 | NOT FOUND | NO | no |
 | Washington & Jefferson College | no statement | 19 | $17,166 | $28,265 | no need-based aid for internationals | NO | no |
 | Southeastern Louisiana University | no statement | 229 | $15,939 | $15,782 | no need-based aid for internationals | NO | no |
-| James Madison University | no statement | 36 | $5,523 | NOT FOUND | NOT FOUND | NOT STATED | no |
+| James Madison University | no statement | 36 | $5,523 | — | NOT FOUND | NOT STATED | no |
 | University of North Carolina Asheville | no statement | 0 | $0 | $39,245 | NOT FOUND | NOT STATED | no |
+| Babson College | aid in ED or RD, not EA | NOT FOUND | NOT FOUND | — | need-aware | PARTIAL | yes |
 | Berea College | no statement | NOT FOUND | NOT FOUND | — | NOT FOUND | YES | no |
 | Brown University | no statement | NOT REPORTED | NOT REPORTED | — | need-blind | YES | no |
 | Coe College | no statement | NOT FOUND | NOT FOUND | — | NOT FOUND | NO | no |
@@ -418,7 +418,7 @@
 | Gustavus Adolphus College | no statement | NOT FOUND | NOT FOUND | — | NOT FOUND | NOT STATED | no |
 | Hollins University | no statement | NOT FOUND | NOT FOUND | — | NOT FOUND | NOT STATED | no |
 | Hood College | no statement | NOT FOUND | NOT FOUND | — | no need-based aid for internationals | NO | no |
-| Johns Hopkins University | same in all rounds | NOT FOUND | NOT FOUND | NOT FOUND | need-aware | YES | yes |
+| Johns Hopkins University | same in all rounds | NOT FOUND | NOT FOUND | — | need-aware | YES | yes |
 | Juniata College | no statement | NOT FOUND | NOT FOUND | — | NOT FOUND | NOT STATED | no |
 | Lehigh University | no statement | NOT REPORTED | NOT REPORTED | — | need-aware | PARTIAL | yes |
 | Lycoming College | no statement | 23 | NOT REPORTED | — | no need-based aid for internationals | NO | no |
@@ -426,7 +426,7 @@
 | New College of Florida | no statement | NOT FOUND | NOT FOUND | — | no need-based aid for internationals | NO | no |
 | Queens University of Charlotte | no statement | NOT FOUND | NOT FOUND | — | NOT FOUND | NOT STATED | no |
 | Robert Morris University | no statement | NOT FOUND | NOT FOUND | — | NOT FOUND | NOT STATED | no |
-| Salve Regina University | no statement | NOT FOUND | NOT FOUND | NOT FOUND | NOT FOUND | NOT STATED | no |
+| Salve Regina University | no statement | NOT FOUND | NOT FOUND | — | NOT FOUND | NOT STATED | no |
 | Soka University of America | no statement | NOT FOUND | NOT FOUND | — | need-blind | PARTIAL | no |
 | St Olaf College | same in all rounds | BLANK IN CDS | BLANK IN CDS | — | NOT FOUND | NO | yes |
 | Stetson University | no statement | NOT FOUND | NOT FOUND | — | NOT FOUND | NOT STATED | no |
