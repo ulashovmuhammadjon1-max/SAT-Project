@@ -183,5 +183,23 @@
    "site: search early decision + international"
   ],
   "notes": "NEUTRAL_NO_STATEMENT stands. Live pages say only 'We are need aware in our admission of international students' and that aid must be requested with the application. The full-need line is confirmed. Nothing compares ED with RD for aided internationals. A search snippet attributes 'applying Early Decision has no impact on how Middlebury assesses a family's need and calculates an aid package' to an old Admission Options page, but that URL (college/node/36) now returns 404, so the line is not quotable or current. Deadlines confirmed from the live table: ED I Nov 2 (aid Nov 15); ED II Jan 4 with aid also due Jan 4; RD Jan 4 (aid Feb 1). The 2027-28 aid page requires the online CSS Profile (code 3526), with no ISFAA. CDS re-fetched: C1 5311/6506/14 and 775/734/2 (September-only admits); ED 1179/460; H6 198 / $83,697 / $16,572,104; G1 70,120 / 520 / 20,116. G1 is correctly labelled 2025-26, because this Fall-2025 CDS uses the older template year."
+ },
+ {
+  "unitid": 161004,
+  "name": "Bowdoin College",
+  "picked_because": "top-5 ED II candidate (full need, many aided internationals): confirm no missed round statement",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "c1 numbers (International column)",
+   "c21-c22",
+   "h6",
+   "g1 (current-year note)",
+   "international admissions page + FAQ (full)",
+   "student aid apply page",
+   "student aid international requirements page",
+   "student aid FAQ",
+   "deadlines"
+  ],
+  "notes": "Need-blind for internationals is confirmed, verbatim on the live international page: 'Bowdoin College is need blind for international students' and it 'meets the full calculated need of every student we admit, including international students'. The student-aid FAQ lists waitlisted and transfer admits as need-aware exceptions. No round statement for aided internationals on any page, so NEUTRAL_NO_STATEMENT stands. For the Class of 2031, internationals (excluding Canadians) send aid materials only after admission, within 7 days, and get the aid decision 7 days later. An ED II admit is therefore bound before seeing the aid offer, though full need is promised. Minor wording clash: the admissions FAQ says Bowdoin 'no longer accept[s] the ISFAA', while the student-aid international page still allows the ISFAA if the CSS Profile is impossible. Deadlines confirmed: ED 1 Nov 15, ED 2 and RD Jan 5, CSS code 3089. CDS 2025-26 re-fetched, right row/column: Intl 6041/76/37 of 14045/957; ED 1985/296; H6 102 / $84,882 / $8,657,920. G1 71,070 / 670 / 19,560 is printed as 'the current 2025-26 year'."
  }
 ]

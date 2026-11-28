@@ -114,8 +114,11 @@ def main():
     L.append(f'## Schools that tell aided internationals to use RD (or not ED / ED II)\n\n{len(rd2)} schools.\n')
     for r in rd2.to_dict('records'):
         L.append(f"- **{r['name']}** ({r['round_category']}; about: {r['round_applies_to']}; rounds: {r['rounds_covered'] or '—'}). {r['round_summary']}\n{quote_block(r)}")
-    A = df[df.round_category.isin(A_CATS) | ((df.round_category == 'AID_GUARANTEE_ONLY_IN_CERTAIN_ROUNDS') & df.rounds_covered.str.contains('ED', na=False))]
-    B = df[df.round_category.isin(B_CATS) | ((df.round_category == 'AID_GUARANTEE_ONLY_IN_CERTAIN_ROUNDS') & ~df.rounds_covered.str.contains('ED', na=False))]
+    df['closing'] = df['flags'].str.contains('IS CLOSING', na=False)
+    g_ed2 = (df.round_category == 'AID_GUARANTEE_ONLY_IN_CERTAIN_ROUNDS') & df.rounds_covered.str.contains('ED II', na=False)
+    g_not = (df.round_category == 'AID_GUARANTEE_ONLY_IN_CERTAIN_ROUNDS') & ~df.rounds_covered.str.contains('ED II', na=False)
+    A = df[(df.round_category.isin(A_CATS) | g_ed2) & ~df.closing]
+    B = df[(df.round_category.isin(B_CATS) | g_not) & ~df.closing]
     CF = df[df.round_category == 'CONFLICT']
     for title, part in [('(A) Schools that favor ED / ED II for aided internationals', A),
                         ('(B) Schools that favor RD / EA, or say ED does not help aided internationals', B),
@@ -126,12 +129,16 @@ def main():
         for r in part.to_dict('records'):
             L.append(f"**{r['name']}** — `{r['round_category']}` (about: {r['round_applies_to']}), rounds: {r['rounds_covered'] or '—'}; need: {r['need_status_intl']}, "
                      f"meets full need: {r['meets_full_need_intl']}. {r['round_summary']}\n{quote_block(r)}\n")
-    C = df[df.round_category.isin({'AID_SAME_ALL_ROUNDS', 'NEUTRAL_NO_STATEMENT'})]
+    C = df[df.round_category.isin({'AID_SAME_ALL_ROUNDS', 'NEUTRAL_NO_STATEMENT'}) & ~df.closing]
+    X = df[df.closing]
     L.append(f'\n## (C) Schools that are neutral or say nothing\n\n{len(C)} schools. "Same" = the school says aid is the same in every round.\n')
-    L.append('| School | Stance | H6 aided | H6 avg award | Gap | Need policy | Full need? |\n|---|---|---|---|---|---|---|')
+    L.append('| School | Stance | H6 aided | H6 avg award | Gap | Need policy | Full need? | ED II? |\n|---|---|---|---|---|---|---|---|')
     for r in C.sort_values('h6_avg_award', key=lambda s: pd.to_numeric(s, errors='coerce'), ascending=False).to_dict('records'):
         st = 'same in all rounds' if r['round_category'] == 'AID_SAME_ALL_ROUNDS' else 'no statement'
-        L.append(f"| {r['name']} | {st} | {val(r['h6_aided_count'])} | {money(r['h6_avg_award'])} | {money(r['gap_coa_minus_avg_h6'])} | {r['need_status_intl']} | {r['meets_full_need_intl']} |")
+        ed2 = 'yes' if str(r['ed2_offered']).upper().startswith('YES') else 'no'
+        L.append(f"| {r['name']} | {st} | {val(r['h6_aided_count'])} | {money(r['h6_avg_award'])} | {money(r['gap_coa_minus_avg_h6'])} | {r['need_status_intl']} | {r['meets_full_need_intl']} | {ed2} |")
+    if len(X):
+        L.append(f'\n**Removed — closing, no Fall 2027 entry:** ' + ', '.join(X.name) + '.\n')
     D = df[~df.cds_status.isin(['FOUND'])]
     L.append(f'\n## (D) Schools whose CDS could not be found or fully read\n\n{len(D)} schools.\n')
     L.append('| School | CDS status | Year used | Why |\n|---|---|---|---|')
