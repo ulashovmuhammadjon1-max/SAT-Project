@@ -1,0 +1,123 @@
+[
+ {
+  "name": "Denison University",
+  "unitid": 202523,
+  "state": "OH",
+  "cds": {
+   "year": "2024-25",
+   "url": "https://denison.edu/sites/default/files/forms/2025-11/denison-university-common-data-set--2024-2025_0.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "2025-26 CDS not posted on the IR page as of Nov 2026; 2024-25 is the newest listed. PDF text is partly garbled (year digits missing) but numbers read cleanly."
+  },
+  "c1": {
+   "total_applied": 15012,
+   "total_admitted": 2611,
+   "total_applied_parts": [
+    7494,
+    7518
+   ],
+   "total_admitted_parts": [
+    1197,
+    1414
+   ],
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.1739,
+   "note": "Residency table left empty (totals show 0)."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 1941,
+   "ed_admits": 356,
+   "ed_admit_rate": 0.1834,
+   "note": "ED counts combine ED I + ED II (other ED closing date Jan 15)."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 400,
+   "avg_award": 51633,
+   "total_aid": 20653300,
+   "h7_forms": [
+    "Certification of Finances"
+   ],
+   "note": "H7 checks only 'Other: Certification of Finances'."
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 71000,
+   "fees": 0,
+   "room_board": 17400,
+   "coa": 88400,
+   "gap": 36767,
+   "note": "Required fees $0 in CDS."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Denison is committed to making its exceptional education affordable for all admitted students by meeting 100% of each student’s demonstrated financial need, and international students are eligible for the same institutional need-based financial aid and merit-based scholarships as domestic students.",
+     "url": "https://denison.edu/campus/admission/international-applicant-financial-aid"
+    }
+   ],
+   "note": "No explicit need-blind/need-aware wording found on the international pages read."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all applicants",
+   "quotes": [
+    {
+     "text": "A higher percentage of students are admitted through our early decision rounds",
+     "url": "https://denison.edu/campus/admission/international-applicants"
+    }
+   ],
+   "summary": "No statement on which round aided internationals should use; the page only notes ED has a higher admit share, and the same aid deadlines apply to each round."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15",
+   "ed2": "January 15",
+   "ea": "None",
+   "rd": "January 15",
+   "aid_deadline_ed2": "January 15",
+   "aid_forms": [
+    "Denison Certification of Finances",
+    "CSS Profile (domestic page)"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision 2: January 15",
+     "url": "https://denison.edu/campus/admission/international-applicants"
+    },
+    {
+     "text": "Early Decision 2: January 15",
+     "url": "https://denison.edu/campus/admission/international-applicant-financial-aid"
+    }
+   ],
+   "note": "Year not printed on international page; the domestic aid page references Fall of 2027."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://denison.edu/forms/common-data-set",
+   "https://denison.edu/campus/admission/international-applicants",
+   "https://denison.edu/campus/admission/international-applicant-financial-aid",
+   "https://denison.edu/campus/admission/applying-for-financial-aid",
+   "https://denison.edu/campus/finances/faq-for-financial-aid"
+  ],
+  "flags": []
+ }
+]

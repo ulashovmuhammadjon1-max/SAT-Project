@@ -454,5 +454,128 @@
   "flags": [
    "ED deadline CONFLICT between CDS 2024-25 (12/1) and 2021 FAQ (Dec 15); no ED II"
   ]
+ },
+ {
+  "name": "St Lawrence University",
+  "unitid": 195216,
+  "state": "NY",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://stlawu.sharepoint.com/:b:/s/InstitutionalResearch/IQAn7yEy3-9nQJWCtfvNI6bJASno9O-DsyVYB-NGuWVKdUE?e=Ipttl4&download=1",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Published on a SharePoint viewer linked from the CDS page; the link with &download=1 returns the PDF."
+  },
+  "c1": {
+   "total_applied": 5229,
+   "total_admitted": 2919,
+   "total_applied_parts": [
+    2546,
+    2683
+   ],
+   "total_admitted_parts": [
+    1368,
+    1551
+   ],
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.5582,
+   "note": "Residency table blank. Totals are the sum of the men and women rows."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 276,
+   "ed_admits": 139,
+   "ed_admit_rate": 0.5036,
+   "note": "CDS closing dates 11/2 and 2/1 (ED I and other plan). ED counts combine both rounds."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 191,
+   "avg_award": 51198,
+   "total_aid": 9778821,
+   "h7_forms": [
+    "International Student's Certificate of Finances"
+   ],
+   "note": "In the extracted text the average and total labels are swapped; $9,778,821 / 191 = $51,198, so avg=$51,198 and total=$9,778,821."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 69460,
+   "fees": 475,
+   "room_board": "BLANK IN CDS",
+   "coa": null,
+   "gap": null,
+   "note": "Food and housing line is blank; housing only is $9,710 and food only is $8,320 (sum $18,030, so estimated COA $97,665 and gap about $46,467 vs avg award)."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "We offer merit and/or need-based financial aid to international students, though these opportunities are very competitive.",
+     "url": "https://www.stlawu.edu/admissions/financial-aid-scholarships/financial-aid/financial-aid-international-students"
+    }
+   ],
+   "note": "No statement of need-blind or need-aware policy found on the pages read. Full need is promised only to Davis UWC Scholars."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all internationals",
+   "quotes": [
+    {
+     "text": "The deadline for processing the Certificate of Finance for first-year students is February 1.",
+     "url": "https://www.stlawu.edu/admissions/financial-aid-scholarships/financial-aid/financial-aid-international-students"
+    }
+   ],
+   "summary": "No statement about which round aided internationals should use. The ED page tells aid applicants to file FAFSA (domestic wording) while the international page asks for a Certificate of Finance."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 2, 2026",
+   "ed2": "February 1, 2027",
+   "ea": "December 1, 2026",
+   "rd": "March 1, 2027",
+   "aid_deadline_ed2": "February 1, 2027 (Certificate of Finance)",
+   "aid_forms": [
+    "Certificate of Finance"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision 2 ... Feb. 1",
+     "url": "https://www.stlawu.edu/applying-st-lawrence/international-students"
+    },
+    {
+     "text": "Starting with the 2026-2027 application cycle, the Office of Admissions is offering two rounds of Early Decision.",
+     "url": "https://www.stlawu.edu/applying-st-lawrence/early-decision"
+    }
+   ],
+   "note": "ED II is new this cycle. St. Lawrence uses no CSS Profile for internationals on the pages read."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://stlawu.sharepoint.com/:b:/s/InstitutionalResearch/IQAn7yEy3-9nQJWCtfvNI6bJASno9O-DsyVYB-NGuWVKdUE?e=Ipttl4&download=1",
+   "https://www.stlawu.edu/offices/institutional-research/common-data-set-cds",
+   "https://www.stlawu.edu/admissions/financial-aid-scholarships/financial-aid/financial-aid-international-students",
+   "https://www.stlawu.edu/applying-st-lawrence/early-decision",
+   "https://www.stlawu.edu/applying-st-lawrence/international-students",
+   "https://stlawu.edu/offices/financial-aid-office/first-yeartransfer-students/early-decisionearly-action-applicants"
+  ],
+  "flags": [
+   "ED financial aid page tells aid applicants to file FAFSA; international page says Certificate of Finance only"
+  ]
  }
 ]

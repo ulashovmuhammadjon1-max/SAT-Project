@@ -464,5 +464,221 @@
   "flags": [
    "Family expected to pay 40-50% of COA (~$33-41K), far above applicant's budget; no full rides for internationals."
   ]
+ },
+ {
+  "name": "Lycoming College",
+  "unitid": 213668,
+  "state": "PA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.lycoming.edu/institutional-research/pdfs/cds-2025.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Linked from the Consumer Information page."
+  },
+  "c1": {
+   "total_applied": 3429,
+   "total_admitted": 2641,
+   "intl_applied": 593,
+   "intl_admitted": 214,
+   "intl_enrolled": 4,
+   "intl_admit_rate": 0.3609,
+   "overall_admit_rate": 0.7702,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "BLANK IN CDS",
+   "ed_admits": "BLANK IN CDS",
+   "ed_admit_rate": null,
+   "note": "ED closing 11/15, notification 12/1; no second ED date listed; ED counts left blank."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 23,
+   "avg_award": "NOT REPORTED",
+   "total_aid": 929167,
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
+   "note": "Only the need-based box is marked in the extracted text (non-need box unmarked), yet the international page describes merit scholarships; the average is printed as '40.398.54'. Treat the H6 boxes with caution. Stored as NOT REPORTED because the printed figure '40.398.54' is malformed; 929,167/23 = about 40,399."
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 50944,
+   "fees": 1005,
+   "room_board": 14612,
+   "coa": 66561,
+   "gap": null,
+   "note": "First-year fees $1,005 (undergraduates $780). CDS header says FULL 2025-2026 academic year. Gap not stored (avg award malformed); coa minus ~40,399 is about 26,162."
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Lycoming does not offer need-based financial aid for international students.",
+     "url": "https://www.lycoming.edu/admissions/apply/international/"
+    },
+    {
+     "text": "scholarships do not cover the full cost of attendance.",
+     "url": "https://www.lycoming.edu/admissions/apply/international/"
+    }
+   ],
+   "note": "Merit scholarships only; contradicts CDS H6 need-based box (see flags)."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all internationals",
+   "quotes": [],
+   "summary": "No statement on rounds for aided internationals; the international page says there is no need-based aid at all, and the ED description only says you enroll if the aid package meets your needs."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15",
+   "ed2": "None",
+   "ea": "December 1",
+   "rd": "Rolling after December 16",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [
+    "Financial Disclosure Form",
+    "Official bank statement"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "A binding commitment for students who know Lycoming is their first choice. If accepted and your financial aid package meets your needs, you agree to enroll.",
+     "url": "https://www.lycoming.edu/admissions/apply/"
+    }
+   ],
+   "note": "Page lists only one ED plan (Nov 15); no ED II."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.lycoming.edu/institutional-research/consumer-information.aspx",
+   "https://www.lycoming.edu/institutional-research/pdfs/cds-2025.pdf",
+   "https://www.lycoming.edu/admissions/apply/international/",
+   "https://www.lycoming.edu/admissions/apply/",
+   "https://www.lycoming.edu/financial-aid/faq.aspx"
+  ],
+  "flags": [
+   "No ED II. School says no need-based aid for internationals while CDS H6 marks need-based available.",
+   "Merit awards listed as $38,000-$42,000/yr."
+  ]
+ },
+ {
+  "name": "Ramapo College of New Jersey",
+  "unitid": 186201,
+  "state": "NJ",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.ramapo.edu/ir/wp-content/uploads/sites/52/2026/02/CDS-2025-2026-Final-Report-3.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Public college; international students are charged the out-of-state rate. CDS C21 says 'For the Fall 2024 entering class' for ED counts (template carry-over)."
+  },
+  "c1": {
+   "total_applied": 9784,
+   "total_admitted": 6874,
+   "intl_applied": 141,
+   "intl_admitted": 123,
+   "intl_enrolled": 5,
+   "intl_admit_rate": 0.8723,
+   "overall_admit_rate": 0.7026,
+   "note": "Residency table columns read in-state 8959, out-of-state 684, international 141; unknown blank."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 103,
+   "ed_admits": 86,
+   "ed_admit_rate": 0.835,
+   "note": "Single ED plan (closing 11/1, notification 12/5). EA closes 12/15."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 35,
+   "avg_award": 26086,
+   "total_aid": 913010,
+   "h7_forms": [
+    "International Student's Financial Aid Application"
+   ],
+   "note": "All nonresident undergrads."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 29093,
+   "fees": 0,
+   "room_board": 16902,
+   "coa": 45995,
+   "gap": 19909,
+   "note": "Tuition is the out-of-state figure (international students are charged it); required fees row is blank in CDS so 0 is used."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "First-year applicants are considered for merit-based scholarships based on academic performance and their potential to become active members of our community.",
+     "url": "https://www.ramapo.edu/undergraduate/international/faqs/"
+    }
+   ],
+   "note": "International pages describe merit scholarships and a $4,000 housing grant only; no need-based or need-blind wording found, although the CDS lists an international aid application."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all internationals",
+   "quotes": [],
+   "summary": "International FAQ and scholarship pages give no guidance about rounds for aided internationals; no ED II exists."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1",
+   "ed2": "None",
+   "ea": "December 15",
+   "rd": "February 1",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [
+    "International Student's Financial Aid Application (per CDS H7)"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision November 1 March 15 December 5 February 1",
+     "url": "https://www.ramapo.edu/undergraduate/international/faqs/"
+    }
+   ],
+   "note": "Page undated for the 2027 cycle; table row reads application deadline, FAFSA, notification, enrollment."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.ramapo.edu/ir/data-reports/",
+   "https://www.ramapo.edu/ir/wp-content/uploads/sites/52/2026/02/CDS-2025-2026-Final-Report-3.pdf",
+   "https://www.ramapo.edu/undergraduate/international/",
+   "https://www.ramapo.edu/undergraduate/international/faqs/",
+   "https://www.ramapo.edu/admissions/financial-aid-tuition/scholarships/"
+  ],
+  "flags": [
+   "No ED II. No stated need-based aid path for internationals beyond merit scholarship / $4,000 housing grant."
+  ]
  }
 ]

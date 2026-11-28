@@ -474,5 +474,261 @@
    "Likely no need-based aid for internationals: DISQUALIFYING for this applicant",
    "No ED I/ED II"
   ]
+ },
+ {
+  "name": "Brandeis University",
+  "unitid": 165015,
+  "state": "MA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.brandeis.edu/institutional-research/docs/cds-2025-26.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "URL taken from a third-party site's citation; fetched fine and header reads 2025-2026."
+  },
+  "c1": {
+   "total_applied": 9756,
+   "total_admitted": 4430,
+   "total_applied_parts": [
+    4219,
+    5532,
+    5
+   ],
+   "total_admitted_parts": [
+    1684,
+    2742,
+    4
+   ],
+   "intl_applied": 3576,
+   "intl_admitted": 642,
+   "intl_enrolled": 97,
+   "intl_admit_rate": 0.1795,
+   "overall_admit_rate": 0.4541,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 680,
+   "ed_admits": 242,
+   "ed_admit_rate": 0.3559,
+   "note": "ED counts combine ED I + ED II; CDS labels them 'Fall 2024 entering class' (likely stale label). ED I closes 11/3, ED II 1/15; EA 11/3 non-restrictive."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 146,
+   "avg_award": 57906,
+   "total_aid": 8454245,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": ""
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 73080,
+   "fees": 1048,
+   "room_board": 20260,
+   "coa": 94388,
+   "gap": 36482,
+   "note": "First-year column."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Financial aid is not available to international students who do not receive aid upon admittance.",
+     "url": "https://www.brandeis.edu/student-financial-services/financial-aid/apply/international-students.html"
+    },
+    {
+     "text": "This scholarship meets the full demonstrated financial need of each recipient",
+     "url": "https://www.brandeis.edu/student-financial-services/financial-aid/scholarships/international.html"
+    }
+   ],
+   "note": "No explicit need-blind/aware or meets-full-need statement for all internationals found on fetched pages; full need is stated only for Wien International Scholars. The page says 'competition for international student financial aid is strong'. The 'Brandeis Commitment' 100% language is for domestic families."
+  },
+  "round_guidance": {
+   "applies_to": "aided internationals",
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "After admission decisions are released, you will not be able to apply for institutional financial aid.",
+     "url": "https://www.brandeis.edu/admissions/affordability/financial-aid.html"
+    }
+   ],
+   "summary": "Pages read give no statement about which round aided internationals should choose; aid must be applied for with the application, and aid deadlines match each round."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 2, 2026",
+   "ed2": "January 15, 2027",
+   "ea": "November 2, 2026",
+   "rd": "January 15, 2027",
+   "aid_deadline_ed2": "January 15, 2027",
+   "aid_forms": [
+    "CSS Profile",
+    "non-U.S. income verification",
+    "Noncustodial Profile if divorced"
+   ],
+   "css_code": "3092",
+   "quotes": [
+    {
+     "text": "Early Decision II",
+     "url": "https://www.brandeis.edu/admissions/apply/early-decision.html"
+    },
+    {
+     "text": "CSS Profile and FAFSA: Jan. 15",
+     "url": "https://www.brandeis.edu/admissions/apply/early-decision.html"
+    },
+    {
+     "text": "Brandeis University (CSS Code 3092)",
+     "url": "https://www.brandeis.edu/admissions/affordability/financial-aid.html"
+    }
+   ],
+   "note": "RD date inferred from the same table (Jan. 15); Early Decision II aid deadline Jan. 15 per table."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.brandeis.edu/institutional-research/docs/cds-2025-26.pdf",
+   "https://www.brandeis.edu/admissions/apply/early-decision.html",
+   "https://www.brandeis.edu/admissions/affordability/financial-aid.html",
+   "https://www.brandeis.edu/student-financial-services/financial-aid/filing.html",
+   "https://www.brandeis.edu/student-financial-services/financial-aid/apply/international-students.html",
+   "https://www.brandeis.edu/student-financial-services/financial-aid/scholarships/international.html",
+   "https://www.brandeis.edu/admissions/pdfs/international-financial-aid.pdf"
+  ],
+  "flags": [
+   "Intl aid guide PDF is 2023-24, not used"
+  ]
+ },
+ {
+  "name": "Alma College",
+  "unitid": 168591,
+  "state": "MI",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.alma.edu/wp-content/uploads/2026/05/CDS-First-Time-First-Year-Admission.pdf",
+   "status": "FOUND",
+   "section_urls": [
+    "https://www.alma.edu/wp-content/uploads/2026/05/CDS-Annual-Expenses.pdf",
+    "https://www.alma.edu/wp-content/uploads/2026/05/CDS-Financial-Aid.pdf"
+   ],
+   "note": "Published as separate section PDFs. Checkbox glyphs are partly garbled in text: C22 early action box ambiguous; G1 year label garbled."
+  },
+  "c1": {
+   "total_applied": 4931,
+   "total_admitted": 3239,
+   "total_applied_parts": [
+    2114,
+    2799,
+    18
+   ],
+   "total_admitted_parts": [
+    1287,
+    1946,
+    6
+   ],
+   "intl_applied": 964,
+   "intl_admitted": 210,
+   "intl_enrolled": 3,
+   "intl_admit_rate": 0.2178,
+   "overall_admit_rate": 0.6569,
+   "note": "Residency table columns: in-state 3200, out-of-state 755, international 964, unknown 12, total 4931."
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": "N/A",
+   "ed_admits": "N/A",
+   "ed_admit_rate": null,
+   "note": "ED box ticked No. EA row shows a tick in the second box (read as No) but the glyph text is garbled. Alma has rolling admission."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 62,
+   "avg_award": 41505,
+   "total_aid": 2573304,
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
+   "note": ""
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": 53304,
+   "fees": 670,
+   "room_board": 15338,
+   "coa": 69312,
+   "gap": 27807,
+   "note": "Year label in CDS G1 text is garbled; CDS is the 2025-26 edition. First-year column."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Merit scholarship and need-based aid decisions are made at the time of admission",
+     "url": "https://www.alma.edu/financial-aid/scholarships/"
+    }
+   ],
+   "note": "No need-blind/aware or meets-need statement found. International need-based aid via the Heritage grant requires a separate international application form."
+  },
+  "round_guidance": {
+   "applies_to": "all internationals",
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "Alma has no ED plan and rolling admission; no round guidance for aided internationals. Merit and need aid decided at admission."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "None",
+   "rd": "Rolling",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "International Student Application for Need Based Assistance"
+   ],
+   "css_code": "N/A",
+   "quotes": [
+    {
+     "text": "Alma College offers rolling admission.",
+     "url": "https://www.alma.edu/admissions/"
+    }
+   ],
+   "note": "No ED I or ED II."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.alma.edu/?p=2446",
+   "https://www.alma.edu/wp-content/uploads/2026/05/CDS-First-Time-First-Year-Admission.pdf",
+   "https://www.alma.edu/wp-content/uploads/2026/05/CDS-Annual-Expenses.pdf",
+   "https://www.alma.edu/wp-content/uploads/2026/05/CDS-Financial-Aid.pdf",
+   "https://www.alma.edu/admissions/",
+   "https://www.alma.edu/financial-aid/scholarships/",
+   "https://www.alma.edu/wp-content/uploads/2024/12/Alma-Aid-Programs-2025-2026-1.pdf"
+  ],
+  "flags": [
+   "No ED at all; cannot serve as ED II school"
+  ]
  }
 ]

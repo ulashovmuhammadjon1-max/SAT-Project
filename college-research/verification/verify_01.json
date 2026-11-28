@@ -182,5 +182,22 @@
    "newer CDS readability"
   ],
   "notes": "Preference quote is live on the international admissions page ('Preference for admission, scholarships and need-based financial aid is given to international students who apply in one of our binding Early Decision rounds'), so FAVORS_ED_FOR_AIDED_INTL, ED I + ED II, recommends_rd_over_ed2=false stand. The $7,500 minimum is confirmed verbatim in the CURRENT Academic Catalog 2026-2027 (catoid=29 is the 2026-27 catalog, not an archived one); no other Union page I found gives a different figure. 2025-26 CDS re-fetched and is still font-garbled, so 2024-25 is the right fallback: In-State/Out-of-State/International columns 1,777/3,229/3,204 applied, 524 intl admitted, 75 enrolled; ED 389/164; H6 206/$57,884/$11,924,198; G1 (2025-26 costs) 71,226/450/17,640. First-year page confirms ED II due Jan 15."
+ },
+ {
+  "unitid": 189088,
+  "name": "Bard College",
+  "picked_because": "round statement: AID_GUARANTEE_ONLY_IN_CERTAIN_ROUNDS",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote + category",
+   "minimum family contribution",
+   "deadlines",
+   "search for newer CDS"
+  ],
+  "notes": "Both guarantee sentences are live on sfs/international (and repeated lower on the page): full need guaranteed only for ED I, the Immediate Decision Plan and EA, regardless of citizenship; explicitly NOT for ED II or RD. All three guaranteed rounds closed Nov 1, 2026, so for this applicant ED II and RD are equal (neither guaranteed) and recommends_rd_over_ed2=false is right. The $30,000 is confirmed verbatim as 'typically expects ... at least $30,000 per year' toward total expenses; the same page adds packages 'generally do not provide support beyond full tuition' and Bard will generally admit an international 'who can demonstrate sufficient funding to cover room, board, and travel costs'. Deadlines: the international admission page gives ED II application and aid form both Jan 15; the sfs page's own date list also says 'Jan 15 Deadline for financial aid form for international first-year students', so the 'January 1 for Regular Decision applicants' sentence is the outlier and Jan 15 is the better reading. Newest CDS is still 2022-23 (disclosures page lists 2022-23 first; IR page stops at 2015-16); its numbers re-read correctly (no residency table; 57/32 ED; H6 211/58,322/12,306,053; G1 2023-24 62,790/822/19,930)."
  }
 ]
