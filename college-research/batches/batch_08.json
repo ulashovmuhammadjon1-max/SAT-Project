@@ -577,5 +577,624 @@
   "flags": [
    "ED financial aid page tells aid applicants to file FAFSA; international page says Certificate of Finance only"
   ]
+ },
+ {
+  "name": "Allegheny College",
+  "unitid": 210669,
+  "state": "PA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://sites.allegheny.edu/institutional-effectiveness/files/2026/04/CDS-PDF-2025-2026_PDF_210669.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Also published as .xlsx on the same page."
+  },
+  "c1": {
+   "total_applied": 6151,
+   "total_admitted": 3615,
+   "intl_applied": 1861,
+   "intl_admitted": 234,
+   "intl_enrolled": 15,
+   "intl_admit_rate": 0.1257,
+   "overall_admit_rate": 0.5877,
+   "note": "International column of residency table."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 135,
+   "ed_admits": 67,
+   "ed_admit_rate": 0.4963,
+   "note": "CDS lists ED closing 11/15 and other ED closing 2/1; the ED counts are labelled 'Fall 2024 entering class' in this 2025-26 CDS (stale label). ED counts combine both rounds."
+  },
+  "h6": {
+   "need_based_available": false,
+   "non_need_available": true,
+   "aided_count": 67,
+   "avg_award": 48272,
+   "total_aid": 3185931,
+   "h7_forms": [
+    "International Student's Financial Aid Application",
+    "International Student's Certification of Finances"
+   ],
+   "note": "Only non-need-based box checked in H6, yet the school's international page says it offers limited need-based aid."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 59050,
+   "fees": 740,
+   "room_board": 15760,
+   "coa": 75550,
+   "gap": 27278,
+   "note": "First-year column."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "We advise applicants to be aware that the College has a need-aware policy when it comes to assessing the admissibility of its international applicants.",
+     "url": "https://allegheny.edu/apply/international-students/"
+    },
+    {
+     "text": "Please note that full-tuition scholarships are not possible, but Allegheny does offer limited need-based aid for international students, which applicants can inquire about after they have been accepted.",
+     "url": "https://allegheny.edu/apply/international-students/"
+    }
+   ],
+   "note": "Need-based aid is limited; merit up to $43,000."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all applicants",
+   "quotes": [
+    {
+     "text": "If your financial aid offer is unsatisfactory, you may request to be released from the Early Decision agreement (but this rarely occurs).",
+     "url": "https://allegheny.edu/apply/early-decision/"
+    }
+   ],
+   "summary": "No statement on rounds for aided internationals. ED offers a minimum $44,000 Trustee Scholarship guarantee to all ED admits; international page says need-aware."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "November 1",
+   "ed2": "February 1 (CDS only; not on current admission pages)",
+   "ea": "December 1",
+   "rd": "February 15",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [
+    "International Student Aid Application",
+    "ISFAA or CSS Profile accepted"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision – November 1 (binding)",
+     "url": "https://allegheny.edu/apply/international-students/how-to-apply/"
+    },
+    {
+     "text": "Regular Decision – February 15",
+     "url": "https://allegheny.edu/apply/international-students/how-to-apply/"
+    }
+   ],
+   "note": "Current pages show only one ED round (Nov 1). CDS shows ED closing 11/15 and a second ED date of 2/1."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://sites.allegheny.edu/institutional-effectiveness/files/2026/04/CDS-PDF-2025-2026_PDF_210669.pdf",
+   "https://sites.allegheny.edu/institutional-effectiveness/the-common-data-set/",
+   "https://allegheny.edu/apply/international-students/",
+   "https://allegheny.edu/apply/international-students/how-to-apply/",
+   "https://allegheny.edu/apply/early-decision/",
+   "https://allegheny.edu/apply/"
+  ],
+  "flags": [
+   "ED deadlines: pages say Nov 1 only; CDS says 11/15 and 2/1",
+   "H6 shows no need-based box but page says limited need-based aid for internationals"
+  ]
+ },
+ {
+  "name": "Babson College",
+  "unitid": 164580,
+  "state": "MA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.babson.edu/media/babson/assets/rankings/CDS-2025-2026.pdf",
+   "status": "UNREADABLE",
+   "section_urls": [],
+   "note": "VISUAL READING ONLY (the 2025-26 CDS PDF renders its answers as drawn text that no text extractor returns, so the checker cannot verify them; read by eye from page images, treat as unverified): C1 applied 6655 men + 3896 women + 1 unknown = 10,552, admitted 1,705, enrolled 692; International column applied 3,745, admitted 426, enrolled 179 (intl admit rate 0.1137, overall 0.1616). C21 ED offered Yes, ED closing 11/1 and other ED closing 1/2, EA Yes (11/1, non-restrictive), ED applications 1,339, ED admits 340 (0.2539). G1 tuition $60,288, fees $0, food and housing $23,218 (marked as 2026-27 pending, Feb 2026). H6 need-based and non-need-based both available, 170 nonresidents aided, average $46,246, total $7,861,821; H7 CSS Profile only."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": "Values are in the PDF but not extractable as text; see cds.note for visual readings."
+  },
+  "c21_c22": {
+   "ed_offered": "NOT FOUND",
+   "ed2_offered": "NOT FOUND",
+   "ea_offered": "NOT FOUND",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": "Not extractable; Babson's own page confirms ED I, ED II and non-binding EA exist (see deadlines)."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": "Not extractable; see cds.note."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "Not extractable; see cds.note."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "PARTIAL",
+   "quotes": [
+    {
+     "text": "Admission decisions for international financial aid applicants will be made on a need-aware basis; the most highly qualified candidates from different regions around the world will be offered admission and the Global Scholarship.",
+     "url": "https://www.babson.edu/undergraduate/admission/tuition-and-financial-aid/international-students/"
+    },
+    {
+     "text": "Each year since 2014, a small, highly talented group of international students is awarded need-based scholarships as part of our Global Scholars program.",
+     "url": "https://www.babson.edu/tuition-and-financial-aid/undergraduate/financial-aid/financial-aid-for-international-students/global-scholars-program"
+    }
+   ],
+   "note": "Need-based aid for internationals is limited to the small Global Scholars program (full tuition plus extra grants by need)."
+  },
+  "round_guidance": {
+   "category": "AID_GUARANTEE_ONLY_IN_CERTAIN_ROUNDS",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED (unspecified)",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "applies_to": "aided internationals",
+   "quotes": [
+    {
+     "text": "Students interested in the Global Scholars Program must apply for admission through either Early Decision or Regular Decision.",
+     "url": "https://www.babson.edu/undergraduate/admission/tuition-and-financial-aid/international-students/"
+    },
+    {
+     "text": "International students who wish to be considered for need-based aid should apply for the Global Scholars Program.",
+     "url": "https://babson.edu/undergraduate/tuition-and-financial-aid/how-to-apply-for-aid/"
+    }
+   ],
+   "summary": "Need-based aid for internationals goes only through Global Scholars, which requires applying ED or RD (not EA). It does not say ED II specifically, nor that one round is better."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "November 1",
+   "ed2": "January 4",
+   "ea": "November 1",
+   "rd": "January 4",
+   "aid_deadline_ed2": "February 1",
+   "aid_forms": [
+    "CSS Profile"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision II ... January 4",
+     "url": "https://www.babson.edu/undergraduate/admission/how-to-apply"
+    },
+    {
+     "text": "Early Decision II and Regular Decision Candidates ... February 1",
+     "url": "https://babson.edu/undergraduate/tuition-and-financial-aid/how-to-apply-for-aid/"
+    }
+   ],
+   "note": "Pages carry no explicit year; the catalog page mentions the 26-27 FAFSA so dates likely belong to the Fall 2026 cycle. Catalog page says ED II January 2 and RD January 4; how-to-apply page says ED II January 4. The Global Scholars page names Nov 15 (ED) and Feb 1 (RD) for CSS Profile."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.babson.edu/media/babson/assets/rankings/CDS-2025-2026.pdf",
+   "https://www.babson.edu/undergraduate/admission/tuition-and-financial-aid/international-students/",
+   "https://www.babson.edu/tuition-and-financial-aid/undergraduate/financial-aid/financial-aid-for-international-students/global-scholars-program",
+   "https://www.babson.edu/undergraduate/admission/how-to-apply",
+   "https://babson.edu/undergraduate/tuition-and-financial-aid/how-to-apply-for-aid/",
+   "https://babson.edu/undergraduate/admission/advice-for-high-school-students/early-decision-vs-early-action-vs-regular-decision/",
+   "https://undergraduatecatalog.babson.edu/node/746",
+   "https://www.babson.edu/about/babson-at-a-glance/college-rankings-and-accolades/"
+  ],
+  "flags": [
+   "CDS 2025-26 numbers not machine-readable; visual readings in cds.note only",
+   "ED II date differs between pages (Jan 2 vs Jan 4)"
+  ]
+ },
+ {
+  "name": "Berea College",
+  "unitid": 156295,
+  "state": "KY",
+  "cds": {
+   "year": "NOT FOUND",
+   "url": "",
+   "status": "NOT FOUND",
+   "section_urls": [],
+   "note": "Berea's Office of Institutional Research and Assessment lists data reports and a Fact Book but no Common Data Set file; web search also found none."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": "No CDS. The international page says about 40 or fewer new international students are admitted each year."
+  },
+  "c21_c22": {
+   "ed_offered": "NOT FOUND",
+   "ed2_offered": "NOT FOUND",
+   "ea_offered": "NOT FOUND",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": "No CDS. Deadlines page shows Early Action I and II for domestic applicants and no Early Decision."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": "No CDS."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "No CDS; tuition is not charged."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "All admitted international students receive financial aid and scholarships that cover 100% of tuition, housing, food, and fees.",
+     "url": "https://www.berea.edu/admissions/admission-information/apply/checklist-items/international-faqs"
+    }
+   ],
+   "note": "Need-blind/need-aware wording not found on pages read. Admitted internationals are covered for tuition, housing, food and fees; students still fund personal expenses and a $2,200 deposit."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all internationals",
+   "quotes": [
+    {
+     "text": "International Deadline: November 30",
+     "url": "https://www.berea.edu/admissions/admission-information/apply/checklist-items/international-faqs"
+    }
+   ],
+   "summary": "Berea has no ED. Internationals have a single application deadline of Nov 30 (two days away) and decisions by March 31; there is no round choice to make."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "None for internationals",
+   "rd": "November 30, 2026 (international deadline)",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Applicants wishing to be considered must submit all application components by November 30.",
+     "url": "https://www.berea.edu/admissions/admission-information/apply/checklist-items/international-faqs"
+    }
+   ],
+   "note": "International deadline is Nov 30, before the user's Dec 15 ED II decision date; page year is not printed but it refers to 2026 sessions having passed."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.berea.edu/admissions/admission-information/apply/checklist-items/international-faqs",
+   "https://www.berea.edu/admissions/admission-information/deadlines-and-important-dates",
+   "https://www.berea.edu/financial-aid-done-right",
+   "https://www.berea.edu/office-of-institutional-research-and-assessment",
+   "https://www.berea.edu/office-of-institutional-research-and-assessment/institutional-data-reports",
+   "https://www.berea.edu/admissions/admission-information/test-optional-admissions"
+  ],
+  "flags": [
+   "International application deadline is Nov 30, 2026, two days after today"
+  ]
+ },
+ {
+  "name": "Kalamazoo College",
+  "unitid": 170532,
+  "state": "MI",
+  "cds": {
+   "year": "2022-23",
+   "url": "https://ir.kzoo.edu/wp-content/uploads/sites/120/2023/10/CDS_2022-2023_Accessible.pdf",
+   "status": "PARTIAL",
+   "section_urls": [],
+   "note": "Newest CDS on ir.kzoo.edu is 2022-23 (page lists nothing later). Numbers are three years old. G1 lists 2023-24 costs. Residency table is blank."
+  },
+  "c1": {
+   "total_applied": 3564,
+   "total_admitted": 2845,
+   "total_applied_parts": [
+    1486,
+    1970,
+    108
+   ],
+   "total_admitted_parts": [
+    1138,
+    1619,
+    88
+   ],
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.7983,
+   "note": "Total = men + women + another gender rows."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "BLANK IN CDS",
+   "ed_applicants": "BLANK IN CDS",
+   "ed_admits": "BLANK IN CDS",
+   "ed_admit_rate": null,
+   "note": "CDS 2022-23 lists ED closing 11/1 and other ED closing 2/1; ED counts blank. Current admission page lists only an ED deadline of Nov 15 (no ED II)."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 51,
+   "avg_award": 48063,
+   "total_aid": 2451234,
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
+   "note": "2022-23 data."
+  },
+  "g1": {
+   "year_of_costs": "2023-24",
+   "tuition": 58185,
+   "fees": 579,
+   "room_board": 12084,
+   "coa": 70848,
+   "gap": 22785,
+   "note": "First-year column; three years old, so gap is understated."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Kalamazoo College is need aware for admissions purposes.",
+     "url": "https://admission.kzoo.edu/how-to-apply-2/international-students"
+    },
+    {
+     "text": "Kalamazoo offers minimal need-based aid, but this form must be submitted online or to admission@kzoo.edu to be considered.",
+     "url": "https://admission.kzoo.edu/how-to-apply-2/international-students"
+    }
+   ],
+   "note": "Page says minimal need-based aid for internationals."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED (unspecified)"
+   ],
+   "ed2_specific": false,
+   "applies_to": "all internationals",
+   "quotes": [
+    {
+     "text": "Early decision is open to all incoming first-year students, including international students.",
+     "url": "https://admission.kzoo.edu/early-decision-program"
+    },
+    {
+     "text": "There is no special consideration or priority given to applications received early.",
+     "url": "https://admission.kzoo.edu/how-to-apply-2/international-students/faq"
+    }
+   ],
+   "summary": "No statement on rounds for aided internationals. ED is open to internationals and the ED page (undated, partly stale) says a student can be released if aid does not meet perceived need; the FAQ says early applications get no priority."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "November 15",
+   "ed2": "NOT FOUND",
+   "ea": "December 1",
+   "rd": "February 1",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [
+    "International Student Financial Aid Application (ISFAA)",
+    "Resource Verification Form"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "November 15 ... Early Decision application deadline",
+     "url": "https://admission.kzoo.edu/how-to-apply-2/"
+    },
+    {
+     "text": "February 1 ... Regular Decision application deadline",
+     "url": "https://admission.kzoo.edu/how-to-apply-2/"
+    }
+   ],
+   "note": "Dates page does not name a year (FAFSA opens Oct 1 suggests the current cycle). No ED II on the current page, though the 2022-23 CDS listed one."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://ir.kzoo.edu/wp-content/uploads/sites/120/2023/10/CDS_2022-2023_Accessible.pdf",
+   "https://ir.kzoo.edu/?p=989",
+   "https://ir.kzoo.edu/data/data-sets/",
+   "https://admission.kzoo.edu/how-to-apply-2/international-students",
+   "https://admission.kzoo.edu/how-to-apply-2/international-students/faq",
+   "https://admission.kzoo.edu/early-decision-program",
+   "https://admission.kzoo.edu/how-to-apply-2/",
+   "https://admission.kzoo.edu/?p=4148"
+  ],
+  "flags": [
+   "CDS is 2022-23 only",
+   "Current pages show no ED II; CDS 2022-23 showed ED closing 2/1"
+  ]
+ },
+ {
+  "name": "Minerva University",
+  "unitid": 484844,
+  "state": "CA",
+  "cds": {
+   "year": "NOT FOUND",
+   "url": "",
+   "status": "NOT FOUND",
+   "section_urls": [],
+   "note": "No Common Data Set found on minerva.edu or by web search."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": "No CDS."
+  },
+  "c21_c22": {
+   "ed_offered": "NOT FOUND",
+   "ed2_offered": "NOT FOUND",
+   "ea_offered": "NOT FOUND",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": "No CDS. Minerva's own page: a binding option exists only inside the Early Action cycle."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": "No CDS."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "No CDS; Minerva's cost page not parsed into G1 fields."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Financial aid is awarded based on demonstrated financial need and the availability of funding.",
+     "url": "https://www.minerva.edu/undergraduate/financial-aid"
+    },
+    {
+     "text": "We offer a combination of need-based and merit-based aid.",
+     "url": "https://www.minerva.edu/undergraduate/financial-aid"
+    }
+   ],
+   "note": "No need-blind or need-aware wording found on the pages read, and no statement that full need is met."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "Early Action (Binding Optional)",
+    "Regular Decision I",
+    "Regular Decision II"
+   ],
+   "ed2_specific": false,
+   "applies_to": "all aid applicants",
+   "quotes": [
+    {
+     "text": "If you will only be able to attend Minerva with financial aid support, you must apply for financial aid before receiving your admissions decision.",
+     "url": "https://www.minerva.edu/undergraduate/financial-aid"
+    },
+    {
+     "text": "You can only apply binding during the Early Action cycle. You must also apply for Financial Aid within 5 days of submitting your application.",
+     "url": "https://minerva.edu/faq"
+    }
+   ],
+   "summary": "No statement that one round is better for aided internationals. Binding enrollment exists only in the Early Action cycle (Nov 1), which has already passed; aid must be requested within the same cycle."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "None (binding option in Early Action: November 1, 2026)",
+   "ed2": "None",
+   "ea": "November 1, 2026 (binding optional)",
+   "rd": "January 5, 2027 (RD I); March 2, 2027 (RD II)",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Regular Decision I ... January 5",
+     "url": "https://minerva.edu/admissions"
+    },
+    {
+     "text": "Early Action (Binding Optional) ... November 1",
+     "url": "https://minerva.edu/admissions"
+    }
+   ],
+   "note": "Aid deadlines: Nov 8 (EA), Jan 12 (RD I), Mar 9 (RD II). Page has no explicit year; Binding EA deadline has passed as of Nov 28, 2026."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://minerva.edu/admissions",
+   "https://www.minerva.edu/undergraduate/financial-aid",
+   "https://minerva.edu/faq",
+   "https://www.minerva.edu/faqs/",
+   "https://www.minerva.edu/application/apply-for-aid",
+   "https://www.minerva.edu/undergraduate/admissions/"
+  ],
+  "flags": [
+   "No CDS",
+   "No ED II; Minerva's binding round (EA, Nov 1) has passed"
+  ]
  }
 ]

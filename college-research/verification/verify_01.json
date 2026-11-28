@@ -199,5 +199,396 @@
    "search for newer CDS"
   ],
   "notes": "Both guarantee sentences are live on sfs/international (and repeated lower on the page): full need guaranteed only for ED I, the Immediate Decision Plan and EA, regardless of citizenship; explicitly NOT for ED II or RD. All three guaranteed rounds closed Nov 1, 2026, so for this applicant ED II and RD are equal (neither guaranteed) and recommends_rd_over_ed2=false is right. The $30,000 is confirmed verbatim as 'typically expects ... at least $30,000 per year' toward total expenses; the same page adds packages 'generally do not provide support beyond full tuition' and Bard will generally admit an international 'who can demonstrate sufficient funding to cover room, board, and travel costs'. Deadlines: the international admission page gives ED II application and aid form both Jan 15; the sfs page's own date list also says 'Jan 15 Deadline for financial aid form for international first-year students', so the 'January 1 for Regular Decision applicants' sentence is the outlier and Jan 15 is the better reading. Newest CDS is still 2022-23 (disclosures page lists 2022-23 first; IR page stops at 2015-16); its numbers re-read correctly (no residency table; 57/32 ED; H6 211/58,322/12,306,053; G1 2023-24 62,790/822/19,930)."
+ },
+ {
+  "unitid": 237057,
+  "name": "Whitman College",
+  "picked_because": "round statement: RECOMMENDS_RD",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote + category",
+   "deadlines"
+  ],
+  "corrections": [
+   {
+    "path": "round_guidance.rounds_covered",
+    "old": [
+     "ED (unspecified)"
+    ],
+    "new": [
+     "ED I",
+     "ED II",
+     "RD"
+    ],
+    "evidence": "The early-decision page FAQ 'I’m an international student. Can I apply Early Decision?' repeats the deferral warning on the page that offers 'two Early Decision application dates: Nov. 15 (Early Decision I) and Jan. 5 (Early Decision II)', and the aid page's advice names Regular Decision; nothing limits it to ED I."
+   }
+  ],
+  "notes": "RECOMMENDS_RD and recommends_rd_over_ed2=true confirmed; both quotes are live and in context ('International students seeking financial aid are encouraged to apply for Regular Decision. Though we attempt to make final admission decisions for international students who apply Early Decision, it is possible that your application will be deferred...'). Only change: the advice covers ED II as well as ED I. CDS 2025-26 re-read: International column 3265/253/40; ED 542/114 (other ED closing 1/10 in CDS vs Jan. 5 on the website, the website is current); H6 201/$51,730/$10,397,671; H7 institution's own form only; G1 genuinely blank."
+ },
+ {
+  "unitid": 150455,
+  "name": "Earlham College",
+  "picked_because": "round statement: FAVORS_EA_OR_RD",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote + category",
+   "minimum family contribution",
+   "deadlines",
+   "search for newer CDS"
+  ],
+  "corrections": [
+   {
+    "path": "cds.year",
+    "old": "2024-25",
+    "new": "2025-26",
+    "evidence": "Earlham's IR common-data-set page now lists 2025-26 first, linking https://earlham.edu/wp-content/uploads/2026/04/Earlham-College_CDS-2025-2026_PDF.pdf (the link text was not picked up by the fetch tool's link filter, which is probably why it was missed)."
+   },
+   {
+    "path": "cds.url",
+    "old": "https://earlham.edu/wp-content/uploads/2025/01/CDS-2024-2025-PDF.pdf",
+    "new": "https://earlham.edu/wp-content/uploads/2026/04/Earlham-College_CDS-2025-2026_PDF.pdf",
+    "evidence": "File header 'Common Data Set 2025-2026', C1 'in Fall 2025'."
+   },
+   {
+    "path": "cds.note",
+    "old": "Latest CDS listed on Earlham's IR page is 2024-25 (no 2025-26 posted)...",
+    "new": "2025-26 CDS (uploaded 2026/04) linked from Earlham's IR common-data-set page. C21 now ticks Yes for ED (closes 11/1) but leaves the ED counts blank; H6 policy checkboxes are all unticked although counts are given.",
+    "evidence": "2025-26 CDS C21 and H6."
+   },
+   {
+    "path": "c1.total_applied",
+    "old": 2075,
+    "new": 2128,
+    "evidence": "2025-26 CDS residency table TOTAL column: applied 2128."
+   },
+   {
+    "path": "c1.total_admitted",
+    "old": 1517,
+    "new": 1682,
+    "evidence": "Residency table TOTAL column: admitted 1682."
+   },
+   {
+    "path": "c1.intl_applied",
+    "old": 748,
+    "new": 647,
+    "evidence": "Residency table INTERNATIONAL column: applied 647 (In-state 556, Out-of-state 925)."
+   },
+   {
+    "path": "c1.intl_admitted",
+    "old": 228,
+    "new": 258,
+    "evidence": "INTERNATIONAL column admitted 258."
+   },
+   {
+    "path": "c1.intl_enrolled",
+    "old": 44,
+    "new": 16,
+    "evidence": "INTERNATIONAL column enrolled 16."
+   },
+   {
+    "path": "c1.intl_admit_rate",
+    "old": 0.3048,
+    "new": 0.3988,
+    "evidence": "258 / 647."
+   },
+   {
+    "path": "c1.overall_admit_rate",
+    "old": 0.7311,
+    "new": 0.7904,
+    "evidence": "1682 / 2128."
+   },
+   {
+    "path": "c1.note",
+    "old": "Totals taken from the residency table TOTAL column...",
+    "new": "Fall 2025 (2025-26 CDS). Totals from the residency table TOTAL column.",
+    "evidence": "2025-26 CDS C1."
+   },
+   {
+    "path": "c21_c22.ed_offered",
+    "old": "NO",
+    "new": "YES",
+    "evidence": "2025-26 CDS C21 ticks Yes; first ED closing 11/1, notification 12/1; no other ED plan date."
+   },
+   {
+    "path": "c21_c22.ea_restrictive",
+    "old": "NO",
+    "new": "BLANK IN CDS",
+    "evidence": "2025-26 CDS C22 restrictive question has neither Yes nor No ticked."
+   },
+   {
+    "path": "c21_c22.note",
+    "old": "CDS 2024-25 ticks No for early decision...",
+    "new": "2025-26 CDS: ED Yes (closes 11/1, notified 12/1), no second ED date, ED application/admit counts left blank. EA Yes, closes 11/1, notified 12/1.",
+    "evidence": "2025-26 CDS C21-C22."
+   },
+   {
+    "path": "h6.need_based_available",
+    "old": true,
+    "new": "BLANK IN CDS",
+    "evidence": "2025-26 CDS H6: all three policy boxes unticked."
+   },
+   {
+    "path": "h6.non_need_available",
+    "old": true,
+    "new": "BLANK IN CDS",
+    "evidence": "2025-26 CDS H6: all three policy boxes unticked."
+   },
+   {
+    "path": "h6.aided_count",
+    "old": 101,
+    "new": 120,
+    "evidence": "2025-26 CDS H6: number of nonresidents awarded need-based or non-need-based aid 120."
+   },
+   {
+    "path": "h6.avg_award",
+    "old": 35849,
+    "new": 42042,
+    "evidence": "2025-26 CDS H6 average $42042."
+   },
+   {
+    "path": "h6.total_aid",
+    "old": 3643555,
+    "new": 5045070,
+    "evidence": "2025-26 CDS H6 total $5045070."
+   },
+   {
+    "path": "h6.note",
+    "old": "H6 counts need-based or non-need-based aid, so merit is mixed in.",
+    "new": "2025-26 CDS. H6 counts need-based or non-need-based aid, so merit is mixed in; policy boxes unticked. H7: institution's own form only.",
+    "evidence": "2025-26 CDS H6-H7."
+   },
+   {
+    "path": "g1.year_of_costs",
+    "old": "2025-26",
+    "new": "2026-27",
+    "evidence": "2025-26 CDS G1 prompt: FULL 2026-2027 academic year."
+   },
+   {
+    "path": "g1.tuition",
+    "old": 54864,
+    "new": 56784,
+    "evidence": "G1 Tuition $56784.00."
+   },
+   {
+    "path": "g1.fees",
+    "old": 950,
+    "new": 980,
+    "evidence": "G1 Required Fees $980.00."
+   },
+   {
+    "path": "g1.room_board",
+    "old": 14824,
+    "new": 15762,
+    "evidence": "G1 Food and Housing (on-campus) $15762.00."
+   },
+   {
+    "path": "g1.coa",
+    "old": 70638,
+    "new": 73526,
+    "evidence": "56784 + 980 + 15762."
+   },
+   {
+    "path": "g1.gap",
+    "old": 34789,
+    "new": 31484,
+    "evidence": "73526 - 42042."
+   },
+   {
+    "path": "g1.note",
+    "old": "CDS 2024-25 header text says costs are for FULL 2025-2026 academic year.",
+    "new": "2025-26 CDS, G1 prompt FULL 2026-2027 academic year; first-year and undergraduate columns identical.",
+    "evidence": "2025-26 CDS G1."
+   }
+  ],
+  "notes": "Round guidance CONFIRMED: the 'not the right fit if you'll need to compare financial aid offers ... Early Action keeps you eligible' sentence is live on the ED page, is addressed to everyone (applies_to 'all aid applicants' is right), and no Earlham page says anything round-specific about aided internationals; the international page only says ED is binding and EA is non-binding. recommends_rd_over_ed2=false stands; Earlham has no ED II anyway. $25,000/yr minimum confirmed verbatim on the international page. The record's CDS was one year stale: a 2025-26 CDS is posted and every C1/H6/G1 number changes (corrections above). Deadline discrepancy (ED Nov 1 on the ED page vs Nov. 15 on the international page) is still live."
+ },
+ {
+  "unitid": 153384,
+  "name": "Grinnell College",
+  "picked_because": "round statement: AID_SAME_ALL_ROUNDS",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote + category",
+   "deadlines",
+   "search for newer CDS"
+  ],
+  "corrections": [
+   {
+    "path": "round_guidance.applies_to",
+    "old": "all applicants",
+    "new": "all aid applicants",
+    "evidence": "Both quotes are about the need-based aid package ('the aid package you receive under Early Decision ... is the same', 'eligible for the same need-based financial aid'), i.e. aid applicants; neither is international-specific."
+   },
+   {
+    "path": "deadlines.rd",
+    "old": "NOT FOUND",
+    "new": "Jan. 15 (financial aid forms also Jan. 15)",
+    "evidence": "International admission page 'Important Dates to Remember' table: RD | Jan. 15 | Jan. 15 | late March/early April | May 1 (ED1 Nov. 15/Nov. 15, ED2 Jan. 5/Jan. 5)."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "deadlines.quotes",
+    "text": "Jan. 15",
+    "url": "https://www.grinnell.edu/admission/apply/international"
+   }
+  ],
+  "notes": "AID_SAME_ALL_ROUNDS and recommends_rd_over_ed2=false confirmed; both quotes live on the ED page, which also says the ED admit rate is about 33% vs 13% RD and that 'We do not defer Early Decision applicants to Regular Decision' (an ED II denial is final). No Grinnell page says anything round-specific about aided internationals; the international page only says admission is need-aware. CDS 2024-25 re-read: residency rows C126-C128 empty, totals 9758/1416 (C117-C118), ED 828/283; 2025-26 URL guess 404s. ED II application and aid forms both Jan. 5 confirmed on the international deadlines table."
+ },
+ {
+  "unitid": 191515,
+  "name": "Hamilton College",
+  "picked_because": "round statement: AID_SAME_ALL_ROUNDS; random 20% sample",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote + category",
+   "deadlines"
+  ],
+  "corrections": [
+   {
+    "path": "round_guidance.rounds_covered",
+    "old": [
+     "ED (unspecified)",
+     "RD"
+    ],
+    "new": [
+     "ED I",
+     "ED II",
+     "RD"
+    ],
+    "evidence": "The international admission FAQ answers 'Can I apply Early Decision as an international student?' with 'you should apply under one of our Early Decision plans ... November 15 (Early Decision Plan I) or January 4 (Early Decision Plan II)'; the aid FAQ's 'same financial aid award' applies to Hamilton's Early Decision generally, i.e. both plans."
+   },
+   {
+    "path": "deadlines.note",
+    "old": "Aid-timeline page lists, in label-after-value order, ... layout could be read the other way (ED II 3/1/2027), so aid_deadline_ed2 should be re-checked on the live page. CDS says ED II closes 1/6; school pages say January 4.",
+    "new": "Re-checked the live aid-timeline page: the 'Important Dates' list opens with a date (11/2/2026 QuestBridge) and ends with a label (Fall Transfer), so each date precedes its label: ED I aid 11/19/2026, RD aid 1/15/2027, ED II aid 1/15/2027, currently-enrolled students 3/1/2027. ED II aid deadline is therefore Jan 15, 2027. CDS says ED II closes 1/6; school pages say January 4.",
+    "evidence": "https://www.hamilton.edu/admission/finaid/prospective-timeline-before-applying, Important Dates list."
+   },
+   {
+    "path": "flags",
+    "old": [
+     "ED II date: CDS says 1/6, school pages say January 4.",
+     "Hamilton aid-timeline page layout ambiguous for ED II aid deadline (1/15/2027 vs 3/1/2027)."
+    ],
+    "new": [
+     "ED II date: CDS says 1/6, school pages say January 4."
+    ],
+    "evidence": "Ambiguity resolved by the list order on the live page (see deadlines.note)."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "round_guidance.quotes",
+    "text": "Yes. If Hamilton is your first choice, you should apply under one of our Early Decision plans.",
+    "url": "https://my.hamilton.edu/admission/apply/international"
+   }
+  ],
+  "notes": "AID_SAME_ALL_ROUNDS, applies_to 'all aid applicants', recommends_rd_over_ed2=false confirmed; the FAQ quote is live, and the same answer adds that an ED admit released for affordability cannot be reconsidered in RD because the package would not change. The international page itself encourages first-choice internationals to use either ED plan; nothing says aided internationals are disadvantaged in ED (admission is need-aware in every round). CDS 2025-26 rows correct: International column 3586/96/40; ED 1120/315; H6 71/$74,400/$5,282,389; G1 75,210/750, combined food+housing row blank (housing 10,540, food 8,750)."
+ },
+ {
+  "unitid": 221999,
+  "name": "Vanderbilt University",
+  "picked_because": "round statement: AID_SAME_ALL_ROUNDS; random 20% sample",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote + category",
+   "deadlines",
+   "aid FAQ"
+  ],
+  "corrections": [
+   {
+    "path": "policy.meets_full_need_intl",
+    "old": "NOT STATED",
+    "new": "YES",
+    "evidence": "Admissions FAQ (https://admissions.vanderbilt.edu/faq/): 'International students with demonstrated need who are admitted will have 100% of their demonstrated need met with grants and/or scholarships.'"
+   },
+   {
+    "path": "policy.note",
+    "old": "100% of demonstrated need is promised only for US citizens and eligible non-citizens.",
+    "new": "The admissions FAQ promises 100% of demonstrated need for admitted internationals with need (grants/scholarships); the international costs page adds that need-based aid goes to a limited number of internationals, chosen need-aware. The need-blind + 100% sentence on that page is about U.S. citizens and eligible non-citizens.",
+    "evidence": "admissions.vanderbilt.edu/faq/ and admissions.vanderbilt.edu/affordability/international-costs-and-finances/"
+   },
+   {
+    "path": "deadlines.rd",
+    "old": "NOT FOUND",
+    "new": "January 1, 2027 (CSS Profile/FAFSA priority deadline February 1, 2027)",
+    "evidence": "Apply page, Regular Decision block: 'January 1, 2027 — Deadline for completed application' and 'February 1, 2027 — Priority deadline for filing CSS Profile and FAFSA'."
+   },
+   {
+    "path": "deadlines.note",
+    "old": "RD dates not read. Page dates are for fall 2027 entry. Intl may submit ISFAA instead of CSS.",
+    "new": "Page dates are for fall 2027 entry. ED II: application Jan 1, 2027, CSS/FAFSA priority Jan 1, 2027, merit scholarship applications Dec 1, 2026. RD: application Jan 1, 2027, aid Feb 1, 2027. Intl may submit ISFAA instead of CSS.",
+    "evidence": "Apply page Dates and Deadlines blocks."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "policy.quotes",
+    "text": "International students with demonstrated need who are admitted will have 100% of their demonstrated need met with grants and/or scholarships.",
+    "url": "https://admissions.vanderbilt.edu/faq/"
+   },
+   {
+    "path": "deadlines.quotes",
+    "text": "February 1, 2027 — Priority deadline for filing CSS Profile and FAFSA",
+    "url": "https://admissions.vanderbilt.edu/apply/"
+   }
+  ],
+  "notes": "Round category AID_SAME_ALL_ROUNDS (applies_to all aid applicants), recommends_rd_over_ed2=false confirmed: the 'same thorough review' sentence is live and no page says aided internationals fare worse in ED; the FAQ only says any ED I or ED II applicant may be deferred. Fix: Vanderbilt DOES state full need for admitted internationals (FAQ), so meets_full_need_intl was wrong. Also worth telling the applicant: ED II merit scholarship applications are due Dec 1, 2026. CDS 2025-26 xlsx rows correct (C.125-127 Nonresidents 9181/366/212; ED 6202/874; H6 266/79,879/21,247,863; G1 first-year 69,822/3,384/23,690)."
+ },
+ {
+  "unitid": 179867,
+  "name": "Washington University in St Louis",
+  "picked_because": "round statement: AID_SAME_ALL_ROUNDS; random 20% sample",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote + category",
+   "deadlines"
+  ],
+  "corrections": [
+   {
+    "path": "deadlines.rd",
+    "old": "NOT FOUND",
+    "new": "January 4 (financial aid application February 1)",
+    "evidence": "International applicants page, fourth date block (after the ED II block that ends 'February 12 ... March 1 Candidate reply due'): 'January 4 Application due ... January 11 Official school materials from counselors due ... February 1 Financial aid application due'. ED II block is Jan 4 application / Jan 11 aid / Feb 12 decisions."
+   },
+   {
+    "path": "deadlines.note",
+    "old": "Page is for fall 2027 entry; table headings lost in text, ED II block identified by Feb 12 decision date matching CDS. RD row ambiguous so left NOT FOUND. ED I and EA close Nov 2 (ED I aid due Nov 17).",
+    "new": "Page is for fall 2027 entry; table headings lost in text. Blocks in page order: EA, ED I (Nov 2, aid Nov 17), ED II (Jan 4, aid Jan 11, decisions Feb 12, matching the CDS), RD (Jan 4, school materials Jan 11, aid Feb 1).",
+    "evidence": "Same page."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "deadlines.quotes",
+    "text": "February 1 Financial aid application due",
+    "url": "https://admissions.washu.edu/how-to-apply/first-year-international-applicants/"
+   }
+  ],
+  "notes": "AID_SAME_ALL_ROUNDS and recommends_rd_over_ed2=false confirmed: 'WashU will meet 100% of demonstrated financial need for all admitted undergraduate students, regardless of your chosen decision plan' is live on the international applicants page, in a paragraph that encourages first-choice applicants to use ED I or ED II. The merit-scholarship advice (apply RD if attendance depends on a merit scholarship) is real but about merit, not need aid. Need-aware for internationals confirmed on the need-blind policy page. CDS 2025-26 rows correct: International column 7,830/575/275; ED 4,934/1,333 (ED II closes Jan 4); H6 30/$71,003/$2,130,097, so only about 30 aided nonresident undergraduates; G1 71,310/1,412/24,272."
  }
 ]

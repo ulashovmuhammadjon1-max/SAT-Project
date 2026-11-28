@@ -730,5 +730,939 @@
   "flags": [
    "No ED at all; cannot serve as ED II school"
   ]
+ },
+ {
+  "name": "Ithaca College",
+  "unitid": 191968,
+  "state": "NY",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://ithacaedu.sharepoint.com/:b:/s/AIRPublicDocuments/IQDmivPeFLhZRodmF_8hsky9AcetATFtve3nDaJB3prw-FA?e=TnHrHr&download=1",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Linked from https://www.ithaca.edu/institutional-research/common-data-set (SharePoint share link; fetched with the share link's download variant). Checkbox glyphs are absent in text, so H6/H7/EA-restrictive ticks cannot be read."
+  },
+  "c1": {
+   "total_applied": 12735,
+   "total_admitted": 8934,
+   "intl_applied": 1311,
+   "intl_admitted": 393,
+   "intl_enrolled": 12,
+   "intl_admit_rate": 0.2998,
+   "overall_admit_rate": 0.7015,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": 98,
+   "ed_admits": 83,
+   "ed_admit_rate": 0.8469,
+   "note": "Only one ED closing date (Nov 1); 'Other early decision plan closing date' blank, so no ED II. EA closes Dec 1; restrictive tick unreadable."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": 96,
+   "avg_award": 53020,
+   "total_aid": 5089946,
+   "h7_forms": [],
+   "note": "Checkbox ticks for H6 and H7 not readable in the extracted text; numbers read fine. School's own page says it uses its own Financial Aid Application, not CSS Profile or ISFAA."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 59440,
+   "fees": 625,
+   "room_board": 16520,
+   "coa": 76585,
+   "gap": 23565,
+   "note": "First-year column."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "International students do not qualify for U.S. federal or state aid. However, international undergraduate students may qualify for institutional aid from Ithaca College including scholarships, grants, and campus employment.",
+     "url": "https://www.ithaca.edu/tuition-financial-aid/international-student-aid"
+    }
+   ],
+   "note": "No need-blind/aware or meets-need statement found."
+  },
+  "round_guidance": {
+   "applies_to": "all internationals",
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "Your application to Ithaca College will not be considered complete and will not be reviewed until you apply or waive consideration for financial aid.",
+     "url": "https://www.ithaca.edu/admission/undergraduate-admission/international-applicants"
+    }
+   ],
+   "summary": "No statement about rounds for aided internationals; aid application is required (or waived) at application time in every round. Ithaca has no ED II."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "November 1",
+   "ed2": "None",
+   "ea": "December 1",
+   "rd": "February 1",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "Ithaca College Financial Aid Application (IC Connect)"
+   ],
+   "css_code": "N/A",
+   "quotes": [
+    {
+     "text": "FAFSA priority deadlines correspond with the admission application deadline: Spring Admission: November 1; Early Decision November 1; Early Action December 1; Regular Decision February 1; Transfer March 1.",
+     "url": "https://www.ithaca.edu/admission/undergraduate-admission/apply-ic/application-deadlines"
+    }
+   ],
+   "note": "Page undated; CSS Profile and ISFAA NOT accepted from internationals: 'We do not accept the CSS Profile or the ISFAA.'"
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.ithaca.edu/institutional-research/common-data-set",
+   "https://ithacaedu.sharepoint.com/:b:/s/AIRPublicDocuments/IQDmivPeFLhZRodmF_8hsky9AcetATFtve3nDaJB3prw-FA?e=TnHrHr&download=1",
+   "https://www.ithaca.edu/tuition-financial-aid/international-student-aid",
+   "https://www.ithaca.edu/admission/undergraduate-admission/apply-ic/application-deadlines",
+   "https://www.ithaca.edu/admission/undergraduate-admission/international-applicants",
+   "https://www.ithaca.edu/admission/undergraduate-admission/apply-ithaca"
+  ],
+  "flags": [
+   "No ED II",
+   "ED admit rate 83/98 reflects a small ED pool"
+  ]
+ },
+ {
+  "name": "Mercer University",
+  "unitid": 140447,
+  "state": "GA",
+  "cds": {
+   "year": "2024-25",
+   "url": "https://oie.mercer.edu/www/mu-oie/research/upload/CDS-2024-2025_complete-2.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Newest CDS on oie.mercer.edu/research/common-data-set.cfm is 2024-25."
+  },
+  "c1": {
+   "total_applied": 9813,
+   "total_admitted": 6760,
+   "total_applied_parts": [
+    3616,
+    6197
+   ],
+   "total_admitted_parts": [
+    2475,
+    4285
+   ],
+   "intl_applied": 759,
+   "intl_admitted": 349,
+   "intl_enrolled": 30,
+   "intl_admit_rate": 0.4598,
+   "overall_admit_rate": 0.6889,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": "N/A",
+   "ed_admits": "N/A",
+   "ed_admit_rate": null,
+   "note": "ED box ticked No. EA closing date 11/15 in CDS (school website says Nov 1 / Dec 1); restrictive tick not legible."
+  },
+  "h6": {
+   "need_based_available": false,
+   "non_need_available": true,
+   "aided_count": 60,
+   "avg_award": 34375,
+   "total_aid": 2062520,
+   "h7_forms": [
+    "None"
+   ],
+   "note": "Only the non-need-based box is ticked for nonresidents; H7 'Other: None'."
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 43270,
+   "fees": 300,
+   "room_board": 15345,
+   "coa": 58915,
+   "gap": 24540,
+   "note": "CDS G1 text says FULL 2025-2026 year."
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "International students are eligible for merit-based scholarships, but are not eligible for state or federal aid.",
+     "url": "https://undergrad.mercer.edu/international-admissions/"
+    }
+   ],
+   "note": "CDS H6 ticks only non-need-based aid for nonresidents."
+  },
+  "round_guidance": {
+   "applies_to": "all internationals",
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "Mercer has no ED and gives internationals merit aid only; no round statement."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "November 1 (EA I), December 1 (EA II)",
+   "rd": "February 1",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "Declaration of Finances (visa)"
+   ],
+   "css_code": "N/A",
+   "quotes": [
+    {
+     "text": "Application Deadline: November 1",
+     "url": "https://undergrad.mercer.edu/mercer-scholarships/"
+    }
+   ],
+   "note": "No ED. Page does not label the year. EA/RD dates come from a search summary of the scholarships page; only the Nov 1 line was verified in fetched text."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://oie.mercer.edu/research/common-data-set.cfm",
+   "https://oie.mercer.edu/www/mu-oie/research/upload/CDS-2024-2025_complete-2.pdf",
+   "https://undergrad.mercer.edu/international-admissions/",
+   "https://undergrad.mercer.edu/mercer-scholarships/"
+  ],
+  "flags": [
+   "No need-based aid for internationals: DISQUALIFYING",
+   "No ED"
+  ]
+ },
+ {
+  "name": "Columbia College",
+  "unitid": 177065,
+  "state": "MO",
+  "cds": {
+   "year": "NOT FOUND",
+   "url": "https://www.ccis.edu/directory/institutional-research/",
+   "status": "NOT FOUND",
+   "section_urls": [],
+   "note": "School's IR pages (IR home, quick-facts) carry no CDS link; guessed _files/directory/institutional-research/cds-YYYY-YYYY(-pdf).pdf paths for 2023-24 to 2025-26 all 404. Search only surfaced 2013-14 and 2015-16 CDS files, too old to use."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": "No current CDS"
+  },
+  "c21_c22": {
+   "ed_offered": "NOT FOUND",
+   "ed2_offered": "NOT FOUND",
+   "ea_offered": "NOT FOUND",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": "No current CDS; no ED page found on the site"
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": "No current CDS"
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "No current CDS"
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Scholarships are awarded to both U.S. and international students.",
+     "url": "https://www.ccis.edu/tuition-financial-aid/aid-types/scholarships/traditional-students"
+    }
+   ],
+   "note": "Only merit scholarships for internationals are described; no need-based international aid statement found."
+  },
+  "round_guidance": {
+   "applies_to": "all internationals",
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "No round statement found; school appears to use rolling admission without ED (not confirmed)."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "NOT FOUND",
+   "ed2": "NOT FOUND",
+   "ea": "NOT FOUND",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [],
+   "css_code": "NOT FOUND",
+   "quotes": [],
+   "note": "Deadline pages did not render usable dates (how-to-apply URL 404)."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.ccis.edu/directory/institutional-research/",
+   "https://www.ccis.edu/directory/institutional-research/quick-facts",
+   "https://www.ccis.edu/tuition-financial-aid/aid-types/scholarships/traditional-students",
+   "https://www.ccis.edu/offices/international/admissions/scholarships.aspx",
+   "https://www.ccis.edu/admissions/how-to-apply"
+  ],
+  "flags": [
+   "Low value for this applicant: merit-only evidence, no ED found; CDS not located"
+  ]
+ },
+ {
+  "name": "Goucher College",
+  "unitid": 162654,
+  "state": "MD",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.goucher.edu/institutional-effectiveness/documents/Common-Data-Set-2025-2026.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": ""
+  },
+  "c1": {
+   "total_applied": 2808,
+   "total_admitted": 2300,
+   "total_applied_parts": [
+    1062,
+    1746
+   ],
+   "total_admitted_parts": [
+    825,
+    1475
+   ],
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": 25,
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.8191,
+   "note": "Residency table: applied and admitted rows left blank; enrolled row shows in-state 154, out-of-state 86, international 25, total 265."
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "N/A",
+   "ed_admits": "N/A",
+   "ed_admit_rate": null,
+   "note": "EA closing 11/15; ED box ticked No."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 88,
+   "avg_award": 50411,
+   "total_aid": 4436127,
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
+   "note": "Non-need-based box unticked although the website describes merit scholarships for internationals."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 57500,
+   "fees": 300,
+   "room_board": 18150,
+   "coa": 75950,
+   "gap": 25539,
+   "note": ""
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "You are required to demonstrate financial support of at least $30,000 USD per year",
+     "url": "https://www.goucher.edu/become/international-students/international-student-faq"
+    }
+   ],
+   "note": "International applicants must show at least $30,000/year of support; pages read describe merit scholarships for internationals, and no explicit need-blind/need-aware or meets-need statement was found."
+  },
+  "round_guidance": {
+   "applies_to": "all internationals",
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "If Goucher is one of your top choices, consider applying Early Action, a non-binding entrance plan.",
+     "url": "https://www.goucher.edu/become/international-students/"
+    }
+   ],
+   "summary": "No ED at Goucher; general suggestion to use non-binding EA if it is a top choice. Nothing aid-specific by round."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "November 15",
+   "rd": "January 15",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "International Student Declaration of Finances (ISDoF)"
+   ],
+   "css_code": "N/A",
+   "quotes": [
+    {
+     "text": "Application and supporting materials due November 15",
+     "url": "https://www.goucher.edu/become/international-students/"
+    }
+   ],
+   "note": "Year of the dates is not printed on the page; no ED."
+  },
+  "min_family_contribution": {
+   "amount": "at least $30,000 USD per year (support to be shown)",
+   "quotes": [
+    {
+     "text": "You are required to demonstrate financial support of at least $30,000 USD per year",
+     "url": "https://www.goucher.edu/become/international-students/international-student-faq"
+    }
+   ]
+  },
+  "sources_checked": [
+   "https://www.goucher.edu/institutional-effectiveness/documents/Common-Data-Set-2025-2026.pdf",
+   "https://www.goucher.edu/become/international-students/",
+   "https://www.goucher.edu/become/international-students/international-student-faq",
+   "https://www.goucher.edu/financial-aid/apply-for-financial-aid/prospective-undergraduate-students"
+  ],
+  "flags": [
+   "Requires proof of $30,000/yr support from internationals: incompatible with $4K-25K budget",
+   "No ED"
+  ]
+ },
+ {
+  "name": "Illinois Wesleyan University",
+  "unitid": 145646,
+  "state": "IL",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.iwu.edu/institutional-effectiveness/dataset/iwu-cds-2526-052726.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": ""
+  },
+  "c1": {
+   "total_applied": 10318,
+   "total_admitted": 5458,
+   "total_applied_parts": [
+    4417,
+    5873,
+    28
+   ],
+   "total_admitted_parts": [
+    1962,
+    3479,
+    17
+   ],
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.529,
+   "note": "Residency breakdown left blank except totals."
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "N/A",
+   "ed_admits": "N/A",
+   "ed_admit_rate": null,
+   "note": "EA closes 11/15, notification 12/15; no ED."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 72,
+   "avg_award": 44338,
+   "total_aid": 3192340,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": ""
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 61004,
+   "fees": 204,
+   "room_board": "BLANK IN CDS",
+   "coa": null,
+   "gap": null,
+   "note": "Combined food-and-housing row is blank; housing only $8,796 and food only $5,644 are given separately, so COA left null rather than summed."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "IWU practices a need-sensitive admissions policy for international students.",
+     "url": "https://www.iwu.edu/international/admission.html"
+    },
+    {
+     "text": "Once a student demonstrates the ability to contribute at least $30,000 USD per year, the application is then reviewed without further consideration of financial need,",
+     "url": "https://www.iwu.edu/admissions-test/new-admissions-test-pages/international-applicants.html"
+    }
+   ],
+   "note": "Need-sensitive: internationals must show $30,000/yr family contribution; the same page then calls review 'need-blind' above that line. No promise to meet full need."
+  },
+  "round_guidance": {
+   "applies_to": "all internationals",
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "Early Action: Apply by November 15 to receive your admissions decision by December",
+     "url": "https://www.iwu.edu/admissions-test/new-admissions-test-pages/international-applicants.html"
+    }
+   ],
+   "summary": "No ED. International applicants are offered non-binding EA or RD; no round-specific aid statement."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "November 15",
+   "rd": "March 15",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "CSS Profile (optional, preferred by March 1)",
+    "Family Financial Statement"
+   ],
+   "css_code": "1320",
+   "quotes": [
+    {
+     "text": "Early Action: Apply by November 15 to receive your admissions decision by December",
+     "url": "https://www.iwu.edu/admissions-test/new-admissions-test-pages/international-applicants.html"
+    },
+    {
+     "text": "CSS institution code is 1320 for submission.",
+     "url": "https://www.iwu.edu/international/admission-faq.html"
+    }
+   ],
+   "note": "Pages undated."
+  },
+  "min_family_contribution": {
+   "amount": "$30,000 USD per year",
+   "quotes": [
+    {
+     "text": "Once a student demonstrates the ability to contribute at least $30,000 USD per year, the application is then reviewed without further consideration of financial need,",
+     "url": "https://www.iwu.edu/admissions-test/new-admissions-test-pages/international-applicants.html"
+    }
+   ]
+  },
+  "sources_checked": [
+   "https://www.iwu.edu/institutional-effectiveness/dataset/",
+   "https://www.iwu.edu/institutional-effectiveness/dataset/iwu-cds-2526-052726.pdf",
+   "https://www.iwu.edu/admissions-test/new-admissions-test-pages/international-applicants.html",
+   "https://www.iwu.edu/international/admission.html",
+   "https://www.iwu.edu/international/admission-faq.html"
+  ],
+  "flags": [
+   "Minimum family contribution $30,000/yr exceeds applicant's budget",
+   "No ED"
+  ]
+ },
+ {
+  "name": "Cornell College",
+  "unitid": 153162,
+  "state": "IA",
+  "cds": {
+   "year": "2024-25",
+   "url": "https://www.cornellcollege.edu/institutional-research/pdf/cdsets/2024-25-Common-Data-Set.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Newest CDS on the school's CDS page is 2024-25."
+  },
+  "c1": {
+   "total_applied": 2522,
+   "total_admitted": 2015,
+   "total_applied_parts": [
+    1205,
+    1240,
+    77,
+    0
+   ],
+   "total_admitted_parts": [
+    984,
+    961,
+    70,
+    0
+   ],
+   "intl_applied": 387,
+   "intl_admitted": 139,
+   "intl_enrolled": 11,
+   "intl_admit_rate": 0.3592,
+   "overall_admit_rate": 0.799,
+   "note": "Residency columns: Total, In-State, Out-of-State, International, Unknown; international is the 4th numeric column (applied 2522 = 309 + 1826 + 387)."
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": "N/A",
+   "ed_admits": "N/A",
+   "ed_admit_rate": null,
+   "note": "Tick sits in the No column for both ED and EA (read from text alignment)."
+  },
+  "h6": {
+   "need_based_available": false,
+   "non_need_available": true,
+   "aided_count": 35,
+   "avg_award": 46396,
+   "total_aid": 1623852,
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
+   "note": "Only the non-need-based box is ticked for nonresidents."
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 54056,
+   "fees": 720,
+   "room_board": 12064,
+   "coa": 66840,
+   "gap": 20444,
+   "note": "CDS G1 says FULL 2025-2026 year."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Scholarship consideration: Automatic, $35,000 - $40,000 per year",
+     "url": "https://www.cornellcollege.edu/admissions/apply-to-cornell/international/index.shtml"
+    }
+   ],
+   "note": "International page offers automatic merit scholarships and a Statement of Financial Support; CDS H6 ticks only non-need-based aid for nonresidents. No need-based aid statement for internationals found."
+  },
+  "round_guidance": {
+   "applies_to": "all internationals",
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "No ED/EA and no round statement; rolling-style admission with automatic merit scholarship."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "None",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "Statement of Financial Support"
+   ],
+   "css_code": "N/A",
+   "quotes": [],
+   "note": "No ED plan; no deadline text verified on the fetched international page."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.cornellcollege.edu/institutional-research/institutional-profile/common-data-sets.shtml",
+   "https://www.cornellcollege.edu/institutional-research/pdf/cdsets/2024-25-Common-Data-Set.pdf",
+   "https://www.cornellcollege.edu/admissions/apply-to-cornell/international/index.shtml",
+   "https://www.cornellcollege.edu/admissions/apply-to-cornell/index.shtml"
+  ],
+  "flags": [
+   "No ED; merit-only for internationals apparently (CDS H6)"
+  ]
+ },
+ {
+  "name": "Agnes Scott College",
+  "unitid": 138600,
+  "state": "GA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.agnesscott.edu/assets/documents/institutional-research/cds_2025_2026.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": ""
+  },
+  "c1": {
+   "total_applied": 2070,
+   "total_admitted": 1315,
+   "intl_applied": 408,
+   "intl_admitted": 75,
+   "intl_enrolled": 3,
+   "intl_admit_rate": 0.1838,
+   "overall_admit_rate": 0.6353,
+   "note": "Women's college; only the women row and the total are filled."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 8,
+   "ed_admits": 6,
+   "ed_admit_rate": 0.75,
+   "note": "Single ED plan closing 11/1; no 'other' ED date. Very small ED pool."
+  },
+  "h6": {
+   "need_based_available": false,
+   "non_need_available": true,
+   "aided_count": 12,
+   "avg_award": 36568,
+   "total_aid": 438821,
+   "h7_forms": [],
+   "note": "Only the non-need-based box is ticked for nonresidents."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 53256,
+   "fees": 600,
+   "room_board": 14079,
+   "coa": 67935,
+   "gap": 31367,
+   "note": "First-year column; fees $350 for continuing undergraduates."
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Agnes Scott College does not offer need-based financial assistance to international students.",
+     "url": "https://www.agnesscott.edu/admission/undergraduate-admission/international-students/index.html"
+    }
+   ],
+   "note": "Merit only (Agnes Scott $100K+ Promise, at least $25,000/yr for Fall 2027)."
+  },
+  "round_guidance": {
+   "applies_to": "all internationals",
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "You will be considered for all merit-based scholarships, and you will receive your admission decision within a month.",
+     "url": "https://www.agnesscott.edu/admission/undergraduate-admission/international-students/index.html"
+    }
+   ],
+   "summary": "No round-based aid statement; no need-based aid for internationals in any round. No ED II exists (ED I Nov 1 only; EA I, EA II, RD)."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1",
+   "ed2": "None",
+   "ea": "November 15 (EA I), January 16 (EA II)",
+   "rd": "March 15",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "None: CSS Profile and ISAFA not accepted"
+   ],
+   "css_code": "N/A",
+   "quotes": [
+    {
+     "text": "Application Deadlines for Fall 2027",
+     "url": "https://www.agnesscott.edu/admission/undergraduate-admission/international-students/index.html"
+    },
+    {
+     "text": "Admission application: November 1",
+     "url": "https://www.agnesscott.edu/admission/undergraduate-admission/international-students/index.html"
+    }
+   ],
+   "note": "No ED II."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.agnesscott.edu/institutionalresearch/common-data-set.html",
+   "https://www.agnesscott.edu/assets/documents/institutional-research/cds_2025_2026.pdf",
+   "https://www.agnesscott.edu/admission/undergraduate-admission/international-students/index.html"
+  ],
+  "flags": [
+   "DISQUALIFYING: no need-based aid for internationals",
+   "No ED II"
+  ]
+ },
+ {
+  "name": "University of Vermont",
+  "unitid": 231174,
+  "state": "VT",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.uvm.edu/d10-files/documents/2026-06/CDS_2025-2026_C.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": ""
+  },
+  "c1": {
+   "total_applied": 25434,
+   "total_admitted": 18576,
+   "total_applied_parts": [
+    9633,
+    15801
+   ],
+   "total_admitted_parts": [
+    6689,
+    11887
+   ],
+   "intl_applied": 1281,
+   "intl_admitted": 390,
+   "intl_enrolled": 40,
+   "intl_admit_rate": 0.3044,
+   "overall_admit_rate": 0.7304,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 396,
+   "ed_admits": 363,
+   "ed_admit_rate": 0.9167,
+   "note": "CDS lists only one ED closing date (Nov 1) but the school's deadlines page lists ED I and ED II (Jan 15, 2027); ED counts may not include ED II."
+  },
+  "h6": {
+   "need_based_available": false,
+   "non_need_available": true,
+   "aided_count": 119,
+   "avg_award": 39655,
+   "total_aid": 4718945,
+   "h7_forms": [],
+   "note": "Only the non-need-based box is ticked for nonresidents; H7 tick not legible."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 46655,
+   "fees": 3058,
+   "room_board": "BLANK IN CDS",
+   "coa": null,
+   "gap": null,
+   "note": "Out-of-state/nonresident tuition. Combined food-and-housing blank; housing only $9,614 and food only $5,040 listed."
+  },
+  "policy": {
+   "need_status": "need-blind",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Admission decisions are made without regard to family financial circumstances.",
+     "url": "https://www.uvm.edu/admissions/undergraduate/how-apply-international-students"
+    },
+    {
+     "text": "International students at the University of Vermont are eligible for merit scholarships of up to $30,000 per year.",
+     "url": "https://www.uvm.edu/admissions/undergraduate/how-apply-international-students"
+    }
+   ],
+   "note": "Admission is need-blind but pages offer internationals only merit scholarships; CDS H6 ticks only non-need-based aid; need-based aid process is FAFSA-based."
+  },
+  "round_guidance": {
+   "applies_to": "all internationals",
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "Merit scholarships will be awarded to eligible Early Decision II applicants at the time of admissions decision.",
+     "url": "https://www.uvm.edu/admissions/undergraduate/application-deadlines"
+    }
+   ],
+   "summary": "No statement on rounds for aided internationals; merit scholarship is awarded automatically in any round, need-based aid is FAFSA-based."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1, 2026",
+   "ed2": "January 15, 2027",
+   "ea": "November 1, 2026",
+   "rd": "January 15, 2027",
+   "aid_deadline_ed2": "February 1, 2027 (FAFSA, domestic)",
+   "aid_forms": [
+    "Proof of funding (bank statement)"
+   ],
+   "css_code": "N/A",
+   "quotes": [
+    {
+     "text": "Early Decision II Deadlines",
+     "url": "https://www.uvm.edu/admissions/undergraduate/application-deadlines"
+    },
+    {
+     "text": "January 15, 2027",
+     "url": "https://www.uvm.edu/admissions/undergraduate/application-deadlines"
+    },
+    {
+     "text": "January 15: Early Decision II, Regular Decision applications due",
+     "url": "https://www.uvm.edu/admissions/undergraduate/how-apply-international-students"
+    }
+   ],
+   "note": "Need-based aid forms (FAFSA) are not available to internationals."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": [
+    {
+     "text": "To complete your application, you must show the minimum expenses for one year of study.",
+     "url": "https://www.uvm.edu/admissions/undergraduate/how-apply-international-students"
+    }
+   ]
+  },
+  "sources_checked": [
+   "https://www.uvm.edu/oira/common-data-set",
+   "https://www.uvm.edu/d10-files/documents/2026-06/CDS_2025-2026_C.pdf",
+   "https://www.uvm.edu/admissions/undergraduate/application-deadlines",
+   "https://www.uvm.edu/admissions/undergraduate/how-apply-international-students",
+   "https://www.uvm.edu/studentfinancialservices/financial-aid-deadlines-and-process-info",
+   "https://www.uvm.edu/studentfinancialservices/scholarships-prospective-out-state-resident-and-international-students"
+  ],
+  "flags": [
+   "Internationals: merit only, no need-based aid evident",
+   "Must show proof of full one-year expenses"
+  ]
  }
 ]

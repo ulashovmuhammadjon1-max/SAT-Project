@@ -119,5 +119,581 @@
    "https://denison.edu/campus/finances/faq-for-financial-aid"
   ],
   "flags": []
+ },
+ {
+  "name": "University of Rochester",
+  "unitid": 195030,
+  "state": "NY",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.rochester.edu/provost/wp-content/uploads/2026/06/CDS-2025-26-completed-for-web.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Version updated June 9, 2026 (an earlier April 2026 version also exists)."
+  },
+  "c1": {
+   "total_applied": 21609,
+   "total_admitted": 9056,
+   "total_applied_parts": [
+    10660,
+    10932,
+    17
+   ],
+   "total_admitted_parts": [
+    4142,
+    4904,
+    10
+   ],
+   "intl_applied": 7998,
+   "intl_admitted": 1453,
+   "intl_enrolled": 253,
+   "intl_admit_rate": 0.1817,
+   "overall_admit_rate": 0.4191,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 1129,
+   "ed_admits": 472,
+   "ed_admit_rate": 0.4181,
+   "note": "ED counts combine ED I + ED II (other ED closing date 1/5)."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 510,
+   "avg_award": 40057,
+   "total_aid": 20428748,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": ""
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 71750,
+   "fees": 1622,
+   "room_board": 21572,
+   "coa": 94944,
+   "gap": 54887,
+   "note": ""
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "We are committed to meeting the full demonstrated need of all admitted students regardless of citizenship.",
+     "url": "https://admissions.rochester.edu/applying/international-students/"
+    },
+    {
+     "text": "Financial need is a contributing factor, however, for international applicants. As a result, admission is highly selective for students with financial need.",
+     "url": "https://admissions.rochester.edu/applying/international-students/"
+    }
+   ],
+   "note": "Need is a factor in admission for internationals."
+  },
+  "round_guidance": {
+   "category": "AID_SAME_ALL_ROUNDS",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "applies_to": "all aid applicants",
+   "quotes": [
+    {
+     "text": "Early decision applicants receive the same consideration for financial aid as regular decision applicants.",
+     "url": "https://admissions.rochester.edu/applying/dates-and-deadlines/"
+    }
+   ],
+   "summary": "General statement that ED and RD applicants get the same aid consideration; nothing specific to aided internationals, though international admission is stated to be highly selective for those with need."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1",
+   "ed2": "January 5",
+   "ea": "None",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "January 15 (supplemental materials for ED II); FAFSA and CSS Profile by December 1 for ED students",
+   "aid_forms": [
+    "CSS Profile",
+    "FAFSA"
+   ],
+   "css_code": "2928",
+   "quotes": [
+    {
+     "text": "You must submit your application by November 1 (ED I) or January 5 (ED II).",
+     "url": "https://admissions.rochester.edu/applying/dates-and-deadlines/"
+    },
+    {
+     "text": "Early Decision II – January 15",
+     "url": "https://admissions.rochester.edu/applying/dates-and-deadlines/"
+    },
+    {
+     "text": "Submit your Profile to the University school code 2928.",
+     "url": "https://admissions.rochester.edu/applying/international-students/"
+    }
+   ],
+   "note": "Page does not state the year explicitly; the page is live for the current cycle. Internationals submit CSS Profile (aid) or IFSF (no aid)."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.rochester.edu/provost/wp-content/uploads/2026/06/CDS-2025-26-completed-for-web.pdf",
+   "https://admissions.rochester.edu/applying/international-students/",
+   "https://admissions.rochester.edu/applying/international-students/international-faqs/",
+   "https://admissions.rochester.edu/applying/dates-and-deadlines/"
+  ],
+  "flags": []
+ },
+ {
+  "name": "Saint Michael's College",
+  "unitid": 231059,
+  "state": "VT",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.smcvt.edu/wp-content/uploads/2026/06/CDS_2025-2026-Highlights-20260601-smcvtedu.pdf",
+   "status": "PARTIAL",
+   "section_urls": [],
+   "note": "School publishes a 'Highlights' CDS: C21-C22 is shown only as 'n/a' and the C1 residency table is absent."
+  },
+  "c1": {
+   "total_applied": 1748,
+   "total_admitted": 1569,
+   "intl_applied": "NOT REPORTED",
+   "intl_admitted": "NOT REPORTED",
+   "intl_enrolled": "NOT REPORTED",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.8976,
+   "note": "Highlights CDS has no residency breakdown."
+  },
+  "c21_c22": {
+   "ed_offered": "NOT REPORTED",
+   "ed2_offered": "NOT REPORTED",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "NOT REPORTED",
+   "ed_admits": "NOT REPORTED",
+   "ed_admit_rate": null,
+   "note": "Highlights CDS shows n/a for C21-C22. School's own admission page lists Early Action (Nov 1) and Regular (Feb 1) only; no ED offered per that page."
+  },
+  "h6": {
+   "need_based_available": false,
+   "non_need_available": true,
+   "aided_count": 40,
+   "avg_award": 43399,
+   "total_aid": 1735977,
+   "h7_forms": [
+    "Admission application & other"
+   ],
+   "note": "H6 checks only non-need-based aid for nonresidents."
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 49950,
+   "fees": 2600,
+   "room_board": 18440,
+   "coa": 70990,
+   "gap": 27591,
+   "note": "CDS G1 is labelled Academic Year 2025-2026."
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Saint Michael’s College offers a generous institutional scholarship for international students, which all applicants receive.",
+     "url": "https://www.smcvt.edu/admission-aid/applysmc/"
+    },
+    {
+     "text": "For international and U.S. territory students, tuition after institutional scholarships will be $22,500 per year.",
+     "url": "https://www.smcvt.edu/admission-aid/financial-aid/st-mikes-flagship-match/"
+    }
+   ],
+   "note": "International aid is a flat merit-style scholarship; CDS H6 lists only non-need-based aid. FAFSA is for US applicants."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all applicants",
+   "quotes": [
+    {
+     "text": "Submit your application by November 1 to be eligible for additional scholarships reserved exclusively for early action applicants.",
+     "url": "https://www.smcvt.edu/admission-aid/apply/first-year-students/"
+    }
+   ],
+   "summary": "No ED at all; only EA (Nov 1) and RD (Feb 1). Extra scholarships are reserved for EA applicants, but nothing is said about aided internationals."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "November 1",
+   "rd": "February 1",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "FAFSA (US applicants)"
+   ],
+   "css_code": "N/A",
+   "quotes": [
+    {
+     "text": "Early Action Deadline – November 1st",
+     "url": "https://www.smcvt.edu/admission-aid/apply/first-year-students/"
+    },
+    {
+     "text": "Regular Deadline – February 1st",
+     "url": "https://www.smcvt.edu/admission-aid/apply/first-year-students/"
+    }
+   ],
+   "note": "No ED plan found; cycle year not printed on the page."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.smcvt.edu/wp-content/uploads/2026/06/CDS_2025-2026-Highlights-20260601-smcvtedu.pdf",
+   "https://www.smcvt.edu/admission-aid/applysmc/",
+   "https://www.smcvt.edu/admission-aid/apply/first-year-students/",
+   "https://www.smcvt.edu/admission-aid/financial-aid/st-mikes-flagship-match/"
+  ],
+  "flags": [
+   "No Early Decision; not usable as an ED II choice. International aid is merit-style, not need-based."
+  ]
+ },
+ {
+  "name": "American University",
+  "unitid": 131159,
+  "state": "DC",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.american.edu/provost/oira/upload/CDS-PDF-2025-2026_PDF_American-University_WEB_FINAL_04-23-26.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "CDS C21 header says 'Fall 2024 entering class' for the ED counts, likely a template carry-over; counts are as printed."
+  },
+  "c1": {
+   "total_applied": 20960,
+   "total_admitted": 13741,
+   "intl_applied": 1297,
+   "intl_admitted": 655,
+   "intl_enrolled": 36,
+   "intl_admit_rate": 0.505,
+   "overall_admit_rate": 0.6556,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 392,
+   "ed_admits": 316,
+   "ed_admit_rate": 0.8061,
+   "note": "ED counts combine ED I + ED II (other ED closing date 1/15). EA closing 11/1."
+  },
+  "h6": {
+   "need_based_available": false,
+   "non_need_available": true,
+   "aided_count": 56,
+   "avg_award": 35353,
+   "total_aid": 2050501,
+   "h7_forms": [
+    "Institution's own financial aid form",
+    "Other: bank letter and AU CFIS form"
+   ],
+   "note": "H6 checks only non-need-based aid for nonresidents."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 62680,
+   "fees": 1972,
+   "room_board": "NOT REPORTED",
+   "coa": null,
+   "gap": null,
+   "note": "CDS gives only housing-only $13,112 and food-only $6,584 (first-year) with no combined food-and-housing line, so room_board/COA/gap are left unset; housing+food would be 19,696 (COA 84,348) if summed."
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [],
+   "note": "Based only on CDS H6 (need-based box unchecked for nonresidents). american.edu admissions pages returned 403 to tools/fetch.py (browser fallback also tried) and a Wayback attempt returned 502, so the international pages could not be read; search snippets are not quotable. Not worked around."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all applicants",
+   "quotes": [],
+   "summary": "Could not read the international admission/aid pages (403), so no round statement could be recorded. Not a finding that none exists."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "November 1",
+   "ed2": "January 15",
+   "ea": "November 1",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [
+    "Institution's own financial aid form",
+    "bank letter and AU CFIS form"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Other early decision plan closing date: 1 15",
+     "url": "https://www.american.edu/provost/oira/upload/CDS-PDF-2025-2026_PDF_American-University_WEB_FINAL_04-23-26.pdf"
+    }
+   ],
+   "note": "Dates are from the 2025-26 CDS only; school pages blocked."
+  },
+  "min_family_contribution": {
+   "amount": "NOT FOUND",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.american.edu/provost/oira/upload/CDS-PDF-2025-2026_PDF_American-University_WEB_FINAL_04-23-26.pdf",
+   "https://www.american.edu/admissions/international/",
+   "https://www.american.edu/admissions/international/instructions.cfm",
+   "https://www.american.edu/admissions/first-year/decision-plans-and-deadlines.cfm",
+   "https://www.american.edu/admissions/first-year/early-decision.cfm",
+   "https://www.american.edu/financialaid/cost-of-attendance/upload/20260716-investing-in-your-future_27-28.pdf"
+  ],
+  "flags": [
+   "american.edu admissions HTML pages return 403; international aid/round policy unread. Search-result snippets suggest AU is need-aware for internationals and does not accept CSS Profile/FAFSA from them, unverified."
+  ]
+ },
+ {
+  "name": "Boston University",
+  "unitid": 164988,
+  "state": "MA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.bu.edu/asir/files/2026/07/CDS-2025-2026-updated.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Updated July 2026 full PDF; the H6 count prints as '$231' (a count, since 231 x $56,639 is about $13.08M)."
+  },
+  "c1": {
+   "total_applied": 76776,
+   "total_admitted": 9853,
+   "total_applied_parts": [
+    30474,
+    46302
+   ],
+   "total_admitted_parts": [
+    4070,
+    5783
+   ],
+   "intl_applied": 15794,
+   "intl_admitted": 2521,
+   "intl_enrolled": 714,
+   "intl_admit_rate": 0.1596,
+   "overall_admit_rate": 0.1283,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 6907,
+   "ed_admits": 2165,
+   "ed_admit_rate": 0.3135,
+   "note": "ED counts combine ED I + ED II (other ED closing date January 5)."
+  },
+  "h6": {
+   "need_based_available": false,
+   "non_need_available": true,
+   "aided_count": 231,
+   "avg_award": 56639,
+   "total_aid": 13083636,
+   "h7_forms": [
+    "International Student's Certification of Finances"
+   ],
+   "note": "H6 checks only non-need-based aid for nonresidents."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 69870,
+   "fees": 1502,
+   "room_board": 19970,
+   "coa": 91342,
+   "gap": 34703,
+   "note": ""
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "BU Financial Assistance is unable to offer need-based University scholarship or grant aid to international students, except through select partner organizations.",
+     "url": "https://www.bu.edu/finaid/undergraduate-students/international/"
+    }
+   ],
+   "note": "International aid is merit scholarships only (apply by Dec 1)."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II"
+   ],
+   "ed2_specific": false,
+   "applies_to": "all applicants",
+   "quotes": [
+    {
+     "text": "Please note that only US citizens and permanent residents are eligible for need-based financial aid.",
+     "url": "https://www.bu.edu/admissions/apply/early-decision/"
+    }
+   ],
+   "summary": "No round advice for aided internationals because they get no need-based aid in any round; ED page says its 100%-of-need promise is for US citizens/permanent residents."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "November 2",
+   "ed2": "January 5",
+   "ea": "None",
+   "rd": "January 5",
+   "aid_deadline_ed2": "N/A for internationals (CSS/FAFSA are US citizens and permanent residents only)",
+   "aid_forms": [
+    "International Student's Certification of Finances"
+   ],
+   "css_code": "N/A",
+   "quotes": [
+    {
+     "text": "Early Decision 2 is a great choice if you also know BU is your top choice",
+     "url": "https://www.bu.edu/admissions/apply/early-decision/"
+    },
+    {
+     "text": "**US citizens and permanent residents only.",
+     "url": "https://www.bu.edu/admissions/apply/deadlines/"
+    },
+    {
+     "text": "Other early decision plan closing date January 5",
+     "url": "https://www.bu.edu/asir/files/2026/07/CDS-2025-2026-updated.pdf"
+    }
+   ],
+   "note": "Deadlines page shows Class of 2030 / Fall 2026-cycle dates: ED application Nov 2, ED2 application Jan 5, notification Feb 8."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.bu.edu/asir/bu-facts/common-data-set",
+   "https://www.bu.edu/asir/files/2026/07/CDS-2025-2026-updated.pdf",
+   "https://www.bu.edu/finaid/undergraduate-students/international/",
+   "https://www.bu.edu/admissions/apply/early-decision/",
+   "https://www.bu.edu/admissions/apply/deadlines/",
+   "https://www.bu.edu/admissions/apply/international/"
+  ],
+  "flags": [
+   "BU gives international students no need-based aid; merit only."
+  ]
+ },
+ {
+  "name": "Juniata College",
+  "unitid": 213251,
+  "state": "PA",
+  "cds": {
+   "year": "NOT FOUND",
+   "url": "https://www.juniata.edu/offices/research/common-data-set.php",
+   "status": "UNREADABLE",
+   "section_urls": [],
+   "note": "juniata.edu returns 403 to tools/fetch.py (curl and browser fallback) for every page and PDF tried; Wayback returned 502. Not worked around."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": "CDS unreadable."
+  },
+  "c21_c22": {
+   "ed_offered": "NOT FOUND",
+   "ed2_offered": "NOT FOUND",
+   "ea_offered": "NOT FOUND",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": "CDS unreadable."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": "CDS unreadable."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "CDS unreadable."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [],
+   "note": "All juniata.edu pages blocked (403)."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all applicants",
+   "quotes": [],
+   "summary": "Could not read any Juniata page, so no round statement was recorded; this is not a finding that none exists."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "NOT FOUND",
+   "ed2": "NOT FOUND",
+   "ea": "NOT FOUND",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [],
+   "css_code": "NOT FOUND",
+   "quotes": [],
+   "note": "Site blocked."
+  },
+  "min_family_contribution": {
+   "amount": "NOT FOUND",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.juniata.edu/offices/research/common-data-set.php",
+   "https://www.juniata.edu/offices/research/media/CDS_2025-2026.pdf",
+   "https://www.juniata.edu/offices/research/media/CDS_2024-2025.pdf",
+   "https://www.juniata.edu/admission/international/index.php",
+   "https://www.juniata.edu/",
+   "https://web.archive.org/web/2026/https://www.juniata.edu/offices/research/common-data-set.php"
+  ],
+  "flags": [
+   "juniata.edu blocks automated fetching (403); needs manual check."
+  ]
  }
 ]

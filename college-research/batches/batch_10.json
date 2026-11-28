@@ -680,5 +680,688 @@
   "flags": [
    "No ED II. No stated need-based aid path for internationals beyond merit scholarship / $4,000 housing grant."
   ]
+ },
+ {
+  "name": "Goshen College",
+  "unitid": 150668,
+  "state": "IN",
+  "cds": {
+   "year": "NOT FOUND",
+   "url": "",
+   "status": "NOT FOUND",
+   "section_urls": [],
+   "note": "Goshen's Fact Book page (goshen.edu/about/gc-fact-book-institutional-research/) offers only a 2024 Fact Book PDF; goshen.edu/ir/?p=407 redirects to a news story; searches found no Goshen CDS."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": "No CDS."
+  },
+  "c21_c22": {
+   "ed_offered": "NOT FOUND",
+   "ed2_offered": "NOT FOUND",
+   "ea_offered": "NOT FOUND",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": "No CDS. Admissions pages mention no ED or EA plan; only application deadlines and scholarship priority dates."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": "No CDS. International page says Goshen College Financial Affordability Form."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "No CDS."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "To be considered, international applicants must be admitted before submitting a Goshen College Financial Affordability Form.",
+     "url": "https://www.goshen.edu/financial-aid/international-students/"
+    },
+    {
+     "text": "not all students will be awarded the full amount of financial aid needed due to the limited availability of funding.",
+     "url": "https://www.goshen.edu/financial-aid/international-students/"
+    }
+   ],
+   "note": "Need-based aid is considered only after admission (admission decided first), which is need-blind in sequence but no full-need guarantee; need_status inferred, mark as unconfirmed."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all internationals",
+   "quotes": [],
+   "summary": "International pages describe a single rolling process with need aid assessed after admission; no ED/rounds statement."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "None found",
+   "ed2": "None found",
+   "ea": "None found",
+   "rd": "May 1 (international fall applications and supporting materials)",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [
+    "Goshen College Financial Affordability Form",
+    "certified bank statements"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Candidates planning to attend in August (Fall) need to submit their applications and all supporting materials by May 1.",
+     "url": "https://www.goshen.edu/admissions/international-students/"
+    }
+   ],
+   "note": "First-year page: Dec 15 priority deadline for achievement scholarships, Jan 1 achievement scholarship application deadline."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.goshen.edu/about/gc-fact-book-institutional-research/",
+   "https://www.goshen.edu/ir/?p=407",
+   "https://www.goshen.edu/financial-aid/international-students/",
+   "https://www.goshen.edu/admissions/international-students/",
+   "https://www.goshen.edu/admissions/first-year/",
+   "https://www.goshen.edu/about/quick-facts/"
+  ],
+  "flags": [
+   "No CDS found. No ED/EA found. International academic scholarship up to $20,000/yr plus limited need-based aid assessed after admission."
+  ]
+ },
+ {
+  "name": "University of Mississippi",
+  "unitid": 176017,
+  "state": "MS",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://olemiss.box.com/shared/static/6bzcp3bynrhjvncy710c5n4ia9206jd7.pdf",
+   "status": "PARTIAL",
+   "section_urls": [],
+   "note": "CDS is a fillable PDF; text extraction drops many form fields. From the PDF's own form fields: AD_EDEC=No (no early decision), AD_EACT=No (no early action), INTL_NN checked and INTL_NB unchecked (H6 non-need-based only), G1 tuition/fee fields empty, H7 other form: International Student's Certification of Finances. The IR page's 2025-2026 link points to this Box file."
+  },
+  "c1": {
+   "total_applied": 37621,
+   "total_admitted": 36635,
+   "intl_applied": 439,
+   "intl_admitted": 429,
+   "intl_enrolled": 55,
+   "intl_admit_rate": 0.9772,
+   "overall_admit_rate": 0.9738,
+   "note": "Residency table columns: in-state 4307, out-of-state 32875, international 439; total 37621."
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": "NOT REPORTED",
+   "ed_admits": "NOT REPORTED",
+   "ed_admit_rate": null,
+   "note": "Values read from PDF form fields (not in extracted text): early decision No, early action No."
+  },
+  "h6": {
+   "need_based_available": false,
+   "non_need_available": true,
+   "aided_count": 167,
+   "avg_award": 28611,
+   "total_aid": 4777977,
+   "h7_forms": [
+    "International Student's Certification of Finances"
+   ],
+   "note": "Form fields: only the non-need-based box is checked."
+  },
+  "g1": {
+   "year_of_costs": "NOT REPORTED",
+   "tuition": "NOT REPORTED",
+   "fees": "NOT REPORTED",
+   "room_board": "NOT REPORTED",
+   "coa": null,
+   "gap": null,
+   "note": "G1 is left blank in the CDS (public university; international tuition fields empty)."
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Admitted international undergraduate students are automatically considered for International Academic Excellence and SAT/ACT scholarships!",
+     "url": "https://olemiss.edu/global/international-students-oge/scholarships-international-students/"
+    }
+   ],
+   "note": "Awards are fixed-amount merit scholarships by GPA/test score; CDS H6 shows non-need-based aid only."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all internationals",
+   "quotes": [],
+   "summary": "No ED or EA exists; international scholarships are automatic merit awards with no round-based guidance."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "None",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [
+    "International Student's Certification of Finances"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [],
+   "note": "Application-process page says scholarship and competitive programs applications are due January 10."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://olemiss.edu/irep/institutional-research/common-data/",
+   "https://olemiss.box.com/shared/static/6bzcp3bynrhjvncy710c5n4ia9206jd7.pdf",
+   "https://olemiss.edu/global/international-students-oge/scholarships-international-students/",
+   "https://olemiss.edu/admissions/undergraduate-admissions/application-process/"
+  ],
+  "flags": [
+   "No ED/EA; no need-based aid for internationals (merit only); admits ~98% of international applicants."
+  ]
+ },
+ {
+  "name": "DePauw University",
+  "unitid": 150400,
+  "state": "IN",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.depauw.edu/files/resources/depauw-cds-c-2526-4.pdf",
+   "status": "PARTIAL",
+   "section_urls": [
+    "https://www.depauw.edu/files/resources/depauw-cds-g-2526.pdf",
+    "https://www.depauw.edu/files/resources/depauw-cds-h-2526-2.pdf",
+    "https://www.depauw.edu/files/resources/depauw-cds-all-sections-2526.pdf"
+   ],
+   "note": "Published as section PDFs (C, G, H) from the CDS page. The all-sections PDF has slightly different C1 counts (males 3343 / females 3423 / unknown 6 applied) than the revised Section C file (3347 / 3426 / 0); Section C (-4) is used. Residency breakdown, ED counts are blank; G1 left blank because 2026-27 costs not yet available (rendered page checked: 'available Spring 2026')."
+  },
+  "c1": {
+   "total_applied": 6773,
+   "total_admitted": 3794,
+   "total_applied_parts": [
+    3347,
+    3426,
+    0
+   ],
+   "total_admitted_parts": [
+    1750,
+    2044,
+    0
+   ],
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.5602,
+   "note": "Residency table left empty. Parts are men, women, unknown."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "BLANK IN CDS",
+   "ed_admits": "BLANK IN CDS",
+   "ed_admit_rate": null,
+   "note": "ED I closes 11/1 (notified 12/15); ED II closes 12/15 (notified 2/15); EA closes 11/1. EA restrictive box not legible in extraction; school lists EA I and EA II with no restriction mentioned."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 385,
+   "avg_award": 41241,
+   "total_aid": 15877883,
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
+   "note": "CDS H7 says own form; the school's international pages say the DePauw Certification of Finances only (no CSS Profile, no ISFAA)."
+  },
+  "g1": {
+   "year_of_costs": "NOT REPORTED",
+   "tuition": "NOT REPORTED",
+   "fees": "NOT REPORTED",
+   "room_board": "NOT REPORTED",
+   "coa": null,
+   "gap": null,
+   "note": "G1 is blank: CDS says 2026-27 costs of attendance not yet available (Spring 2026)."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "PARTIAL",
+   "quotes": [
+    {
+     "text": "DePauw offers a limited amount of need-based assistance for international students.",
+     "url": "https://www.depauw.edu/admission-aid/apply/international-applicants/international-students/faqs/"
+    },
+    {
+     "text": "the admission committee will take into consideration the financial need of  those students who present some academic risk or concern.",
+     "url": "https://www.depauw.edu/academics/catalog/admission/"
+    }
+   ],
+   "note": "General policy is mostly need-blind review with need considered for borderline academic cases; international need-based aid described as limited."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "aided internationals",
+   "quotes": [
+    {
+     "text": "Financial aid application deadlines correspond with the admission deadlines. Financial aid packages are awarded at the time of admission.",
+     "url": "https://www.depauw.edu/admission-aid/apply/international-applicants/international-students/scholarships-and-financial-aid-for-international-students/"
+    }
+   ],
+   "summary": "No statement that any round is better or worse for aided internationals; aid deadlines simply match admission deadlines in each round and packages come with the admission decision."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "Nov. 1",
+   "ed2": "Dec. 15",
+   "ea": "Nov. 1 (EA I), Dec. 15 (EA II)",
+   "rd": "Feb. 1",
+   "aid_deadline_ed2": "December 15 (aid deadlines correspond with admission deadlines; materials due Dec. 22)",
+   "aid_forms": [
+    "DePauw University Student Certification of Finances"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision and Early Action 2, for those applying for need-based financial aid",
+     "url": "https://www.depauw.edu/academics/catalog/admission/"
+    },
+    {
+     "text": "No other forms (such as the International Student Financial Aid Application or CSS Profile) will be accepted.",
+     "url": "https://www.depauw.edu/admission-aid/apply/international-applicants/application-checklist/"
+    }
+   ],
+   "note": "Round table on international checklist: ED II apply by Dec. 15, materials due Dec. 22, notified Jan. 15, deposit due Feb. 15. The catalog page says all need-aid applicants must submit the CSS Profile; the international pages say CSS is not accepted from internationals (domestic vs international)."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.depauw.edu/offices/institutional-research/common-data-set/",
+   "https://www.depauw.edu/files/resources/depauw-cds-all-sections-2526.pdf",
+   "https://www.depauw.edu/files/resources/depauw-cds-c-2526-4.pdf",
+   "https://www.depauw.edu/files/resources/depauw-cds-g-2526.pdf",
+   "https://www.depauw.edu/files/resources/depauw-cds-h-2526-2.pdf",
+   "https://www.depauw.edu/admission-aid/apply/international-applicants/application-checklist/",
+   "https://www.depauw.edu/admission-aid/apply/international-applicants/international-students/scholarships-and-financial-aid-for-international-students/",
+   "https://www.depauw.edu/admission-aid/apply/international-applicants/international-students/faqs/",
+   "https://www.depauw.edu/academics/catalog/admission/"
+  ],
+  "flags": [
+   "All-sections CDS PDF and revised Section C file differ by a few applicants.",
+   "Catalog says CSS Profile required for need-based applicants; international pages say CSS not accepted (Certification of Finances only)."
+  ]
+ },
+ {
+  "name": "University of Denver",
+  "unitid": 127060,
+  "state": "CO",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.du.edu/sites/default/files/2026-05/DU_Common_Data_Set_2025_2026_v2.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Listed as '2025 Common Data Set (PDF)' on DU's CDS page; header says 2025-2026."
+  },
+  "c1": {
+   "total_applied": 16637,
+   "total_admitted": 14205,
+   "intl_applied": 981,
+   "intl_admitted": 616,
+   "intl_enrolled": 42,
+   "intl_admit_rate": 0.6279,
+   "overall_admit_rate": 0.8538,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 273,
+   "ed_admits": 231,
+   "ed_admit_rate": 0.8462,
+   "note": "ED counts combine ED I (11/1) and ED II (1/15), Fall 2025 entering class. EA closes 11/1."
+  },
+  "h6": {
+   "need_based_available": false,
+   "non_need_available": true,
+   "aided_count": 160,
+   "avg_award": 51838,
+   "total_aid": 8294129,
+   "h7_forms": [],
+   "note": "Only the non-need-based box is marked; H7 boxes all blank."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 63720,
+   "fees": 1584,
+   "room_board": 18815,
+   "coa": 84119,
+   "gap": 32281,
+   "note": "Avg award is merit-only (non-need-based)."
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "International students are eligible for the additional merit aid but not for need-based aid.",
+     "url": "https://www.du.edu/admission-aid/undergraduate/how-to-apply"
+    },
+    {
+     "text": "DU considers all international students for merit-based scholarships to provide additional financial support.",
+     "url": "https://www.du.edu/admission-aid/undergraduate/international-applicants"
+    }
+   ],
+   "note": "Consistent with CDS H6 showing non-need-based aid only."
+  },
+  "round_guidance": {
+   "category": "ED_NO_ADVANTAGE",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED (unspecified)"
+   ],
+   "ed2_specific": false,
+   "applies_to": "all internationals",
+   "quotes": [
+    {
+     "text": "Athletes receiving athletic aid as well as music majors are welcome to apply Early Decision but are not eligible for the financial incentives. International students are eligible for the additional merit aid but not for need-based aid.",
+     "url": "https://www.du.edu/admission-aid/undergraduate/how-to-apply"
+    }
+   ],
+   "summary": "ED's financial incentives (extra $5,000 merit; full need met for top performers) reach internationals only as the merit piece; internationals get no need-based aid in any round, so ED gives an aid-seeking international nothing for need."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "Nov. 1",
+   "ed2": "Jan. 15",
+   "ea": "Nov. 1",
+   "rd": "Jan. 15",
+   "aid_deadline_ed2": "NOT FOUND (internationals not eligible for need-based aid)",
+   "aid_forms": [],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Jan. 15 for Early Decision II and Regular Decision",
+     "url": "https://www.du.edu/admission-aid/undergraduate/international-applicants/first-year"
+    }
+   ],
+   "note": "Early Decision applicants must submit the Early Decision Agreement Form."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.du.edu/ir/reporting/cds",
+   "https://www.du.edu/sites/default/files/2026-05/DU_Common_Data_Set_2025_2026_v2.pdf",
+   "https://www.du.edu/admission-aid/undergraduate/international-applicants",
+   "https://www.du.edu/admission-aid/undergraduate/international-applicants/first-year",
+   "https://www.du.edu/admission-aid/undergraduate/how-to-apply",
+   "https://www.du.edu/admission-aid/financial-aid-scholarships/undergraduate-financial-aid/application-process",
+   "https://www.du.edu/admission-aid/undergraduate-admission/faq"
+  ],
+  "flags": [
+   "No need-based aid for internationals at any round; merit only (avg $51,838 to 160 nonresidents)."
+  ]
+ },
+ {
+  "name": "West Texas A & M University",
+  "unitid": 229814,
+  "state": "TX",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.wtamu.edu/_files/docs/academics/Institutional%20Research/CDS.pdf",
+   "status": "PARTIAL",
+   "section_urls": [],
+   "note": "File listed as 'Common Data Set 2025-2026' on the IR page, but its running header says 'Common Data Set 2024-2025' while C1 reports Fall 2025 and G1 reports 2026-27. H6 counts/amounts are blank."
+  },
+  "c1": {
+   "total_applied": 7270,
+   "total_admitted": 4857,
+   "intl_applied": 30,
+   "intl_admitted": 28,
+   "intl_enrolled": 9,
+   "intl_admit_rate": 0.9333,
+   "overall_admit_rate": 0.668,
+   "note": "Residency table includes an Unknown column (2,447 applied)."
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": "NOT REPORTED",
+   "ed_admits": "NOT REPORTED",
+   "ed_admit_rate": null,
+   "note": "CDS answers No to ED and No to EA (though the scholarship page uses a Dec. 1 'early action' scholarship date)."
+  },
+  "h6": {
+   "need_based_available": "BLANK IN CDS",
+   "non_need_available": "BLANK IN CDS",
+   "aided_count": "BLANK IN CDS",
+   "avg_award": "BLANK IN CDS",
+   "total_aid": "BLANK IN CDS",
+   "h7_forms": [
+    "International Student's Certification of Finances"
+   ],
+   "note": "H6 boxes and amounts are empty in the extracted text."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 21837,
+   "fees": 2992,
+   "room_board": 11101,
+   "coa": 35930,
+   "gap": null,
+   "note": "Tuition is the nonresident figure; in-state is $6,672. Gap not computed because H6 average award is blank."
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Federal financial aid is not available to international students. However, there are many scholarships available for qualified students.",
+     "url": "https://www.wtamu.edu/student-support/international-student-services/Applicants/international-frequently-asked-questions.html"
+    }
+   ],
+   "note": "Merit scholarships only; no need-based institutional aid described for internationals."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all internationals",
+   "quotes": [
+    {
+     "text": "Complete the University scholarship application by the early action date of Dec. 1 or priority date of Feb. 1",
+     "url": "https://www.wtamu.edu/student-support/scholarships/international-students.html"
+    }
+   ],
+   "summary": "No ED exists; only scholarship dates (Dec. 1 early / Feb. 1 priority) apply and no statement about aided internationals' rounds."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "None (scholarship early date Dec. 1)",
+   "rd": "June 15 (international fall application submission)",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [
+    "International Student's Certification of Finances"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Application Submission Deadline: June 15th",
+     "url": "https://www.wtamu.edu/student-support/international-student-services/Applicants/international-application-dates.html"
+    }
+   ],
+   "note": "Page undated; shows current deadlines."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.wtamu.edu/academics/institutional-research/ir-data-resources.html",
+   "https://www.wtamu.edu/_files/docs/academics/Institutional%20Research/CDS.pdf",
+   "https://www.wtamu.edu/student-support/scholarships/international-students.html",
+   "https://www.wtamu.edu/student-support/international-student-services/Applicants/international-application-dates.html",
+   "https://www.wtamu.edu/student-support/international-student-services/Applicants/international-frequently-asked-questions.html"
+  ],
+  "flags": [
+   "No ED/EA. Only 30 international first-year applicants in Fall 2025. Internationals pay nonresident tuition; merit-only aid."
+  ]
+ },
+ {
+  "name": "Elon University",
+  "unitid": 198516,
+  "state": "NC",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://eloncdn.blob.core.windows.net/eu3/sites/1807/2026/04/ElonCDS2025-2026Final.xlsx",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Excel CDS; the sheet exports in a scrambled column layout. Residency counts read from rows C.119-C.127 (in-state 4225/2593/337; out-of-state 13850/8839/969; international 482/308/27). H6 amounts are blank. C21 date fields are partially shifted in the export."
+  },
+  "c1": {
+   "total_applied": 18557,
+   "total_admitted": 11740,
+   "intl_applied": 482,
+   "intl_admitted": 308,
+   "intl_enrolled": 27,
+   "intl_admit_rate": 0.639,
+   "overall_admit_rate": 0.6326,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 353,
+   "ed_admits": 304,
+   "ed_admit_rate": 0.8612,
+   "note": "ED counts combine ED I and ED II (Fall 2025 entering class). School site lists ED I Nov 1 and ED II Jan 15."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": "BLANK IN CDS",
+   "avg_award": "BLANK IN CDS",
+   "total_aid": "BLANK IN CDS",
+   "h7_forms": [],
+   "note": "Both H6 boxes marked; count, average and total are blank; no H7 forms checked."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 50386,
+   "fees": 982,
+   "room_board": 17127,
+   "coa": 68495,
+   "gap": null,
+   "note": "Gap not computed (H6 average blank)."
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Elon is not able to offer need-based financial aid for non-U.S. citizens currently. We also do not offer full scholarships.",
+     "url": "https://www.elon.edu/u/admissions/undergraduate/international-admissions/admissions-requirements/"
+    },
+    {
+     "text": "The total scholarship range for international applicants is between $3,000 – $23,500 USD per year.",
+     "url": "https://www.elon.edu/u/admissions/undergraduate/international-admissions/admissions-requirements/"
+    }
+   ],
+   "note": "Merit scholarships only, $3,000-$23,500/yr."
+  },
+  "round_guidance": {
+   "category": "RECOMMENDS_RD",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED (unspecified)"
+   ],
+   "ed2_specific": false,
+   "applies_to": "all applicants",
+   "quotes": [
+    {
+     "text": "Students who need scholarship information prior to making their enrollment commitment should not apply Early Decision.",
+     "url": "https://www.elon.edu/u/admissions/undergraduate/financial-aid/fellows-and-scholars-programs/"
+    }
+   ],
+   "summary": "General (not international-specific) note about Honors/Fellows merit decisions arriving after the ED enrollment date; Elon gives internationals no need-based aid at all, so it is moot for need but relevant if you need award information before committing."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1",
+   "ed2": "January 15",
+   "ea": "November 1",
+   "rd": "January 10 (Regular; listed in deadline table, unverified)",
+   "aid_deadline_ed2": "NOT FOUND (no need-based aid for internationals)",
+   "aid_forms": [],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision II (binding)",
+     "url": "https://www.elon.edu/u/admissions/undergraduate/apply/dates-and-deadlines/"
+    }
+   ],
+   "note": "Deadlines table: ED II application January 15, notification February 10, deposit March 1. Page year not labeled."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.elon.edu/u/administration/institutional-research/cds/",
+   "https://eloncdn.blob.core.windows.net/eu3/sites/1807/2026/04/ElonCDS2025-2026Final.xlsx",
+   "https://www.elon.edu/u/admissions/undergraduate/international-admissions/admissions-requirements/",
+   "https://www.elon.edu/u/admissions/undergraduate/international-admissions/frequently-asked-questions/",
+   "https://www.elon.edu/u/admissions/undergraduate/financial-aid/scholarships/merit-based-scholarships/",
+   "https://www.elon.edu/u/admissions/undergraduate/apply/dates-and-deadlines/",
+   "https://www.elon.edu/u/admissions/undergraduate/financial-aid/fellows-and-scholars-programs/"
+  ],
+  "flags": [
+   "No need-based aid for internationals."
+  ]
  }
 ]
