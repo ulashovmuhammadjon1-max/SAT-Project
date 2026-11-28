@@ -613,11 +613,11 @@
    "css_code": "3434",
    "quotes": [
     {
-     "text": "Restrictive Early Action application deadline",
+     "text": "November 1 Restrictive Early Action application deadline",
      "url": "https://college.harvard.edu/admissions/apply"
     },
     {
-     "text": "Regular Decision application deadline",
+     "text": "January 1 Regular Decision application deadline",
      "url": "https://college.harvard.edu/admissions/apply"
     }
    ],
@@ -639,6 +639,10 @@
   ],
   "flags": [
    "Harvard offers no ED / ED II; restrictive EA only. G1 costs blank in CDS."
+  ],
+  "verification_log": [
+   "CORRECTED: CDS 2025-26 re-fetched: C1 males 24000 + females 23872 + unknown 21 = 47893 and 968 + 1035 + 0 = 2003, residency table has only the Total column; C21 ED No; C22 EA Yes, 11/1, restrictive Yes; H6 805 / $83,013 / $66,826,244; H7 CSS Profile + tax documents; G1 genuinely blank. All three policy quotes and both round quotes are live and verbatim. Category AID_SAME_ALL_ROUNDS is acceptable but rests on inference: neither round quote literally says the award is the same in every round (one is about nationality, the other says the same CSS Profile + IDOC are required 'regardless of ... when you are applying'); combined with need-blind admission for all applicants it is the best fit, and no contradicting statement was found. Irrelevant to the ED II choice anyway: Harvard has no ED or ED II.",
+   "deadlines.quotes: [{'text': 'Restrictive Early Action application deadline', 'url': 'https://college.harvard.edu/admissions/apply'}, {'text': 'Regular Decision application deadline', 'url': 'https://college.harvard.edu/admissions/apply'}] -> [{'text': 'November 1 Restrictive Early Action application deadline', 'url': 'https://college.harvard.edu/admissions/apply'}, {'text': 'January 1 Regular Decision application deadline', 'url': 'https://college.harvard.edu/admissions/apply'}] (The old quotes contain no date, so they do not state the deadline as the brief requires. On the live apply page the date)"
   ]
  },
  {
@@ -1344,12 +1348,14 @@
    "ed_admit_rate": 0.3554
   },
   "h6": {
-   "need_based_available": null,
-   "non_need_available": null,
+   "need_based_available": true,
+   "non_need_available": true,
    "aided_count": 119,
    "avg_award": 86649,
    "total_aid": 10311209,
-   "h7_forms": [],
+   "h7_forms": [
+    "CSS Profile"
+   ],
    "note": "Checkboxes not legible in text; school pages require CSS Profile."
   },
   "g1": {
@@ -1377,15 +1383,22 @@
    "note": ""
   },
   "round_guidance": {
-   "category": "NEUTRAL_NO_STATEMENT",
-   "applies_to": "aided internationals",
+   "category": "AID_SAME_ALL_ROUNDS",
+   "applies_to": "all aid applicants",
    "recommends_rd_over_ed2": false,
-   "rounds_covered": [],
+   "rounds_covered": [
+    "ED (unspecified)",
+    "RD"
+   ],
    "ed2_specific": false,
    "quotes": [
     {
-     "text": "However, our most competitive applicants are admitted regardless of whether they have applied for financial aid.",
-     "url": "https://www.colgate.edu/admission-aid/apply/international-applicants"
+     "text": "Applying for early decision does not impact eligibility to receive financial aid. Any regular decision or early decision candidate who applies for financial aid on time and demonstrates financial need will have their need met in full.",
+     "url": "https://www.colgate.edu/admission-aid/financial-aid/apply-aid"
+    },
+    {
+     "text": "Financial aid application requirements are the same for both early decision and regular decision candidates, only the deadlines are different.",
+     "url": "https://www.colgate.edu/admission-aid/financial-aid/apply-aid"
     }
    ],
    "summary": "No statement about ED vs RD for aided internationals. Need-aware for all applicants; full need met for every admitted student."
@@ -1420,7 +1433,17 @@
    "https://www.colgate.edu/admission-aid/financial-aid/apply-aid",
    "https://www.colgate.edu/news/stories/early-decision-ii-still-option-applicants (2012, not used)"
   ],
-  "flags": []
+  "flags": [],
+  "verification_log": [
+   "CORRECTED: CDS 2025-26 re-fetched: C1 men 8191 + women 9119 / 1253 + 1777, International column 6955/303/51; ED Yes, closing 11/1 and other 1/15 (ED II); G1 first-year 73,206 / 440 / 18,446; H6 119 / $86,649 / $10,311,209. DOUBT, not settled: the 'For the Fall 2024 entering class' label above the ED counts is printed by this fillable CDS template (Vassar, Furman and Sewanee carry it too), but ED admits (477) are identical to the 2024-25 CDS (2,447 applications / 477 admits for Fall 2024) while applications fell to 1,342, so 1342/477 and the 0.3554 ED rate may mix years; treat the ED rate as unreliable. Deadlines confirmed (ED I Nov 1, ED II Jan 15, RD Jan 15, aid same day, CSS 2086; apply-aid page refers to 2027-28 so it is the current cycle). Minor inconsistency: the international page says the CSS fee-waiver request deadline is Jan. 22 for ED II/RD, the apply-aid page says Jan 15.",
+   "h6.need_based_available: None -> True (H6 in the 2025-26 CDS prints a check mark on 'Institutional need-based scholarship or grant aid is available' (the unche)",
+   "h6.non_need_available: None -> True (H6 also prints the check mark on 'Institutional non-need-based scholarship or grant aid is available'.)",
+   "h6.h7_forms: [] -> ['CSS Profile'] (H7 shows the check mark only on 'CSS Profile' (institution's own form and Other unchecked).)",
+   "round_guidance.applies_to: 'aided internationals' -> 'all aid applicants' (The statement found (apply-aid page, 'Early decision applicants' section) is addressed to all early and regular decision)",
+   "round_guidance.rounds_covered: [] -> ['ED (unspecified)', 'RD'] (The quote says 'early decision' and 'regular decision' without naming ED I or ED II; Colgate's ED plan has both an ED I )",
+   "round_guidance.quotes: [{'text': 'However, our most competitive applicants are admitted regardless of whether they have applied for financial aid.', 'url': 'https://www.colgate.edu/admission-aid/apply/international-applicants'}] -> [{'text': 'Applying for early decision does not impact eligibility to receive financial aid. Any regular decision or early decision candidate who applies for financial aid on time and demonstrates financial need will have their need met in full.', 'url': 'https://www.colgate.edu/admission-aid/financial-aid/apply-aid'}, {'text': 'Financial aid application requirements are the same for both early decision and regular decision candidates, only the deadlines are different.', 'url': 'https://www.colgate.edu/admission-aid/financial-aid/apply-aid'}] (The old quote is a need-aware sentence (already covered under policy) and says nothing about rounds; both new sentences )",
+   "category NEUTRAL_NO_STATEMENT -> AID_SAME_ALL_ROUNDS (Colgate's apply-aid page says applying ED does not affect aid eligibility and that any ED or RD candidate who applies on time has need met in full. It)"
+  ]
  },
  {
   "name": "Hamilton College",

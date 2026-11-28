@@ -94,6 +94,9 @@
   "flags": [
    "wellesley.edu blocks automated access (Cloudflare 403); policy, round guidance and deadlines could not be verified from official pages - needs manual check",
    "CDS G1 blank (2026-27 costs not yet available)"
+  ],
+  "verification_log": [
+   "CONFIRMED: Live re-fetch of the 2025-26 CDS (wellesley-college.files.svdcdn.com) matches every number: C1 residency table International column 3132/107/72 (In-State 698/151/71, Out-of-State 4676/1000/433; totals 8506/1258 in the females row); C21 ED Yes, first ED closing 11/1 and 'Other early decision plan closing date 1/5' (so the CDS does answer the ED II question: ed2_offered=YES is already correct and supported), ED 1023/301; C22 EA No; H6 need-based X, 71 / $94,053 / $6,677,733; H7 institution's own form only; G1 still blank (G0 says 2026-27 costs available 15-Mar). No 2026-27 CDS found. wellesley.edu still returns a Cloudflare 403 to tools/fetch.py (international-applicants page re-tried, 403), so per rule 7 I did not try alternate hosts or caches; policy, round guidance and the Fall 2027 ED II deadline remain unverifiable and NEUTRAL_NO_STATEMENT/NOT FOUND stays the honest value. The CDS ED II date 1/5 is from the 2025-26 CDS (likely the Fall 2026 cycle), so I did not copy it into deadlines.ed2; search snippets suggest Jan 5 again but snippets are not quotable."
   ]
  },
  {
@@ -474,6 +477,9 @@
   "flags": [
    "Duke has no ED II, so the applicant cannot use Duke for ED II.",
    "CDS international residency counts and ED counts blank; international admit rate unavailable from CDS."
+  ],
+  "verification_log": [
+   "CONFIRMED: CDS 2025-26 re-fetched: C1 men 25,641 + women 29,900 and 1,390 + 1,520, residency table and ED counts genuinely blank, only one ED closing date (Nov 1) so no ED II; H6 215 / $87,841 / $18,885,746; G1 first-year 73,740 / 2,635 / 20,222. The quote is live and verbatim on admissions.duke.edu/resources/ under the general FAQ 'IS THERE AN ADVANTAGE TO APPLYING THROUGH THE EARLY DECISION PROGRAM?', next to 'Apply Regular Decision if ... You want to be able to compare different schools' financial aid packages'. It is addressed to all applicants, not internationals, so applies_to='all aid applicants' and recommends_rd_over_ed2=false are right; the only international-specific text (financial-support page) is the 'separate admission pool' sentence, which says nothing about rounds. Deadlines ED Nov 2 / RD Jan 4 (page says 2026-27 cycle) and CSS by Nov 3 for ED confirmed."
   ]
  },
  {
@@ -749,6 +755,9 @@
   "flags": [
    "Dartmouth has no ED II.",
    "Apply page gives RD deadline as January 1 in one place and January 2 in another."
+  ],
+  "verification_log": [
+   "CONFIRMED: CDS 2025-26 re-fetched: residency table International column applied 8163 / admitted blank / enrolled 154 (In-State 516/-/27, Out-of-State 19551/-/1024, totals 28230/1699/1205); only one ED date 11/1 (no ED II), ED 3552/768; H6 483 / 87562 / $42,292,307; G1 first-year 69,207 / 2,318 / 20,920 (undergrad column differs for fees and food/housing; first-year correctly used). The quote is live and verbatim on admissions.dartmouth.edu/apply-dartmouth in the QuestBridge Non-Finalists section ('may still apply ... for Binding Early Decision or Regular Decision ... no preference for one application option over another ... regardless of how or when they apply'), so it does cover ED vs RD for all applicants; AID_SAME_ALL_ROUNDS with applies_to='all applicants' and recommends_rd_over_ed2=false are right. No contradicting international statement found (need-blind for all citizenships). ED Nov 1, RD Jan 1, aid Nov 1/Feb 1, CSS code 3351 confirmed."
   ]
  },
  {
@@ -850,6 +859,9 @@
   ],
   "flags": [
    "haverford.edu pages blocked by Cloudflare; policy, round guidance and deadlines need a manual check. User note 'aid is the same in every round' unverified (search snippet only)."
+  ],
+  "verification_log": [
+   "CONFIRMED: Live re-fetch of the 2025-26 CDS matches every number: C1 International column 3254/124/44 (In-State 626/108/57, Out-of-State 2850/664/296, totals 6730/896/397); C21 ED Yes, first ED closing 11/15 and 'Other early decision plan closing date 1/5' (notification 2/15), so the CDS answers the ED II question and ed2_offered=YES is already correct; ED 702/229; C22 EA No; H6 need-based only, 55 / $92,126 / $5,066,953; H7 CSS Profile only; G1 first-year 74,930 / 863 / 20,554 (first-year column correctly used; undergrad fee is 552). No 2026-27 CDS found. haverford.edu admission/aid pages still return a Cloudflare 'Performing security verification' 403 to tools/fetch.py (re-tried /admission/apply), so per rule 7 nothing further was attempted: policy, round guidance and Fall 2027 deadlines remain NOT FOUND / NEUTRAL_NO_STATEMENT, which is the honest value. The CDS ED II date 1/5 belongs to the 2025-26 CDS cycle, so it was not copied into deadlines.ed2."
   ]
  },
  {
@@ -967,6 +979,9 @@
   ],
   "flags": [
    "Rice is need-aware for internationals with limited aid; aid deadlines and any ED-specific aid statement are on financialaid.rice.edu, which could not be fetched (406)."
+  ],
+  "verification_log": [
+   "CONFIRMED: CDS 2025-26 (updated 8-3-2026) re-fetched: residency table International row 8,791/332/164 (In-State 10,610/847/447, Out-of-State 17,390/1,769/652, total 36,791/2,948); ED Yes with closing 1-Nov and other 4-Jan (ED II exists), 5,748/647; EA No; H6 164 / $79,444 / $13,028,832; H7 CSS PROFILE + Foreign Tax Return; G1 'UG Entered 2024 & Later' column 71,170 / 984 / 20,530 is the right one for a 2027 entrant. Both policy quotes and the ED I/ED II deadline quote are live and verbatim on the international applicants page; that page and the 2026-27 General Announcements PDF (ga.rice.edu admission.pdf, generated 10/08/26) repeat the same need-aware paragraph and say nothing about which round aided internationals should use, so NEUTRAL_NO_STATEMENT stands. financialaid.rice.edu still returns 406 and the GA financial-aid page 502, so the ED II aid deadline stays NOT FOUND (a search snippet says Jan 5, not quotable)."
   ]
  },
  {

@@ -615,6 +615,10 @@
     {
      "text": "However, if admitted, CMC is committed to meeting demonstrated need as determined at the time of admission.",
      "url": "https://cmc.edu/admission/international"
+    },
+    {
+     "text": "Merit-based scholarships are available for all first-year applicants and are determined by the Office of Admission through the application review process. For priority consideration for merit scholarships, your application for admission and all supporting credentials must be submitted by December 1.",
+     "url": "https://cmc.edu/admission/international"
     }
    ],
    "note": "Aid is based only on the CMC Financial Aid Application for International Students; family contribution fixed for four years; no appeals; aid form is needed before the application is reviewed."
@@ -648,6 +652,10 @@
     {
      "text": "Early Decision II CSS Profile & FAFSA due Jan. 17.",
      "url": "https://www.cmc.edu/admission/first-year-application-instructions"
+    },
+    {
+     "text": "Please note: The Merit Scholarship admission application deadline is December 1",
+     "url": "https://www.cmc.edu/financial-aid/applications-and-deadlines-prospective-and-new-students"
     }
    ],
    "note": "Page does not print the year; matches CSS 2027-28 cycle language on aid page. Intl aid-form deadline not separately stated."
@@ -669,6 +677,11 @@
    "CMC published two 2025-26 CDS files with different H6 (53 aided, $64,997 avg in the original; 50 aided, $72,273 avg in the 2026-06-05 update); the update is recorded.",
    "CSS Profile not accepted for internationals; CMC's own aid form is required with the application.",
    "Round statement: none found."
+  ],
+  "verification_log": [
+   "CONFIRMED: Annotated 2025-26 CDS (updated 2026-06-05) re-fetched: C1 International column 2344/115/57 (In-State 2599/267/136, Out-of-State 1996/273/142; totals 6939/655); ED Yes 11/1 and other 1/10, 978/216; EA No; H6 need + non-need ticked, 50 / $72,273 / $3,613,633; H7 CSS Profile ticked plus Other (CMC international form, Certification of Finances); G1 75,300 / 420 / 23,270. Policy quotes live and verbatim; the international page says CMC does not accept the ISFAA or CSS Profile for internationals and the application is not reviewed without the CMC form. No statement on which round aided internationals should use, so NEUTRAL_NO_STATEMENT stands. Worth surfacing for an ED II applicant: the aid-deadlines page repeats 'The Merit Scholarship admission application deadline is December 1' inside its Early Decision II block, and the international page says merit scholarships are open to all first-year applicants, so an ED II application to CMC should be submitted by December 1, 2026 (not the Jan 10 ED II deadline) to keep priority merit consideration. Deadlines ED I Nov 1, ED II Jan 10, RD Jan 10 confirmed; aid page is headed '2027-2028 Fall Admission'.",
+   "added quote to deadlines.quotes",
+   "added quote to policy.quotes"
   ]
  },
  {
@@ -795,6 +808,9 @@
   "flags": [
    "Sewanee does not state need-blind/aware or full-need commitment for internationals.",
    "International admit rate 130/1581 = 8.2% vs overall 56.4%."
+  ],
+  "verification_log": [
+   "CONFIRMED: CDS 2025-26 re-fetched: C1 INTERNATIONAL column 1581/130/20 (In-State 687/566/100, Out-of-State 2287/1874/334, totals 4555/2570/454); ED Yes 11/15 and other 1/15, 248/176 (template 'Fall 2024' label); EA Yes 12/1, not restrictive; H6 need + non-need ticked, 57 / $63,559 / $3,622,890; H7 CSS Profile; G1 60,088 / 320 / 17,272. Both round quotes are live and verbatim ('All applicants, no matter their admission round, are fully eligible for need-based aid...' on the timeline page; 'Applying Early Decision does not affect your eligibility for financial aid.' on the ED page), and the international aid page agrees (priority goes to 'a complete file by the deadline corresponding to their admission round', no round preference), so AID_SAME_ALL_ROUNDS / recommends_rd_over_ed2=false stand. Deadline note: the general timeline gives ED II supporting materials Jan. 22, but the international-applicant page has its own table with ED II Common App Jan. 15 and supporting documents (including financial documents) Jan. 21, so the record's Jan. 21 is the right figure for internationals. Need status stays NOT FOUND: no current page says need-aware or full need for internationals (the 'meeting-full-need' page now 404s; e-catalog 502)."
   ]
  },
  {
@@ -958,8 +974,14 @@
    "year_of_costs": "2026-27",
    "tuition": 65670,
    "fees": 8308,
-   "room_board": "BLANK IN CDS",
-   "note": "CDS gives room only 13,644 and board only 6,960 (sum 20,604) but no combined room-and-board line, so room_board and coa are not entered. By those parts tuition+fees+room+board = 94,582 and gap vs avg award 80,607 = 13,975."
+   "room_board": 20604,
+   "note": "CDS gives room only 13,644 and board only 6,960 (sum 20,604) but no combined room-and-board line, so room_board and coa are not entered. By those parts tuition+fees+room+board = 94,582 and gap vs avg award 80,607 = 13,975.",
+   "room_board_parts": [
+    13644,
+    6960
+   ],
+   "coa": 94582,
+   "gap": 13975
   },
   "policy": {
    "need_status": "need-aware",
@@ -1026,6 +1048,13 @@
    "No ED II at Penn; ED I deadline (Nov 1, 2026) has already passed.",
    "Intl aid-seekers: need-aware, limited funds, aid must be requested at application.",
    "srfs.upenn.edu returned 403; CSS code not found."
+  ],
+  "verification_log": [
+   "CORRECTED: CDS 2025-26 (23 June 2026, Box static link) re-fetched: C1 residency International column 17,882 / 441 / 318 (In-State 5,411/451/363, Out-of-State 49,251/2,678/1,739; totals 72,544/3,570/2,420); one ED date 11/1, no other ED plan, 9,503/1,266; H6 need-based only (x), 448 / $80,607 / $36,111,968; H7 CSS Profile; G1 first-year tuition 65,670, fees 8,308. Policy quotes live and verbatim; no current admissions page says which round aided internationals should use, so NEUTRAL_NO_STATEMENT stands. A search snippet attributes to srfs.upenn.edu/financial-aid/international-faq the line that international applicants 'are considered for financial aid under both our Early and Regular Decision programs', but that site still returns 403 to tools/fetch.py, so it is not quotable and I did not try to get around it; if someone can open it manually it would move Penn to AID_SAME_ALL_ROUNDS. Deadlines ED Nov 1, 2026 / RD Jan 5, 2027 / aid Nov 6 and Feb 1 confirmed. Penn has no ED II.",
+   "g1.room_board: 'BLANK IN CDS' -> 20604 (Penn's 2025-26 CDS uses the older 'room and board' G1 template: the combined row is empty, but 'ROOM ONLY: (on-campus) $)",
+   "g1.room_board_parts: None -> [13644, 6960] (Both numbers appear in the G1 section; 13,644 + 6,960 = 20,604.)",
+   "g1.coa: None -> 94582 (65,670 + 8,308 + 20,604.)",
+   "g1.gap: None -> 13975 (94,582 - 80,607 (H6 average).)"
   ]
  },
  {

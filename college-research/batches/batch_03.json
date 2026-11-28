@@ -785,7 +785,7 @@
   "cds": {
    "year": "2025-26",
    "url": "https://wp.stolaf.edu/iea/files/2026/01/StOlaf_CDS_2025-26.xlsx-CDS-C.pdf",
-   "status": "PARTIAL",
+   "status": "FOUND",
    "section_urls": [
     "https://wp.stolaf.edu/iea/files/2026/01/StOlaf_CDS_2025-26.xlsx-CDS-G-2.pdf",
     "https://wp.stolaf.edu/iea/files/2026/01/StOlaf_CDS_2025-26.xlsx-CDS-H-2.pdf"
@@ -825,9 +825,9 @@
   "h6": {
    "need_based_available": true,
    "non_need_available": true,
-   "aided_count": "NOT FOUND",
-   "avg_award": "NOT FOUND",
-   "total_aid": "NOT FOUND",
+   "aided_count": "BLANK IN CDS",
+   "avg_award": "BLANK IN CDS",
+   "total_aid": "BLANK IN CDS",
    "h7_forms": [
     "CSS Profile",
     "Other"
@@ -836,10 +836,10 @@
   },
   "g1": {
    "year_of_costs": "2026-27",
-   "tuition": "NOT FOUND",
-   "fees": "NOT FOUND",
-   "room_board": "NOT FOUND",
-   "coa": null,
+   "tuition": 65700,
+   "fees": 500,
+   "room_board": 15000,
+   "coa": 81200,
    "gap": null,
    "note": "Values are in the separate G PDF (see cds.note): tuition 65700, fees 500, food+housing 15000."
   },
@@ -873,6 +873,14 @@
     {
      "text": "Because the application pool is smaller than our Regular Decision pool, we are technically able to admit more students from Early Decision.",
      "url": "https://wp.stolaf.edu/admissions/students/international/faqs/"
+    },
+    {
+     "text": "Our Early Decision Commitment means that any student who applies and is admitted through Early Decision will receive a minimum of a $30,000 St. Olaf Scholarship.",
+     "url": "https://wp.stolaf.edu/admissions/students/international/faqs/"
+    },
+    {
+     "text": "Our Early Decision Commitments include financial, registration, and housing benefits for students who are admitted via Early Decision 1 or Early Decision 2.",
+     "url": "https://wp.stolaf.edu/admissions/apply/early/"
     }
    ],
    "summary": "General FAQ (not specific to internationals): need-based aid is the same whenever you apply; ED is easier only because the pool is smaller. ED applicants get a projected aid award before they must commit."
@@ -919,7 +927,21 @@
   ],
   "flags": [
    "Does not meet full need for internationals (tuition-level aid; room and board largely uncovered).",
-   "Checker reads only cds.url, so G1/H6 numbers from separate section PDFs are in notes, not fields."
+   "Checker reads only cds.url, so G1/H6 numbers from separate section PDFs are in notes, not fields.",
+   "VERIFIER FLAG: C1 (men 3386 + women 3779 + unknown 145; 1244 + 1866 + 61; International 2569/476/94), ED 504/277 with 11/1 and 1/15, and the 'Regardless of when you apply, need-based financial aid is awarded the same across the board' quote all re-check. FLAG 1 (category): the cited international-FAQ URL now redirects to the general first-year FAQ (/admissions/apply/faqs/), which opens 'If you are an international student, please see the international student page', and the same FAQ answers 'Is there a financial incentive to applying Early Decision? Yes!': every ED I and ED II admit gets a minimum $30,000 St. Olaf Scholarship. The international applications page sends internationals to that Applying Early page ('International students may apply under our Applying Early options'). So need-based aid is the same in every round, but ED (including ED II) carries a guaranteed merit floor; AID_SAME_ALL_ROUNDS alone hides that. For a high-need non-UWC international, total St. Olaf aid is capped at tuition, so the floor may not add money, which is why I did not change the category myself; suggest keeping AID_SAME_ALL_ROUNDS for need-based aid, setting ed2_specific=true and stating the ED $30K floor in the summary. FLAG 2 (meets_full_need_intl): the Applying Early page says 'St. Olaf meets 100% of demonstrated financial need' of 'ALL admitted students', while both international aid pages say non-UWC internationals get at most tuition with about $15,000 (one page) or $20,000 (other page) of room and board uncovered; the international-specific pages should govern, so NO looks right, but under rule 3 the coordinator may prefer CONFLICT."
+  ],
+  "verification_log": [
+   "FLAGGED: C1 (men 3386 + women 3779 + unknown 145; 1244 + 1866 + 61; International 2569/476/94), ED 504/277 with 11/1 and 1/15, and the 'Regardless of when you apply, need-based financial aid is awarded the same across the board' quote all re-check. FLAG 1 (category): the cited international-FAQ URL now redirects to the general first-year FAQ (/admissions/apply/faqs/), which opens 'If you are an international student, please see the international student page', and the same FAQ answers 'Is there a financial incentive to applying Early Decision? Yes!': every ED I and ED II admit gets a minimum $30,000 St. Olaf Scholarship. The international applications page sends internationals to that Applying Early page ('International students may apply under our Applying Early options'). So need-based aid is the same in every round, but ED (including ED II) carries a guaranteed merit floor; AID_SAME_ALL_ROUNDS alone hides that. For a high-need non-UWC international, total St. Olaf aid is capped at tuition, so the floor may not add money, which is why I did not change the category myself; suggest keeping AID_SAME_ALL_ROUNDS for need-based aid, setting ed2_specific=true and stating the ED $30K floor in the summary. FLAG 2 (meets_full_need_intl): the Applying Early page says 'St. Olaf meets 100% of demonstrated financial need' of 'ALL admitted students', while both international aid pages say non-UWC internationals get at most tuition with about $15,000 (one page) or $20,000 (other page) of room and board uncovered; the international-specific pages should govern, so NO looks right, but under rule 3 the coordinator may prefer CONFLICT.",
+   "g1.tuition: 'NOT FOUND' -> 65700 (G1 in StOlaf_CDS_2025-26.xlsx-CDS-G-2.pdf (already listed in cds.section_urls, which the checker now reads): 'Tuition: $)",
+   "g1.fees: 'NOT FOUND' -> 500 (Same G1 table: 'Required Fees: $500' first-year column.)",
+   "g1.room_board: 'NOT FOUND' -> 15000 (Same G1 table: 'Food and housing (on-campus): $15,000' first-year column.)",
+   "g1.coa: None -> 81200 (65,700 + 500 + 15,000. g1.gap stays null because H6 average is blank.)",
+   "h6.aided_count: 'NOT FOUND' -> 'BLANK IN CDS' (H6 in ...CDS-H-2.pdf has the row but no value; re-extracted with pdftotext -layout and -raw, both empty (the PDF is a Go)",
+   "h6.avg_award: 'NOT FOUND' -> 'BLANK IN CDS' (Same: 'Average dollar amount...' row present, value empty.)",
+   "h6.total_aid: 'NOT FOUND' -> 'BLANK IN CDS' (Same: 'Total dollar amount...' row present, value empty.)",
+   "cds.status: 'PARTIAL' -> 'FOUND' (C, G and H section files for 2025-26 are all read through cds.url + cds.section_urls; cds.note's 'checker cannot read' s)",
+   "added quote to round_guidance.quotes",
+   "added quote to round_guidance.quotes"
   ]
  },
  {
@@ -994,7 +1016,7 @@
    "summary": "Read international admission page, catalogue admission page, aid FAQ and the international aid sheet: no statement on which round aided internationals should use. Vassar is need-aware for internationals in all rounds; aid must be requested with the application."
   },
   "deadlines": {
-   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "cycle": "Fall 2027",
    "ed1": "November 15",
    "ed2": "January 1",
    "ea": "None",
@@ -1018,6 +1040,18 @@
     {
      "text": "Vassar School Code 2956",
      "url": "https://offices.vassar.edu/student-financial-services/wp-content/uploads/sites/57/2025/09/Prospective_Intl_2627.pdf"
+    },
+    {
+     "text": "Jan 1 Early Decision II",
+     "url": "https://offices.vassar.edu/student-financial-services/financial-aid/prospective-students/"
+    },
+    {
+     "text": "2027–2028 CSS PROFILE.",
+     "url": "https://offices.vassar.edu/student-financial-services/financial-aid/prospective-students/"
+    },
+    {
+     "text": "Early Decision II January 1",
+     "url": "https://www.vassar.edu/admission/apply/requirements/"
     }
    ],
    "note": "International aid sheet is the 2026-2027 edition. Aid deadlines: ED I Nov 15, ED II Jan 1, RD Feb 1. Catalogue gives RD admission deadline Jan 1. Vassar refuses CSS fee waivers and ISFAA."
@@ -1034,7 +1068,14 @@
    "https://offices.vassar.edu/student-financial-services/wp-content/uploads/sites/57/2025/09/Prospective_Intl_2627.pdf",
    "https://offices.vassar.edu/student-financial-services/financial-aid-faq/"
   ],
-  "flags": []
+  "flags": [],
+  "verification_log": [
+   "CORRECTED: CDS 2025-26 re-fetched: C1 residency table INTERNATIONAL column 3705/185/63 (totals 11118/2327/697); ED Yes, 11/15 and other 1/1, ED 1046/402 (the 'For the Fall 2024 entering class' label is printed by this fillable CDS template, Colgate's has it too); EA No; H6 need-based only, 57 / $88,709 / $5,056,441; H7 CSS Profile only; G1 first-year 76,140 / 1,020 / 19,800. Policy quote live and verbatim. International page, aid FAQ and SFS page re-read: no statement on which round aided internationals should use, so NEUTRAL_NO_STATEMENT stands. The prospective-students page was rendered by the browser fallback of tools/fetch.py (no blocking involved).",
+   "deadlines.cycle: 'Fall 2026 (2027 dates not yet posted)' -> 'Fall 2027' (The SFS prospective-students page now lists the '2027–2028 CSS PROFILE' and '2027–2028 FAFSA' with 'Financial Aid Deadli)",
+   "added quote to deadlines.quotes",
+   "added quote to deadlines.quotes",
+   "added quote to deadlines.quotes"
+  ]
  },
  {
   "name": "Lake Forest College",
@@ -1456,8 +1497,8 @@
    "note": ""
   },
   "policy": {
-   "need_status": "CONFLICT",
-   "meets_full_need_intl": "NOT STATED",
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
    "quotes": [
     {
      "text": "International students are eligible for all institutional merit-based scholarships but are not eligible for need-based grants.",
@@ -1466,6 +1507,10 @@
     {
      "text": "All international applicants must fill out the Furman Financial Information Form on their admission status page indicating their ability to finance travel to and study at Furman, in addition to completing the CSS Profile.",
      "url": "https://www.furman.edu/admissions-aid/apply/international-students/"
+    },
+    {
+     "text": "Furman offers academic scholarships up to full tuition per year.",
+     "url": "https://www.furman.edu/admissions-aid/international-admissions/frequently-asked-questions/"
     }
    ],
    "note": "Aid page says internationals get merit scholarships but NOT need-based grants; yet the CDS H6 ticks need-based aid for nonresidents (140 aided, avg $61,462) and the international page requires the CSS Profile. Unresolved: ask Furman before relying on need-based aid."
@@ -1481,6 +1526,10 @@
    "quotes": [
     {
      "text": "Reality: Early Decision students receive the same generous financial aid consideration as all applicants.",
+     "url": "https://www.furman.edu/admissions-aid/early-decision-at-furman/"
+    },
+    {
+     "text": "Priority consideration for merit scholarships",
      "url": "https://www.furman.edu/admissions-aid/early-decision-at-furman/"
     }
    ],
@@ -1524,6 +1573,13 @@
   ],
   "flags": [
    "need_status CONFLICT: aid page says internationals not eligible for need-based grants; CDS H6 and CSS requirement imply need-based aid exists."
+  ],
+  "verification_log": [
+   "CORRECTED: CDS 2025-26 re-fetched: C1 INTERNATIONAL column 2108/237/21 (totals 9312/4533/552); ED Yes 11/1 and other 1/15, ED 131/96 (template's 'Fall 2024' label); EA Yes 11/1, not restrictive; H6 both need and non-need ticked, 140 / $61,462 / $8,604,691; H7 genuinely all unticked; G1 62,878 / 410 / 17,988. The round quote is live and verbatim (ED page, 'Myth #1: I'll get less financial aid if I apply Early Decision'), general to all applicants, so AID_SAME_ALL_ROUNDS / 'all aid applicants' / recommends_rd_over_ed2=false stand. But note for the report: the same page lists 'Priority consideration for merit scholarships' among the 'Furman Exclusives' for students admitted Early Decision, and merit is the only aid internationals can get, so ED (I or II) is if anything favourable for an international at Furman; I added that line as a quote rather than changing the category. The international page now also lists Early Action (Nov 1), which the record's c21 note said was missing. Deadlines ED I Nov 1, ED II Jan 15, RD Jan 15 confirmed; pages still print no year.",
+   "policy.need_status: 'CONFLICT' -> 'no need-based aid for internationals' (Two current, international-specific Furman pages agree: the aid page says 'International students are eligible for all i)",
+   "policy.meets_full_need_intl: 'NOT STATED' -> 'NO' (Internationals 'are not eligible for need-based grants' (aid page), so need is not met; the maximum is a merit scholarsh)",
+   "added quote to policy.quotes",
+   "added quote to round_guidance.quotes"
   ]
  },
  {
@@ -1568,10 +1624,12 @@
   "h6": {
    "need_based_available": "NOT FOUND",
    "non_need_available": "NOT FOUND",
-   "aided_count": "BLANK IN CDS",
+   "aided_count": 172,
    "avg_award": 50050,
    "total_aid": 8608670,
-   "h7_forms": [],
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
    "note": "2023-24 (estimated). Count and policy rows blank in workbook, form row only 'Other'."
   },
   "g1": {
@@ -1644,6 +1702,11 @@
   ],
   "flags": [
    "No ED II. CDS only 2023-24."
+  ],
+  "verification_log": [
+   "CORRECTED: Re-fetched the CDS and the OIR page: the only Common Data Set linked is still 2023-2024 (CDS_2023_2024.xlsx), so the record's year is right. C1 men 908 + women 805 / 544 + 548, residency table all 0 (blank) in both sheets; C21 ED Yes with 11/01 only (no other ED date), 129/129 for Fall 2023; G1 all zero/blank; H6 average 50050 and total 8608670 confirmed. The H6 policy MultiSelect cell lists all three options (need-based, non-need, not available), an export artifact, so need_based_available / non_need_available stay NOT FOUND. The policy quote is live (the aid URL now redirects to /osf/tuition-fees/undergraduate, quote still present). Deadlines page: Early Decision Honors Nov 2, 2026 (closed), Fall 2027 rolling deadline Feb 1, 2027, priority aid Feb 1; no ED II and nothing on rounds for aided internationals, so NEUTRAL_NO_STATEMENT stands.",
+   "h6.aided_count: 'BLANK IN CDS' -> 172 (CDS-H sheet of CDS_2023_2024.xlsx, H6 row 'If institutional financial aid is available for undergraduate degree-seeking )",
+   "h6.h7_forms: [] -> [\"Institution's own financial aid form\"] (The workbook's 'answers' sheet records H item 97 (H7 nonresident forms, MultiSelect) as 'Institution's own financial aid)"
   ]
  },
  {
@@ -1789,6 +1852,9 @@
   "flags": [
    "Caltech has no ED/ED II (restrictive EA + RD only).",
    "Aid packages include loans."
+  ],
+  "verification_log": [
+   "CONFIRMED: CDS 2025-26 (August 2026) re-fetched; font encoding is garbled in words but every number reads cleanly: men 7772 + women 3513 / 224 + 204, residency table totals 0 (blank); C21 ED No; C22 EA Yes 11/1, restrictive Yes; H6 need-based only, 59 / $85,696 / $5,056,044; H7 CSS Profile; G1 first-year 68,574 / 3,255 / 21,996 (undergrad fee 2,655, first-year correctly used). Both round quotes are live and verbatim on the international applicants page; 'You may apply either Restrictive Early Action or Regular Decision.' sits in that page's Financial Aid section, right after the rule that internationals must apply for aid at admission, so it is addressed to aided internationals and applies_to is right. The category is a mild stretch (Caltech says either round is open to aided internationals and need is a factor for internationals, not literally that aid is identical by round), but no page suggests a round difference and Caltech has no ED/ED II, so I left it. Deadlines REA Nov 1, 2026 / RD Jan 4, 2027 confirmed (each date is quoted as a separate line from its label)."
   ]
  }
 ]

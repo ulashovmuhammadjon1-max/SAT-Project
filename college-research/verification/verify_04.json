@@ -314,5 +314,26 @@
    "why": "The researcher missed the 'Four Myths Busted About Early Decision' section of the ED page: under 'Myth: My financial aid package won't be as competitive' it says need and merit consideration are the same in ED, EA and RD. The same page introduces 'two rounds of Early Decision' and the next myth is about ED 2, so it covers ED I and ED II: rounds_covered ['ED I','ED II','EA','RD'], ed2_specific false (it says 'Early Decision', not ED 2). It is a general statement (applies_to 'all aid applicants'); the international aid page adds only that the Certificate of Finance is due Feb 1 and later files are 'considered as funding allows'."
   },
   "notes": "CDS 2025-26 (SharePoint PDF re-fetched): C1 residency table blank; men+women 2546+2683=5229 and 1368+1551=2919 right; ED 11/2 and other ED 2/1, 276/139; EA 12/1 non-restrictive; H6 191 aided, and the school's own PDF prints $9,778,821 on the Average line and $51,198 on the Total line, so the researcher's swap (avg 51,198, total 9,778,821) is the right reading; G1 tuition 69,460 / fees 475 for 2026-27. Deadlines confirmed on the international page and the ED page: ED1 Nov 2, EA Dec 1, ED2 Feb 1, RD Mar 1 (no year printed; the ED page says ED II starts 'with the 2026-2027 application cycle'). The ED page tells ED aid applicants to file the FAFSA; internationals file only the Certificate of Finance (international aid page: 'we do not require the CSS profile or the ISFAA form')."
+ },
+ {
+  "unitid": 156295,
+  "name": "Berea College",
+  "picked_because": "random 20% sample",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "CDS search (none published)",
+   "international FAQ: Nov 30 deadline + 100% coverage",
+   "year on page",
+   "deadlines page",
+   "round statement"
+  ],
+  "new_quotes": [
+   {
+    "path": "policy.quotes",
+    "text": "Members of the International Admissions Committee read and review all eligible applications using a holistic approach which considers academic credentials, financial need, ambition and sense of purpose, and recommendations.",
+    "url": "https://www.berea.edu/admissions/admission-information/apply/checklist-items/international-faqs"
+   }
+  ],
+  "notes": "Re-fetched the international FAQ: 'International Deadline: November 30', 'Applicants wishing to be considered must submit all application components by November 30', 'We are unable to grant extensions beyond the deadline', and 'All admitted international students receive financial aid and scholarships that cover 100% of tuition, housing, food, and fees' are all live; the $2,200 deposit can be reduced for need. Neither the FAQ nor the deadlines page prints a year; the only dating is 'The 2026 Worldwide Wednesday dates have passed', which fits Nov 30 being the Fall 2027 deadline (i.e. Nov 30, 2026, two days from today) but does not state it. The deadlines page agrees: International Students, Application Deadline November 30, Decision Notification Mid-March, Commit May 1 (domestic EA I Nov 1, EA II Jan 31, Regular Mar 31). No CDS found on the IR pages or by search. Added quote: the international committee weighs financial need in admission (Berea's need-based mission), which the record's need_status 'NOT FOUND' could cite."
  }
 ]
