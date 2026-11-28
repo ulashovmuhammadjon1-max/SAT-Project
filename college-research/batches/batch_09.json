@@ -244,48 +244,50 @@
   "unitid": 122931,
   "state": "CA",
   "cds": {
-   "year": "NOT FOUND",
-   "url": "https://www.scu.edu/institutional-research/data/common-data-set-cds/",
-   "status": "UNREADABLE",
+   "year": "2025-26",
+   "url": "https://www.scu.edu/media/offices/institutional-research/ff/common-data-set/rba13-Common_Data_Set_2025-2026.pdf",
+   "status": "FOUND",
    "section_urls": [],
-   "note": "SCU IR CDS page has no readable PDF link via fetch (guessed rba13-Common_Data_Set_2025-2026.pdf URL from a search snippet returns 404); Wayback returned 502. No CDS numbers recorded."
+   "note": "Checkboxes in this PDF do not extract as text; C21/C22 Yes/No and EA-restrictive marks are not rendered at all, H6 marks read from the rendered page image. C21 count label still says 'For the Fall 2024 entering class' but the figures (611/467) differ from the 2024-25 CDS (609/488), so they are Fall 2025."
   },
   "c1": {
-   "total_applied": "NOT FOUND",
-   "total_admitted": "NOT FOUND",
-   "intl_applied": "NOT FOUND",
-   "intl_admitted": "NOT FOUND",
-   "intl_enrolled": "NOT FOUND",
-   "intl_admit_rate": null,
-   "overall_admit_rate": null,
+   "total_applied": 20032,
+   "total_admitted": 9592,
+   "intl_applied": 2604,
+   "intl_admitted": 745,
+   "intl_enrolled": 142,
+   "intl_admit_rate": 0.2861,
+   "overall_admit_rate": 0.4788,
    "note": "CDS unreadable"
   },
   "c21_c22": {
-   "ed_offered": "NOT FOUND",
-   "ed2_offered": "NOT FOUND",
-   "ea_offered": "NOT FOUND",
-   "ea_restrictive": "NOT FOUND",
-   "ed_applicants": "NOT FOUND",
-   "ed_admits": "NOT FOUND",
-   "ed_admit_rate": null,
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "BLANK IN CDS",
+   "ed_applicants": 611,
+   "ed_admits": 467,
+   "ed_admit_rate": 0.7643,
    "note": "CDS unreadable; school's key-deadlines page shows ED I, ED II and EA exist"
   },
   "h6": {
-   "need_based_available": "NOT FOUND",
-   "non_need_available": "NOT FOUND",
-   "aided_count": "NOT FOUND",
-   "avg_award": "NOT FOUND",
-   "total_aid": "NOT FOUND",
-   "h7_forms": [],
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 57,
+   "avg_award": 55941,
+   "total_aid": 3188637,
+   "h7_forms": [
+    "International student's certification of finance"
+   ],
    "note": "CDS unreadable"
   },
   "g1": {
-   "year_of_costs": "NOT FOUND",
-   "tuition": "NOT FOUND",
-   "fees": "NOT FOUND",
-   "room_board": "NOT FOUND",
-   "coa": null,
-   "gap": null,
+   "year_of_costs": "2026-27",
+   "tuition": 64956,
+   "fees": 780,
+   "room_board": 21234,
+   "coa": 86970,
+   "gap": 31029,
    "note": "CDS unreadable"
   },
   "policy": {
@@ -352,7 +354,41 @@
   ],
   "flags": [
    "DISQUALIFYING: no need-based aid for international undergraduates",
-   "CDS unreadable"
+   "CONFLICT: CDS 2025-26 and 2024-25 H6 check 'need-based ... available' (and NOT non-need) for nonresidents, while the 2026-27 bulletin and admission blog say no need-based aid is offered to internationals and only merit scholarships; the school's pages are the more specific statement, but the CDS boxes look inverted or count undocumented students"
+  ],
+  "verification_log": [
+   "CORRECTED: The CDS was readable after all: the IR page's link uses '/ff/' (not '/fampf/'). All numbers above are from the 2025-26 PDF; verified the ED counts are new by comparing with the 2024-25 PDF (609/488). Policy quotes are live (2026-27 bulletin; admission blog), NEUTRAL_NO_STATEMENT is right (no round guidance; no need-based aid in any round). Deadlines confirmed: ED II Jan 7, CSS/FAFSA Jan 15 for ED II (domestic aid), ED I/EA Nov 1, no year printed on the key-deadlines page; the international requirements page adds interview deadlines (ED II Jan 15, RD Feb 16).",
+   "cds.year: 'NOT FOUND' -> '2025-26' (PDF header 'Common Data Set 2025-2026'.)",
+   "cds.url: 'https://www.scu.edu/institutional-research/data/common-data-set-cds/' -> 'https://www.scu.edu/media/offices/institutional-research/ff/common-data-set/rba13-Common_Data_Set_2025-2026.pdf' (The IR page's raw HTML links '/media/offices/institutional-research/ff/common-data-set/rba13-Common_Data_Set_2025-2026.p)",
+   "cds.status: 'UNREADABLE' -> 'FOUND' (fetch.py: http=200 kind=pdf chars=143543.)",
+   "cds.note: 'SCU IR CDS page has no readable PDF link via fetch (guessed rba13-Common_Data_Set_2025-2026.pdf URL from a search snippet returns 404); Wayback returned 502. No CDS numbers recorded.' -> \"Checkboxes in this PDF do not extract as text; C21/C22 Yes/No and EA-restrictive marks are not rendered at all, H6 marks read from the rendered page image. C21 count label still says 'For the Fall 2024 entering class' but the figures (611/467) differ from the 2024-25 CDS (609/488), so they are Fall 2025.\" (Rendered pages 23 and 35 of the PDF with pdftoppm and compared with the 2024-25 CDS.)",
+   "c1.total_applied: 'NOT FOUND' -> 20032 (C1 residency table Total column: 'who applied ... 10205 7213 2604 10 20032'.)",
+   "c1.total_admitted: 'NOT FOUND' -> 9592 ('who were admitted 4923 3921 745 3 9592'.)",
+   "c1.intl_applied: 'NOT FOUND' -> 2604 (INTERNATIONAL column, applied row.)",
+   "c1.intl_admitted: 'NOT FOUND' -> 745 (INTERNATIONAL column, admitted row.)",
+   "c1.intl_enrolled: 'NOT FOUND' -> 142 (INTERNATIONAL column, enrolled row (956 541 142 2 1641).)",
+   "c1.intl_admit_rate: None -> 0.2861 (745 / 2604.)",
+   "c1.overall_admit_rate: None -> 0.4788 (9592 / 20032.)",
+   "c21_c22.ed_offered: 'NOT FOUND' -> 'YES' (C21 closing date 11/1, notification 12/31; details 'Early Decision 1 and 2' (the Yes/No mark itself is not rendered).)",
+   "c21_c22.ed2_offered: 'NOT FOUND' -> 'YES' ('Other early decision plan closing date: 1 7'; notification 2/15.)",
+   "c21_c22.ea_offered: 'NOT FOUND' -> 'YES' (C22 Early action closing date 11/1, notification 12/31.)",
+   "c21_c22.ea_restrictive: 'NOT FOUND' -> 'BLANK IN CDS' (The restrictive Yes/No/N/A mark is not rendered in the 2025-26 PDF.)",
+   "c21_c22.ed_applicants: 'NOT FOUND' -> 611 ('Number of early decision applications received by your institution: 611' (ED I + ED II).)",
+   "c21_c22.ed_admits: 'NOT FOUND' -> 467 ('Number of applicants admitted under early decision plan: 467'.)",
+   "c21_c22.ed_admit_rate: None -> 0.7643 (467 / 611.)",
+   "h6.need_based_available: 'NOT FOUND' -> True (Rendered H6 (page 35): the 'Institutional need-based scholarship or grant aid is available' box is checked; the 2024-25 )",
+   "h6.non_need_available: 'NOT FOUND' -> False (Rendered H6: the non-need-based box is unchecked (same in 2024-25).)",
+   "h6.aided_count: 'NOT FOUND' -> 57 (H6 number awarded: 57.)",
+   "h6.avg_award: 'NOT FOUND' -> 55941 (H6 average: 55941.)",
+   "h6.total_aid: 'NOT FOUND' -> 3188637 (H6 total: 3188637.)",
+   "h6.h7_forms: [] -> [\"International student's certification of finance\"] (H7 'Other (specify): International student's certification of finance'.)",
+   "g1.year_of_costs: 'NOT FOUND' -> '2026-27' (G1 'FULL 2026-2027 academic year'.)",
+   "g1.tuition: 'NOT FOUND' -> 64956 (First-year tuition $64956.00.)",
+   "g1.fees: 'NOT FOUND' -> 780 (Required Fees $780.00.)",
+   "g1.room_board: 'NOT FOUND' -> 21234 (Food and Housing (on-campus) $21234.00.)",
+   "g1.coa: None -> 86970 (64956 + 780 + 21234.)",
+   "g1.gap: None -> 31029 (86970 - 55941.)",
+   "flags: ['DISQUALIFYING: no need-based aid for international undergraduates', 'CDS unreadable'] -> ['DISQUALIFYING: no need-based aid for international undergraduates', \"CONFLICT: CDS 2025-26 and 2024-25 H6 check 'need-based ... available' (and NOT non-need) for nonresidents, while the 2026-27 bulletin and admission blog say no need-based aid is offered to internationals and only merit scholarships; the school's pages are the more specific statement, but the CDS boxes look inverted or count undocumented students\"] (H6 rendered image vs bulletin 'need-aware for international students as no need-based financial aid is offered'.)"
   ]
  },
  {
@@ -667,13 +703,13 @@
    "note": ""
   },
   "g1": {
-   "year_of_costs": "NOT FOUND",
+   "year_of_costs": "2026-27",
    "tuition": 53304,
    "fees": 670,
    "room_board": 15338,
    "coa": 69312,
    "gap": 27807,
-   "note": "Year label in CDS G1 text is garbled; CDS is the 2025-26 edition. First-year column."
+   "note": "G1 year label is garbled; the G section header says it provides 2026-2027 costs. First-year column (undergraduate fees are $270)."
   },
   "policy": {
    "need_status": "NOT FOUND",
@@ -684,7 +720,7 @@
      "url": "https://www.alma.edu/financial-aid/scholarships/"
     }
    ],
-   "note": "No need-blind/aware or meets-need statement found. International need-based aid via the Heritage grant requires a separate international application form."
+   "note": "No need-blind/aware or meets-need statement found. The 2025-26 Aid Programs PDF ties the Heritage Need Based Grant Int to an 'International Student Application for Need Based Assistance'; the current scholarships page says aid decisions are made at admission with 'no need for a separate application'. CDS H7 lists only the institution's own form."
   },
   "round_guidance": {
    "applies_to": "all internationals",
@@ -729,6 +765,12 @@
   ],
   "flags": [
    "No ED at all; cannot serve as ED II school"
+  ],
+  "verification_log": [
+   "CORRECTED: CDS 2025-26 section PDFs re-fetched. C1 residency columns right (In-State 3200 / Out-of-State 755 / International 964 / Unknown 12 / Total 4931; admitted 210 of 3239; enrolled 3 of 323); men+women+unknown 2114+2799+18 and 1287+1946+6 match. C21 '✔ No'; C22 the tick follows the second (No) box, so EA No is right. H6 both boxes checked, 62 / 41,505 / 2,573,304; H7 own form only. G1 first-year 53,304 / 670 / 15,338. Rolling-admission quote and 'decisions are made at the time of admission' quote are live; NEUTRAL_NO_STATEMENT right (no ED/EA rounds). International merit scholarships run $28,000-$38,000 a year by GPA (a 4.0 gets $38,000).",
+   "g1.year_of_costs: 'NOT FOUND' -> '2026-27' (The G1 year label is garbled (')8//'), but the same Annual Expenses PDF opens 'Common Data Set 2025-2026 G. ANNUAL EXPEN)",
+   "g1.note: 'Year label in CDS G1 text is garbled; CDS is the 2025-26 edition. First-year column.' -> 'G1 year label is garbled; the G section header says it provides 2026-2027 costs. First-year column (undergraduate fees are $270).' (As above; Required Fees row reads 670 (first-year) and 270 (undergraduates).)",
+   "policy.note: 'No need-blind/aware or meets-need statement found. International need-based aid via the Heritage grant requires a separate international application form.' -> \"No need-blind/aware or meets-need statement found. The 2025-26 Aid Programs PDF ties the Heritage Need Based Grant Int to an 'International Student Application for Need Based Assistance'; the current scholarships page says aid decisions are made at admission with 'no need for a separate application'. CDS H7 lists only the institution's own form.\" (scholarships page: 'Merit scholarship and need-based aid decisions are made at the time of admission — no need for a sep)"
   ]
  },
  {
@@ -933,11 +975,11 @@
    "css_code": "N/A",
    "quotes": [
     {
-     "text": "Application Deadline: November 1",
-     "url": "https://undergrad.mercer.edu/mercer-scholarships/"
+     "text": "November 1 ... Early Action I Deadline ... December 1 ... Early Action II Deadline ... February 1 ... Regular Decision",
+     "url": "https://undergrad.mercer.edu/apply-now/"
     }
    ],
-   "note": "No ED. Page does not label the year. EA/RD dates come from a search summary of the scholarships page; only the Nov 1 line was verified in fetched text."
+   "note": "No ED. EA I Nov 1, EA II Dec 1, RD Feb 1 verified on undergrad.mercer.edu/apply-now/ (no year printed); applications accepted after these deadlines. The CDS 2024-25 lists a single EA closing date of 11/15."
   },
   "min_family_contribution": {
    "amount": "NOT STATED",
@@ -952,6 +994,11 @@
   "flags": [
    "No need-based aid for internationals: DISQUALIFYING",
    "No ED"
+  ],
+  "verification_log": [
+   "CORRECTED: CDS 2024-25 (still the newest on the OIE page) rows right: C1 International column 759/349/30 of 9813/6760/859; C21 '✔ No'; C22 '✔ Yes' EA 11/15; H6 only non-need box, 60 / $34,375 / $2,062,520; H7 'Other (specify): None'; G1 2025-26 first-year 43,270 / 300 / 15,345. Merit-only quote for internationals is live, so 'no need-based aid for internationals' and NEUTRAL_NO_STATEMENT stand. Merit scholarships for first-years 'typically range from $18,000 to $27,000 per year'.",
+   "deadlines.quotes: [{'text': 'Application Deadline: November 1', 'url': 'https://undergrad.mercer.edu/mercer-scholarships/'}] -> [{'text': 'November 1 ... Early Action I Deadline ... December 1 ... Early Action II Deadline ... February 1 ... Regular Decision', 'url': 'https://undergrad.mercer.edu/apply-now/'}] (The recorded 'Application Deadline: November 1' line on the scholarships page is the STAMPS SCHOLARS PROGRAM (and Tift s)",
+   "deadlines.note: 'No ED. Page does not label the year. EA/RD dates come from a search summary of the scholarships page; only the Nov 1 line was verified in fetched text.' -> 'No ED. EA I Nov 1, EA II Dec 1, RD Feb 1 verified on undergrad.mercer.edu/apply-now/ (no year printed); applications accepted after these deadlines. The CDS 2024-25 lists a single EA closing date of 11/15.' (apply-now page re-fetched; CDS C22 'Early action closing date: 11 15'.)"
   ]
  },
  {

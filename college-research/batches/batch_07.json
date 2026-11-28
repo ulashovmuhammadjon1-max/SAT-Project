@@ -690,6 +690,10 @@
     {
      "text": "Beloit does not offer binding or restrictive application options and no application round confers an advantage in the review process.",
      "url": "https://www.beloit.edu/admission/apply/application-deadlines/"
+    },
+    {
+     "text": "Students will be given equal consideration for both admission and financial aid regardless of when they apply.",
+     "url": "https://www.beloit.edu/admission/apply/application-deadlines/"
     }
    ],
    "summary": "Beloit has no ED; it says no round confers an advantage and aid consideration is equal regardless of when applying. Not an ED II option."
@@ -728,6 +732,10 @@
   ],
   "flags": [
    "Beloit offers no Early Decision, so it cannot be the ED II pick"
+  ],
+  "verification_log": [
+   "CONFIRMED: CDS 2025-26 re-fetched: C1 International column 1880/735/27 of 4674/3290; C21 ED = No; EA closing 12/1 non-restrictive; H6 123/$49,714/$6,114,821; G1 2026-27 lines 63,792/544/13,196. The recorded quote is live and is preceded by the stronger sentence added above, which names financial aid explicitly, so AID_SAME_ALL_ROUNDS (all applicants, EA I/EA II/RD) is right. Deadline table: EA I Nov 1, EA II Dec 1, RD Jan 15, no year printed; internationals submit the International Student Financial Aid Application 'as part of the requirements for admission'. No ED of any kind, so not an ED II candidate.",
+   "added quote to round_guidance.quotes"
   ]
  },
  {
@@ -792,6 +800,10 @@
     {
      "text": "You must be a U.S. citizen, U.S. permanent resident alien, or eligible noncitizen to qualify.",
      "url": "https://www.ncf.edu/admissions/financial-aid/scholarships/"
+    },
+    {
+     "text": "International students applying to enter New College on an F-1 student visa may be eligible for scholarship funding.",
+     "url": "https://www.ncf.edu/admissions/international-students/scholarships/"
     }
    ],
    "note": "CDS H6 shows only non-need-based institutional aid for nonresidents; scholarship page restricts scholarships to citizens/permanent residents/eligible noncitizens, though it also lists automatic scholarships for internationals. Do not rely on need-based aid."
@@ -835,6 +847,10 @@
   ],
   "flags": [
    "New College of Florida offers no ED and no need-based institutional aid to nonresidents per CDS H6"
+  ],
+  "verification_log": [
+   "CONFIRMED: Re-fetched the 2025-26 Fact Book (no separate CDS is posted): every hand-read value in the notes is right (C1 1674/1070, no residency table; C21 ED = '-' i.e. none; EA Dec 1st, 646/412; H6 only non-need box checked, 132 / $21,231 / $2,802,500; H7 Certification of Finances only; nonresident tuition $29,113 and room and board $13,912 for 2025-26; G7 2026-27 tuition incl. fees $32,471, and G8 adds 2026-27 room and board $15,395, not mentioned in the record). The general scholarship page's 'must be a U.S. citizen...' line is not the whole story: a separate international scholarships page offers a merit Presidential Honors Scholarship to F-1 students 'Automatically considered upon admission', hence the added quote. No ED; internationals have one Final Deadline of April 1, 2027 (catalog and international page); NEUTRAL_NO_STATEMENT is right.",
+   "added quote to policy.quotes"
   ]
  },
  {

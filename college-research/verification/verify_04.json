@@ -82,56 +82,6 @@
   "notes": "CDS 2025-26 XLSX re-fetched: C.125-127 carry AP_RECD_INTL/AP_ADMT_INTL/EN_TOT_INTL codes (1063/507/22; the 'Nonresidents' label is the International column), totals 8048/5985, ED 324/160 with no other-ED date, EA 12/1 non-restrictive; H.601 need-based unmarked, H.602 non-need X, H.604-606 74/46849/3466800; G.101/111/112 first-year 59620/825/13210 for 2026-27 (FY fees include a one-time $185 matriculation fee). Policy and min-contribution quotes are live. The international FAQ adds 'We do not provide full scholarship support... Most students contribute $25,000-$35,000 per year', a slightly different range from the aid page's 'up to $30,000'."
  },
  {
-  "unitid": 166018,
-  "name": "Hampshire College",
-  "picked_because": "round statement: AID_SAME_ALL_ROUNDS",
-  "verdict": "CORRECTED",
-  "checked": [
-   "c1 numbers",
-   "c21-c22",
-   "h6",
-   "g1",
-   "newer CDS search",
-   "round quote + context",
-   "deadlines",
-   "closure notice"
-  ],
-  "corrections": [
-   {
-    "path": "flags",
-    "old": [
-     "CDS is 2021-22 (newest posted); data stale",
-     "International aid page: aid only available if awarded at admission"
-    ],
-    "new": [
-     "HAMPSHIRE IS CLOSING: the Board voted to permanently close the college following the fall 2026 semester (announced 5.12.26; MA DHE revocation notice 11.4.26). There is no Fall 2027 entry; drop it from the list.",
-     "CDS is 2021-22 (newest posted); data stale",
-     "International aid page: aid only available if awarded at admission"
-    ],
-    "evidence": "Every Hampshire page carries a 'Hampshire College Closure Announcement' banner linking to hampshire.edu/closure-information, which says the Board of Trustees voted to permanently close Hampshire College following the fall 2026 semester, and (updated 11.4.26) that the Massachusetts DHE has opened a comment period on revoking its degree-granting authority. The apply page shows only Spring 2026 and Fall 2026 deadlines."
-   },
-   {
-    "path": "deadlines.cycle",
-    "old": "Fall 2026 (2027 dates not yet posted)",
-    "new": "NONE: college closes after fall 2026; no Fall 2027 cycle",
-    "evidence": "Closure information page (above); the apply page's deadline table lists Spring 2026 and Fall 2026 only."
-   }
-  ],
-  "new_quotes": [
-   {
-    "path": "deadlines.quotes",
-    "text": "As a result, the Board of Trustees voted to permanently close Hampshire College following the fall 2026 semester.",
-    "url": "https://www.hampshire.edu/closure-information"
-   },
-   {
-    "path": "deadlines.quotes",
-    "text": "The Massachusetts Department of Higher Education has opened a public comment period relative to the revocation of the degree-granting authority of Hampshire College.",
-    "url": "https://www.hampshire.edu/closure-information"
-   }
-  ],
-  "notes": "Everything else in the record is read correctly: 2021-22 CDS (still the newest on the IR page) gives 548+789=1337 applied, 370+635=1005 admitted, no residency table, ED 11/15 and 1/1 with 15/13, EA 12/1 non-restrictive, H6 28/$39,833/$1,115,331, G1 2022-23 first-year 52,714/2,098/8,520+5,912; the FAQ quote ('best possible financial aid package, no matter what application deadline you use') is live and follows a sentence naming ED I, ED II and EA, so AID_SAME_ALL_ROUNDS with ed2_specific true is right. But none of this matters: the college is closing and will not enroll a Fall 2027 class."
- },
- {
   "unitid": 238333,
   "name": "Beloit College",
   "picked_because": "round statement: AID_SAME_ALL_ROUNDS",
@@ -607,5 +557,309 @@
    }
   ],
   "notes": "The CDS was readable after all: the IR page's link uses '/ff/' (not '/fampf/'). All numbers above are from the 2025-26 PDF; verified the ED counts are new by comparing with the 2024-25 PDF (609/488). Policy quotes are live (2026-27 bulletin; admission blog), NEUTRAL_NO_STATEMENT is right (no round guidance; no need-based aid in any round). Deadlines confirmed: ED II Jan 7, CSS/FAFSA Jan 15 for ED II (domestic aid), ED I/EA Nov 1, no year printed on the key-deadlines page; the international requirements page adds interview deadlines (ED II Jan 15, RD Feb 16)."
+ },
+ {
+  "unitid": 168591,
+  "name": "Alma College",
+  "picked_because": "random 20% sample",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers (residency table)",
+   "c21-c22 checkbox marks",
+   "h6/h7",
+   "g1",
+   "international scholarship section",
+   "aid programs PDF",
+   "admissions page"
+  ],
+  "corrections": [
+   {
+    "path": "g1.year_of_costs",
+    "old": "NOT FOUND",
+    "new": "2026-27",
+    "evidence": "The G1 year label is garbled (')8//'), but the same Annual Expenses PDF opens 'Common Data Set 2025-2026 G. ANNUAL EXPENSES ... Provide 2026-2027 academic year costs of attendance for the following categories', which is what G1 reports."
+   },
+   {
+    "path": "g1.note",
+    "old": "Year label in CDS G1 text is garbled; CDS is the 2025-26 edition. First-year column.",
+    "new": "G1 year label is garbled; the G section header says it provides 2026-2027 costs. First-year column (undergraduate fees are $270).",
+    "evidence": "As above; Required Fees row reads 670 (first-year) and 270 (undergraduates)."
+   },
+   {
+    "path": "policy.note",
+    "old": "No need-blind/aware or meets-need statement found. International need-based aid via the Heritage grant requires a separate international application form.",
+    "new": "No need-blind/aware or meets-need statement found. The 2025-26 Aid Programs PDF ties the Heritage Need Based Grant Int to an 'International Student Application for Need Based Assistance'; the current scholarships page says aid decisions are made at admission with 'no need for a separate application'. CDS H7 lists only the institution's own form.",
+    "evidence": "scholarships page: 'Merit scholarship and need-based aid decisions are made at the time of admission — no need for a separate application!'; Alma-Aid-Programs-2025-2026-1.pdf: 'Must complete the International Student Application for Need Based Assistance.'"
+   }
+  ],
+  "notes": "CDS 2025-26 section PDFs re-fetched. C1 residency columns right (In-State 3200 / Out-of-State 755 / International 964 / Unknown 12 / Total 4931; admitted 210 of 3239; enrolled 3 of 323); men+women+unknown 2114+2799+18 and 1287+1946+6 match. C21 '✔ No'; C22 the tick follows the second (No) box, so EA No is right. H6 both boxes checked, 62 / 41,505 / 2,573,304; H7 own form only. G1 first-year 53,304 / 670 / 15,338. Rolling-admission quote and 'decisions are made at the time of admission' quote are live; NEUTRAL_NO_STATEMENT right (no ED/EA rounds). International merit scholarships run $28,000-$38,000 a year by GPA (a 4.0 gets $38,000)."
+ },
+ {
+  "unitid": 140447,
+  "name": "Mercer University",
+  "picked_because": "random 20% sample",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6/h7",
+   "g1",
+   "newer CDS (OIE page lists 2024-25 as newest)",
+   "policy quote",
+   "deadlines (apply-now page)"
+  ],
+  "corrections": [
+   {
+    "path": "deadlines.quotes",
+    "old": [
+     {
+      "text": "Application Deadline: November 1",
+      "url": "https://undergrad.mercer.edu/mercer-scholarships/"
+     }
+    ],
+    "new": [
+     {
+      "text": "November 1 ... Early Action I Deadline ... December 1 ... Early Action II Deadline ... February 1 ... Regular Decision",
+      "url": "https://undergrad.mercer.edu/apply-now/"
+     }
+    ],
+    "evidence": "The recorded 'Application Deadline: November 1' line on the scholarships page is the STAMPS SCHOLARS PROGRAM (and Tift scholarship) application deadline, not the admission EA deadline. The apply-now page's 'Important Dates and Deadlines' block lists November 1 / Early Action I Deadline, December 1 / Early Action II Deadline, February 1 / Regular Decision, and 'Applications are still accepted after these deadlines.'"
+   },
+   {
+    "path": "deadlines.note",
+    "old": "No ED. Page does not label the year. EA/RD dates come from a search summary of the scholarships page; only the Nov 1 line was verified in fetched text.",
+    "new": "No ED. EA I Nov 1, EA II Dec 1, RD Feb 1 verified on undergrad.mercer.edu/apply-now/ (no year printed); applications accepted after these deadlines. The CDS 2024-25 lists a single EA closing date of 11/15.",
+    "evidence": "apply-now page re-fetched; CDS C22 'Early action closing date: 11 15'."
+   }
+  ],
+  "notes": "CDS 2024-25 (still the newest on the OIE page) rows right: C1 International column 759/349/30 of 9813/6760/859; C21 '✔ No'; C22 '✔ Yes' EA 11/15; H6 only non-need box, 60 / $34,375 / $2,062,520; H7 'Other (specify): None'; G1 2025-26 first-year 43,270 / 300 / 15,345. Merit-only quote for internationals is live, so 'no need-based aid for internationals' and NEUTRAL_NO_STATEMENT stand. Merit scholarships for first-years 'typically range from $18,000 to $27,000 per year'."
+ },
+ {
+  "unitid": 173647,
+  "name": "Gustavus Adolphus College",
+  "picked_because": "random 20% sample",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "CDS search (none found)",
+   "international admission page: scholarship + $33,800 + deadlines",
+   "apply page (rolling 'Quick Decision', no ED/EA)"
+  ],
+  "new_quotes": [
+   {
+    "path": "round_guidance.quotes",
+    "text": "Beginning Sept. 1, within two weeks of completing your application, we’ll give you an admission decision and any eligible academic scholarships.",
+    "url": "https://gustavus.edu/admission-aid/apply/"
+   }
+  ],
+  "notes": "No Gustavus CDS found by search (only third-party profiles), so the NOT FOUND CDS fields stand. The international page quotes are live: automatic review for the '$43,000 Count Folke Bernadotte Scholarship', proof of 'a minimum of $33,800 per year', deadlines Nov 15 (spring) and April 1 (fall), no year printed. The apply page describes a rolling 'Quick Decision' (decision and scholarships within two weeks from Sept. 1) and lists no ED or EA, so NEUTRAL_NO_STATEMENT and no ED II are right; the added quote documents the rolling process."
+ },
+ {
+  "unitid": 176017,
+  "name": "University of Mississippi",
+  "picked_because": "random 20% sample",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22 (PDF form fields)",
+   "h6/h7 (form fields)",
+   "g1 (form fields)",
+   "international scholarships page in context",
+   "application-process pages"
+  ],
+  "corrections": [
+   {
+    "path": "g1.tuition",
+    "old": "NOT REPORTED",
+    "new": "BLANK IN CDS",
+    "evidence": "The CDS has the G1 rows but every tuition field is empty (form fields TUIT_*_1ST_FT_D = ''). Per the brief that is 'BLANK IN CDS', not 'NOT REPORTED'."
+   },
+   {
+    "path": "g1.fees",
+    "old": "NOT REPORTED",
+    "new": "BLANK IN CDS",
+    "evidence": "FEES_1ST_D = ''."
+   },
+   {
+    "path": "g1.room_board",
+    "old": "NOT REPORTED",
+    "new": "BLANK IN CDS",
+    "evidence": "RM_BD_1ST_D = ''."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "round_guidance.quotes",
+    "text": "Limit of 20 awardees per country, per academic year. Applicants are awarded in order of admission.",
+    "url": "https://olemiss.edu/global/international-students-oge/scholarships-international-students/"
+   }
+  ],
+  "notes": "CDS 2025-26 (Box PDF, re-fetched) checks out: C1 residency International column 439/429/55 of 37621/36635/5458; form fields AD_EDEC=/N, AD_EACT=/N (no ED, no EA), INTL_NB=/Off, INTL_NN=/X (non-need only), H6 167 / 28,611 / 4,777,977, H7 Certification of Finances. NEUTRAL_NO_STATEMENT kept (no rounds exist), but the added quote is timing guidance that matters here: the top international merit award, the Mississippi Premier Scholarship ($28,893 a year, '93% of tuition', 3.9-4.0 GPA), is capped at 20 per country and given 'in order of admission', so applying early helps. No published international application deadline was found; only the Jan 10 scholarship/competitive-programs date."
+ },
+ {
+  "unitid": 127060,
+  "name": "University of Denver",
+  "picked_because": "round statement: ED_NO_ADVANTAGE",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote read with the preceding paragraph",
+   "international first-year page",
+   "deadlines"
+  ],
+  "corrections": [
+   {
+    "path": "round_guidance.rounds_covered",
+    "old": [
+     "ED (unspecified)"
+    ],
+    "new": [
+     "ED I",
+     "ED II"
+    ],
+    "evidence": "The incentive sentence says 'Students admitted during Early Decision rounds of admission' (plural); DU's ED rounds are ED I (Nov. 1) and ED II (Jan. 15) per the same page and the international first-year page."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "round_guidance.quotes",
+    "text": "Students admitted during Early Decision rounds of admission receive an additional $5,000 merit aid award, and top academic performers will have their full demonstrated financial need met. Early Decision applicants enjoy stronger consideration for admission, and benefit from earlier admission and financial aid notifications.",
+    "url": "https://www.du.edu/admission-aid/undergraduate/how-to-apply"
+   }
+  ],
+  "category_change": {
+   "from": "ED_NO_ADVANTAGE",
+   "to": "ED_SMALL_EDGE_FOR_AIDED_INTL",
+   "recommends_rd_over_ed2": false,
+   "why": "The recorded quote begins mid-thought. The sentence right before it says students admitted in the Early Decision rounds get 'an additional $5,000 merit aid award' and that ED applicants 'enjoy stronger consideration for admission'; the recorded sentence then says 'International students are eligible for the additional merit aid but not for need-based aid.' So ED does help an international: +$5,000 merit, stronger admission consideration, earlier aid notice. It just cannot unlock need-based aid, which DU does not give internationals in any round. That is a small, merit-only edge, not 'no advantage'. For this applicant it changes nothing in practice, since DU's lack of need-based aid is disqualifying either way."
+  },
+  "notes": "CDS 2025-26 re-fetched; all numbers right: C1 International column 981/616/42 of 16637/14205/1174; ED 11/1 + other ED 1/15, 273/231; EA 11/1 non-restrictive; H6 only non-need box X, 160 / $51,838 / $8,294,129; G1 first-year 63,720 / 1,584 / 18,815 for 2026-27. Policy quotes are live. Deadlines on the international first-year page: 'Nov. 1 for Early Decision I and Early Action', 'Jan. 15 for Early Decision II and Regular Decision', plus an Early Decision Agreement Form; no year printed."
+ },
+ {
+  "unitid": 198516,
+  "name": "Elon University",
+  "picked_because": "round statement: RECOMMENDS_RD; random 20% sample",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers (XLSX row codes)",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote in context",
+   "dates-and-deadlines page incl. ED/ED II benefits",
+   "international requirements page"
+  ],
+  "corrections": [
+   {
+    "path": "round_guidance.rounds_covered",
+    "old": [
+     "ED (unspecified)"
+    ],
+    "new": [
+     "ED I"
+    ],
+    "evidence": "The full note reads 'Decisions for the Honors and Fellows programs will not be available until after January 10, which is the enrollment commitment date for Early Decision applicants.' January 10 is the ED I deposit date; the deadlines page gives ED II's deposit as March 1, after the Feb 5-6, 2027 Honors and Fellows weekend. So the advice is about ED I."
+   },
+   {
+    "path": "round_guidance.applies_to",
+    "old": "all applicants",
+    "new": "all aid applicants",
+    "evidence": "It is addressed to 'Students who need scholarship information prior to making their enrollment commitment', i.e. Honors/Fellows merit-scholarship candidates; the international requirements page confirms internationals can enter the Fellows and Scholars programs."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "round_guidance.quotes",
+    "text": "Note: Decisions for the Honors and Fellows programs will not be available until after January 10, which is the enrollment commitment date for Early Decision applicants.",
+    "url": "https://www.elon.edu/u/admissions/undergraduate/financial-aid/fellows-and-scholars-programs/"
+   },
+   {
+    "path": "round_guidance.quotes",
+    "text": "A $3,000 Elon Experiences grant",
+    "url": "https://www.elon.edu/u/admissions/undergraduate/apply/dates-and-deadlines/"
+   }
+  ],
+  "category_change": {
+   "from": "RECOMMENDS_RD",
+   "to": "FAVORS_EA_OR_RD",
+   "recommends_rd_over_ed2": false,
+   "why": "The statement says scholarship-seekers 'should not apply Early Decision'; it does not point to RD. The page's own Honors/Fellows timeline lists Early Decision Nov 1, Early Action Nov 1 and Regular Jan 10 (with the first-year application still due Nov 1), so the alternative it leaves is EA or Regular, which is FAVORS_EA_OR_RD. It concerns only ED I's Jan 10 commitment, so recommends_rd_over_ed2 stays false. Counterweight, also general: the deadlines page lists 'A $3,000 Elon Experiences grant' among the benefits of both ED and ED II. Neither touches need-based aid, which Elon does not give internationals."
+  },
+  "notes": "CDS 2025-26 XLSX re-fetched: C.125-127 are AP_RECD_INTL/AP_ADMT_INTL/EN_TOT_INTL = 482/308/27; totals C.116-117 18557/11740; ED 353/304 (C.2110-2111); EA 11/1 non-restrictive; G.101/111/112 = 50386/982/17127; H.601 and H.602 both 'x' with H.604-606 blank. The CDS need-based mark conflicts mildly with the page ('Elon is not able to offer need-based financial aid for non-U.S. citizens currently'); the page is the specific statement and the record already follows it. The C21 date cells are shifted (the 'other ED closing' cell holds 12/1, really ED I notification). Deadlines page: ED Nov 1 (deposit Jan 10), ED II Jan 15 (notify Feb 10, deposit Mar 1), EA Nov 1, Regular Jan 10; its Regular notification still reads 'March 20, 2026' (a stale year) while the Fellows page is dated for 2027."
+ },
+ {
+  "unitid": 143084,
+  "name": "Augustana College",
+  "picked_because": "round statement: FAVORS_ED_FOR_AIDED_INTL",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6/h7",
+   "g1",
+   "round quotes in context (international procedure page)",
+   "general ED page",
+   "deadlines + cycle year"
+  ],
+  "new_quotes": [
+   {
+    "path": "deadlines.quotes",
+    "text": "It is available now for students entering in spring 2027 or fall 2027.",
+    "url": "https://www.augustana.edu/admissions/apply/international/procedure"
+   }
+  ],
+  "notes": "CDS 2025-26 V2 re-fetched, all numbers right: C1 International column 2618/1328/139 of 7956/5273/671; ED Yes, 11/1 closing, no other-ED dates, 93/87 (label says 'Fall 2024 entering class', template carry-over); EA Yes 11/1, restrictive No; H6 both boxes, 506 / $39,902 / $20,190,639; H7 own form; G1 2026-27 53,186 / 160 / 12,862 (comprehensive 66,208). Both round quotes are live on the international procedure page, in an ED-benefits list ('Priority scholarship consideration and minimum scholarship of $35,500 annually...') and as the EA label ('Our recommended pathway for all non-Early Decision applicants'). FAVORS_ED_FOR_AIDED_INTL / ED I / all internationals is a fair reading, but the ED edge is merit-scholarship priority plus a floor; nothing ties need-based aid to the round (the international aid text says awards are case-by-case on family circumstances). The same benefit list is on the general ED page, so it is not international-specific. Deadlines confirmed: ED Nov. 1, EA Nov. 15, RD April 1; the added quote shows the page is for the Fall 2027 cycle. No ED II."
+ },
+ {
+  "unitid": 166018,
+  "name": "Hampshire College",
+  "picked_because": "round statement: AID_SAME_ALL_ROUNDS",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "newer CDS search",
+   "round quote + context",
+   "deadlines",
+   "closure notice"
+  ],
+  "corrections": [
+   {
+    "path": "flags",
+    "old": [
+     "CDS is 2021-22 (newest posted); data stale",
+     "International aid page: aid only available if awarded at admission"
+    ],
+    "new": [
+     "HAMPSHIRE IS CLOSING: the Board voted to permanently close the college following the fall 2026 semester (announced 5.12.26; MA DHE revocation notice 11.4.26). There is no Fall 2027 entry; drop it from the list.",
+     "CDS is 2021-22 (newest posted); data stale",
+     "International aid page: aid only available if awarded at admission"
+    ],
+    "evidence": "Every Hampshire page carries a 'Hampshire College Closure Announcement' banner linking to hampshire.edu/closure-information, which says the Board of Trustees voted to permanently close Hampshire College following the fall 2026 semester, and (updated 11.4.26) that the Massachusetts DHE has opened a comment period on revoking its degree-granting authority. The apply page shows only Spring 2026 and Fall 2026 deadlines."
+   },
+   {
+    "path": "deadlines.note",
+    "old": "Page lists Fall 2026 dates. International aid page says the CSS Profile is due by the same dates as the admission rounds ('due dates listed above').",
+    "new": "NO FALL 2027 CYCLE: Hampshire closes after the fall 2026 semester (closure-information page). The apply page still lists only Spring 2026 and Fall 2026 dates; ignore them.",
+    "evidence": "Closure information page: 'the Board of Trustees voted to permanently close Hampshire College following the fall 2026 semester.' The checker allows deadlines.cycle only 'Fall 2027' / 'Fall 2026 (2027 dates not yet posted)' / 'NOT FOUND', so the cycle field is left as is and the closure goes in the note and flags."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "deadlines.quotes",
+    "text": "As a result, the Board of Trustees voted to permanently close Hampshire College following the fall 2026 semester.",
+    "url": "https://www.hampshire.edu/closure-information"
+   },
+   {
+    "path": "deadlines.quotes",
+    "text": "The Massachusetts Department of Higher Education has opened a public comment period relative to the revocation of the degree-granting authority of Hampshire College.",
+    "url": "https://www.hampshire.edu/closure-information"
+   }
+  ],
+  "notes": "Everything else in the record is read correctly: 2021-22 CDS (still the newest on the IR page) gives 548+789=1337 applied, 370+635=1005 admitted, no residency table, ED 11/15 and 1/1 with 15/13, EA 12/1 non-restrictive, H6 28/$39,833/$1,115,331, G1 2022-23 first-year 52,714/2,098/8,520+5,912; the FAQ quote ('best possible financial aid package, no matter what application deadline you use') is live and follows a sentence naming ED I, ED II and EA, so AID_SAME_ALL_ROUNDS with ed2_specific true is right. But none of this matters: the college is closing and will not enroll a Fall 2027 class."
  }
 ]

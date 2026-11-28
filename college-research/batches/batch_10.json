@@ -64,7 +64,12 @@
    "recommends_rd_over_ed2": false,
    "rounds_covered": [],
    "ed2_specific": false,
-   "quotes": [],
+   "quotes": [
+    {
+     "text": "Beginning Sept. 1, within two weeks of completing your application, we’ll give you an admission decision and any eligible academic scholarships.",
+     "url": "https://gustavus.edu/admission-aid/apply/"
+    }
+   ],
    "summary": "International admission page read in full; no statement about rounds for aided internationals and no ED listed.",
    "applies_to": "all internationals"
   },
@@ -102,6 +107,10 @@
   ],
   "flags": [
    "No CDS found; ED/EA unconfirmed; international minimum ability-to-pay $33,800/yr is far above applicant's $4-25K budget."
+  ],
+  "verification_log": [
+   "CONFIRMED: No Gustavus CDS found by search (only third-party profiles), so the NOT FOUND CDS fields stand. The international page quotes are live: automatic review for the '$43,000 Count Folke Bernadotte Scholarship', proof of 'a minimum of $33,800 per year', deadlines Nov 15 (spring) and April 1 (fall), no year printed. The apply page describes a rolling 'Quick Decision' (decision and scholarships within two weeks from Sept. 1) and lists no ED or EA, so NEUTRAL_NO_STATEMENT and no ED II are right; the added quote documents the rolling process.",
+   "added quote to round_guidance.quotes"
   ]
  },
  {
@@ -850,9 +859,9 @@
   },
   "g1": {
    "year_of_costs": "NOT REPORTED",
-   "tuition": "NOT REPORTED",
-   "fees": "NOT REPORTED",
-   "room_board": "NOT REPORTED",
+   "tuition": "BLANK IN CDS",
+   "fees": "BLANK IN CDS",
+   "room_board": "BLANK IN CDS",
    "coa": null,
    "gap": null,
    "note": "G1 is left blank in the CDS (public university; international tuition fields empty)."
@@ -874,7 +883,12 @@
    "rounds_covered": [],
    "ed2_specific": false,
    "applies_to": "all internationals",
-   "quotes": [],
+   "quotes": [
+    {
+     "text": "Limit of 20 awardees per country, per academic year. Applicants are awarded in order of admission.",
+     "url": "https://olemiss.edu/global/international-students-oge/scholarships-international-students/"
+    }
+   ],
    "summary": "No ED or EA exists; international scholarships are automatic merit awards with no round-based guidance."
   },
   "deadlines": {
@@ -903,6 +917,13 @@
   ],
   "flags": [
    "No ED/EA; no need-based aid for internationals (merit only); admits ~98% of international applicants."
+  ],
+  "verification_log": [
+   "CORRECTED: CDS 2025-26 (Box PDF, re-fetched) checks out: C1 residency International column 439/429/55 of 37621/36635/5458; form fields AD_EDEC=/N, AD_EACT=/N (no ED, no EA), INTL_NB=/Off, INTL_NN=/X (non-need only), H6 167 / 28,611 / 4,777,977, H7 Certification of Finances. NEUTRAL_NO_STATEMENT kept (no rounds exist), but the added quote is timing guidance that matters here: the top international merit award, the Mississippi Premier Scholarship ($28,893 a year, '93% of tuition', 3.9-4.0 GPA), is capped at 20 per country and given 'in order of admission', so applying early helps. No published international application deadline was found; only the Jan 10 scholarship/competitive-programs date.",
+   "g1.tuition: 'NOT REPORTED' -> 'BLANK IN CDS' (The CDS has the G1 rows but every tuition field is empty (form fields TUIT_*_1ST_FT_D = ''). Per the brief that is 'BLAN)",
+   "g1.fees: 'NOT REPORTED' -> 'BLANK IN CDS' (FEES_1ST_D = ''.)",
+   "g1.room_board: 'NOT REPORTED' -> 'BLANK IN CDS' (RM_BD_1ST_D = ''.)",
+   "added quote to round_guidance.quotes"
   ]
  },
  {
@@ -1107,16 +1128,21 @@
    "note": "Consistent with CDS H6 showing non-need-based aid only."
   },
   "round_guidance": {
-   "category": "ED_NO_ADVANTAGE",
+   "category": "ED_SMALL_EDGE_FOR_AIDED_INTL",
    "recommends_rd_over_ed2": false,
    "rounds_covered": [
-    "ED (unspecified)"
+    "ED I",
+    "ED II"
    ],
    "ed2_specific": false,
    "applies_to": "all internationals",
    "quotes": [
     {
      "text": "Athletes receiving athletic aid as well as music majors are welcome to apply Early Decision but are not eligible for the financial incentives. International students are eligible for the additional merit aid but not for need-based aid.",
+     "url": "https://www.du.edu/admission-aid/undergraduate/how-to-apply"
+    },
+    {
+     "text": "Students admitted during Early Decision rounds of admission receive an additional $5,000 merit aid award, and top academic performers will have their full demonstrated financial need met. Early Decision applicants enjoy stronger consideration for admission, and benefit from earlier admission and financial aid notifications.",
      "url": "https://www.du.edu/admission-aid/undergraduate/how-to-apply"
     }
    ],
@@ -1154,6 +1180,12 @@
   ],
   "flags": [
    "No need-based aid for internationals at any round; merit only (avg $51,838 to 160 nonresidents)."
+  ],
+  "verification_log": [
+   "CORRECTED: CDS 2025-26 re-fetched; all numbers right: C1 International column 981/616/42 of 16637/14205/1174; ED 11/1 + other ED 1/15, 273/231; EA 11/1 non-restrictive; H6 only non-need box X, 160 / $51,838 / $8,294,129; G1 first-year 63,720 / 1,584 / 18,815 for 2026-27. Policy quotes are live. Deadlines on the international first-year page: 'Nov. 1 for Early Decision I and Early Action', 'Jan. 15 for Early Decision II and Regular Decision', plus an Early Decision Agreement Form; no year printed.",
+   "round_guidance.rounds_covered: ['ED (unspecified)'] -> ['ED I', 'ED II'] (The incentive sentence says 'Students admitted during Early Decision rounds of admission' (plural); DU's ED rounds are E)",
+   "added quote to round_guidance.quotes",
+   "category ED_NO_ADVANTAGE -> ED_SMALL_EDGE_FOR_AIDED_INTL (The recorded quote begins mid-thought. The sentence right before it says students admitted in the Early Decision rounds get 'an additional $5,000 meri)"
   ]
  },
  {
@@ -1331,17 +1363,25 @@
    "note": "Merit scholarships only, $3,000-$23,500/yr."
   },
   "round_guidance": {
-   "category": "RECOMMENDS_RD",
+   "category": "FAVORS_EA_OR_RD",
    "recommends_rd_over_ed2": false,
    "rounds_covered": [
-    "ED (unspecified)"
+    "ED I"
    ],
    "ed2_specific": false,
-   "applies_to": "all applicants",
+   "applies_to": "all aid applicants",
    "quotes": [
     {
      "text": "Students who need scholarship information prior to making their enrollment commitment should not apply Early Decision.",
      "url": "https://www.elon.edu/u/admissions/undergraduate/financial-aid/fellows-and-scholars-programs/"
+    },
+    {
+     "text": "Note: Decisions for the Honors and Fellows programs will not be available until after January 10, which is the enrollment commitment date for Early Decision applicants.",
+     "url": "https://www.elon.edu/u/admissions/undergraduate/financial-aid/fellows-and-scholars-programs/"
+    },
+    {
+     "text": "A $3,000 Elon Experiences grant",
+     "url": "https://www.elon.edu/u/admissions/undergraduate/apply/dates-and-deadlines/"
     }
    ],
    "summary": "General (not international-specific) note about Honors/Fellows merit decisions arriving after the ED enrollment date; Elon gives internationals no need-based aid at all, so it is moot for need but relevant if you need award information before committing."
@@ -1378,6 +1418,14 @@
   ],
   "flags": [
    "No need-based aid for internationals."
+  ],
+  "verification_log": [
+   "CORRECTED: CDS 2025-26 XLSX re-fetched: C.125-127 are AP_RECD_INTL/AP_ADMT_INTL/EN_TOT_INTL = 482/308/27; totals C.116-117 18557/11740; ED 353/304 (C.2110-2111); EA 11/1 non-restrictive; G.101/111/112 = 50386/982/17127; H.601 and H.602 both 'x' with H.604-606 blank. The CDS need-based mark conflicts mildly with the page ('Elon is not able to offer need-based financial aid for non-U.S. citizens currently'); the page is the specific statement and the record already follows it. The C21 date cells are shifted (the 'other ED closing' cell holds 12/1, really ED I notification). Deadlines page: ED Nov 1 (deposit Jan 10), ED II Jan 15 (notify Feb 10, deposit Mar 1), EA Nov 1, Regular Jan 10; its Regular notification still reads 'March 20, 2026' (a stale year) while the Fellows page is dated for 2027.",
+   "round_guidance.rounds_covered: ['ED (unspecified)'] -> ['ED I'] (The full note reads 'Decisions for the Honors and Fellows programs will not be available until after January 10, which i)",
+   "round_guidance.applies_to: 'all applicants' -> 'all aid applicants' (It is addressed to 'Students who need scholarship information prior to making their enrollment commitment', i.e. Honors/)",
+   "added quote to round_guidance.quotes",
+   "added quote to round_guidance.quotes",
+   "category RECOMMENDS_RD -> FAVORS_EA_OR_RD (The statement says scholarship-seekers 'should not apply Early Decision'; it does not point to RD. The page's own Honors/Fellows timeline lists Early )"
   ]
  },
  {
@@ -1620,6 +1668,10 @@
     {
      "text": "Early Decision: Nov. 1 (binding, fall enrollment only)",
      "url": "https://www.augustana.edu/admissions/apply/international/procedure"
+    },
+    {
+     "text": "It is available now for students entering in spring 2027 or fall 2027.",
+     "url": "https://www.augustana.edu/admissions/apply/international/procedure"
     }
    ],
    "note": "ED requires an admissions interview and signed ED agreement. No ED II."
@@ -1639,6 +1691,10 @@
   ],
   "flags": [
    "No ED II. ED has priority scholarship plus $35,500 minimum for campus residents; international need-based aid exists but admission is need-aware."
+  ],
+  "verification_log": [
+   "CONFIRMED: CDS 2025-26 V2 re-fetched, all numbers right: C1 International column 2618/1328/139 of 7956/5273/671; ED Yes, 11/1 closing, no other-ED dates, 93/87 (label says 'Fall 2024 entering class', template carry-over); EA Yes 11/1, restrictive No; H6 both boxes, 506 / $39,902 / $20,190,639; H7 own form; G1 2026-27 53,186 / 160 / 12,862 (comprehensive 66,208). Both round quotes are live on the international procedure page, in an ED-benefits list ('Priority scholarship consideration and minimum scholarship of $35,500 annually...') and as the EA label ('Our recommended pathway for all non-Early Decision applicants'). FAVORS_ED_FOR_AIDED_INTL / ED I / all internationals is a fair reading, but the ED edge is merit-scholarship priority plus a floor; nothing ties need-based aid to the round (the international aid text says awards are case-by-case on family circumstances). The same benefit list is on the general ED page, so it is not international-specific. Deadlines confirmed: ED Nov. 1, EA Nov. 15, RD April 1; the added quote shows the page is for the Fall 2027 cycle. No ED II.",
+   "added quote to deadlines.quotes"
   ]
  }
 ]

@@ -423,10 +423,10 @@
   },
   "deadlines": {
    "cycle": "Fall 2026 (2027 dates not yet posted)",
-   "ed1": "December 1 (CDS) / December 15 (2021 FAQ)",
+   "ed1": "December 15",
    "ed2": "None",
-   "ea": "January 15",
-   "rd": "April 1 (2021 FAQ)",
+   "ea": "None listed (current deadlines page lists only ED and RD; CDS 2024-25 showed EA 1/15)",
+   "rd": "April 1 (priority application date); the international application page says 'our deadline is March 1'",
    "aid_deadline_ed2": "N/A",
    "aid_forms": [
     "Certification of Financial Support"
@@ -436,6 +436,14 @@
     {
      "text": "Early Decision (binding) Application Deadline: December 15th",
      "url": "https://www.washjeff.edu/questionsanswers/there-are-so-many-options-for-applying-how-do-i-choose-between-early-decision-early-action-and-regular-decision/"
+    },
+    {
+     "text": "Early Decision (binding) Application Deadline: December 15th",
+     "url": "https://www.washjeff.edu/future-students/apply/admission-deadlines/"
+    },
+    {
+     "text": "Even though our deadline is March 1, we encourage you to complete your application as soon as possible.",
+     "url": "https://www.washjeff.edu/future-students/international-admission/applying-as-an-international-student/"
     }
    ],
    "note": "No ED II. FAQ dated 2021 says Dec 15; CDS 2024-25 says 12/1. Current deadline not confirmed on a current page."
@@ -452,7 +460,17 @@
    "https://www.washjeff.edu/future-students/financial-aid-affordability/how-to-apply-for-financial-aid/"
   ],
   "flags": [
-   "ED deadline CONFLICT between CDS 2024-25 (12/1) and 2021 FAQ (Dec 15); no ED II"
+   "No ED II; ED Dec 15 per current deadlines page (CDS 2024-25 said 12/1, an older cycle)",
+   "International page gives a March 1 deadline vs the general April 1 RD priority date"
+  ],
+  "verification_log": [
+   "CORRECTED: CDS 2024-25 is still the newest (no 2025-26 found). Rows check out: C1 residency International column 422/68/6 (In-State 1752, Out-of-State 1766, Unknown 7 sum to 3947); ED 55/30, one ED date; H6 only non-need box, 19 / $17,166 / $309,000; G1 first-year 29,430 / 850 / 15,151 for 2025-26 (W&J's reset tuition; fees differ for undergraduates, $750). The $17,000 grant and no-need-aid quotes are live, and also appear on the undated current International Student FAQ, so they are not just a 2021 artifact. NEUTRAL_NO_STATEMENT is right: the ED line is generic and every admitted international gets the same flat grant.",
+   "deadlines.ed1: 'December 1 (CDS) / December 15 (2021 FAQ)' -> 'December 15' (The current washjeff.edu/future-students/apply/admission-deadlines/ page reads 'Early Decision (binding) Application Dea)",
+   "deadlines.ea: 'January 15' -> 'None listed (current deadlines page lists only ED and RD; CDS 2024-25 showed EA 1/15)' (The admission-deadlines page lists only 'Early Decision (binding) Application Deadline: December 15th', 'Early Decision )",
+   "deadlines.rd: 'April 1 (2021 FAQ)' -> \"April 1 (priority application date); the international application page says 'our deadline is March 1'\" (Admission-deadlines page: 'Regular Decision (non-binding) Priority Application Date: April 1st'. Applying-as-an-internat)",
+   "flags: ['ED deadline CONFLICT between CDS 2024-25 (12/1) and 2021 FAQ (Dec 15); no ED II'] -> ['No ED II; ED Dec 15 per current deadlines page (CDS 2024-25 said 12/1, an older cycle)', 'International page gives a March 1 deadline vs the general April 1 RD priority date'] (See the deadline corrections above.)",
+   "added quote to deadlines.quotes",
+   "added quote to deadlines.quotes"
   ]
  },
  {
@@ -509,10 +527,14 @@
    "year_of_costs": "2026-27",
    "tuition": 69460,
    "fees": 475,
-   "room_board": "BLANK IN CDS",
-   "coa": null,
-   "gap": null,
-   "note": "Food and housing line is blank; housing only is $9,710 and food only is $8,320 (sum $18,030, so estimated COA $97,665 and gap about $46,467 vs avg award)."
+   "room_board": 18030,
+   "coa": 87965,
+   "gap": 36767,
+   "note": "Food and housing line is blank; room_board is housing only $9,710 + food only $8,320 = $18,030. COA 87,965; gap 36,767 vs avg award.",
+   "room_board_parts": [
+    9710,
+    8320
+   ]
   },
   "policy": {
    "need_status": "NOT FOUND",
@@ -526,15 +548,23 @@
    "note": "No statement of need-blind or need-aware policy found on the pages read. Full need is promised only to Davis UWC Scholars."
   },
   "round_guidance": {
-   "category": "NEUTRAL_NO_STATEMENT",
+   "category": "AID_SAME_ALL_ROUNDS",
    "recommends_rd_over_ed2": false,
    "rounds_covered": [],
    "ed2_specific": false,
-   "applies_to": "all internationals",
+   "applies_to": "all aid applicants",
    "quotes": [
     {
      "text": "The deadline for processing the Certificate of Finance for first-year students is February 1.",
      "url": "https://www.stlawu.edu/admissions/financial-aid-scholarships/financial-aid/financial-aid-international-students"
+    },
+    {
+     "text": "Consideration of your financial need and eligibility for merit scholarships is the same whether you apply Early Decision, Early Action, or Regular Decision.",
+     "url": "https://www.stlawu.edu/applying-st-lawrence/early-decision"
+    },
+    {
+     "text": "We also approach need-based aid the same way for every student.",
+     "url": "https://www.stlawu.edu/applying-st-lawrence/early-decision"
     }
    ],
    "summary": "No statement about which round aided internationals should use. The ED page tells aid applicants to file FAFSA (domestic wording) while the international page asks for a Certificate of Finance."
@@ -576,6 +606,18 @@
   ],
   "flags": [
    "ED financial aid page tells aid applicants to file FAFSA; international page says Certificate of Finance only"
+  ],
+  "verification_log": [
+   "CORRECTED: CDS 2025-26 (SharePoint PDF re-fetched): C1 residency table blank; men+women 2546+2683=5229 and 1368+1551=2919 right; ED 11/2 and other ED 2/1, 276/139; EA 12/1 non-restrictive; H6 191 aided, and the school's own PDF prints $9,778,821 on the Average line and $51,198 on the Total line, so the researcher's swap (avg 51,198, total 9,778,821) is the right reading; G1 tuition 69,460 / fees 475 for 2026-27. Deadlines confirmed on the international page and the ED page: ED1 Nov 2, EA Dec 1, ED2 Feb 1, RD Mar 1 (no year printed; the ED page says ED II starts 'with the 2026-2027 application cycle'). The ED page tells ED aid applicants to file the FAFSA; internationals file only the Certificate of Finance (international aid page: 'we do not require the CSS profile or the ISFAA form').",
+   "g1.room_board: 'BLANK IN CDS' -> 18030 (G1 'Food and housing (on-campus)' is blank, but 'Housing Only (on-campus): $9,710' and 'Food Only (on-campus meal plan):)",
+   "g1.room_board_parts: None -> [9710, 8320] (Same G1 rows.)",
+   "g1.coa: None -> 87965 (69,460 + 475 + 18,030 = 87,965.)",
+   "g1.gap: None -> 36767 (87,965 - 51,198 (H6 average) = 36,767.)",
+   "g1.note: 'Food and housing line is blank; housing only is $9,710 and food only is $8,320 (sum $18,030, so estimated COA $97,665 and gap about $46,467 vs avg award).' -> 'Food and housing line is blank; room_board is housing only $9,710 + food only $8,320 = $18,030. COA 87,965; gap 36,767 vs avg award.' (The old note's arithmetic was off by $9,700: 69,460 + 475 + 18,030 is 87,965, not 97,665.)",
+   "round_guidance.applies_to: 'all internationals' -> 'all aid applicants' (The new round quote is from the general Early Decision page (it goes on to recommend the FAFSA), not an international pa)",
+   "added quote to round_guidance.quotes",
+   "added quote to round_guidance.quotes",
+   "category NEUTRAL_NO_STATEMENT -> AID_SAME_ALL_ROUNDS (The researcher missed the 'Four Myths Busted About Early Decision' section of the ED page: under 'Myth: My financial aid package won't be as competiti)"
   ]
  },
  {
@@ -886,6 +928,10 @@
     {
      "text": "All admitted international students receive financial aid and scholarships that cover 100% of tuition, housing, food, and fees.",
      "url": "https://www.berea.edu/admissions/admission-information/apply/checklist-items/international-faqs"
+    },
+    {
+     "text": "Members of the International Admissions Committee read and review all eligible applications using a holistic approach which considers academic credentials, financial need, ambition and sense of purpose, and recommendations.",
+     "url": "https://www.berea.edu/admissions/admission-information/apply/checklist-items/international-faqs"
     }
    ],
    "note": "Need-blind/need-aware wording not found on pages read. Admitted internationals are covered for tuition, housing, food and fees; students still fund personal expenses and a $2,200 deposit."
@@ -935,6 +981,10 @@
   ],
   "flags": [
    "International application deadline is Nov 30, 2026, two days after today"
+  ],
+  "verification_log": [
+   "CONFIRMED: Re-fetched the international FAQ: 'International Deadline: November 30', 'Applicants wishing to be considered must submit all application components by November 30', 'We are unable to grant extensions beyond the deadline', and 'All admitted international students receive financial aid and scholarships that cover 100% of tuition, housing, food, and fees' are all live; the $2,200 deposit can be reduced for need. Neither the FAQ nor the deadlines page prints a year; the only dating is 'The 2026 Worldwide Wednesday dates have passed', which fits Nov 30 being the Fall 2027 deadline (i.e. Nov 30, 2026, two days from today) but does not state it. The deadlines page agrees: International Students, Application Deadline November 30, Decision Notification Mid-March, Commit May 1 (domestic EA I Nov 1, EA II Jan 31, Regular Mar 31). No CDS found on the IR pages or by search. Added quote: the international committee weighs financial need in admission (Berea's need-based mission), which the record's need_status 'NOT FOUND' could cite.",
+   "added quote to policy.quotes"
   ]
  },
  {
@@ -970,7 +1020,7 @@
   },
   "c21_c22": {
    "ed_offered": "YES",
-   "ed2_offered": "YES",
+   "ed2_offered": "NO (current cycle; only the 2022-23 CDS listed an other-ED date of 2/1)",
    "ea_offered": "YES",
    "ea_restrictive": "BLANK IN CDS",
    "ed_applicants": "BLANK IN CDS",
@@ -1029,14 +1079,22 @@
     {
      "text": "There is no special consideration or priority given to applications received early.",
      "url": "https://admission.kzoo.edu/how-to-apply-2/international-students/faq"
+    },
+    {
+     "text": "All applications submitted by the appropriate deadlines receive the same consideration for admittance.",
+     "url": "https://admission.kzoo.edu/how-to-apply-2/international-students/faq"
+    },
+    {
+     "text": "If, in the end, your financial aid package does not meet your family’s perceived need, then you can be released from the Early Decision agreement.",
+     "url": "https://admission.kzoo.edu/early-decision-program"
     }
    ],
    "summary": "No statement on rounds for aided internationals. ED is open to internationals and the ED page (undated, partly stale) says a student can be released if aid does not meet perceived need; the FAQ says early applications get no priority."
   },
   "deadlines": {
-   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "cycle": "Fall 2027",
    "ed1": "November 15",
-   "ed2": "NOT FOUND",
+   "ed2": "None",
    "ea": "December 1",
    "rd": "February 1",
    "aid_deadline_ed2": "NOT FOUND",
@@ -1058,8 +1116,13 @@
    "note": "Dates page does not name a year (FAFSA opens Oct 1 suggests the current cycle). No ED II on the current page, though the 2022-23 CDS listed one."
   },
   "min_family_contribution": {
-   "amount": "NOT STATED",
-   "quotes": []
+   "amount": "Most families pay $25,000-$35,000 a year (no set minimum)",
+   "quotes": [
+    {
+     "text": "In general, most families are required to pay between $25,000-$35,000 to attend Kalamazoo College.",
+     "url": "https://admission.kzoo.edu/how-to-apply-2/international-students/faq"
+    }
+   ]
   },
   "sources_checked": [
    "https://ir.kzoo.edu/wp-content/uploads/sites/120/2023/10/CDS_2022-2023_Accessible.pdf",
@@ -1074,6 +1137,16 @@
   "flags": [
    "CDS is 2022-23 only",
    "Current pages show no ED II; CDS 2022-23 showed ED closing 2/1"
+  ],
+  "verification_log": [
+   "CORRECTED: CDS 2022-23 is still the newest (IR page and search). Rows right: men/women/another gender 1486+1970+108=3564 and 1138+1619+88=2845, residency blank, ED counts blank, H6 51/$48,063/$2,451,234, H7 own form only, G1 first-year 58,185/579/12,084 (2023-24). NEUTRAL_NO_STATEMENT kept, but read in context the two round quotes pull slightly apart: the international FAQ answer ('no special consideration or priority given to applications received early', followed by the added sentence) is about admission and reads as round-neutral, while the general ED page says 'we are particularly receptive' to ED applicants and ED applicants are 'among the first to be considered for merit-based scholarships'. Neither is about aided internationals, so not a CONFLICT.",
+   "deadlines.cycle: 'Fall 2026 (2027 dates not yet posted)' -> 'Fall 2027' (The how-to-apply deadline list (Nov 15 ED, Dec 1 EA, Feb 1 RD) carries 'Updated October 26, 2026 by Jonathan Nord', and )",
+   "deadlines.ed2: 'NOT FOUND' -> 'None' (The current deadline list has only 'Early Decision application deadline' (Nov 15), EA (Dec 1) and RD (Feb 1); the intern)",
+   "c21_c22.ed2_offered: 'YES' -> 'NO (current cycle; only the 2022-23 CDS listed an other-ED date of 2/1)' (As above. Left as YES, tools/ed2_table.py lists Kalamazoo as an ED II school, which it no longer is.)",
+   "min_family_contribution.amount: 'NOT STATED' -> 'Most families pay $25,000-$35,000 a year (no set minimum)' (International FAQ: 'while we don’t set a minimum standard for an international student’s family contribution ... In gene)",
+   "added quote to round_guidance.quotes",
+   "added quote to round_guidance.quotes",
+   "added quote to min_family_contribution.quotes"
   ]
  },
  {

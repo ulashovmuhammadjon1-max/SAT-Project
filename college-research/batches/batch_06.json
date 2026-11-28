@@ -592,8 +592,8 @@
    "note": "Awards are merit-based scholarships set at admission; no promise to meet full need. An older catalog page says awards are capped at 50 percent of cost of attendance, which conflicts with the 60% figure."
   },
   "round_guidance": {
-   "category": "FAVORS_EA_OR_RD",
-   "applies_to": "all applicants",
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "all internationals",
    "recommends_rd_over_ed2": false,
    "rounds_covered": [
     "ED I",
@@ -629,7 +629,7 @@
      "url": "https://www.albion.edu/admission/international/"
     }
    ],
-   "note": "No ED II. The page gives dates without a year. The aid page says the Statement of Financial Support is due June 1 for fall entry."
+   "note": "No ED II. The page gives dates without a year. The live international aid page no longer mentions a June 1 Statement of Financial Support; it asks for the I-20 Request Form 'no later than July 1 for Fall/August entry'. The Statement of Financial Support appears only in the old catalog."
   },
   "min_family_contribution": {
    "amount": "Up to $30,000 per year after scholarship (stated)",
@@ -654,6 +654,12 @@
    "Aid for internationals is merit-based scholarship, not need-based; H6 need-based box unmarked",
    "No ED II",
    "50% cap (old catalog) vs approximately 60% (current page)"
+  ],
+  "verification_log": [
+   "CORRECTED: CDS 2025-26 XLSX re-fetched: C.125-127 carry AP_RECD_INTL/AP_ADMT_INTL/EN_TOT_INTL codes (1063/507/22; the 'Nonresidents' label is the International column), totals 8048/5985, ED 324/160 with no other-ED date, EA 12/1 non-restrictive; H.601 need-based unmarked, H.602 non-need X, H.604-606 74/46849/3466800; G.101/111/112 first-year 59620/825/13210 for 2026-27 (FY fees include a one-time $185 matriculation fee). Policy and min-contribution quotes are live. The international FAQ adds 'We do not provide full scholarship support... Most students contribute $25,000-$35,000 per year', a slightly different range from the aid page's 'up to $30,000'.",
+   "round_guidance.applies_to: 'all applicants' -> 'all internationals' (Both round quotes sit under 'Admission Processes: Early Decision, Early Action, and Rolling Admission' on albion.edu/adm)",
+   "deadlines.note: 'No ED II. The page gives dates without a year. The aid page says the Statement of Financial Support is due June 1 for fall entry.' -> \"No ED II. The page gives dates without a year. The live international aid page no longer mentions a June 1 Statement of Financial Support; it asks for the I-20 Request Form 'no later than July 1 for Fall/August entry'. The Statement of Financial Support appears only in the old catalog.\" (Re-fetched albion.edu/admission/international-students/financial-aid: no 'June 1' or 'Statement of Financial Support'; t)",
+   "category FAVORS_EA_OR_RD -> NEUTRAL_NO_STATEMENT (Read in context, the page does not recommend EA or RD over ED. It gives BOTH early rounds a scholarship benefit (ED: 'automatically considered for mer)"
   ]
  },
  {
@@ -893,9 +899,17 @@
     {
      "text": "First-Year Early Decision II January 1",
      "url": "https://www.hampshire.edu/admissions/apply-hampshire"
+    },
+    {
+     "text": "As a result, the Board of Trustees voted to permanently close Hampshire College following the fall 2026 semester.",
+     "url": "https://www.hampshire.edu/closure-information"
+    },
+    {
+     "text": "The Massachusetts Department of Higher Education has opened a public comment period relative to the revocation of the degree-granting authority of Hampshire College.",
+     "url": "https://www.hampshire.edu/closure-information"
     }
    ],
-   "note": "Page lists Fall 2026 dates. International aid page says the CSS Profile is due by the same dates as the admission rounds ('due dates listed above')."
+   "note": "NO FALL 2027 CYCLE: Hampshire closes after the fall 2026 semester (closure-information page). The apply page still lists only Spring 2026 and Fall 2026 dates; ignore them."
   },
   "min_family_contribution": {
    "amount": "NOT STATED",
@@ -911,8 +925,16 @@
    "https://www.hampshire.edu/admissions/apply-hampshire/faq-prospective-students"
   ],
   "flags": [
+   "HAMPSHIRE IS CLOSING: the Board voted to permanently close the college following the fall 2026 semester (announced 5.12.26; MA DHE revocation notice 11.4.26). There is no Fall 2027 entry; drop it from the list.",
    "CDS is 2021-22 (newest posted); data stale",
    "International aid page: aid only available if awarded at admission"
+  ],
+  "verification_log": [
+   "CORRECTED: Everything else in the record is read correctly: 2021-22 CDS (still the newest on the IR page) gives 548+789=1337 applied, 370+635=1005 admitted, no residency table, ED 11/15 and 1/1 with 15/13, EA 12/1 non-restrictive, H6 28/$39,833/$1,115,331, G1 2022-23 first-year 52,714/2,098/8,520+5,912; the FAQ quote ('best possible financial aid package, no matter what application deadline you use') is live and follows a sentence naming ED I, ED II and EA, so AID_SAME_ALL_ROUNDS with ed2_specific true is right. But none of this matters: the college is closing and will not enroll a Fall 2027 class.",
+   "flags: ['CDS is 2021-22 (newest posted); data stale', 'International aid page: aid only available if awarded at admission'] -> ['HAMPSHIRE IS CLOSING: the Board voted to permanently close the college following the fall 2026 semester (announced 5.12.26; MA DHE revocation notice 11.4.26). There is no Fall 2027 entry; drop it from the list.', 'CDS is 2021-22 (newest posted); data stale', 'International aid page: aid only available if awarded at admission'] (Every Hampshire page carries a 'Hampshire College Closure Announcement' banner linking to hampshire.edu/closure-informat)",
+   "deadlines.note: \"Page lists Fall 2026 dates. International aid page says the CSS Profile is due by the same dates as the admission rounds ('due dates listed above').\" -> 'NO FALL 2027 CYCLE: Hampshire closes after the fall 2026 semester (closure-information page). The apply page still lists only Spring 2026 and Fall 2026 dates; ignore them.' (Closure information page: 'the Board of Trustees voted to permanently close Hampshire College following the fall 2026 se)",
+   "added quote to deadlines.quotes",
+   "added quote to deadlines.quotes"
   ]
  },
  {

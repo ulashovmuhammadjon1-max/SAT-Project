@@ -1053,7 +1053,11 @@
   ],
   "flags": [
    "Stetson fully unreachable (bot wall); needs a manual look by a human in a normal browser",
-   "Step 1 screen (2022-23) showed ~142 internationals aided, avg $52,935; unverified now"
+   "Step 1 screen (2022-23) showed ~142 internationals aided, avg $52,935; unverified now",
+   "VERIFIER FLAG: Could not verify anything: stetson.edu still returns HTTP 403 'Performing security verification' to fetch.py (curl and browser) for the recorded CDS URL, the AY2025 CDS URL search lists (media/cds_ay2025.pdf) and the international page; Wayback returned 502. Per rule 7 I did not work around it. The record's all-NOT FOUND / UNREADABLE status and its flag ('needs a manual look by a human') are accurate. Note the recorded CDS URL (cds_2024_2025.pdf) differs from the file names search shows (cds_ay2025.pdf, CDS_AY2024.pdf), and a factbook-ay26 exists, so whether a 2025-26 CDS exists is unsettled; a human should check the IR common-data-set page."
+  ],
+  "verification_log": [
+   "FLAGGED: Could not verify anything: stetson.edu still returns HTTP 403 'Performing security verification' to fetch.py (curl and browser) for the recorded CDS URL, the AY2025 CDS URL search lists (media/cds_ay2025.pdf) and the international page; Wayback returned 502. Per rule 7 I did not work around it. The record's all-NOT FOUND / UNREADABLE status and its flag ('needs a manual look by a human') are accurate. Note the recorded CDS URL (cds_2024_2025.pdf) differs from the file names search shows (cds_ay2025.pdf, CDS_AY2024.pdf), and a factbook-ay26 exists, so whether a 2025-26 CDS exists is unsettled; a human should check the IR common-data-set page."
   ]
  },
  {
@@ -1638,7 +1642,7 @@
   },
   "policy": {
    "need_status": "need-aware",
-   "meets_full_need_intl": "NOT STATED",
+   "meets_full_need_intl": "NO",
    "quotes": [
     {
      "text": "Admission for first-year international students is need-aware, which means your family's ability to pay for your education may be a factor in your admission decision.",
@@ -1647,6 +1651,10 @@
     {
      "text": "Although a student applying for aid may be academically admissible, not all students will be awarded financial aid due to the limited availability of funding.",
      "url": "https://www.villanova.edu/university/office-of-financial-assistance/financial-aid-process/international-students.html"
+    },
+    {
+     "text": "Villanova does not currently meet 100% of demonstrated financial need.",
+     "url": "https://www.villanova.edu/university/office-of-financial-assistance/financial-aid-process/first-year-students.html"
     }
    ],
    "note": "Need-based aid for internationals is described as limited; no full-need promise."
@@ -1701,6 +1709,11 @@
   ],
   "flags": [
    "Need-aware; limited aid for internationals, no 100% need promise stated"
+  ],
+  "verification_log": [
+   "CORRECTED: CDS 2025-26 (re-fetched) is right row/column throughout: C1 International column 1542/174/39 of total 25841/7272; ED 1680/1005 with Other ED closing 1/15; H6 nonresidents 82 / $67,815 / $5,560,824; G1 first-year 72,990 / 1,024 / 19,354 for 2026-27. Both policy quotes and 'International students are encouraged to apply early' are live; NEUTRAL_NO_STATEMENT is right (the 'apply early' line is not about aid). ED II Jan 15 with Financial Assistance Deadline Jan 15 confirmed on the admission dates-and-deadlines page; CSS code 2959.",
+   "policy.meets_full_need_intl: 'NOT STATED' -> 'NO' (Villanova's first-year aid process page says 'Villanova does not currently meet 100% of demonstrated financial need.' Th)",
+   "added quote to policy.quotes"
   ]
  },
  {
