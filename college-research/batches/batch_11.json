@@ -1023,5 +1023,246 @@
   "flags": [
    "Public school with no ED and no need-based aid for internationals."
   ]
+ },
+ {
+  "name": "Southern Methodist University",
+  "unitid": 228246,
+  "state": "TX",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.smu.edu/-/media/site/ir/commondatasets/2025/cds-2025-26-part-c-first-time-freshman-final.pdf",
+   "status": "FOUND",
+   "section_urls": [
+    "https://www.smu.edu/-/media/site/ir/commondatasets/2025/cds-2025-26-part-c-first-time-freshman-final.pdf",
+    "https://www.smu.edu/-/media/site/ir/commondatasets/2025/cds-2025-26-part-g-annual-expenses.pdf",
+    "https://www.smu.edu/-/media/site/ir/commondatasets/2025/cds-2025-26-part-h-financial-aid.pdf"
+   ],
+   "note": "Published as separate part PDFs (C, G, H fetched). C21 header says 'Fall 2024 entering class' for the ED counts, as printed. G1 shows only the Undergraduates column."
+  },
+  "c1": {
+   "total_applied": 24053,
+   "total_admitted": 11459,
+   "total_applied_parts": [
+    11148,
+    12905,
+    0
+   ],
+   "total_admitted_parts": [
+    5217,
+    6242,
+    0
+   ],
+   "intl_applied": 1767,
+   "intl_admitted": 437,
+   "intl_enrolled": 44,
+   "intl_admit_rate": 0.2473,
+   "overall_admit_rate": 0.4764,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 528,
+   "ed_admits": 424,
+   "ed_admit_rate": 0.803,
+   "note": "ED counts combine ED I + ED II (other ED closing date 1/15). EA closes 11/1, nonrestrictive."
+  },
+  "h6": {
+   "need_based_available": false,
+   "non_need_available": true,
+   "aided_count": 198,
+   "avg_award": 45354,
+   "total_aid": 8980082,
+   "h7_forms": [],
+   "note": "H6 checks only non-need-based aid for nonresidents; H7 boxes are blank."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 63736,
+   "fees": 8080,
+   "room_board": 20950,
+   "coa": 92766,
+   "gap": 47412,
+   "note": "Only the Undergraduates column is filled in the CDS."
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "*Need-based financial aid is available only for U.S. citizens or permanent U.S. residents.",
+     "url": "https://www.smu.edu/admission/apply/international"
+    }
+   ],
+   "note": "International aid is merit scholarships only."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II"
+   ],
+   "ed2_specific": false,
+   "applies_to": "all aid applicants",
+   "quotes": [
+    {
+     "text": "SMU does not have the ability to guarantee that full need will be met for applicants.",
+     "url": "https://www.smu.edu/admission/apply/undergraduate-admission/testing/early-decision"
+    }
+   ],
+   "summary": "No round advice for aided internationals because need-based aid is for US citizens/permanent residents only; the ED page says full need is not guaranteed even for ED applicants."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1, 2026",
+   "ed2": "January 15, 2027",
+   "ea": "November 1, 2026",
+   "rd": "January 15, 2027",
+   "aid_deadline_ed2": "N/A for internationals (need-based aid US citizens/PRs only)",
+   "aid_forms": [
+    "CSS Profile (domestic)"
+   ],
+   "css_code": "6660",
+   "quotes": [
+    {
+     "text": "Students who apply Early Decision II by the January 15 deadline will be notified by mail by March 1.",
+     "url": "https://www.smu.edu/admission/apply/undergraduate-admission/testing/early-decision"
+    }
+   ],
+   "note": "CSS code is from the ED page for domestic applicants."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.smu.edu/-/media/site/ir/commondatasets/2025/cds-2025-26-part-c-first-time-freshman-final.pdf",
+   "https://www.smu.edu/-/media/site/ir/commondatasets/2025/cds-2025-26-part-g-annual-expenses.pdf",
+   "https://www.smu.edu/-/media/site/ir/commondatasets/2025/cds-2025-26-part-h-financial-aid.pdf",
+   "https://www.smu.edu/admission/apply/international",
+   "https://www.smu.edu/admission/apply/undergraduate-admission/testing/early-decision",
+   "https://www.smu.edu/admission/apply/undergraduate-admission/process"
+  ],
+  "flags": [
+   "SMU gives international students no need-based aid; merit only."
+  ]
+ },
+ {
+  "name": "Calvin University",
+  "unitid": 169080,
+  "state": "MI",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://calvin.edu/documents/common-data-set.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Linked from calvin.edu/effectiveness-analytics as the 2025-2026 Common Data Set. PDF text is partly garbled and year digits are missing (e.g. 'Fall 202'), so the cohort year is taken from the page label; G1 year of costs is not printed."
+  },
+  "c1": {
+   "total_applied": 5687,
+   "total_admitted": 3862,
+   "total_applied_parts": [
+    2794,
+    2893,
+    0
+   ],
+   "total_admitted_parts": [
+    1850,
+    2012,
+    0
+   ],
+   "intl_applied": 1954,
+   "intl_admitted": 748,
+   "intl_enrolled": 105,
+   "intl_admit_rate": 0.3828,
+   "overall_admit_rate": 0.6791,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": "N/A",
+   "ed_admits": "N/A",
+   "ed_admit_rate": null,
+   "note": "No early decision or early action plan."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 478,
+   "avg_award": 29234,
+   "total_aid": 13974043,
+   "h7_forms": [
+    "Institution's own financial aid form",
+    "International Student's Certification of Finances"
+   ],
+   "note": ""
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 42120,
+   "fees": 0,
+   "room_board": 13080,
+   "coa": 55200,
+   "gap": 25966,
+   "note": "Year of costs not legible in the garbled CDS text; assumed 2025-26 from the document label. Required fees $0 in CDS."
+  },
+  "policy": {
+   "need_status": "need-blind",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Calvin is need blind for admissions purposes.",
+     "url": "https://calvin.edu/admissions/international/process"
+    }
+   ],
+   "note": "International aid is the Knight Promise (merit-based scholarships plus a $2000 Out-of-State or International Grant)."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all applicants",
+   "quotes": [],
+   "summary": "No ED or EA; international applications are rolling with an April 1 apply-by date, so rounds do not apply."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "None",
+   "rd": "Rolling; international apply-by April 1 (fall start)",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "Calvin financial aid form",
+    "International Student Financial Sponsorship Form"
+   ],
+   "css_code": "N/A",
+   "quotes": [
+    {
+     "text": "International Students April 1 June 1",
+     "url": "https://calvin.edu/admissions/international/process"
+    }
+   ],
+   "note": "No ED plan."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://calvin.edu/effectiveness-analytics",
+   "https://calvin.edu/documents/common-data-set.pdf",
+   "https://calvin.edu/admissions/international/process"
+  ],
+  "flags": [
+   "Calvin has no ED; not usable as an ED II choice."
+  ]
  }
 ]

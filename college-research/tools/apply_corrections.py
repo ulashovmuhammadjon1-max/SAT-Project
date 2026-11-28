@@ -27,6 +27,7 @@ def main():
     ver = json.load(open(vf))
     batches = {f: json.load(open(f)) for f in sorted(glob.glob(os.path.join(BASE, 'batches', 'batch_*.json')))}
     where = {str(r['unitid']): (f, i) for f, recs in batches.items() for i, r in enumerate(recs)}
+    changed = set()
     for v in ver:
         uid = str(v['unitid'])
         if uid not in where:
@@ -53,13 +54,15 @@ def main():
             print(f'REJECTED {rec["name"]}: changes fail the checker: {errs[:3]}')
             rec.setdefault('flags', []).append('VERIFIER correction rejected by checker: ' + '; '.join(log)[:300])
             rec['verification_log'] = rec.get('verification_log', []) + [f"{v.get('verdict')} (fix rejected): {v.get('notes', '')}"]
+            changed.add(f)
             continue
         new['verification_log'] = rec.get('verification_log', []) + [f"{v.get('verdict')}: {v.get('notes', '')}"] + log
-        batches[f][i] = new
+        batches[f][i] = new; changed.add(f)
         if log: print(f'APPLIED  {rec["name"]}: ' + ' | '.join(log))
     if not dry:
-        for f, recs in batches.items():
-            json.dump(recs, open(f, 'w'), indent=1, ensure_ascii=False)
+        for f in sorted(changed):  # only files this run touched: researchers may be writing other batch files right now
+            json.dump(batches[f], open(f, 'w'), indent=1, ensure_ascii=False)
+        print('wrote', [os.path.basename(f) for f in sorted(changed)])
     print('dry run, nothing written' if dry else 'batch files updated')
 
 

@@ -1439,5 +1439,232 @@
    "CDS unreadable (Box viewer)",
    "No ED; only non-binding EA (Nov 1) and RD (Jan 15)"
   ]
+ },
+ {
+  "name": "Wheaton College (Massachusetts)",
+  "unitid": 168281,
+  "state": "MA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://wheatonma.s3.us-west-2.amazonaws.com/public/web/IR+Data/2025-2026-CDS.html",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Accessible HTML version of the 2025-26 CDS."
+  },
+  "c1": {
+   "total_applied": 6014,
+   "total_admitted": 3778,
+   "intl_applied": 1806,
+   "intl_admitted": 309,
+   "intl_enrolled": 21,
+   "intl_admit_rate": 0.1711,
+   "overall_admit_rate": 0.6282,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 209,
+   "ed_admits": 78,
+   "ed_admit_rate": 0.3732,
+   "note": "ED closing Nov 15 and Jan 15; counts combine both rounds."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 68,
+   "avg_award": 54073,
+   "total_aid": 3676992,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": "CDS lists CSS Profile for nonresident first-year applicants; the current international aid page asks for Wheaton's own International Student Financial Aid Application."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 67000,
+   "fees": 800,
+   "room_board": 17800,
+   "coa": 85600,
+   "gap": 31527,
+   "note": "First-year column."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Wheaton offers limited need-based financial aid to international students based on a combination of financial need and academic performance.",
+     "url": "https://www.wheatoncollege.edu/?p=39601"
+    }
+   ],
+   "note": "No need-blind/need-aware wording found. Need-based aid for internationals is described as limited (Judy Purdy Grant); a full-cost award exists for United World College graduates."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II",
+    "EA",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "applies_to": "all internationals",
+   "quotes": [
+    {
+     "text": "The deadlines and requirements for financial aid vary based upon application plan and according to whether or not you are a U.S. citizen or permanent resident.",
+     "url": "https://wheatoncollege.edu/?p=37048"
+    }
+   ],
+   "summary": "No statement favoring any round for aided internationals; the international aid page just lists an aid deadline for each plan."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15, 2026",
+   "ed2": "January 15, 2027",
+   "ea": "November 15, 2026 (EA 1); January 15, 2027 (EA 2)",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "January 15, 2027",
+   "aid_forms": [
+    "International Student Financial Aid Application (2027-2028)"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision 2 ... January 15",
+     "url": "https://www.wheatoncollege.edu/?p=39601"
+    },
+    {
+     "text": "Applicants who wish to be considered for financial aid must complete the 2027–2028 International Student Financial Aid Application after you apply for admission to Wheaton.",
+     "url": "https://www.wheatoncollege.edu/?p=39601"
+    }
+   ],
+   "note": "Aid page says the aid deadline for Regular Decision internationals is January 15. Page refers to 2027-2028 forms, so this is the Fall 2027 cycle."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://wheatonma.s3.us-west-2.amazonaws.com/public/web/IR+Data/2025-2026-CDS.html",
+   "https://www.wheatoncollege.edu/?p=39601",
+   "https://wheatoncollege.edu/?p=37048",
+   "https://wheatoncollege.edu/?p=37040"
+  ],
+  "flags": [
+   "Need-aware/need-blind status not stated on pages read"
+  ]
+ },
+ {
+  "name": "Saint Mary's College of California",
+  "unitid": 123554,
+  "state": "CA",
+  "cds": {
+   "year": "2023-24",
+   "url": "https://www.stmarys-ca.edu/sites/default/files/2024-04/CDS_2023_2024_final_040424.pdf",
+   "status": "PARTIAL",
+   "section_urls": [],
+   "note": "The IR page lists 2025-2026 and 2024-2025 CDS only as Google Drive links that require a Google sign-in, so they could not be read; 2023-24 is the newest readable PDF. H6/H7 checkboxes are not extractable from the PDF text. G1 lists 2024-25 costs."
+  },
+  "c1": {
+   "total_applied": 4289,
+   "total_admitted": 3803,
+   "intl_applied": 518,
+   "intl_admitted": 370,
+   "intl_enrolled": 16,
+   "intl_admit_rate": 0.7143,
+   "overall_admit_rate": 0.8867,
+   "note": "Fall 2023 cohort."
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "NOT REPORTED",
+   "ed_admits": "NOT REPORTED",
+   "ed_admit_rate": null,
+   "note": "No early decision plan; non-binding EA closing 11/1, notification 12/1."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": 64,
+   "avg_award": 51482,
+   "total_aid": 3294877,
+   "h7_forms": [],
+   "note": "H1 response in this CDS is 2022-23 final. Policy checkboxes and H7 form boxes are not extractable."
+  },
+  "g1": {
+   "year_of_costs": "2024-25",
+   "tuition": 57303,
+   "fees": 500,
+   "room_board": 17600,
+   "coa": 75403,
+   "gap": 23921,
+   "note": "First-year column; two years old."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Saint Mary's offers a number of scholarships for international students, with awards ranging from $2,000 to $29,000.",
+     "url": "https://www.stmarys-ca.edu/admissions-aid/undergraduate/international-admissions"
+    }
+   ],
+   "note": "International page describes scholarships only; no need-blind/need-aware wording and no full-need promise found."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all internationals",
+   "quotes": [],
+   "summary": "No ED round exists and no statement about rounds for aided internationals was found."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "November 1",
+   "rd": "January 15",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "Certificate of Finances"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "FALL TERM EARLY ACTION",
+     "url": "https://www.stmarys-ca.edu/admissions-aid/undergraduate/international-admissions"
+    },
+    {
+     "text": "FALL TERM REGULAR DECISION",
+     "url": "https://www.stmarys-ca.edu/admissions-aid/undergraduate/international-admissions"
+    }
+   ],
+   "note": "Page shows NOV 01 for fall early action and JAN 15 for fall regular decision with no year."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.stmarys-ca.edu/sites/default/files/2024-04/CDS_2023_2024_final_040424.pdf",
+   "https://www.stmarys-ca.edu/offices-services/academic-affairs/institutional-and-educational-effectiveness/institutional-2",
+   "https://drive.google.com/file/d/1h2WpUk36WBWWBD_aUKVo5CQkMMGyg9cO/view?usp=sharing",
+   "https://www.stmarys-ca.edu/admissions-aid/undergraduate/international-admissions",
+   "https://www.stmarys-ca.edu/financial-aid/scholarships",
+   "https://www.stmarys-ca.edu/financial-aid/scholarships/first-year-students",
+   "https://www.stmarys-ca.edu/your-path-to-saint-marys/international-students/billing-faq"
+  ],
+  "flags": [
+   "2025-26 and 2024-25 CDS require Google sign-in; used 2023-24"
+  ]
  }
 ]

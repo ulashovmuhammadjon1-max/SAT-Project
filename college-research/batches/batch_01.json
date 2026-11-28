@@ -168,7 +168,8 @@
    "applies_to": "aided internationals",
    "recommends_rd_over_ed2": false,
    "rounds_covered": [
-    "ED (unspecified)",
+    "ED I",
+    "ED II",
     "RD"
    ],
    "ed2_specific": false,
@@ -180,6 +181,10 @@
     {
      "text": "While most admission offers made to international students applying for financial aid are through Regular Decision, we will also consider aid-seeking international students through Early Decision.",
      "url": "https://www.wesleyan.edu/admission/undergraduate-admission/first-year.html"
+    },
+    {
+     "text": "While most admission offers made to international students applying for financial aid are through Regular Decision, we will also consider aid-seeking international students through Early Decision.",
+     "url": "https://wesleyan.edu/admission/undergraduate-admission/international/index.html"
     }
    ],
    "summary": "Current pages say aid-seeking internationals ARE considered in ED, but that most offers to this group come through RD. No ED advantage is claimed. The user's note (aided internationals deferred from ED to RD, pages conflict) was NOT confirmed: no currently fetched page says aided internationals are deferred or barred from ED. A web-search summary suggested an older page (international_students/early_decision.html) said so, but that URL now 404s and Wayback was unreachable, so it could not be quoted."
@@ -232,6 +237,11 @@
   "flags": [
    "User note (defer aided internationals from ED to RD) not confirmed on any current page; the old early_decision page 404s. Current pages: considered in ED, though most aided-intl offers are RD. Early-decision page also says 'Choose Regular Decision if you're still comparing colleges or financial aid offers' (general, all applicants).",
    "CDS H6 policy checkboxes blank in xlsx extraction"
+  ],
+  "verification_log": [
+   "CORRECTED: Category ED_NO_ADVANTAGE confirmed, recommends_rd_over_ed2=false confirmed, NOT a CONFLICT. CDS 2025-26 xlsx rows check out (C.125-127 are the Nonresidents column: 5102/249/87; H.604-606 91/96349/8767802; G1 first-year 72438/690/20668; ED 1220/522). I re-fetched the CDS from the cache only (SharePoint download is a one-off browser step), but rows were re-read. The same 'we will also consider aid-seeking international students through Early Decision' sentence is on BOTH current pages (first-year and international). I fetched every Wesleyan URL that web search associates with the 'deferred to RD' wording: international_students/early_decision.html and international_students/applying.html both 404; the old informationfor/cof-instruction.html, afford-aid/process-international.html, informationfor/firstyear.html and applying/admission_types/early_decision_students.html all now redirect to current pages that do not contain it; Wayback returned 502. Search-engine snippets still repeat the old 'may not apply Early Decision ... automatically deferred' text, which is why the applicant heard it, but no live page says it. ED II deadline Jan 1 and ED II aid deadline Jan 1 confirmed on the first-year page table.",
+   "round_guidance.rounds_covered: ['ED (unspecified)', 'RD'] -> ['ED I', 'ED II', 'RD'] (The quote says 'apply through our Early Decision rounds' (plural); Wesleyan's only ED rounds are ED I (Nov 15) and ED II)",
+   "added quote to round_guidance.quotes"
   ]
  },
  {
@@ -598,6 +608,9 @@
   ],
   "flags": [
    "W&L Promise (full tuition for families under $200K assets-based income) starts 2027-28; check applicability to internationals."
+  ],
+  "verification_log": [
+   "CONFIRMED: Both round quotes are live (aid FAQ: 'If you apply on-time, your need-based grant will be the same for either the early or regular decision cycle'; ED page: ED admits with need get awards at admission); AID_SAME_ALL_ROUNDS, all aid applicants, recommends_rd_over_ed2=false stand, and nothing on the international pages or international FAQ treats aided internationals differently by round. Need-blind for internationals is confirmed on the International Student Aid page (W&L went need-blind in 2024); the same paragraph says admission 'does not guarantee financial assistance', which reads as no aid without demonstrated need, not a conflict. CDS 2025-26 correct: International column 4472/80/45 (1.8% admit rate even need-blind), ED 1048/289, H6 160/$90,617/$14,498,773, G1 73,575/1,285/20,575. International deadline table: ED II application Jan 5, aid Jan 15 confirmed."
   ]
  },
  {
@@ -1094,6 +1107,9 @@
   "flags": [
    "Columbia has no ED II: an ED II-seeking applicant cannot use it.",
    "Columbia says aid-seeking internationals may be deferred from ED to RD."
+  ],
+  "verification_log": [
+   "CONFIRMED: Re-fetched the 2025-26 CC/SEAS CDS: residency table is labelled In-State / Out-of-State / International and 15,380 / 407 / 275 sit in the International column; ED 5,868/819 and only one ED date (no ED II); H6 248 / $92,699 / $22,989,258; G1 first-year column 72,800 / 4,160 / 19,650. Both round quotes are live (apply/international FAQ and early-decision page). The 'may be deferred to Regular Decision' wording is softer than 'not considered', but it is an explicit ED penalty for aided internationals, so the category and recommends_rd_over_ed2=true stand. Moot for ED II anyway: Columbia has no ED II. Deadlines (ED Nov 1 / aid Nov 15; RD Jan 1 / aid Feb 15, 2027) confirmed on the admissions home page."
   ]
  },
  {

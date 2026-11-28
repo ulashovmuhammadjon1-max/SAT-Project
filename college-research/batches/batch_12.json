@@ -116,5 +116,251 @@
    "CDS is from archive copy not rollins.edu; 2024-25 year",
    "Rollins international page says scholarships $15,000-$32,000 vs FAQ '$15,000 per year up to full tuition' (minor inconsistency)"
   ]
+ },
+ {
+  "name": "Scripps College",
+  "unitid": 123165,
+  "state": "CA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.scrippscollege.edu/assessir/wp-content/uploads/sites/30/CDS_2025-2026_FINAL_V2.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Costs are 2026-27."
+  },
+  "c1": {
+   "total_applied": 3230,
+   "total_admitted": 1288,
+   "total_applied_parts": [
+    12,
+    3217,
+    1
+   ],
+   "total_admitted_parts": [
+    4,
+    1284
+   ],
+   "intl_applied": 449,
+   "intl_admitted": 81,
+   "intl_enrolled": 11,
+   "note": "Gender rows sum to the residency-table total (3230 / 1288). Residency table International column.",
+   "intl_admit_rate": 0.1804,
+   "overall_admit_rate": 0.3988
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 275,
+   "ed_admits": 141,
+   "note": "ED counts combine ED I (11/15) and ED II (01/08).",
+   "ed_admit_rate": 0.5127
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 15,
+   "avg_award": 60832,
+   "total_aid": 912479,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": "H6 covers all degree-seeking nonresident undergraduates; average is need-based or non-need-based institutional aid."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 68212,
+   "fees": 320,
+   "room_board": 22656,
+   "note": "",
+   "coa": 91188,
+   "gap": 30356
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Scripps College is need aware in our admission process.",
+     "url": "https://www.scrippscollege.edu/financialaid/information-for-international-students"
+    },
+    {
+     "text": "Please note that a limited amount of financial aid is available to international students.",
+     "url": "https://www.scrippscollege.edu/financialaid/information-for-international-students"
+    }
+   ],
+   "note": "Scripps says it meets 100% of institutionally determined need in general, but the international page says aid for internationals is limited and fixed at admission; no explicit statement that full need is met for internationals."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "aided internationals",
+   "quotes": [
+    {
+     "text": "If you plan to apply for financial aid at any point during your undergraduate career, you must do so when you submit your application for admission.",
+     "url": "https://www.scrippscollege.edu/admission/apply/international-applicants"
+    }
+   ],
+   "summary": "No statement favoring or disfavoring any round for aided internationals. International page says merit scholarships are considered regardless of round, and aid must be requested with the application; aid is limited and need-aware."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15",
+   "ed2": "January 8",
+   "ea": "None",
+   "rd": "January 8",
+   "aid_deadline_ed2": "January 31, 2027 (international: all applications and supporting documents to IDOC)",
+   "aid_forms": [
+    "CSS Profile",
+    "IDOC documents",
+    "Scripps College International Student Financial Form"
+   ],
+   "css_code": "4693",
+   "quotes": [
+    {
+     "text": "All Applications and Supporting Documents must be submitted to IDOC by January 31, 2027",
+     "url": "https://www.scrippscollege.edu/financialaid/information-for-international-students"
+    },
+    {
+     "text": "Deadline\nNovember 15\nJanuary 8\nJanuary 8",
+     "url": "https://www.scrippscollege.edu/admission/apply/admission-deadlines"
+    }
+   ],
+   "note": "Deadlines page table columns: ED I, ED II, RD, Spring Transfer, Fall Transfer; apply deadlines Nov 15 / Jan 8 / Jan 8; interview deadlines Nov 15 / Jan 15 / Jan 15; aid deadlines Nov 15 / Jan 31 / Jan 31. Page shows no year; international aid page confirms January 31, 2027."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.scrippscollege.edu/assessir/wp-content/uploads/sites/30/CDS_2025-2026_FINAL_V2.pdf",
+   "https://www.scrippscollege.edu/admission/apply/international-applicants",
+   "https://www.scrippscollege.edu/financialaid/information-for-international-students",
+   "https://www.scrippscollege.edu/admission/apply/admission-deadlines",
+   "https://www.scrippscollege.edu/financialaid/",
+   "https://scrippscollege.edu/assessir/cds"
+  ],
+  "flags": []
+ },
+ {
+  "name": "Hobart William Smith Colleges",
+  "unitid": 191630,
+  "state": "NY",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.hws.edu/offices/irp/pdf/cds-2526.pdf",
+   "status": "PARTIAL",
+   "section_urls": [],
+   "note": "2025-26 CDS read, but G1 values (tuition/fees/room and board) and the C21/C22/H6/H7 checkbox marks are blank in the PDF text, so they could not be read. ED counts are labelled 'Fall 2024 entering class' in this file."
+  },
+  "c1": {
+   "total_applied": 5865,
+   "total_admitted": 3911,
+   "intl_applied": 1464,
+   "intl_admitted": 393,
+   "intl_enrolled": 24,
+   "note": "Totals from the residency table. Gender rows sum to 5865 applied but 3912 admitted (1761+2109+42) versus 3911 in the residency table; a one-student discrepancy inside the CDS.",
+   "intl_admit_rate": 0.2684,
+   "overall_admit_rate": 0.6668
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": 220,
+   "ed_admits": 125,
+   "note": "Checkbox marks not extractable; ED, ED II and EA treated as offered because closing dates are filled (ED 11/15, other ED 1/15, EA 11/15) and the school's site confirms. ED counts combine ED I + ED II; the CDS labels them 'Fall 2024 entering class'.",
+   "ed_admit_rate": 0.5682
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": 104,
+   "avg_award": 60266,
+   "total_aid": 6327969,
+   "h7_forms": [],
+   "note": "Checkbox marks not extractable; counts are need-based or non-need-based institutional aid to degree-seeking nonresidents. The international page confirms need-based grants and merit scholarships. H7 checkboxes unreadable; school site says CSS Profile or ISDOF."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "note": "G1 values are blank in the extracted text of the 2025-26 CDS PDF (the 2024-25 file shows tuition $32494.00, which looks like a half-year figure, so it was not used).",
+   "coa": "NOT FOUNDNOT FOUNDNOT FOUND",
+   "gap": "NOT FOUND"
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Hobart and William Smith is a need-aware institution, and do expect students and their families to contribute toward to cost of their educational expenses each year.",
+     "url": "https://www.hws.edu/admissions/tuition-scholarships-and-aid/international-student-financial-aid.aspx"
+    },
+    {
+     "text": "Awards are based on demonstrated financial need, and will only apply to tuition and fees.",
+     "url": "https://www.hws.edu/admissions/tuition-scholarships-and-aid/international-student-financial-aid.aspx"
+    }
+   ],
+   "note": "No claim of meeting full need for internationals; need-based aid applies to tuition and fees only; average need-based package typically more than half of annual cost."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all applicants",
+   "quotes": [
+    {
+     "text": "Early action (EA) is a non-binding process allowing applicants to review admission and financial aid offers from other schools.",
+     "url": "https://www.hws.edu/admissions/apply/first-year-applicants.aspx"
+    }
+   ],
+   "summary": "No statement about which round aided internationals should use. Pages read: international admission, international aid, first-year applicants. Only a general remark that EA lets applicants compare financial aid offers."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15, 2026",
+   "ed2": "January 15, 2027",
+   "ea": "November 15, 2026",
+   "rd": "February 1",
+   "aid_deadline_ed2": "January 15 (CSS Profile or ISDOF for ED II candidates)",
+   "aid_forms": [
+    "CSS Profile",
+    "International Student Declaration of Finances (ISDOF)"
+   ],
+   "css_code": "2294",
+   "quotes": [
+    {
+     "text": "Fall 2027 Early Decision II\nJanuary 15, 2027",
+     "url": "https://www.hws.edu/admissions/apply/first-year-applicants.aspx"
+    },
+    {
+     "text": "January 15 for Early Decision II candidates",
+     "url": "https://www.hws.edu/admissions/tuition-scholarships-and-aid/international-student-financial-aid.aspx"
+    }
+   ],
+   "note": "All international candidates must submit a financial profile regardless of need."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.hws.edu/offices/irp/pdf/cds-2526.pdf",
+   "https://www.hws.edu/offices/irp/pdf/cds-2425.pdf",
+   "https://www.hws.edu/admissions/tuition-scholarships-and-aid/international-student-financial-aid.aspx",
+   "https://www.hws.edu/admissions/apply/first-year-applicants.aspx",
+   "https://www.hws.edu/admissions/apply/international-students.aspx",
+   "https://www.hws.edu/admissions/apply/default.aspx"
+  ],
+  "flags": [
+   "CDS G1 and checkbox fields unreadable in PDF text; costs NOT FOUND"
+  ]
  }
 ]

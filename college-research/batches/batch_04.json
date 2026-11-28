@@ -4,51 +4,51 @@
   "unitid": 150455,
   "state": "IN",
   "cds": {
-   "year": "2024-25",
-   "url": "https://earlham.edu/wp-content/uploads/2025/01/CDS-2024-2025-PDF.pdf",
+   "year": "2025-26",
+   "url": "https://earlham.edu/wp-content/uploads/2026/04/Earlham-College_CDS-2025-2026_PDF.pdf",
    "status": "FOUND",
    "section_urls": [],
-   "note": "Latest CDS listed on Earlham's IR page is 2024-25 (no 2025-26 posted). H6 page footer says 'Common Data Set 2023-2024' (template residue)."
+   "note": "2025-26 CDS (uploaded 2026/04) linked from Earlham's IR common-data-set page. C21 now ticks Yes for ED (closes 11/1) but leaves the ED counts blank; H6 policy checkboxes are all unticked although counts are given."
   },
   "c1": {
-   "total_applied": 2075,
-   "total_admitted": 1517,
-   "intl_applied": 748,
-   "intl_admitted": 228,
-   "intl_enrolled": 44,
-   "note": "Totals taken from the residency table TOTAL column (also equal to men+women+another gender rows).",
-   "intl_admit_rate": 0.3048,
-   "overall_admit_rate": 0.7311
+   "total_applied": 2128,
+   "total_admitted": 1682,
+   "intl_applied": 647,
+   "intl_admitted": 258,
+   "intl_enrolled": 16,
+   "note": "Fall 2025 (2025-26 CDS). Totals from the residency table TOTAL column.",
+   "intl_admit_rate": 0.3988,
+   "overall_admit_rate": 0.7904
   },
   "c21_c22": {
-   "ed_offered": "NO",
+   "ed_offered": "YES",
    "ed2_offered": "NO",
    "ea_offered": "YES",
-   "ea_restrictive": "NO",
+   "ea_restrictive": "BLANK IN CDS",
    "ed_applicants": "BLANK IN CDS",
    "ed_admits": "BLANK IN CDS",
-   "note": "CDS 2024-25 ticks No for early decision even though Earlham's website now describes a binding ED plan (Nov 1). EA closing date Nov 1 in CDS.",
+   "note": "2025-26 CDS: ED Yes (closes 11/1, notified 12/1), no second ED date, ED application/admit counts left blank. EA Yes, closes 11/1, notified 12/1.",
    "ed_admit_rate": null
   },
   "h6": {
-   "need_based_available": true,
-   "non_need_available": true,
-   "aided_count": 101,
-   "avg_award": 35849,
-   "total_aid": 3643555,
+   "need_based_available": "BLANK IN CDS",
+   "non_need_available": "BLANK IN CDS",
+   "aided_count": 120,
+   "avg_award": 42042,
+   "total_aid": 5045070,
    "h7_forms": [
     "Institution's own financial aid form"
    ],
-   "note": "H6 counts need-based or non-need-based aid, so merit is mixed in."
+   "note": "2025-26 CDS. H6 counts need-based or non-need-based aid, so merit is mixed in; policy boxes unticked. H7: institution's own form only."
   },
   "g1": {
-   "year_of_costs": "2025-26",
-   "tuition": 54864,
-   "fees": 950,
-   "room_board": 14824,
-   "note": "CDS 2024-25 header text says costs are for FULL 2025-2026 academic year.",
-   "coa": 70638,
-   "gap": 34789
+   "year_of_costs": "2026-27",
+   "tuition": 56784,
+   "fees": 980,
+   "room_board": 15762,
+   "note": "2025-26 CDS, G1 prompt FULL 2026-2027 academic year; first-year and undergraduate columns identical.",
+   "coa": 73526,
+   "gap": 31484
   },
   "policy": {
    "need_status": "need-aware",
@@ -127,6 +127,36 @@
    "Minimum family contribution $25,000/yr: above the applicant's $20-25K range edge; Earlham does not meet full need for internationals.",
    "ED/EA dates differ between domestic page (Nov 1) and international page (Nov. 15).",
    "CDS 2024-25 says no ED plan, website says binding ED exists."
+  ],
+  "verification_log": [
+   "CORRECTED: Round guidance CONFIRMED: the 'not the right fit if you'll need to compare financial aid offers ... Early Action keeps you eligible' sentence is live on the ED page, is addressed to everyone (applies_to 'all aid applicants' is right), and no Earlham page says anything round-specific about aided internationals; the international page only says ED is binding and EA is non-binding. recommends_rd_over_ed2=false stands; Earlham has no ED II anyway. $25,000/yr minimum confirmed verbatim on the international page. The record's CDS was one year stale: a 2025-26 CDS is posted and every C1/H6/G1 number changes (corrections above). Deadline discrepancy (ED Nov 1 on the ED page vs Nov. 15 on the international page) is still live.",
+   "cds.year: '2024-25' -> '2025-26' (Earlham's IR common-data-set page now lists 2025-26 first, linking https://earlham.edu/wp-content/uploads/2026/04/Earlha)",
+   "cds.url: 'https://earlham.edu/wp-content/uploads/2025/01/CDS-2024-2025-PDF.pdf' -> 'https://earlham.edu/wp-content/uploads/2026/04/Earlham-College_CDS-2025-2026_PDF.pdf' (File header 'Common Data Set 2025-2026', C1 'in Fall 2025'.)",
+   "cds.note: \"Latest CDS listed on Earlham's IR page is 2024-25 (no 2025-26 posted)...\" -> \"2025-26 CDS (uploaded 2026/04) linked from Earlham's IR common-data-set page. C21 now ticks Yes for ED (closes 11/1) but leaves the ED counts blank; H6 policy checkboxes are all unticked although counts are given.\" (2025-26 CDS C21 and H6.)",
+   "c1.total_applied: 2075 -> 2128 (2025-26 CDS residency table TOTAL column: applied 2128.)",
+   "c1.total_admitted: 1517 -> 1682 (Residency table TOTAL column: admitted 1682.)",
+   "c1.intl_applied: 748 -> 647 (Residency table INTERNATIONAL column: applied 647 (In-state 556, Out-of-state 925).)",
+   "c1.intl_admitted: 228 -> 258 (INTERNATIONAL column admitted 258.)",
+   "c1.intl_enrolled: 44 -> 16 (INTERNATIONAL column enrolled 16.)",
+   "c1.intl_admit_rate: 0.3048 -> 0.3988 (258 / 647.)",
+   "c1.overall_admit_rate: 0.7311 -> 0.7904 (1682 / 2128.)",
+   "c1.note: 'Totals taken from the residency table TOTAL column...' -> 'Fall 2025 (2025-26 CDS). Totals from the residency table TOTAL column.' (2025-26 CDS C1.)",
+   "c21_c22.ed_offered: 'NO' -> 'YES' (2025-26 CDS C21 ticks Yes; first ED closing 11/1, notification 12/1; no other ED plan date.)",
+   "c21_c22.ea_restrictive: 'NO' -> 'BLANK IN CDS' (2025-26 CDS C22 restrictive question has neither Yes nor No ticked.)",
+   "c21_c22.note: 'CDS 2024-25 ticks No for early decision...' -> '2025-26 CDS: ED Yes (closes 11/1, notified 12/1), no second ED date, ED application/admit counts left blank. EA Yes, closes 11/1, notified 12/1.' (2025-26 CDS C21-C22.)",
+   "h6.need_based_available: True -> 'BLANK IN CDS' (2025-26 CDS H6: all three policy boxes unticked.)",
+   "h6.non_need_available: True -> 'BLANK IN CDS' (2025-26 CDS H6: all three policy boxes unticked.)",
+   "h6.aided_count: 101 -> 120 (2025-26 CDS H6: number of nonresidents awarded need-based or non-need-based aid 120.)",
+   "h6.avg_award: 35849 -> 42042 (2025-26 CDS H6 average $42042.)",
+   "h6.total_aid: 3643555 -> 5045070 (2025-26 CDS H6 total $5045070.)",
+   "h6.note: 'H6 counts need-based or non-need-based aid, so merit is mixed in.' -> \"2025-26 CDS. H6 counts need-based or non-need-based aid, so merit is mixed in; policy boxes unticked. H7: institution's own form only.\" (2025-26 CDS H6-H7.)",
+   "g1.year_of_costs: '2025-26' -> '2026-27' (2025-26 CDS G1 prompt: FULL 2026-2027 academic year.)",
+   "g1.tuition: 54864 -> 56784 (G1 Tuition $56784.00.)",
+   "g1.fees: 950 -> 980 (G1 Required Fees $980.00.)",
+   "g1.room_board: 14824 -> 15762 (G1 Food and Housing (on-campus) $15762.00.)",
+   "g1.coa: 70638 -> 73526 (56784 + 980 + 15762.)",
+   "g1.gap: 34789 -> 31484 (73526 - 42042.)",
+   "g1.note: 'CDS 2024-25 header text says costs are for FULL 2025-2026 academic year.' -> '2025-26 CDS, G1 prompt FULL 2026-2027 academic year; first-year and undergraduate columns identical.' (2025-26 CDS G1.)"
   ]
  },
  {
@@ -376,6 +406,9 @@
   "flags": [
    "Need-aware status for internationals could not be verified: Early Aid Assessment page now 404 (search snippet claims need-aware, <5% of aided intl admitted).",
    "CDS has no international admit data."
+  ],
+  "verification_log": [
+   "CONFIRMED: ED page quote is live ('You’ll be considered on the same terms as all other applicants. That includes your eligibility for merit scholarships and financial aid.'), general and not international-specific, so AID_SAME_ALL_ROUNDS / recommends_rd_over_ed2=false stand. Kenyon has no current international-applicants page (apply-to-kenyon/international-students 404s; search finds only www-archive copies), the Early Aid Assessment page still 404s and Wayback returned 502, so the need-aware / under-5% wording search engines repeat cannot be quoted; the record handles this correctly with NOT FOUND and a flag. The current aid page only gives the international forms (CSS code 1370 or Kenyon's international form). CDS 2025-26 xlsx rows correct: C.125-127 international blank, C.116/117 7091/2138, C.2110/2111 663/231 with ED II closing 1/15, G.101 tuition 72,880. ED II Jan 15 confirmed on the ED page."
   ]
  },
  {
@@ -514,6 +547,9 @@
   "flags": [
    "Aid-seeking internationals in ED may be deferred to RD; judgement call on recommends_rd_over_ed2 since the same page also encourages early plans.",
    "Richmond ED rule: binding ED means no other binding ED application."
+  ],
+  "verification_log": [
+   "CONFIRMED: Judgement call confirmed: AIDED_INTL_NOT_CONSIDERED_IN_ED with recommends_rd_over_ed2=true, the same treatment as Columbia's 'may be deferred' wording. Both quotes are live on the international page; the deferral sentence is the direct answer to the international FAQ 'If I apply Early Decision, can I receive financial aid?', so it is the specific ED rule for aided internationals and is not contradicted. The 'earlier you apply ... consider our early admission plans' sentence is general aid timing advice covering EA as well as ED; read together the page favours applying early but warns that in ED only the most competitive aided internationals are admitted and the rest are deferred to RD. That is weaker than 'not considered' (they are considered) and EA (Nov 1, non-restrictive) is the early plan without that warning; the summary says this correctly. The general ED page line 'Richmond does not disadvantage Early Decision applicants in need-based financial aid' is about aid amounts for all applicants, not about admission of aided internationals, so no CONFLICT. CDS 2025-26 section PDFs re-fetched: International column 4104/280/72, ED 1154/421 (C21 header still reads 'Fall 2024 entering class'), H6 187/$67,911/$12,699,322, G1 70,725 tuition, fees blank, 18,815 food and housing. ED II application Jan 1, 2027 and ED II aid deadline Feb 1, 2027 confirmed; CSS code 5569 confirmed."
   ]
  },
  {
@@ -1208,12 +1244,17 @@
    "category": "ED_SMALL_EDGE_FOR_AIDED_INTL",
    "recommends_rd_over_ed2": false,
    "rounds_covered": [
-    "ED (unspecified)"
+    "ED I",
+    "ED II"
    ],
    "ed2_specific": false,
    "quotes": [
     {
      "text": "In recent years, Macalester has given extra consideration to international students needing significant financial aid who apply in an Early Decision round. While competition for admission remains quite high, Early Decision can provide a small edge.",
+     "url": "https://www.macalester.edu/admissions/international/faq/"
+    },
+    {
+     "text": "acceptance rates for international students tend to be a bit higher in the binding early decision rounds due to the relatively small size of the ED pool and the knowledge that Macalester is a first-choice school.",
      "url": "https://www.macalester.edu/admissions/international/faq/"
     }
    ],
@@ -1266,6 +1307,11 @@
    "User note verified: ED 'small edge' for internationals needing significant aid.",
    "Family contributions under $40,000 are the most competitive band, which includes the applicant's range.",
    "CDS international residency rows are blank."
+  ],
+  "verification_log": [
+   "CORRECTED: Category ED_SMALL_EDGE_FOR_AIDED_INTL and recommends_rd_over_ed2=false confirmed; quote is live. Only fix: the edge applies to any ED round, so ED II is covered (useful for an ED II decision). CDS 2025-26 re-read: residency table empty (total column 0), totals 8819/2481 from gender rows, ED 479/201, H6 287/$59,839/$17,173,928, G1 70,632/230/16,476. ED II Jan 1 and ED II aid deadline Jan 8 confirmed.",
+   "round_guidance.rounds_covered: ['ED (unspecified)'] -> ['ED I', 'ED II'] (Quote says 'who apply in an Early Decision round' (either round), and the same FAQ says acceptance rates for internation)",
+   "added quote to round_guidance.quotes"
   ]
  },
  {
@@ -1409,6 +1455,9 @@
    "Bard typically expects at least $30,000/yr from internationals: above the applicant's $4,000 to $25,000 budget.",
    "CDS is 2022-23 only; no current CDS posted.",
    "BISFAA / ED II / RD date mismatch (Jan 1 vs Jan 15)."
+  ],
+  "verification_log": [
+   "CONFIRMED: Both guarantee sentences are live on sfs/international (and repeated lower on the page): full need guaranteed only for ED I, the Immediate Decision Plan and EA, regardless of citizenship; explicitly NOT for ED II or RD. All three guaranteed rounds closed Nov 1, 2026, so for this applicant ED II and RD are equal (neither guaranteed) and recommends_rd_over_ed2=false is right. The $30,000 is confirmed verbatim as 'typically expects ... at least $30,000 per year' toward total expenses; the same page adds packages 'generally do not provide support beyond full tuition' and Bard will generally admit an international 'who can demonstrate sufficient funding to cover room, board, and travel costs'. Deadlines: the international admission page gives ED II application and aid form both Jan 15; the sfs page's own date list also says 'Jan 15 Deadline for financial aid form for international first-year students', so the 'January 1 for Regular Decision applicants' sentence is the outlier and Jan 15 is the better reading. Newest CDS is still 2022-23 (disclosures page lists 2022-23 first; IR page stops at 2015-16); its numbers re-read correctly (no residency table; 57/32 ED; H6 211/58,322/12,306,053; G1 2023-24 62,790/822/19,930)."
   ]
  },
  {
@@ -1480,7 +1529,9 @@
    "category": "RECOMMENDS_RD",
    "recommends_rd_over_ed2": true,
    "rounds_covered": [
-    "ED (unspecified)"
+    "ED I",
+    "ED II",
+    "RD"
    ],
    "ed2_specific": false,
    "quotes": [
@@ -1530,6 +1581,10 @@
    "Fewer than 2% of aid-needing internationals without outside funding are admitted.",
    "ED II date: website Jan 5 vs CDS 1/10.",
    "CDS G1 costs blank (2026-27 not yet available)."
+  ],
+  "verification_log": [
+   "CORRECTED: RECOMMENDS_RD and recommends_rd_over_ed2=true confirmed; both quotes are live and in context ('International students seeking financial aid are encouraged to apply for Regular Decision. Though we attempt to make final admission decisions for international students who apply Early Decision, it is possible that your application will be deferred...'). Only change: the advice covers ED II as well as ED I. CDS 2025-26 re-read: International column 3265/253/40; ED 542/114 (other ED closing 1/10 in CDS vs Jan. 5 on the website, the website is current); H6 201/$51,730/$10,397,671; H7 institution's own form only; G1 genuinely blank.",
+   "round_guidance.rounds_covered: ['ED (unspecified)'] -> ['ED I', 'ED II', 'RD'] (The early-decision page FAQ 'I’m an international student. Can I apply Early Decision?' repeats the deferral warning on )"
   ]
  },
  {
@@ -1599,7 +1654,7 @@
    "note": "International admissions page hedges: 'We want to meet your full need, in most cases'. 'Typically, the more aid you require, the more competitive admission becomes.'"
   },
   "round_guidance": {
-   "applies_to": "all applicants",
+   "applies_to": "all aid applicants",
    "category": "AID_SAME_ALL_ROUNDS",
    "recommends_rd_over_ed2": false,
    "rounds_covered": [
@@ -1625,7 +1680,7 @@
    "ed1": "November 15",
    "ed2": "January 5",
    "ea": "None",
-   "rd": "NOT FOUND",
+   "rd": "Jan. 15 (financial aid forms also Jan. 15)",
    "aid_deadline_ed2": "January 5",
    "aid_forms": [
     "CSS Profile"
@@ -1635,6 +1690,10 @@
     {
      "text": "Early Decision I candidates must submit their financial aid forms by Nov. 15. Early Decision II candidates must submit their financial aid forms by Jan. 5.",
      "url": "https://www.grinnell.edu/admission/apply/first-year/early-decision"
+    },
+    {
+     "text": "Jan. 15",
+     "url": "https://www.grinnell.edu/admission/apply/international"
     }
    ],
    "note": "Page header reads 'Early Decision Deadlines, 2026–27', the application cycle in progress now (apply fall 2026, enter fall 2027). The CDS lists the ED II closing date as 5-Jan."
@@ -1653,6 +1712,12 @@
    "User note verified: aid is the same in ED and RD.",
    "International admissions page: more aid needed means more competitive admission (need-aware).",
    "CDS is 2024-25; 2025-26 not publicly posted."
+  ],
+  "verification_log": [
+   "CORRECTED: AID_SAME_ALL_ROUNDS and recommends_rd_over_ed2=false confirmed; both quotes live on the ED page, which also says the ED admit rate is about 33% vs 13% RD and that 'We do not defer Early Decision applicants to Regular Decision' (an ED II denial is final). No Grinnell page says anything round-specific about aided internationals; the international page only says admission is need-aware. CDS 2024-25 re-read: residency rows C126-C128 empty, totals 9758/1416 (C117-C118), ED 828/283; 2025-26 URL guess 404s. ED II application and aid forms both Jan. 5 confirmed on the international deadlines table.",
+   "round_guidance.applies_to: 'all applicants' -> 'all aid applicants' (Both quotes are about the need-based aid package ('the aid package you receive under Early Decision ... is the same', 'e)",
+   "deadlines.rd: 'NOT FOUND' -> 'Jan. 15 (financial aid forms also Jan. 15)' (International admission page 'Important Dates to Remember' table: RD | Jan. 15 | Jan. 15 | late March/early April | May )",
+   "added quote to deadlines.quotes"
   ]
  },
  {
@@ -1782,6 +1847,9 @@
    "User note verified: ED preference for internationals and $7,500/yr minimum family contribution (from the Union academic catalog admissions page).",
    "Union does not promise full need for internationals; limited aid and competitive funding.",
    "2025-26 CDS unreadable; 2024-25 used."
+  ],
+  "verification_log": [
+   "CONFIRMED: Preference quote is live on the international admissions page ('Preference for admission, scholarships and need-based financial aid is given to international students who apply in one of our binding Early Decision rounds'), so FAVORS_ED_FOR_AIDED_INTL, ED I + ED II, recommends_rd_over_ed2=false stand. The $7,500 minimum is confirmed verbatim in the CURRENT Academic Catalog 2026-2027 (catoid=29 is the 2026-27 catalog, not an archived one); no other Union page I found gives a different figure. 2025-26 CDS re-fetched and is still font-garbled, so 2024-25 is the right fallback: In-State/Out-of-State/International columns 1,777/3,229/3,204 applied, 524 intl admitted, 75 enrolled; ED 389/164; H6 206/$57,884/$11,924,198; G1 (2025-26 costs) 71,226/450/17,640. First-year page confirms ED II due Jan 15."
   ]
  }
 ]

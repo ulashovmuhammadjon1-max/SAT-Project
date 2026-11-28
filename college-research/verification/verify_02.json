@@ -1,0 +1,38 @@
+[
+ {
+  "unitid": 168218,
+  "name": "Wellesley College",
+  "picked_because": "random 20% sample",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22 (ED II existence)",
+   "h6",
+   "h7",
+   "g1",
+   "newer CDS search",
+   "round quote + category (site blocked)",
+   "deadlines (site blocked)"
+  ],
+  "notes": "Live re-fetch of the 2025-26 CDS (wellesley-college.files.svdcdn.com) matches every number: C1 residency table International column 3132/107/72 (In-State 698/151/71, Out-of-State 4676/1000/433; totals 8506/1258 in the females row); C21 ED Yes, first ED closing 11/1 and 'Other early decision plan closing date 1/5' (so the CDS does answer the ED II question: ed2_offered=YES is already correct and supported), ED 1023/301; C22 EA No; H6 need-based X, 71 / $94,053 / $6,677,733; H7 institution's own form only; G1 still blank (G0 says 2026-27 costs available 15-Mar). No 2026-27 CDS found. wellesley.edu still returns a Cloudflare 403 to tools/fetch.py (international-applicants page re-tried, 403), so per rule 7 I did not try alternate hosts or caches; policy, round guidance and the Fall 2027 ED II deadline remain unverifiable and NEUTRAL_NO_STATEMENT/NOT FOUND stays the honest value. The CDS ED II date 1/5 is from the 2025-26 CDS (likely the Fall 2026 cycle), so I did not copy it into deadlines.ed2; search snippets suggest Jan 5 again but snippets are not quotable."
+ },
+ {
+  "unitid": 198419,
+  "name": "Duke University",
+  "picked_because": "round statement: AID_SAME_ALL_ROUNDS",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "h7",
+   "g1",
+   "round quote + category",
+   "applies_to (international or general)",
+   "policy quotes",
+   "deadlines",
+   "search for an international-specific ED statement"
+  ],
+  "notes": "CDS 2025-26 re-fetched: C1 men 25,641 + women 29,900 and 1,390 + 1,520, residency table and ED counts genuinely blank, only one ED closing date (Nov 1) so no ED II; H6 215 / $87,841 / $18,885,746; G1 first-year 73,740 / 2,635 / 20,222. The quote is live and verbatim on admissions.duke.edu/resources/ under the general FAQ 'IS THERE AN ADVANTAGE TO APPLYING THROUGH THE EARLY DECISION PROGRAM?', next to 'Apply Regular Decision if ... You want to be able to compare different schools' financial aid packages'. It is addressed to all applicants, not internationals, so applies_to='all aid applicants' and recommends_rd_over_ed2=false are right; the only international-specific text (financial-support page) is the 'separate admission pool' sentence, which says nothing about rounds. Deadlines ED Nov 2 / RD Jan 4 (page says 2026-27 cycle) and CSS by Nov 3 for ED confirmed."
+ }
+]

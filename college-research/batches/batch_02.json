@@ -1215,7 +1215,7 @@
   },
   "policy": {
    "need_status": "need-aware",
-   "meets_full_need_intl": "NOT STATED",
+   "meets_full_need_intl": "YES",
    "quotes": [
     {
      "text": "If you indicate on your application for admission that you are seeking need-based assistance, the admission decision will be made on a need-aware basis.",
@@ -1224,9 +1224,13 @@
     {
      "text": "Vanderbilt University will offer renewable need-based financial aid to a limited number of international first-year undergraduate applicants.",
      "url": "https://www.vanderbilt.edu/financialaid/undergraduate/international"
+    },
+    {
+     "text": "International students with demonstrated need who are admitted will have 100% of their demonstrated need met with grants and/or scholarships.",
+     "url": "https://admissions.vanderbilt.edu/faq/"
     }
    ],
-   "note": "100% of demonstrated need is promised only for US citizens and eligible non-citizens."
+   "note": "The admissions FAQ promises 100% of demonstrated need for admitted internationals with need (grants/scholarships); the international costs page adds that need-based aid goes to a limited number of internationals, chosen need-aware. The need-blind + 100% sentence on that page is about U.S. citizens and eligible non-citizens."
   },
   "round_guidance": {
    "category": "AID_SAME_ALL_ROUNDS",
@@ -1251,7 +1255,7 @@
    "ed1": "November 1, 2026",
    "ed2": "January 1, 2027",
    "ea": "None",
-   "rd": "NOT FOUND",
+   "rd": "January 1, 2027 (CSS Profile/FAFSA priority deadline February 1, 2027)",
    "aid_deadline_ed2": "January 1, 2027 (priority)",
    "aid_forms": [
     "CSS Profile",
@@ -1266,9 +1270,13 @@
     {
      "text": "January 1, 2027 — Priority filing deadline for submitting CSS Profile and FAFSA",
      "url": "https://admissions.vanderbilt.edu/apply/"
+    },
+    {
+     "text": "February 1, 2027 — Priority deadline for filing CSS Profile and FAFSA",
+     "url": "https://admissions.vanderbilt.edu/apply/"
     }
    ],
-   "note": "RD dates not read. Page dates are for fall 2027 entry. Intl may submit ISFAA instead of CSS."
+   "note": "Page dates are for fall 2027 entry. ED II: application Jan 1, 2027, CSS/FAFSA priority Jan 1, 2027, merit scholarship applications Dec 1, 2026. RD: application Jan 1, 2027, aid Feb 1, 2027. Intl may submit ISFAA instead of CSS."
   },
   "min_family_contribution": {
    "amount": "NOT STATED",
@@ -1285,6 +1293,15 @@
   ],
   "flags": [
    "Vanderbilt CDS residency column labelled 'Nonresidents' used as international."
+  ],
+  "verification_log": [
+   "CORRECTED: Round category AID_SAME_ALL_ROUNDS (applies_to all aid applicants), recommends_rd_over_ed2=false confirmed: the 'same thorough review' sentence is live and no page says aided internationals fare worse in ED; the FAQ only says any ED I or ED II applicant may be deferred. Fix: Vanderbilt DOES state full need for admitted internationals (FAQ), so meets_full_need_intl was wrong. Also worth telling the applicant: ED II merit scholarship applications are due Dec 1, 2026. CDS 2025-26 xlsx rows correct (C.125-127 Nonresidents 9181/366/212; ED 6202/874; H6 266/79,879/21,247,863; G1 first-year 69,822/3,384/23,690).",
+   "policy.meets_full_need_intl: 'NOT STATED' -> 'YES' (Admissions FAQ (https://admissions.vanderbilt.edu/faq/): 'International students with demonstrated need who are admitted)",
+   "policy.note: '100% of demonstrated need is promised only for US citizens and eligible non-citizens.' -> 'The admissions FAQ promises 100% of demonstrated need for admitted internationals with need (grants/scholarships); the international costs page adds that need-based aid goes to a limited number of internationals, chosen need-aware. The need-blind + 100% sentence on that page is about U.S. citizens and eligible non-citizens.' (admissions.vanderbilt.edu/faq/ and admissions.vanderbilt.edu/affordability/international-costs-and-finances/)",
+   "deadlines.rd: 'NOT FOUND' -> 'January 1, 2027 (CSS Profile/FAFSA priority deadline February 1, 2027)' (Apply page, Regular Decision block: 'January 1, 2027 — Deadline for completed application' and 'February 1, 2027 — Prior)",
+   "deadlines.note: 'RD dates not read. Page dates are for fall 2027 entry. Intl may submit ISFAA instead of CSS.' -> 'Page dates are for fall 2027 entry. ED II: application Jan 1, 2027, CSS/FAFSA priority Jan 1, 2027, merit scholarship applications Dec 1, 2026. RD: application Jan 1, 2027, aid Feb 1, 2027. Intl may submit ISFAA instead of CSS.' (Apply page Dates and Deadlines blocks.)",
+   "added quote to policy.quotes",
+   "added quote to deadlines.quotes"
   ]
  },
  {
@@ -1485,7 +1502,8 @@
    "applies_to": "all aid applicants",
    "recommends_rd_over_ed2": false,
    "rounds_covered": [
-    "ED (unspecified)",
+    "ED I",
+    "ED II",
     "RD"
    ],
    "ed2_specific": false,
@@ -1493,6 +1511,10 @@
     {
      "text": "Since Hamilton meets full demonstrated financial need, a student who applies Early Decision will receive the same financial aid award that they would have received had they applied Regular Decision.",
      "url": "https://www.hamilton.edu/admission/finaid/faq"
+    },
+    {
+     "text": "Yes. If Hamilton is your first choice, you should apply under one of our Early Decision plans.",
+     "url": "https://my.hamilton.edu/admission/apply/international"
     }
    ],
    "summary": "User note CONFIRMED for the aid award: Hamilton says an ED applicant gets the same aid as in RD. This is about award size, not admission: for internationals admission is need-aware in every round, and the statement does not name ED II specifically or internationals."
@@ -1516,7 +1538,7 @@
      "url": "https://my.hamilton.edu/admission/apply/international"
     }
    ],
-   "note": "Aid-timeline page lists, in label-after-value order, 11/19/2026 for ED I, 1/15/2027 for RD, 1/15/2027 for ED II; the layout could be read the other way (ED II 3/1/2027), so aid_deadline_ed2 should be re-checked on the live page. CDS says ED II closes 1/6; school pages say January 4."
+   "note": "Re-checked the live aid-timeline page: the 'Important Dates' list opens with a date (11/2/2026 QuestBridge) and ends with a label (Fall Transfer), so each date precedes its label: ED I aid 11/19/2026, RD aid 1/15/2027, ED II aid 1/15/2027, currently-enrolled students 3/1/2027. ED II aid deadline is therefore Jan 15, 2027. CDS says ED II closes 1/6; school pages say January 4."
   },
   "min_family_contribution": {
    "amount": "NOT STATED",
@@ -1534,8 +1556,14 @@
    "https://www.hamilton.edu/admission/apply/early-decision"
   ],
   "flags": [
-   "ED II date: CDS says 1/6, school pages say January 4.",
-   "Hamilton aid-timeline page layout ambiguous for ED II aid deadline (1/15/2027 vs 3/1/2027)."
+   "ED II date: CDS says 1/6, school pages say January 4."
+  ],
+  "verification_log": [
+   "CORRECTED: AID_SAME_ALL_ROUNDS, applies_to 'all aid applicants', recommends_rd_over_ed2=false confirmed; the FAQ quote is live, and the same answer adds that an ED admit released for affordability cannot be reconsidered in RD because the package would not change. The international page itself encourages first-choice internationals to use either ED plan; nothing says aided internationals are disadvantaged in ED (admission is need-aware in every round). CDS 2025-26 rows correct: International column 3586/96/40; ED 1120/315; H6 71/$74,400/$5,282,389; G1 75,210/750, combined food+housing row blank (housing 10,540, food 8,750).",
+   "round_guidance.rounds_covered: ['ED (unspecified)', 'RD'] -> ['ED I', 'ED II', 'RD'] (The international admission FAQ answers 'Can I apply Early Decision as an international student?' with 'you should apply)",
+   "deadlines.note: 'Aid-timeline page lists, in label-after-value order, ... layout could be read the other way (ED II 3/1/2027), so aid_deadline_ed2 should be re-checked on the live page. CDS says ED II closes 1/6; school pages say January 4.' -> \"Re-checked the live aid-timeline page: the 'Important Dates' list opens with a date (11/2/2026 QuestBridge) and ends with a label (Fall Transfer), so each date precedes its label: ED I aid 11/19/2026, RD aid 1/15/2027, ED II aid 1/15/2027, currently-enrolled students 3/1/2027. ED II aid deadline is therefore Jan 15, 2027. CDS says ED II closes 1/6; school pages say January 4.\" (https://www.hamilton.edu/admission/finaid/prospective-timeline-before-applying, Important Dates list.)",
+   "flags: ['ED II date: CDS says 1/6, school pages say January 4.', 'Hamilton aid-timeline page layout ambiguous for ED II aid deadline (1/15/2027 vs 3/1/2027).'] -> ['ED II date: CDS says 1/6, school pages say January 4.'] (Ambiguity resolved by the list order on the live page (see deadlines.note).)",
+   "added quote to round_guidance.quotes"
   ]
  },
  {
@@ -1616,25 +1644,23 @@
    "note": "Need-based awards for internationals are intended to supplement what the family can pay; housing, food, travel, books are the student's responsibility."
   },
   "round_guidance": {
-   "category": "RECOMMENDS_RD",
+   "category": "AID_SAME_ALL_ROUNDS",
    "applies_to": "all aid applicants",
-   "recommends_rd_over_ed2": true,
+   "recommends_rd_over_ed2": false,
    "rounds_covered": [
     "ED I",
-    "ED II"
+    "ED II",
+    "EA",
+    "RD"
    ],
    "ed2_specific": false,
    "quotes": [
     {
-     "text": "If you want need-based financial aid, don’t apply for Early Decision.",
-     "url": "https://admission.providence.edu/deadlines/early-decision/"
-    },
-    {
-     "text": "You will receive the same need-based award at Early Decision you would receive during Early Action or Regular Decision.",
+     "text": "You will receive the same need-based award at Early Decision you would receive during Early Action or Regular Decision. At Providence, we are committed to providing all applicants with the appropriate financial assistance package regardless of application round.",
      "url": "https://admission.providence.edu/deadlines/early-decision/"
     }
    ],
-   "summary": "The ED page tells anyone wanting need-based aid not to apply ED, while also saying the award is the same in every round. The advice is general (all aid applicants, not internationals only) and names Early Decision without singling out ED II; for internationals, admission is need-aware and aid is capped at tuition."
+   "summary": "The ED page lists 'If you want need-based financial aid, don't apply for Early Decision' as a MYTH and answers that the need-based award is the same in ED, EA and RD. General statement (all aid applicants); for internationals admission is need-aware and aid is capped at tuition."
   },
   "deadlines": {
    "cycle": "Fall 2027",
@@ -1679,7 +1705,15 @@
   ],
   "flags": [
    "CDS is a third-party mirror of the 2024-25 file; no 2025-26 CDS found.",
-   "Early Decision page says both 'If you want need-based financial aid, don't apply for Early Decision' and 'same need-based award' in every round."
+   "VERIFIER: the 'don't apply for Early Decision' sentence is a debunked myth on the page, not advice; category changed to AID_SAME_ALL_ROUNDS."
+  ],
+  "verification_log": [
+   "CORRECTED: Major category error: Providence does NOT tell aid applicants to avoid ED; it debunks that as a myth and says the award is the same in every round. It is a general statement (all aid applicants), not international-specific. CDS 2024-25 mirror re-read: residency columns In-State/Out-of-State/International/Unknown give 441/59/19; ED 538/460; H6 83/72,095/5,931,698; G1 genuinely blank. No 2025-26 Providence CDS found. ED II application due Jan 15 confirmed on the deadlines page.",
+   "round_guidance.quotes: '[\"If you want need-based financial aid, don’t apply for Early Decision.\", \"You will receive the same need-based award ...\"]' -> [{'text': 'You will receive the same need-based award at Early Decision you would receive during Early Action or Regular Decision. At Providence, we are committed to providing all applicants with the appropriate financial assistance package regardless of application round.', 'url': 'https://admission.providence.edu/deadlines/early-decision/'}] (On the live page the sentence 'If you want need-based financial aid, don’t apply for Early Decision.' sits in a 'Myths D)",
+   "round_guidance.rounds_covered: ['ED I', 'ED II'] -> ['ED I', 'ED II', 'EA', 'RD'] ('regardless of application round'; the page lists Early Decision I and Early Decision II, and names Early Action and Reg)",
+   "round_guidance.summary: 'The ED page tells anyone wanting need-based aid not to apply ED...' -> \"The ED page lists 'If you want need-based financial aid, don't apply for Early Decision' as a MYTH and answers that the need-based award is the same in ED, EA and RD. General statement (all aid applicants); for internationals admission is need-aware and aid is capped at tuition.\" (Myths Debunked table on https://admission.providence.edu/deadlines/early-decision/)",
+   "flags: \"[... 'Early Decision page says both ... don't apply ... and same award']\" -> ['CDS is a third-party mirror of the 2024-25 file; no 2025-26 CDS found.', \"VERIFIER: the 'don't apply for Early Decision' sentence is a debunked myth on the page, not advice; category changed to AID_SAME_ALL_ROUNDS.\"] (Same page, Myth / Veritas-Truth columns.)",
+   "category RECOMMENDS_RD -> AID_SAME_ALL_ROUNDS (The only 'don't apply ED' sentence is labelled a Myth and refuted on the same page: 'You will receive the same need-based award at Early Decision you )"
   ]
  },
  {

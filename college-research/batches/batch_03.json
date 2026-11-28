@@ -190,7 +190,7 @@
    "ed1": "November 2",
    "ed2": "January 4",
    "ea": "November 2",
-   "rd": "NOT FOUND",
+   "rd": "January 4 (financial aid application February 1)",
    "aid_deadline_ed2": "January 11",
    "aid_forms": [
     "CSS Profile",
@@ -205,9 +205,13 @@
     {
      "text": "WashU’s CSS Profile Code: 6929",
      "url": "https://financialaid.washu.edu/apply-for-aid/international-applicant-process/"
+    },
+    {
+     "text": "February 1 Financial aid application due",
+     "url": "https://admissions.washu.edu/how-to-apply/first-year-international-applicants/"
     }
    ],
-   "note": "Page is for fall 2027 entry; table headings lost in text, ED II block identified by Feb 12 decision date matching CDS. RD row ambiguous so left NOT FOUND. ED I and EA close Nov 2 (ED I aid due Nov 17)."
+   "note": "Page is for fall 2027 entry; table headings lost in text. Blocks in page order: EA, ED I (Nov 2, aid Nov 17), ED II (Jan 4, aid Jan 11, decisions Feb 12, matching the CDS), RD (Jan 4, school materials Jan 11, aid Feb 1)."
   },
   "min_family_contribution": {
    "amount": "NOT STATED",
@@ -221,7 +225,13 @@
    "https://financialaid.washu.edu/how-aid-works/common-questions/",
    "https://admissions.washu.edu/how-to-apply/common-questions/"
   ],
-  "flags": []
+  "flags": [],
+  "verification_log": [
+   "CORRECTED: AID_SAME_ALL_ROUNDS and recommends_rd_over_ed2=false confirmed: 'WashU will meet 100% of demonstrated financial need for all admitted undergraduate students, regardless of your chosen decision plan' is live on the international applicants page, in a paragraph that encourages first-choice applicants to use ED I or ED II. The merit-scholarship advice (apply RD if attendance depends on a merit scholarship) is real but about merit, not need aid. Need-aware for internationals confirmed on the need-blind policy page. CDS 2025-26 rows correct: International column 7,830/575/275; ED 4,934/1,333 (ED II closes Jan 4); H6 30/$71,003/$2,130,097, so only about 30 aided nonresident undergraduates; G1 71,310/1,412/24,272.",
+   "deadlines.rd: 'NOT FOUND' -> 'January 4 (financial aid application February 1)' (International applicants page, fourth date block (after the ED II block that ends 'February 12 ... March 1 Candidate rep)",
+   "deadlines.note: 'Page is for fall 2027 entry; table headings lost in text, ED II block identified by Feb 12 decision date matching CDS. RD row ambiguous so left NOT FOUND. ED I and EA close Nov 2 (ED I aid due Nov 17).' -> 'Page is for fall 2027 entry; table headings lost in text. Blocks in page order: EA, ED I (Nov 2, aid Nov 17), ED II (Jan 4, aid Jan 11, decisions Feb 12, matching the CDS), RD (Jan 4, school materials Jan 11, aid Feb 1).' (Same page.)",
+   "added quote to deadlines.quotes"
+  ]
  },
  {
   "name": "Princeton University",
@@ -411,7 +421,8 @@
    "applies_to": "aided internationals",
    "recommends_rd_over_ed2": false,
    "rounds_covered": [
-    "ED (unspecified)",
+    "ED I",
+    "ED II",
     "RD"
    ],
    "ed2_specific": false,
@@ -428,7 +439,7 @@
    "ed1": "November 2, 2026",
    "ed2": "January 4, 2027",
    "ea": "None",
-   "rd": "NOT FOUND",
+   "rd": "January 4, 2027 (CSS Profile February 1)",
    "aid_deadline_ed2": "January 15",
    "aid_forms": [
     "CSS Profile",
@@ -450,7 +461,7 @@
      "url": "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/"
     }
    ],
-   "note": "Aid page table gives Jan 15 for both CSS Profile and tax documents (IDOC) for ED II (tax form label says 2025 forms)."
+   "note": "Aid page table columns are FAFSA | CSS Profile | 2025 federal tax forms through IDOC. ED II row: January 15 | January 15 | February 1, so CSS Profile is due Jan 15 and IDOC tax documents Feb 1 (not Jan 15). RD row: February 1 | February 1 | February 15."
   },
   "min_family_contribution": {
    "amount": "NOT STATED",
@@ -463,7 +474,13 @@
    "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/",
    "https://admissions.tufts.edu/apply/applying-as-an-international-s/"
   ],
-  "flags": []
+  "flags": [],
+  "verification_log": [
+   "CORRECTED: AID_SAME_ALL_ROUNDS (applies_to aided internationals) and recommends_rd_over_ed2=false confirmed: the FAQ answer to 'Can I apply Early Decision and be considered for financial aid as an international student?' is live and says the package is identical to RD; the ED page adds that ED applicants are held to the same standard and deferred ED applicants are released from the binding commitment. No contradicting page found. CDS 2025-26 (font-garbled header, but columns decode as In-state/Out-of-state/International/Unknown/Total): 9260/531/268 international, ED 3344/1071, H6 214/$83,901/$17,954,997, G1 74,862/1,696/20,594 all correct.",
+   "round_guidance.rounds_covered: ['ED (unspecified)', 'RD'] -> ['ED I', 'ED II', 'RD'] (The FAQ says 'apply to Tufts Early Decision as an international aid applicant'; Tufts' Early Decision Program has two ro)",
+   "deadlines.rd: 'NOT FOUND' -> 'January 4, 2027 (CSS Profile February 1)' (First-year page table: 'Regular Decision | January 4, 2027 | By April 1'; aid page table: 'Regular Decision | February 1)",
+   "deadlines.note: 'Aid page table gives Jan 15 for both CSS Profile and tax documents (IDOC) for ED II (tax form label says 2025 forms).' -> 'Aid page table columns are FAFSA | CSS Profile | 2025 federal tax forms through IDOC. ED II row: January 15 | January 15 | February 1, so CSS Profile is due Jan 15 and IDOC tax documents Feb 1 (not Jan 15). RD row: February 1 | February 1 | February 15.' (https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/ deadline table.)"
+  ]
  },
  {
   "name": "Pomona College",
@@ -646,7 +663,7 @@
    "ed_applicants": 949,
    "ed_admits": 318,
    "ed_admit_rate": 0.3351,
-   "note": "ED counts combine ED I + ED II. CDS text says 'Fall 2024 entering class' for these counts, probably a carried-over label; closing dates 11/15 and 1/10 are also older than the site's current dates."
+   "note": "ED counts combine ED I + ED II. CDS text says 'Fall 2024 entering class' for these counts, probably a carried-over label. Closing dates 11/15 and 1/10 match the current Application Rounds and Timeline page."
   },
   "h6": {
    "need_based_available": true,
@@ -707,11 +724,11 @@
   },
   "deadlines": {
    "cycle": "Fall 2027",
-   "ed1": "November 20",
-   "ed2": "January 15",
+   "ed1": "November 15",
+   "ed2": "January 10",
    "ea": "None",
-   "rd": "January 15",
-   "aid_deadline_ed2": "NOT FOUND",
+   "rd": "January 10",
+   "aid_deadline_ed2": "January 10",
    "aid_forms": [
     "BISAFA (Bates International Student Application for Financial Aid)",
     "International Student Financial Certification Document (non-aid applicants)"
@@ -719,19 +736,23 @@
    "css_code": "3076",
    "quotes": [
     {
-     "text": "Early Decision I: November 20",
-     "url": "https://www.bates.edu/admission/apply/frequently-asked-questions/"
+     "text": "The deadline for EDI is November 15, and the EDII deadline is January 10.",
+     "url": "https://www.bates.edu/admission/apply/application-options/"
     },
     {
-     "text": "Early Decision II: January 15",
-     "url": "https://www.bates.edu/admission/apply/frequently-asked-questions/"
+     "text": "The application deadline for Regular Admission is January 10.",
+     "url": "https://www.bates.edu/admission/apply/application-options/"
+    },
+    {
+     "text": "Early Decision II January 10",
+     "url": "https://www.bates.edu/financial-services/financial-aid/deadlines/"
     },
     {
      "text": "The CSS Profile is not needed to apply to Bates as an international student.",
      "url": "https://www.bates.edu/admission/apply/international-students/"
     }
    ],
-   "note": "BISAFA is 'part of an applicant's admission application' (financial-aid page), so no separate aid deadline is stated for internationals. CSS code 3076 applies to domestic/Canadian applicants only. Year of dates not printed; page references 2027-28 forms."
+   "note": "Application deadlines: ED I Nov 15, ED II Jan 10, RD Jan 10 (Application Rounds and Timeline page; same as CDS 2025-26). Financial-aid deadlines (SFS table) are the same dates; BISAFA is part of the admission application. The FAQ's Nov 20 / Jan 15 / Jan 15 list is for arts portfolios only. RD applicants can convert to ED II until Feb 1. CSS code 3076 applies to domestic/Canadian applicants only."
   },
   "min_family_contribution": {
    "amount": "NOT STATED",
@@ -745,7 +766,17 @@
    "https://www.bates.edu/financial-services/financial-aid/",
    "https://www.bates.edu/admission/apply/"
   ],
-  "flags": []
+  "flags": [],
+  "verification_log": [
+   "CORRECTED: Round guidance CONFIRMED (AID_SAME_ALL_ROUNDS, aided internationals, recommends_rd_over_ed2=false): the international FAQ 'Would my financial aid package be better if I applied Early or Regular Decision?' answer and the general FAQ 'never dependent upon admission round' are both live; need-aware for internationals confirmed. The real error is the deadlines: the record's ED II date Jan 15 is an arts-portfolio date; the ED II application AND aid deadline is January 10 (five days earlier). CDS 2025-26 rows correct (International 5039/160/43; ED 949/318; G1 73,760/475/20,800).",
+   "deadlines.ed1: 'November 20' -> 'November 15' (The Nov 20 / Jan 15 / Jan 15 dates the researcher quoted are from the FAQ answer 'Applicants may submit portfolios up un)",
+   "deadlines.ed2: 'January 15' -> 'January 10' (Application Rounds and Timeline page (above); the CDS 2025-26 also gives the other ED plan closing date 1/10.)",
+   "deadlines.rd: 'January 15' -> 'January 10' (Application Rounds and Timeline page: 'The application deadline for Regular Admission is January 10.')",
+   "deadlines.aid_deadline_ed2: 'NOT FOUND' -> 'January 10' (Student Financial Services 'Financial Aid Deadlines' table (linked from the international undergraduates aid page): Earl)",
+   "deadlines.quotes: '[Early Decision I: November 20; Early Decision II: January 15 (FAQ arts-portfolio list); CSS Profile sentence]' -> [{'text': 'The deadline for EDI is November 15, and the EDII deadline is January 10.', 'url': 'https://www.bates.edu/admission/apply/application-options/'}, {'text': 'The application deadline for Regular Admission is January 10.', 'url': 'https://www.bates.edu/admission/apply/application-options/'}, {'text': 'Early Decision II January 10', 'url': 'https://www.bates.edu/financial-services/financial-aid/deadlines/'}, {'text': 'The CSS Profile is not needed to apply to Bates as an international student.', 'url': 'https://www.bates.edu/admission/apply/international-students/'}] (Pages fetched live today.)",
+   "deadlines.note: \"BISAFA is 'part of an applicant's admission application' ... Year of dates not printed; page references 2027-28 forms.\" -> \"Application deadlines: ED I Nov 15, ED II Jan 10, RD Jan 10 (Application Rounds and Timeline page; same as CDS 2025-26). Financial-aid deadlines (SFS table) are the same dates; BISAFA is part of the admission application. The FAQ's Nov 20 / Jan 15 / Jan 15 list is for arts portfolios only. RD applicants can convert to ED II until Feb 1. CSS code 3076 applies to domestic/Canadian applicants only.\" (application-options page, SFS deadlines page, admission FAQ.)",
+   "c21_c22.note: \"ED counts combine ED I + ED II. CDS text says 'Fall 2024 entering class' ... closing dates 11/15 and 1/10 are also older than the site's current dates.\" -> \"ED counts combine ED I + ED II. CDS text says 'Fall 2024 entering class' for these counts, probably a carried-over label. Closing dates 11/15 and 1/10 match the current Application Rounds and Timeline page.\" (CDS 2025-26 C21 and application-options page.)"
+  ]
  },
  {
   "name": "St Olaf College",
