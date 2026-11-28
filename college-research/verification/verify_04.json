@@ -396,5 +396,216 @@
    }
   ],
   "notes": "CDS 2022-23 is still the newest (IR page and search). Rows right: men/women/another gender 1486+1970+108=3564 and 1138+1619+88=2845, residency blank, ED counts blank, H6 51/$48,063/$2,451,234, H7 own form only, G1 first-year 58,185/579/12,084 (2023-24). NEUTRAL_NO_STATEMENT kept, but read in context the two round quotes pull slightly apart: the international FAQ answer ('no special consideration or priority given to applications received early', followed by the added sentence) is about admission and reads as round-neutral, while the general ED page says 'we are particularly receptive' to ED applicants and ED applicants are 'among the first to be considered for merit-based scholarships'. Neither is about aided internationals, so not a CONFLICT."
+ },
+ {
+  "unitid": 122931,
+  "name": "Santa Clara University",
+  "picked_because": "random 20% sample",
+  "verdict": "CORRECTED",
+  "checked": [
+   "IR CDS page raw links",
+   "CDS 2025-26 (C1, C21-C22, G1, H6-H7, rendered page images for checkboxes)",
+   "CDS 2024-25 cross-check",
+   "policy quotes",
+   "key deadlines page",
+   "international pages"
+  ],
+  "corrections": [
+   {
+    "path": "cds.year",
+    "old": "NOT FOUND",
+    "new": "2025-26",
+    "evidence": "PDF header 'Common Data Set 2025-2026'."
+   },
+   {
+    "path": "cds.url",
+    "old": "https://www.scu.edu/institutional-research/data/common-data-set-cds/",
+    "new": "https://www.scu.edu/media/offices/institutional-research/ff/common-data-set/rba13-Common_Data_Set_2025-2026.pdf",
+    "evidence": "The IR page's raw HTML links '/media/offices/institutional-research/ff/common-data-set/rba13-Common_Data_Set_2025-2026.pdf'. The researcher's 404 came from a '/fampf/' path (an '&amp;' mangling of '/ff/'); the '/ff/' URL returns the PDF (HTTP 200)."
+   },
+   {
+    "path": "cds.status",
+    "old": "UNREADABLE",
+    "new": "FOUND",
+    "evidence": "fetch.py: http=200 kind=pdf chars=143543."
+   },
+   {
+    "path": "cds.note",
+    "old": "SCU IR CDS page has no readable PDF link via fetch (guessed rba13-Common_Data_Set_2025-2026.pdf URL from a search snippet returns 404); Wayback returned 502. No CDS numbers recorded.",
+    "new": "Checkboxes in this PDF do not extract as text; C21/C22 Yes/No and EA-restrictive marks are not rendered at all, H6 marks read from the rendered page image. C21 count label still says 'For the Fall 2024 entering class' but the figures (611/467) differ from the 2024-25 CDS (609/488), so they are Fall 2025.",
+    "evidence": "Rendered pages 23 and 35 of the PDF with pdftoppm and compared with the 2024-25 CDS."
+   },
+   {
+    "path": "c1.total_applied",
+    "old": "NOT FOUND",
+    "new": 20032,
+    "evidence": "C1 residency table Total column: 'who applied ... 10205 7213 2604 10 20032'."
+   },
+   {
+    "path": "c1.total_admitted",
+    "old": "NOT FOUND",
+    "new": 9592,
+    "evidence": "'who were admitted 4923 3921 745 3 9592'."
+   },
+   {
+    "path": "c1.intl_applied",
+    "old": "NOT FOUND",
+    "new": 2604,
+    "evidence": "INTERNATIONAL column, applied row."
+   },
+   {
+    "path": "c1.intl_admitted",
+    "old": "NOT FOUND",
+    "new": 745,
+    "evidence": "INTERNATIONAL column, admitted row."
+   },
+   {
+    "path": "c1.intl_enrolled",
+    "old": "NOT FOUND",
+    "new": 142,
+    "evidence": "INTERNATIONAL column, enrolled row (956 541 142 2 1641)."
+   },
+   {
+    "path": "c1.intl_admit_rate",
+    "old": null,
+    "new": 0.2861,
+    "evidence": "745 / 2604."
+   },
+   {
+    "path": "c1.overall_admit_rate",
+    "old": null,
+    "new": 0.4788,
+    "evidence": "9592 / 20032."
+   },
+   {
+    "path": "c21_c22.ed_offered",
+    "old": "NOT FOUND",
+    "new": "YES",
+    "evidence": "C21 closing date 11/1, notification 12/31; details 'Early Decision 1 and 2' (the Yes/No mark itself is not rendered)."
+   },
+   {
+    "path": "c21_c22.ed2_offered",
+    "old": "NOT FOUND",
+    "new": "YES",
+    "evidence": "'Other early decision plan closing date: 1 7'; notification 2/15."
+   },
+   {
+    "path": "c21_c22.ea_offered",
+    "old": "NOT FOUND",
+    "new": "YES",
+    "evidence": "C22 Early action closing date 11/1, notification 12/31."
+   },
+   {
+    "path": "c21_c22.ea_restrictive",
+    "old": "NOT FOUND",
+    "new": "BLANK IN CDS",
+    "evidence": "The restrictive Yes/No/N/A mark is not rendered in the 2025-26 PDF."
+   },
+   {
+    "path": "c21_c22.ed_applicants",
+    "old": "NOT FOUND",
+    "new": 611,
+    "evidence": "'Number of early decision applications received by your institution: 611' (ED I + ED II)."
+   },
+   {
+    "path": "c21_c22.ed_admits",
+    "old": "NOT FOUND",
+    "new": 467,
+    "evidence": "'Number of applicants admitted under early decision plan: 467'."
+   },
+   {
+    "path": "c21_c22.ed_admit_rate",
+    "old": null,
+    "new": 0.7643,
+    "evidence": "467 / 611."
+   },
+   {
+    "path": "h6.need_based_available",
+    "old": "NOT FOUND",
+    "new": true,
+    "evidence": "Rendered H6 (page 35): the 'Institutional need-based scholarship or grant aid is available' box is checked; the 2024-25 CDS text also shows it checked. CONFLICTS with SCU's own pages; see flags."
+   },
+   {
+    "path": "h6.non_need_available",
+    "old": "NOT FOUND",
+    "new": false,
+    "evidence": "Rendered H6: the non-need-based box is unchecked (same in 2024-25)."
+   },
+   {
+    "path": "h6.aided_count",
+    "old": "NOT FOUND",
+    "new": 57,
+    "evidence": "H6 number awarded: 57."
+   },
+   {
+    "path": "h6.avg_award",
+    "old": "NOT FOUND",
+    "new": 55941,
+    "evidence": "H6 average: 55941."
+   },
+   {
+    "path": "h6.total_aid",
+    "old": "NOT FOUND",
+    "new": 3188637,
+    "evidence": "H6 total: 3188637."
+   },
+   {
+    "path": "h6.h7_forms",
+    "old": [],
+    "new": [
+     "International student's certification of finance"
+    ],
+    "evidence": "H7 'Other (specify): International student's certification of finance'."
+   },
+   {
+    "path": "g1.year_of_costs",
+    "old": "NOT FOUND",
+    "new": "2026-27",
+    "evidence": "G1 'FULL 2026-2027 academic year'."
+   },
+   {
+    "path": "g1.tuition",
+    "old": "NOT FOUND",
+    "new": 64956,
+    "evidence": "First-year tuition $64956.00."
+   },
+   {
+    "path": "g1.fees",
+    "old": "NOT FOUND",
+    "new": 780,
+    "evidence": "Required Fees $780.00."
+   },
+   {
+    "path": "g1.room_board",
+    "old": "NOT FOUND",
+    "new": 21234,
+    "evidence": "Food and Housing (on-campus) $21234.00."
+   },
+   {
+    "path": "g1.coa",
+    "old": null,
+    "new": 86970,
+    "evidence": "64956 + 780 + 21234."
+   },
+   {
+    "path": "g1.gap",
+    "old": null,
+    "new": 31029,
+    "evidence": "86970 - 55941."
+   },
+   {
+    "path": "flags",
+    "old": [
+     "DISQUALIFYING: no need-based aid for international undergraduates",
+     "CDS unreadable"
+    ],
+    "new": [
+     "DISQUALIFYING: no need-based aid for international undergraduates",
+     "CONFLICT: CDS 2025-26 and 2024-25 H6 check 'need-based ... available' (and NOT non-need) for nonresidents, while the 2026-27 bulletin and admission blog say no need-based aid is offered to internationals and only merit scholarships; the school's pages are the more specific statement, but the CDS boxes look inverted or count undocumented students"
+    ],
+    "evidence": "H6 rendered image vs bulletin 'need-aware for international students as no need-based financial aid is offered'."
+   }
+  ],
+  "notes": "The CDS was readable after all: the IR page's link uses '/ff/' (not '/fampf/'). All numbers above are from the 2025-26 PDF; verified the ED counts are new by comparing with the 2024-25 PDF (609/488). Policy quotes are live (2026-27 bulletin; admission blog), NEUTRAL_NO_STATEMENT is right (no round guidance; no need-based aid in any round). Deadlines confirmed: ED II Jan 7, CSS/FAFSA Jan 15 for ED II (domestic aid), ED I/EA Nov 1, no year printed on the key-deadlines page; the international requirements page adds interview deadlines (ED II Jan 15, RD Feb 16)."
  }
 ]
