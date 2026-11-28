@@ -1,0 +1,1563 @@
+[
+ {
+  "name": "Colby College",
+  "unitid": 161086,
+  "state": "ME",
+  "cds": {
+   "year": "",
+   "url": "",
+   "status": "UNREADABLE",
+   "section_urls": [],
+   "note": "All colby.edu and afa.colby.edu pages (CDS page, international applicants, dates and deadlines, catalogue, student financial services) return 403 Cloudflare 'Performing security verification' to curl and to Chromium; Wayback returned 502; web search surfaced only CDS PDFs up to 2015-16 (colby.edu/wp-content/uploads/2018/06/...). No current CDS could be read."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "NOT FOUND",
+   "ed2_offered": "NOT FOUND",
+   "ea_offered": "NOT FOUND",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": ""
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": ""
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": ""
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [],
+   "note": "Pages unreadable (403). Search-result snippets (not checkable) say Colby meets 100% of demonstrated need for internationals, need-based only, CSS Profile, ED I Nov 15, ED II Jan 5, ED II aid Jan 15 - UNVERIFIED."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "NOT VERIFIED: Colby's pages were blocked by Cloudflare, so the user's claim that aid is the same in every round could not be confirmed or refuted. Category NEUTRAL_NO_STATEMENT is a placeholder, not a finding."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "NOT FOUND",
+   "ed2": "NOT FOUND",
+   "ea": "NOT FOUND",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [],
+   "css_code": "NOT FOUND",
+   "quotes": [],
+   "note": "Unreadable; see policy.note for unverified snippet claim."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://afa.colby.edu/apply/requirements/international-applicants/",
+   "https://afa.colby.edu/apply/dates-and-deadlines/",
+   "https://www.colby.edu/institutional-research/common-data-set/",
+   "https://www.colby.edu/academics/course-catalogue/admission-fees-about-colby/admission/"
+  ],
+  "flags": [
+   "Colby site fully blocked by Cloudflare (403) for fetch.py incl. browser; record is empty. Needs manual check or a different network. User note (aid same in every round) NOT verified."
+  ]
+ },
+ {
+  "name": "Washington University in St Louis",
+  "unitid": 179867,
+  "state": "MO",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://washu.edu/app/uploads/2026/06/2025-2026-WashU-CDS.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": ""
+  },
+  "c1": {
+   "total_applied": 33283,
+   "total_admitted": 3968,
+   "intl_applied": 7830,
+   "intl_admitted": 575,
+   "intl_enrolled": 275,
+   "intl_admit_rate": 0.0734,
+   "overall_admit_rate": 0.1192,
+   "note": "Total row of C1 residency table; matches sum of male/female/unknown rows."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 4934,
+   "ed_admits": 1333,
+   "ed_admit_rate": 0.2702,
+   "note": "ED counts combine ED I + ED II. Other ED closing date Jan 4 = ED II."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 30,
+   "avg_award": 71003,
+   "total_aid": 2130097,
+   "h7_forms": [
+    "Institution's own financial aid form",
+    "CSS Profile"
+   ],
+   "note": "Only 30 nonresident undergrads aided (all undergrads) - small count."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 71310,
+   "fees": 1412,
+   "room_board": 24272,
+   "coa": 96994,
+   "gap": 25991,
+   "note": ""
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Not included in this program are international applicants, transfer students, and students admitted from our wait list, although we meet 100% of demonstrated need for these students.",
+     "url": "https://financialaid.washu.edu/how-washu-helps/need-blind-policy/"
+    }
+   ],
+   "note": "Need-blind only for US citizens/PRs; internationals are outside it, so need-aware by inference."
+  },
+  "round_guidance": {
+   "category": "AID_SAME_ALL_ROUNDS",
+   "applies_to": "all applicants",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "WashU will meet 100% of demonstrated financial need for all admitted undergraduate students, regardless of your chosen decision plan.",
+     "url": "https://admissions.washu.edu/how-to-apply/first-year-international-applicants/"
+    },
+    {
+     "text": "International applicants for first-year admission are eligible for financial aid only if they apply by the financial aid application deadline that corresponds to their admission decision plan.",
+     "url": "https://financialaid.washu.edu/apply-for-aid/international-applicant-process/"
+    }
+   ],
+   "summary": "Full need is promised regardless of decision plan; no round advantage stated. Only advice: if attendance depends on a merit scholarship (not need aid), choose RD. Internationals must file aid by the deadline of their own round."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 2",
+   "ed2": "January 4",
+   "ea": "November 2",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "January 11",
+   "aid_forms": [
+    "CSS Profile",
+    "Institutional form (if CSS fee cannot be paid)"
+   ],
+   "css_code": "6929",
+   "quotes": [
+    {
+     "text": "January 4 Application due Common Application or Coalition Application January 11 Financial aid application due",
+     "url": "https://admissions.washu.edu/how-to-apply/first-year-international-applicants/"
+    },
+    {
+     "text": "WashU’s CSS Profile Code: 6929",
+     "url": "https://financialaid.washu.edu/apply-for-aid/international-applicant-process/"
+    }
+   ],
+   "note": "Page is for fall 2027 entry; table headings lost in text, ED II block identified by Feb 12 decision date matching CDS. RD row ambiguous so left NOT FOUND. ED I and EA close Nov 2 (ED I aid due Nov 17)."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://washu.edu/app/uploads/2026/06/2025-2026-WashU-CDS.pdf",
+   "https://admissions.washu.edu/how-to-apply/first-year-international-applicants/",
+   "https://financialaid.washu.edu/how-washu-helps/need-blind-policy/",
+   "https://financialaid.washu.edu/apply-for-aid/international-applicant-process/",
+   "https://financialaid.washu.edu/how-aid-works/common-questions/",
+   "https://admissions.washu.edu/how-to-apply/common-questions/"
+  ],
+  "flags": []
+ },
+ {
+  "name": "Princeton University",
+  "unitid": 186131,
+  "state": "NJ",
+  "cds": {
+   "year": "2024-25",
+   "url": "https://ir.princeton.edu/sites/g/files/toruqf2041/files/documents/CDS_2425_Princeton_v1.2.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "2025-26 CDS (CDS_2526_Princeton_v1.4.pdf cited by a third party) returns 404 and ir.princeton.edu/document/606 is blocked by Cloudflare (403); 2024-25 is the newest readable. Its G1 tuition/fee/room values are blank in extracted text (form fields not extracted)."
+  },
+  "c1": {
+   "total_applied": 40468,
+   "total_admitted": 1868,
+   "intl_applied": 9891,
+   "intl_admitted": 209,
+   "intl_enrolled": 162,
+   "intl_admit_rate": 0.0211,
+   "overall_admit_rate": 0.0462,
+   "note": "Fall 2024. Totals row of residency table."
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "YES",
+   "ed_applicants": "NOT REPORTED",
+   "ed_admits": "NOT REPORTED",
+   "ed_admit_rate": null,
+   "note": "No binding ED at all; Princeton uses single-choice (restrictive) early action. Checkbox positions are not machine-readable; EA closing 11/1 is in the CDS and restrictiveness is from the admissions page."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 551,
+   "avg_award": 75600,
+   "total_aid": 44488037,
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
+   "note": "Fall 2024 / 2024-25 year, all nonresident undergrads. Per admissions site aid application is the PFAA (not CSS Profile)."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "G1 blank in extracted 2024-25 CDS text; not recorded."
+  },
+  "policy": {
+   "need_status": "need-blind",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Princeton admission is need-blind — there is no disadvantage in the admission process for financial aid applicants.",
+     "url": "https://admission.princeton.edu/cost-aid"
+    },
+    {
+     "text": "We also make no distinctions between international and domestic students when considering financial need.",
+     "url": "https://admission.princeton.edu/faqs"
+    },
+    {
+     "text": "If offered admission, Princeton will meet 100% of your demonstrated financial need with grant aid.",
+     "url": "https://admission.princeton.edu/cost-aid"
+    }
+   ],
+   "note": ""
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "Read admission, FAQ, cost-aid pages: no statement about which round aided internationals should use. Princeton has no ED/ED II at all, only nonbinding single-choice EA and RD, so it cannot be the ED II pick."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "November 1",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "None",
+   "aid_forms": [
+    "Princeton Financial Aid Application (PFAA)",
+    "Tax returns/W-2 equivalents",
+    "Noncustodial parent form or waiver"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "If you apply single-choice early action on Nov. 1, you may not apply to an early program at any other private college or university within the United States.",
+     "url": "https://admission.princeton.edu/how-apply/application-dates-deadlines/single-choice-early-action"
+    },
+    {
+     "text": "The Princeton Financial Aid Application (PFAA) is free and easy to use for both U.S. and international applicants.",
+     "url": "https://admission.princeton.edu/cost-aid"
+    }
+   ],
+   "note": "Financial aid table: PFAA due Nov. 9 for early action, Feb. 1 for regular decision. Page does not state the year; treated as latest posted."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://ir.princeton.edu/sites/g/files/toruqf2041/files/documents/CDS_2425_Princeton_v1.2.pdf",
+   "https://admission.princeton.edu/how-apply/application-dates-deadlines/single-choice-early-action",
+   "https://admission.princeton.edu/cost-aid",
+   "https://admission.princeton.edu/faqs",
+   "https://ir.princeton.edu/other-university-data/common-data-set",
+   "https://ir.princeton.edu/document/606"
+  ],
+  "flags": [
+   "Princeton has no ED/ED II: SCEA and RD only."
+  ]
+ },
+ {
+  "name": "Tufts University",
+  "unitid": 168148,
+  "state": "MA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://provost.tufts.edu/institutionalresearch/wp-content/uploads/sites/5/CDS_2025-2026.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "PDF has a broken font encoding (some words and the year digit garbled); numbers extract fine. Year inferred from G1 costs being 2026-2027."
+  },
+  "c1": {
+   "total_applied": 33415,
+   "total_admitted": 3613,
+   "intl_applied": 9260,
+   "intl_admitted": 531,
+   "intl_enrolled": 268,
+   "intl_admit_rate": 0.0573,
+   "overall_admit_rate": 0.1081,
+   "note": "Totals row of residency table (columns in-state/out-of-state/international/unknown)."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 3344,
+   "ed_admits": 1071,
+   "ed_admit_rate": 0.3203,
+   "note": "ED counts combine ED I + ED II. EA checkbox garbled in the PDF; Tufts site lists only ED I, ED II, RD."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 214,
+   "avg_award": 83901,
+   "total_aid": 17954997,
+   "h7_forms": [
+    "CSS Profile",
+    "Other: Income Documentation"
+   ],
+   "note": "All nonresident undergrads. Tufts site says all its aid is need-based."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 74862,
+   "fees": 1696,
+   "room_board": 20594,
+   "coa": 97152,
+   "gap": 13251,
+   "note": ""
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Tufts meets 100% of demonstrated financial need for all admitted students. In light of Tufts’ commitment to maintain an internationally diverse community, the University makes available a limited amount of funding for talented international students.",
+     "url": "https://admissions.tufts.edu/apply/applying-as-an-international-s/faqs/"
+    }
+   ],
+   "note": "Pages never say need-blind or need-aware for internationals. 'Limited amount of funding' implies need-aware but is not an explicit statement."
+  },
+  "round_guidance": {
+   "category": "AID_SAME_ALL_ROUNDS",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED (unspecified)",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "Yes, you may apply to Tufts Early Decision as an international aid applicant and your financial aid package will be identical to the one you would have received during the Regular Decision process.",
+     "url": "https://admissions.tufts.edu/apply/applying-as-an-international-s/faqs/"
+    }
+   ],
+   "summary": "Tufts says an international aid applicant may apply ED and gets the same aid package as in RD. Says nothing about admission odds by round; does not name ED II specifically."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 2, 2026",
+   "ed2": "January 4, 2027",
+   "ea": "None",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "January 15",
+   "aid_forms": [
+    "CSS Profile",
+    "ISFAA (if CSS is a hardship)",
+    "IDOC tax documents"
+   ],
+   "css_code": "3901",
+   "quotes": [
+    {
+     "text": "Early Decision II January 4, 2027",
+     "url": "https://admissions.tufts.edu/apply/applying-to-tufts/early-decision/"
+    },
+    {
+     "text": "Early Decision II January 15 January 15",
+     "url": "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/"
+    },
+    {
+     "text": "The CSS Profile is administered by the College Board. Tufts’ CSS code is 3901.",
+     "url": "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/"
+    }
+   ],
+   "note": "Aid page table gives Jan 15 for both CSS Profile and tax documents (IDOC) for ED II (tax form label says 2025 forms)."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://provost.tufts.edu/institutionalresearch/wp-content/uploads/sites/5/CDS_2025-2026.pdf",
+   "https://admissions.tufts.edu/apply/applying-as-an-international-s/faqs/",
+   "https://admissions.tufts.edu/apply/applying-to-tufts/early-decision/",
+   "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/",
+   "https://admissions.tufts.edu/apply/applying-as-an-international-s/"
+  ],
+  "flags": []
+ },
+ {
+  "name": "Pomona College",
+  "unitid": 121345,
+  "state": "CA",
+  "cds": {
+   "year": "2025-26",
+   "url": "",
+   "status": "UNREADABLE",
+   "section_urls": [],
+   "note": "Pomona's IR page (pomona.edu/administration/institutional-research/information-center/common-data-set) links 2025-26 and 2024-25 only as Tableau dashboards (tableau.campus.pomona.edu/views/CDS2025-26/...), whose values are canvas-rendered: browser text has labels but no numbers. 2023-24 and 2022-23 are Box viewers (unreadable). Older PDFs (2019-20 and earlier) were not used as too stale. No numbers recorded."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "NOT FOUND",
+   "ed2_offered": "NOT FOUND",
+   "ea_offered": "NOT FOUND",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": ""
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": ""
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": ""
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Admission for international applicants is need-aware, but Pomona College does offer financial aid to approximately half of the admitted international students each year. Also, we meet the full need of admitted international students.",
+     "url": "https://www.pomona.edu/admissions/apply/international-applicants/international-applicant-faqs"
+    },
+    {
+     "text": "The Admissions Committee takes financial need into consideration at the time of admission, so it is important that international applicants who need financial assistance to help with college costs apply for financial aid when applying for admission.",
+     "url": "https://www.pomona.edu/financial-aid/applying-for-aid/international-aid"
+    }
+   ],
+   "note": "Site also says 41% of international students receive need-based aid, average nearly $74,000/yr (international applicants page)."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "Read international FAQ, international aid, application-overview and checklist pages: no statement on which round aided internationals should use. Only related lines: internationals may apply ED I, ED II or RD under the same deadlines, and ED I and ED II applicants are evaluated the same way. Admission is need-aware in all rounds."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "Nov. 8",
+   "ed2": "Jan. 8",
+   "ea": "None",
+   "rd": "Jan. 8",
+   "aid_deadline_ed2": "Jan 15",
+   "aid_forms": [
+    "CSS Profile",
+    "Pomona College International Financial Aid Application (if CSS fee a burden)",
+    "Translated tax documents via IDOC"
+   ],
+   "css_code": "4607",
+   "quotes": [
+    {
+     "text": "Early Decision II Jan. 8 By Feb. 15 March 1",
+     "url": "https://www.pomona.edu/admissions/apply/application-overview"
+    },
+    {
+     "text": "Pomona College accepts the CSS Profile (School Code: 4607).",
+     "url": "https://www.pomona.edu/admissions-aid/financial-aid/applying-aid/applying-financial-aid/international-student-applicant-checklist"
+    },
+    {
+     "text": "Early Decision 2 Regular Decision CSS Profile or Pomona College Financial Aid App Nov 15 Jan 15 Jan 15",
+     "url": "https://www.pomona.edu/admissions-aid/financial-aid/applying-aid/applying-financial-aid/international-student-applicant-checklist"
+    }
+   ],
+   "note": "Admissions table on the overview page carries no year; the aid checklist says 2027-28 aid app opens mid-October 2026, so it is treated as the current cycle. Aid deadline Jan 15 for both ED II and RD."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.pomona.edu/administration/institutional-research/information-center/common-data-set",
+   "https://tableau.campus.pomona.edu/views/CDS2025-26/A_GeneralInformation",
+   "https://pomona.box.com/s/yidnpqoeuamv5tr0jax3c84xefaa9w6u",
+   "https://www.pomona.edu/admissions/apply/international-applicants/international-applicant-faqs",
+   "https://www.pomona.edu/admissions/apply/application-overview",
+   "https://www.pomona.edu/admissions-aid/financial-aid/applying-aid/applying-financial-aid/international-student-applicant-checklist",
+   "https://www.pomona.edu/financial-aid/applying-for-aid/international-aid",
+   "https://www.pomona.edu/financial-aid/applying-aid/application-materials-and-deadlines",
+   "https://www.pomona.edu/admissions/apply/international-applicants"
+  ],
+  "flags": [
+   "CDS unreadable (Tableau/Box); no C1/H6/G1 numbers."
+  ]
+ },
+ {
+  "name": "Bates College",
+  "unitid": 160977,
+  "state": "ME",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.bates.edu/research/files/2026/06/CDS_2025-2026.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": ""
+  },
+  "c1": {
+   "total_applied": 9660,
+   "total_admitted": 1433,
+   "intl_applied": 5039,
+   "intl_admitted": 160,
+   "intl_enrolled": 43,
+   "intl_admit_rate": 0.0318,
+   "overall_admit_rate": 0.1483,
+   "note": "Totals row of residency table."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 949,
+   "ed_admits": 318,
+   "ed_admit_rate": 0.3351,
+   "note": "ED counts combine ED I + ED II. CDS text says 'Fall 2024 entering class' for these counts, probably a carried-over label; closing dates 11/15 and 1/10 are also older than the site's current dates."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 106,
+   "avg_award": 84952,
+   "total_aid": 9000952,
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
+   "note": "All nonresident undergrads."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 73760,
+   "fees": 475,
+   "room_board": 20800,
+   "coa": 95035,
+   "gap": 10083,
+   "note": "First-year column; the Undergraduates column shows fees $0.00 (apparent entry quirk)."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Yes. This means that, on occasion, a student’s financial need may impact their admission decision.",
+     "url": "https://www.bates.edu/admission/apply/international-students/"
+    },
+    {
+     "text": "Bates meets 100% of demonstrated financial need for admitted students who qualify for aid, regardless of citizenship status.",
+     "url": "https://www.bates.edu/admission/apply/international-students/"
+    }
+   ],
+   "note": ""
+  },
+  "round_guidance": {
+   "category": "AID_SAME_ALL_ROUNDS",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "Because Bates guarantees full demonstrated need for all international students, your financial aid package will be the same if you are admitted to Bates through any round of admission.",
+     "url": "https://www.bates.edu/admission/apply/international-students/"
+    },
+    {
+     "text": "Financial aid awards are never dependent upon admission round at Bates.",
+     "url": "https://www.bates.edu/admission/apply/frequently-asked-questions/"
+    }
+   ],
+   "summary": "Bates says an international aid applicant's package is the same whichever round admits them. It does not say whether need affects admission odds differently by round; it is need-aware overall."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 20",
+   "ed2": "January 15",
+   "ea": "None",
+   "rd": "January 15",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [
+    "BISAFA (Bates International Student Application for Financial Aid)",
+    "International Student Financial Certification Document (non-aid applicants)"
+   ],
+   "css_code": "3076",
+   "quotes": [
+    {
+     "text": "Early Decision I: November 20",
+     "url": "https://www.bates.edu/admission/apply/frequently-asked-questions/"
+    },
+    {
+     "text": "Early Decision II: January 15",
+     "url": "https://www.bates.edu/admission/apply/frequently-asked-questions/"
+    },
+    {
+     "text": "The CSS Profile is not needed to apply to Bates as an international student.",
+     "url": "https://www.bates.edu/admission/apply/international-students/"
+    }
+   ],
+   "note": "BISAFA is 'part of an applicant's admission application' (financial-aid page), so no separate aid deadline is stated for internationals. CSS code 3076 applies to domestic/Canadian applicants only. Year of dates not printed; page references 2027-28 forms."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.bates.edu/research/files/2026/06/CDS_2025-2026.pdf",
+   "https://www.bates.edu/research/common-data-set/",
+   "https://www.bates.edu/admission/apply/international-students/",
+   "https://www.bates.edu/admission/apply/frequently-asked-questions/",
+   "https://www.bates.edu/financial-services/financial-aid/",
+   "https://www.bates.edu/admission/apply/"
+  ],
+  "flags": []
+ },
+ {
+  "name": "St Olaf College",
+  "unitid": 174844,
+  "state": "MN",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://wp.stolaf.edu/iea/files/2026/01/StOlaf_CDS_2025-26.xlsx-CDS-C.pdf",
+   "status": "PARTIAL",
+   "section_urls": [
+    "https://wp.stolaf.edu/iea/files/2026/01/StOlaf_CDS_2025-26.xlsx-CDS-G-2.pdf",
+    "https://wp.stolaf.edu/iea/files/2026/01/StOlaf_CDS_2025-26.xlsx-CDS-H-2.pdf"
+   ],
+   "note": "St. Olaf publishes the CDS as separate section PDFs. C (admissions) is the cds.url, so C1/C21 numbers are checkable. G1 and H pages are separate PDFs the checker cannot read as cds.url, so their figures sit in notes: G1 (2026-27) tuition $65,700, fees $500, food+housing $15,000 (coa 81,200); H6 ticks need-based AND non-need-based aid for nonresidents but the count, average and total rows are empty in the PDF text; H7 forms ticked: CSS Profile and 'Other'."
+  },
+  "c1": {
+   "total_applied": 7310,
+   "total_admitted": 3171,
+   "intl_applied": 2569,
+   "intl_admitted": 476,
+   "intl_enrolled": 94,
+   "intl_admit_rate": 0.1853,
+   "overall_admit_rate": 0.4338,
+   "note": "Residency table has no total column; totals are male+female+unknown rows.",
+   "total_applied_parts": [
+    3386,
+    3779,
+    145
+   ],
+   "total_admitted_parts": [
+    1244,
+    1866,
+    61
+   ]
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 504,
+   "ed_admits": 277,
+   "ed_admit_rate": 0.5496,
+   "note": "ED counts combine ED I + ED II (closing 11/1 and 1/15)."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [
+    "CSS Profile",
+    "Other"
+   ],
+   "note": "Count/average/total rows empty in H PDF. See cds.note."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "Values are in the separate G PDF (see cds.note): tuition 65700, fees 500, food+housing 15000."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Non-UWC students can receive up to 100% of tuition in St. Olaf institutional need based grants + merit scholarships. ... This would leave some work study and loan funds available to cover room and board — but they will not cover all of those costs.",
+     "url": "https://wp.stolaf.edu/financialaid/how-to-apply-for-financial-aid-international/"
+    }
+   ],
+   "note": "Non-UWC internationals can be covered for tuition only; roughly $15,000 (aid page) or $20,000 (other aid page) of room and board stays uncovered. No need-blind/need-aware wording found. UWC students can get up to 100% of the comprehensive fee with Davis funding."
+  },
+  "round_guidance": {
+   "category": "AID_SAME_ALL_ROUNDS",
+   "applies_to": "all aid applicants",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II",
+    "EA",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "Regardless of when you apply, need-based financial aid is awarded the same across the board.",
+     "url": "https://wp.stolaf.edu/admissions/students/international/faqs/"
+    },
+    {
+     "text": "Because the application pool is smaller than our Regular Decision pool, we are technically able to admit more students from Early Decision.",
+     "url": "https://wp.stolaf.edu/admissions/students/international/faqs/"
+    }
+   ],
+   "summary": "General FAQ (not specific to internationals): need-based aid is the same whenever you apply; ED is easier only because the pool is smaller. ED applicants get a projected aid award before they must commit."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1",
+   "ed2": "January 15",
+   "ea": "November 1",
+   "rd": "January 15",
+   "aid_deadline_ed2": "January 15",
+   "aid_forms": [
+    "CSS Profile",
+    "ISFAA",
+    "Intl ACAC"
+   ],
+   "css_code": "6638",
+   "quotes": [
+    {
+     "text": "Admission Application November 1 November 1 January 15 January 15 CSS PROFILE or ISFAA November 1 November 1 January 15 January 15",
+     "url": "https://wp.stolaf.edu/international-applications/timeline/"
+    },
+    {
+     "text": "St. Olaf’s CSS Profile Code: 6638.",
+     "url": "https://wp.stolaf.edu/financialaid/how-to-apply-for-financial-aid-international/"
+    }
+   ],
+   "note": "Columns are ED1, EA, ED2, RD."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://wp.stolaf.edu/iea/files/2026/01/StOlaf_CDS_2025-26.xlsx-CDS-C.pdf",
+   "https://wp.stolaf.edu/iea/files/2026/01/StOlaf_CDS_2025-26.xlsx-CDS-G-2.pdf",
+   "https://wp.stolaf.edu/iea/files/2026/01/StOlaf_CDS_2025-26.xlsx-CDS-H-2.pdf",
+   "https://wp.stolaf.edu/iea/common-data-set/",
+   "https://wp.stolaf.edu/financialaid/how-to-apply-for-financial-aid-international/",
+   "https://wp.stolaf.edu/financialaid/international-student-information/",
+   "https://wp.stolaf.edu/international-applications/timeline/",
+   "https://wp.stolaf.edu/admissions/students/international/faqs/",
+   "https://wp.stolaf.edu/international-applications/"
+  ],
+  "flags": [
+   "Does not meet full need for internationals (tuition-level aid; room and board largely uncovered).",
+   "Checker reads only cds.url, so G1/H6 numbers from separate section PDFs are in notes, not fields."
+  ]
+ },
+ {
+  "name": "Vassar College",
+  "unitid": 197133,
+  "state": "NY",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://offices.vassar.edu/institutional-research/wp-content/uploads/sites/23/2026/03/Vassar_College_CDS_2025-2026.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": ""
+  },
+  "c1": {
+   "total_applied": 11118,
+   "total_admitted": 2327,
+   "intl_applied": 3705,
+   "intl_admitted": 185,
+   "intl_enrolled": 63,
+   "intl_admit_rate": 0.0499,
+   "overall_admit_rate": 0.2093,
+   "note": "Totals row of residency table."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 1046,
+   "ed_admits": 402,
+   "ed_admit_rate": 0.3843,
+   "note": "ED counts combine ED I + ED II. CDS labels these counts 'Fall 2024 entering class' (probably carried over)."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 57,
+   "avg_award": 88709,
+   "total_aid": 5056441,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": "All nonresident undergrads."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 76140,
+   "fees": 1020,
+   "room_board": 19800,
+   "coa": 96960,
+   "gap": 8251,
+   "note": ""
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Vassar meets the full demonstrated need of all admitted students who apply for financial aid at the time of their admission application. We are need aware when reviewing applications from international students.",
+     "url": "https://www.vassar.edu/admission/apply/international"
+    }
+   ],
+   "note": ""
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "Read international admission page, catalogue admission page, aid FAQ and the international aid sheet: no statement on which round aided internationals should use. Vassar is need-aware for internationals in all rounds; aid must be requested with the application."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "November 15",
+   "ed2": "January 1",
+   "ea": "None",
+   "rd": "January 1",
+   "aid_deadline_ed2": "January 1",
+   "aid_forms": [
+    "CSS Profile",
+    "IDOC tax documents",
+    "Certification of Finances"
+   ],
+   "css_code": "2956",
+   "quotes": [
+    {
+     "text": "Early Decision I November 15 Early Decision II January 1 Regular Decision February 1",
+     "url": "https://offices.vassar.edu/student-financial-services/wp-content/uploads/sites/57/2025/09/Prospective_Intl_2627.pdf"
+    },
+    {
+     "text": "Vassar has two early decision deadlines: November 15 and January 1.",
+     "url": "https://catalogue.vassar.edu/content.php?catoid=60&navoid=12436"
+    },
+    {
+     "text": "Vassar School Code 2956",
+     "url": "https://offices.vassar.edu/student-financial-services/wp-content/uploads/sites/57/2025/09/Prospective_Intl_2627.pdf"
+    }
+   ],
+   "note": "International aid sheet is the 2026-2027 edition. Aid deadlines: ED I Nov 15, ED II Jan 1, RD Feb 1. Catalogue gives RD admission deadline Jan 1. Vassar refuses CSS fee waivers and ISFAA."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://offices.vassar.edu/institutional-research/wp-content/uploads/sites/23/2026/03/Vassar_College_CDS_2025-2026.pdf",
+   "https://offices.vassar.edu/institutional-research/data/common-data-set-2025-26/",
+   "https://www.vassar.edu/admission/apply/international",
+   "https://catalogue.vassar.edu/content.php?catoid=60&navoid=12436",
+   "https://offices.vassar.edu/student-financial-services/wp-content/uploads/sites/57/2025/09/Prospective_Intl_2627.pdf",
+   "https://offices.vassar.edu/student-financial-services/financial-aid-faq/"
+  ],
+  "flags": []
+ },
+ {
+  "name": "Lake Forest College",
+  "unitid": 146481,
+  "state": "IL",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.lakeforest.edu/Public/Administration/Institutional%20Research/2025-26%20CDS_Lake%20Forest%20College.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Link on the IR page is relative and resolves wrongly (404) under /about-us/; the working URL is /Public/Administration/... at the site root."
+  },
+  "c1": {
+   "total_applied": 5411,
+   "total_admitted": 2902,
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.5363,
+   "note": "Residency table is blank (all 0). Totals are the sum of male/female/unknown rows.",
+   "total_applied_parts": [
+    2411,
+    2984,
+    16
+   ],
+   "total_admitted_parts": [
+    1209,
+    1688,
+    5
+   ]
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 65,
+   "ed_admits": 25,
+   "ed_admit_rate": 0.3846,
+   "note": "ED counts combine ED I + ED II; CDS labels them 'Fall 2024 entering class' (probably carried over). Very small ED pool."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 362,
+   "avg_award": 35840,
+   "total_aid": 12973815,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": "All nonresident undergrads; includes merit aid (up to $37,000 per year per aid page), so the average is low."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 60204,
+   "fees": 952,
+   "room_board": 13546,
+   "coa": 74702,
+   "gap": 38862,
+   "note": "First-year column blank; Undergraduates column used."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Lake Forest College’s Office of Admissions follows need-aware admissions practices when reviewing applications of international students.",
+     "url": "https://www.lakeforest.edu/admissions/financial-aid/financial-aid-for-international-students"
+    }
+   ],
+   "note": "No promise to meet full need for internationals found. Page stresses a merit award of up to $37,000 plus need-based aid."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "Read the international admissions and international aid pages: no statement on which round aided internationals should use. Same priority deadlines apply to all rounds."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "November 1",
+   "ed2": "January 15",
+   "ea": "November 1",
+   "rd": "February 15",
+   "aid_deadline_ed2": "January 15",
+   "aid_forms": [
+    "CSS Profile (International Student Financial Aid PROFILE)"
+   ],
+   "css_code": "1392",
+   "quotes": [
+    {
+     "text": "Early Action I & Early Decision I - November 1",
+     "url": "https://www.lakeforest.edu/admissions/financial-aid/financial-aid-for-international-students"
+    },
+    {
+     "text": "Early Action II & Early Decision II - January 15",
+     "url": "https://www.lakeforest.edu/admissions/financial-aid/financial-aid-for-international-students"
+    },
+    {
+     "text": "Regular Decision - February 15",
+     "url": "https://www.lakeforest.edu/admissions/financial-aid/financial-aid-for-international-students"
+    },
+    {
+     "text": "Our CSS Code is 1392.",
+     "url": "https://www.lakeforest.edu/admissions/financial-aid/financial-aid-for-international-students"
+    }
+   ],
+   "note": "Pages show no year; treated as latest posted. 'Priority Deadlines' for aid and admission coincide."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.lakeforest.edu/Public/Administration/Institutional%20Research/2025-26%20CDS_Lake%20Forest%20College.pdf",
+   "https://www.lakeforest.edu/about-us/institutional-research",
+   "https://www.lakeforest.edu/admissions/financial-aid/financial-aid-for-international-students",
+   "https://www.lakeforest.edu/admissions/international-students"
+  ],
+  "flags": []
+ },
+ {
+  "name": "Lafayette College",
+  "unitid": 213385,
+  "state": "PA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://oir.lafayette.edu/wp-content/uploads/sites/196/2026/01/CDS2025-2026.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": ""
+  },
+  "c1": {
+   "total_applied": 10556,
+   "total_admitted": 3289,
+   "intl_applied": 3913,
+   "intl_admitted": 286,
+   "intl_enrolled": 59,
+   "intl_admit_rate": 0.0731,
+   "overall_admit_rate": 0.3116,
+   "note": "Totals row of residency table."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 937,
+   "ed_admits": 356,
+   "ed_admit_rate": 0.3799,
+   "note": "ED counts combine ED I + ED II. CDS lists other ED closing 2/1 (the conversion deadline); applications must be in by 1/15."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 111,
+   "avg_award": 64791,
+   "total_aid": 7191808,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": "All nonresident undergrads."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 70486,
+   "fees": 1110,
+   "room_board": 20896,
+   "coa": 92492,
+   "gap": 27701,
+   "note": "First-year fees $1,110 (undergraduates column $360)."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Lafayette is need aware in our review process and we consider a family’s ability to pay when making admission decisions.",
+     "url": "https://admissions.lafayette.edu/apply/international-students/international-student-faq/"
+    },
+    {
+     "text": "we will meet the demonstrated need of all admitted students, up to and including full tuition, room and board, books, and supplies.",
+     "url": "https://admissions.lafayette.edu/apply/international-students/international-student-faq/"
+    }
+   ],
+   "note": "Aid package typically includes grant, scholarship, loan and job. Aid is described as 'extremely competitive'."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "Full consideration is given for both merit-based scholarships and need-based financial aid during Early Decision.",
+     "url": "https://admissions.lafayette.edu/apply/early-decision/"
+    }
+   ],
+   "summary": "No statement on which round aided internationals should use. Only a general ED page line that need-based aid gets full consideration in ED (applies to all applicants). Need-aware in every round."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15",
+   "ed2": "January 15",
+   "ea": "None",
+   "rd": "January 15",
+   "aid_deadline_ed2": "January 15",
+   "aid_forms": [
+    "CSS Profile",
+    "IDOC",
+    "FAFSA (US citizens/PRs only)"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision I applications are due November 15. Regular Decision and Early Decision II applications are due by January 15.",
+     "url": "https://admissions.lafayette.edu/apply/international-students/"
+    },
+    {
+     "text": "Jan. 15  – Deadline for Early Decision II applicants and Regular Decision applicants to submit the CSS Profile, IDOC, and FAFSA if seeking need-based financial aid.",
+     "url": "https://admissions.lafayette.edu/deadlines-and-forms/"
+    }
+   ],
+   "note": "International page refers to fall 2027 matriculation. Alternative International Financial Aid Form available from admissions only if family contribution will be under $20,000 a year and the CSS fee is a hardship; ISFAA not accepted."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://oir.lafayette.edu/wp-content/uploads/sites/196/2026/01/CDS2025-2026.pdf",
+   "https://admissions.lafayette.edu/apply/international-students/",
+   "https://admissions.lafayette.edu/apply/international-students/international-student-faq/",
+   "https://admissions.lafayette.edu/apply/early-decision/",
+   "https://admissions.lafayette.edu/deadlines-and-forms/",
+   "https://admissions.lafayette.edu/apply-for-aid/first-year-international-students/"
+  ],
+  "flags": []
+ },
+ {
+  "name": "Brown University",
+  "unitid": 217156,
+  "state": "RI",
+  "cds": {
+   "year": "2025-26",
+   "url": "",
+   "status": "UNREADABLE",
+   "section_urls": [],
+   "note": "oir.brown.edu/institutional-data/common-data-set embeds a Tableau viz (tableau.brown.edu), no PDF link; the 2024-25 PDF path seen in search (oir.brown.edu/sites/default/files/2020-04/CDS_2024_2025.pdf) now returns 404; Wayback unreachable. No CDS numbers recorded."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": "From school pages only (CDS unreadable): single binding Early Decision plus Regular Decision; no ED II. ED counts not available."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": ""
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": ""
+  },
+  "policy": {
+   "need_status": "need-blind",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Beginning with the Class of 2029, Brown practices need-blind admission for all first-year applicants, including international citizens. We will provide financial aid to meet 100% of the demonstrated financial need of all applicants who are admitted.",
+     "url": "https://admission.brown.edu/financial-aid"
+    }
+   ],
+   "note": "Need-blind for internationals since entry in fall 2025. Admission page says International applicants adhere to the same requirements, standards and deadlines as all students."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "Brown is need-blind for internationals in all rounds and meets full need, so round does not change admission odds on need. A search snippet reported a Brown line that need-based aid evaluation is identical in ED and RD but I could not find that text on a page I fetched, so it is not quoted. Brown has only one binding ED round and no ED II, so it cannot serve as the ED II pick."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 2, 2026",
+   "ed2": "None",
+   "ea": "None",
+   "rd": "February 1, 2027",
+   "aid_deadline_ed2": "None",
+   "aid_forms": [
+    "CSS Profile",
+    "IDOC"
+   ],
+   "css_code": "3189",
+   "quotes": [
+    {
+     "text": "Early Decision: November 2, 2026",
+     "url": "https://finaid.brown.edu/apply/first-year-international"
+    },
+    {
+     "text": "Regular Decision: February 1, 2027",
+     "url": "https://finaid.brown.edu/apply/first-year-international"
+    },
+    {
+     "text": "CSS code 3189",
+     "url": "https://finaid.brown.edu/apply/first-year-international"
+    }
+   ],
+   "note": "These are FINANCIAL AID deadlines. The admissions how-to-apply page lists admission deadlines 'November 1 for Early Decision' and 'January 5 for Regular Decision' (year unprinted, may be stale). ISFAA and fee waivers not accepted/provided."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://oir.brown.edu/institutional-data/common-data-set",
+   "https://admission.brown.edu/financial-aid",
+   "https://finaid.brown.edu/apply/first-year-international",
+   "https://admission.brown.edu/apply/how-apply",
+   "https://finaid.brown.edu/basics/financial-need-eligibility/need-blind",
+   "https://admission.brown.edu/ask/international-applicants"
+  ],
+  "flags": [
+   "Brown has no ED II (single binding ED + RD).",
+   "CDS unreadable (Tableau)."
+  ]
+ },
+ {
+  "name": "Furman University",
+  "unitid": 218070,
+  "state": "SC",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.furman.edu/offices-services/institutional-research/wp-content/uploads/sites/166/2026/06/CDS-PDF-2025-2026.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": ""
+  },
+  "c1": {
+   "total_applied": 9312,
+   "total_admitted": 4533,
+   "intl_applied": 2108,
+   "intl_admitted": 237,
+   "intl_enrolled": 21,
+   "intl_admit_rate": 0.1124,
+   "overall_admit_rate": 0.4868,
+   "note": "Totals row of residency table."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 131,
+   "ed_admits": 96,
+   "ed_admit_rate": 0.7328,
+   "note": "ED counts combine ED I + ED II; CDS labels them 'Fall 2024 entering class' (probably carried over). Tiny ED pool; EA exists in CDS but the international page lists only ED I, ED II and RD."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 140,
+   "avg_award": 61462,
+   "total_aid": 8604691,
+   "h7_forms": [],
+   "note": "No H7 form ticked in the CDS (all three blank). All nonresident undergrads; includes merit aid, so the average mixes need and merit."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 62878,
+   "fees": 410,
+   "room_board": 17988,
+   "coa": 81276,
+   "gap": 19814,
+   "note": ""
+  },
+  "policy": {
+   "need_status": "CONFLICT",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "International students are eligible for all institutional merit-based scholarships but are not eligible for need-based grants.",
+     "url": "https://www.furman.edu/financial-aid/apply-aid/prospective-students/"
+    },
+    {
+     "text": "All international applicants must fill out the Furman Financial Information Form on their admission status page indicating their ability to finance travel to and study at Furman, in addition to completing the CSS Profile.",
+     "url": "https://www.furman.edu/admissions-aid/apply/international-students/"
+    }
+   ],
+   "note": "Aid page says internationals get merit scholarships but NOT need-based grants; yet the CDS H6 ticks need-based aid for nonresidents (140 aided, avg $61,462) and the international page requires the CSS Profile. Unresolved: ask Furman before relying on need-based aid."
+  },
+  "round_guidance": {
+   "category": "AID_SAME_ALL_ROUNDS",
+   "applies_to": "all aid applicants",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED (unspecified)"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "Reality: Early Decision students receive the same generous financial aid consideration as all applicants.",
+     "url": "https://www.furman.edu/admissions-aid/early-decision-at-furman/"
+    }
+   ],
+   "summary": "Furman says ED applicants get the same aid consideration as everyone else and priority consideration for merit scholarships. Not specific to internationals, whom the aid page says cannot get need-based grants."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "November 1",
+   "ed2": "January 15",
+   "ea": "NOT FOUND",
+   "rd": "January 15",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [
+    "CSS Profile",
+    "Furman Financial Information Form"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision II (Binding) January 15",
+     "url": "https://www.furman.edu/admissions-aid/apply/international-students/"
+    },
+    {
+     "text": "Furman is unable to provide CSS Profile waivers.",
+     "url": "https://www.furman.edu/admissions-aid/apply/international-students/"
+    }
+   ],
+   "note": "Pages print no year. No separate aid deadline for international ED II found. Aid FAQ: ED II aid notices by February 15, ED by December 15."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.furman.edu/offices-services/institutional-research/wp-content/uploads/sites/166/2026/06/CDS-PDF-2025-2026.pdf",
+   "https://www.furman.edu/offices-services/institutional-research/office-of-institutional-assessment-research/data/",
+   "https://www.furman.edu/admissions-aid/apply/international-students/",
+   "https://www.furman.edu/admissions-aid/early-decision-at-furman/",
+   "https://www.furman.edu/financial-aid/apply-aid/prospective-students/",
+   "https://www.furman.edu/financial-aid/frequently-asked-questions/"
+  ],
+  "flags": [
+   "need_status CONFLICT: aid page says internationals not eligible for need-based grants; CDS H6 and CSS requirement imply need-based aid exists."
+  ]
+ },
+ {
+  "name": "Yeshiva University",
+  "unitid": 197708,
+  "state": "NY",
+  "cds": {
+   "year": "2023-24",
+   "url": "https://www.yu.edu/sites/default/files/inline-files/CDS_2023_2024.xlsx",
+   "status": "PARTIAL",
+   "section_urls": [],
+   "note": "Newest CDS on yu.edu/oir is 2023-24 (xlsx); no 2024-25 or 2025-26 posted. The workbook leaves the residency table, G1 and the H6 count blank. Figures below are Fall 2023 and two years stale."
+  },
+  "c1": {
+   "total_applied": 1713,
+   "total_admitted": 1092,
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.6375,
+   "note": "Fall 2023. Only men/women rows filled; totals are their sums. Residency table blank.",
+   "total_applied_parts": [
+    908,
+    805
+   ],
+   "total_admitted_parts": [
+    544,
+    548
+   ]
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 129,
+   "ed_admits": 129,
+   "ed_admit_rate": 1.0,
+   "note": "Fall 2023. 129 ED applications and 129 admitted. No 'other' ED closing date, so no ED II in the CDS; site shows only 'Early Decision Honors'. EA cells blank."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "BLANK IN CDS",
+   "avg_award": 50050,
+   "total_aid": 8608670,
+   "h7_forms": [],
+   "note": "2023-24 (estimated). Count and policy rows blank in workbook, form row only 'Other'."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "BLANK IN CDS",
+   "fees": "BLANK IN CDS",
+   "room_board": "BLANK IN CDS",
+   "coa": null,
+   "gap": null,
+   "note": "G1 blank in the 2023-24 workbook."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "International students are eligible for financial assistance from Yeshiva University, which may include a grant, a student loan or both.",
+     "url": "https://www.yu.edu/osf/undergraduate-student-aid/international"
+    }
+   ],
+   "note": "No need-blind/need-aware or meet-full-need wording found. Aid is described as a grant and/or loan; foreign students may get a YU Loan up to $8,000 a year. Merit scholarships are available to internationals."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "Read deadlines, international admissions and aid pages: nothing on which round aided internationals should use. YU has only an 'Early Decision Honors' round (Nov 2, closed) and a rolling Fall deadline Feb 1; no ED II exists, so it cannot be the ED II pick."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 2, 2026",
+   "ed2": "None",
+   "ea": "None",
+   "rd": "February 1, 2027",
+   "aid_deadline_ed2": "None",
+   "aid_forms": [
+    "YU International Financial Aid Application (in applicant portal)"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision Honors",
+     "url": "https://apply.yu.edu/deadlines"
+    },
+    {
+     "text": "Application Deadline: November 2, 2026 - application closed",
+     "url": "https://apply.yu.edu/deadlines"
+    },
+    {
+     "text": "Application Deadline: February 1, 2027",
+     "url": "https://apply.yu.edu/deadlines"
+    }
+   ],
+   "note": "Priority aid deadline for incoming students is February 1. ED here is 'Early Decision Honors' (decision Dec 15, 2026, deposit Jan 15, 2027). CSS Profile not required per pages seen; aid form is the YU international aid application."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.yu.edu/sites/default/files/inline-files/CDS_2023_2024.xlsx",
+   "https://www.yu.edu/oir",
+   "https://apply.yu.edu/deadlines",
+   "https://www.yu.edu/admissions/apply/intl",
+   "https://www.yu.edu/osf/undergraduate-student-aid/international",
+   "https://www.yu.edu/admissions/finance-your-education"
+  ],
+  "flags": [
+   "No ED II. CDS only 2023-24."
+  ]
+ }
+]

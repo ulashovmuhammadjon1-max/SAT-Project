@@ -1,0 +1,741 @@
+[
+ {
+  "name": "Wellesley College",
+  "unitid": 168218,
+  "state": "MA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://wellesley-college.files.svdcdn.com/production/administrative-departments/OIR/CDS_2025-2026-FINAL.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Found via the Esslo transcription page, which links the official PDF on Wellesley's CDN. wellesley.edu OIR page itself returns a Cloudflare challenge (403)."
+  },
+  "c1": {
+   "total_applied": 8506,
+   "total_admitted": 1258,
+   "intl_applied": 3132,
+   "intl_admitted": 107,
+   "intl_enrolled": 72,
+   "intl_admit_rate": 0.0342,
+   "overall_admit_rate": 0.1479,
+   "note": "Residency table: In-State 698/151/71, Out-of-State 4676/1000/433, International 3132/107/72. Totals are in the 'females' row (women's college); males 0."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 1023,
+   "ed_admits": 301,
+   "ed_admit_rate": 0.2942,
+   "note": "First ED closing date 11/1, other ED closing date 1/5 (Fall 2025 entering class). Counts combine ED I + ED II."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 71,
+   "avg_award": 94053,
+   "total_aid": 6677733,
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
+   "note": "H6 covers all undergraduate nonresidents. Average $94,053 appears to exceed typical COA, so it likely includes more than tuition-room-board; not interpreted."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": "BLANK IN CDS",
+   "fees": "BLANK IN CDS",
+   "room_board": "BLANK IN CDS",
+   "coa": null,
+   "gap": null,
+   "note": "CDS G0 box checked: 2026-27 costs not yet available (expected 15-Mar). G1 rows are empty."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [],
+   "note": "Every wellesley.edu admission/aid page returned a Cloudflare 403 challenge in both curl and headless browser; Wayback Machine returned 502/403. No official policy text could be fetched, so nothing is asserted. Search-engine summaries suggested need-aware for internationals and meets 100% of need, but this is unverified."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "Could not read any official Wellesley page (blocked), so no round statement was verified. Unverified search snippets hint that international applicants may use ED whether or not they seek aid; needs manual check at wellesley.edu/admission/faq."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "NOT FOUND",
+   "ed2": "NOT FOUND",
+   "ea": "NOT FOUND",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [],
+   "css_code": "NOT FOUND",
+   "quotes": [],
+   "note": "Pages blocked. CDS shows ED closing dates 11/1 and 1/5 but for the Fall 2025 class."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://wellesley-college.files.svdcdn.com/production/administrative-departments/OIR/CDS_2025-2026-FINAL.pdf",
+   "https://www.esslo.org/colleges/wellesley/llms.txt",
+   "https://www.wellesley.edu/admission-aid/student-financial-services/understanding-financial-aid/apply-for-aid/international-students",
+   "https://www.wellesley.edu/admission/faq",
+   "https://www.wellesley.edu/Admission/apply/decisions",
+   "https://www.wellesley.edu/admission-aid/faqs",
+   "https://wellesley.edu/sfs/apply/international",
+   "https://www.applyweb.com/wellesley/pdf/firstyear.pdf"
+  ],
+  "flags": [
+   "wellesley.edu blocks automated access (Cloudflare 403); policy, round guidance and deadlines could not be verified from official pages - needs manual check",
+   "CDS G1 blank (2026-27 costs not yet available)"
+  ]
+ },
+ {
+  "name": "Wesleyan University",
+  "unitid": 130697,
+  "state": "CT",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://wesleyan0.sharepoint.com/:f:/s/IRDataandReports/EtCqjFa5sgBLif1SveNykPUB6j5D6s_nZFlWs_GLu_3yXA#CDS_2025-2026.xlsx",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Wesleyan's IR page links a SharePoint folder (https://www.wesleyan.edu/ir/common-data-sets.html) containing CDS_2025-2026.xlsx (modified Aug 11). I downloaded that file through the folder's anonymous share link in headless Chromium and cached it; the '#CDS_2025-2026.xlsx' suffix on the url is a label added to key the cached copy, not a real fragment. International residency rows are C.125-C.127 (applied 5102, admitted 249, enrolled 87)."
+  },
+  "c1": {
+   "total_applied": 14973,
+   "total_admitted": 2451,
+   "intl_applied": 5102,
+   "intl_admitted": 249,
+   "intl_enrolled": 87,
+   "intl_admit_rate": 0.0488,
+   "overall_admit_rate": 0.1637,
+   "note": "Residency columns: In-State 935/121/40, Out-of-State 8719/2081/698, International 5102/249/87, Unknown 217/0/0."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 1220,
+   "ed_admits": 522,
+   "ed_admit_rate": 0.4279,
+   "note": "Closing dates in the file: ED I Nov 15, ED II Jan 1. Counts combine ED I + ED II for Fall 2025 entering class. EA section blank."
+  },
+  "h6": {
+   "need_based_available": "BLANK IN CDS",
+   "non_need_available": "BLANK IN CDS",
+   "aided_count": 91,
+   "avg_award": 96349,
+   "total_aid": 8767802,
+   "h7_forms": [
+    "CSS Profile",
+    "Other (specify)"
+   ],
+   "note": "The three H6 policy checkbox rows have no answer value in the xlsx extraction, but a number/avg/total are reported so aid is clearly available. H7: CSS Profile and 'Other' ticked. H6 covers all undergraduate nonresidents; the average exceeds first-year COA, so it likely counts more than one kind of aid or higher-priced years."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 72438,
+   "fees": 690,
+   "room_board": 20668,
+   "coa": 93796,
+   "gap": -2553,
+   "note": "First-year column. Gap is negative because the reported average H6 award exceeds tuition+fees+room and board (excludes books, travel, personal). The international certification-of-finances page lists $109,400 for 2027-28 as the expected amount of support."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Wesleyan offers need-based financial aid, meeting 100% of every admitted student's demonstrated need.",
+     "url": "https://wesleyan.edu/admission/undergraduate-admission/international/index.html"
+    },
+    {
+     "text": "While admission for international students seeking financial aid is extremely competitive, candidates from all countries will be considered for need-based financial aid.",
+     "url": "https://wesleyan.edu/admission/undergraduate-admission/international/index.html"
+    }
+   ],
+   "note": "No fetched page uses the words need-blind or need-aware for internationals; need_status left NOT FOUND. 'Extremely competitive/limited' wording implies aid status affects admission."
+  },
+  "round_guidance": {
+   "category": "ED_NO_ADVANTAGE",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED (unspecified)",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "International citizens are welcome to apply through our Early Decision rounds.",
+     "url": "https://www.wesleyan.edu/admission/undergraduate-admission/first-year.html"
+    },
+    {
+     "text": "While most admission offers made to international students applying for financial aid are through Regular Decision, we will also consider aid-seeking international students through Early Decision.",
+     "url": "https://www.wesleyan.edu/admission/undergraduate-admission/first-year.html"
+    }
+   ],
+   "summary": "Current pages say aid-seeking internationals ARE considered in ED, but that most offers to this group come through RD. No ED advantage is claimed. The user's note (aided internationals deferred from ED to RD, pages conflict) was NOT confirmed: no currently fetched page says aided internationals are deferred or barred from ED. A web-search summary suggested an older page (international_students/early_decision.html) said so, but that URL now 404s and Wayback was unreachable, so it could not be quoted."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15, 2026",
+   "ed2": "January 1, 2027",
+   "ea": "None",
+   "rd": "January 1, 2027 (admission); January 15, 2027 (financial aid)",
+   "aid_deadline_ed2": "January 1, 2027",
+   "aid_forms": [
+    "CSS Profile",
+    "ISFAA (if Profile unavailable)",
+    "IDOC tax documents"
+   ],
+   "css_code": "3959",
+   "quotes": [
+    {
+     "text": "Early Decision applications are due November 15 or January 1.",
+     "url": "https://wesleyan.edu/admission/undergraduate-admission/international/index.html"
+    },
+    {
+     "text": "Early Decision II January 1st",
+     "url": "https://www.wesleyan.edu/admission/affordability-and-aid/applying-for-aid.html"
+    },
+    {
+     "text": "First-Year Regular Decision applications are due January 1.",
+     "url": "https://wesleyan.edu/admission/undergraduate-admission/international/index.html"
+    }
+   ],
+   "note": "Aid page is headed 'Financial Aid Application for 2027-28' (Fall 2027 entry). Year of the admission-deadline dates is inferred from that. The international page also still lists the 2026-27 aid deadlines (Nov 15, 2025 / Jan 1, 2026 / Jan 15, 2026). Certification of Finances (non-aid applicants only) is due Dec 1 (ED1) / Feb 1 (ED2)."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.wesleyan.edu/ir/common-data-sets.html",
+   "https://wesleyan0.sharepoint.com/:f:/s/IRDataandReports/EtCqjFa5sgBLif1SveNykPUB6j5D6s_nZFlWs_GLu_3yXA#CDS_2025-2026.xlsx",
+   "https://wesleyan.edu/admission/undergraduate-admission/international/index.html",
+   "https://www.wesleyan.edu/admission/undergraduate-admission/first-year.html",
+   "https://www.wesleyan.edu/admission/affordability-and-aid/applying-for-aid.html",
+   "https://www.wesleyan.edu/admission/undergraduate-admission/early-decision.html",
+   "https://www.wesleyan.edu:443/finaid/faqs-resources/faqs.html",
+   "https://www.wesleyan.edu/admission/affordability-and-aid/cost-of-attendance.html",
+   "https://www.wesleyan.edu/about/renewing-democracy-promise/faq.html",
+   "https://www.wesleyan.edu/international_students/early_decision.html"
+  ],
+  "flags": [
+   "User note (defer aided internationals from ED to RD) not confirmed on any current page; the old early_decision page 404s. Current pages: considered in ED, though most aided-intl offers are RD. Early-decision page also says 'Choose Regular Decision if you're still comparing colleges or financial aid offers' (general, all applicants).",
+   "CDS H6 policy checkboxes blank in xlsx extraction"
+  ]
+ },
+ {
+  "name": "Williams College",
+  "unitid": 168342,
+  "state": "MA",
+  "cds": {
+   "year": "",
+   "url": "https://www.williams.edu/institutional-research/files/2026/04/Williams-CDS-2025-2026-V2.pdf",
+   "status": "NOT FOUND",
+   "section_urls": [],
+   "note": "Every williams.edu, catalog.williams.edu and communications.williams.edu URL (2025-26 and 2023-24 CDS PDFs, IR page, international admission page, deadlines page, fast facts) returned a Cloudflare 'Performing security verification' 403 through tools/fetch.py in curl and headless-browser modes. I did not try to get around the bot check. The 2025-26 CDS file name was learned from the Esslo summary page, not from williams.edu."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": "No readable CDS."
+  },
+  "c21_c22": {
+   "ed_offered": "NOT FOUND",
+   "ed2_offered": "NOT FOUND",
+   "ea_offered": "NOT FOUND",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": "No readable CDS."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": "No readable CDS."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "No readable CDS."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [],
+   "note": "Every williams.edu, catalog.williams.edu and communications.williams.edu URL (2025-26 and 2023-24 CDS PDFs, IR page, international admission page, deadlines page, fast facts) returned a Cloudflare 'Performing security verification' 403 through tools/fetch.py in curl and headless-browser modes. I did not try to get around the bot check. The 2025-26 CDS file name was learned from the Esslo summary page, not from williams.edu."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "Could not read any official page (blocked), so no round statement was verified. NOT evidence that none exists; needs manual check."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "NOT FOUND",
+   "ed2": "NOT FOUND",
+   "ea": "NOT FOUND",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [],
+   "css_code": "NOT FOUND",
+   "quotes": [],
+   "note": "Every williams.edu, catalog.williams.edu and communications.williams.edu URL (2025-26 and 2023-24 CDS PDFs, IR page, international admission page, deadlines page, fast facts) returned a Cloudflare 'Performing security verification' 403 through tools/fetch.py in curl and headless-browser modes. I did not try to get around the bot check. The 2025-26 CDS file name was learned from the Esslo summary page, not from williams.edu."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.williams.edu/institutional-research/files/2026/04/Williams-CDS-2025-2026-V2.pdf",
+   "https://www.williams.edu/institutional-research/files/2024/04/CDS_2023_2024_Williams_April2024.pdf",
+   "https://www.williams.edu/institutional-research/common-data-set/",
+   "https://www.williams.edu/admission-aid/apply/international/",
+   "https://www.williams.edu/admission-aid/apply/deadlines/",
+   "https://catalog.williams.edu/admission",
+   "https://communications.williams.edu/media-relations/fast-facts/",
+   "https://www.williams.edu/about/fast-facts/"
+  ],
+  "flags": [
+   "williams.edu is behind a Cloudflare bot check; nothing could be fetched. All fields need a manual check (CDS 2025-26 likely at the V2.pdf URL).",
+   "Unverified search-snippet leads only: Williams reportedly need-aware for internationals, meets 100% of need, ED I deadline Nov 15 for admission and aid. Not recorded as facts."
+  ]
+ },
+ {
+  "name": "Duke University",
+  "unitid": 198419,
+  "state": "NC",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://ir.provost.duke.edu/sites/default/files/CDS_PDF_2025-2026-20260622-website-published-version.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Residency table (international applied/admitted/enrolled) and ED applicant/admit counts are blank in this CDS."
+  },
+  "c1": {
+   "total_applied": 55541,
+   "total_applied_parts": [
+    25641,
+    29900
+   ],
+   "total_admitted": 2910,
+   "total_admitted_parts": [
+    1390,
+    1520
+   ],
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.0524,
+   "note": "Totals are men + women rows (no total row). Residency breakdown left empty by Duke."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": "BLANK IN CDS",
+   "ed_admits": "BLANK IN CDS",
+   "ed_admit_rate": null,
+   "note": "Only a first ED closing date is given (Nov 1 per CDS); other ED closing date blank. EA answered N/A. Duke's own FAQ says it admitted 13.7% of ED vs 3.7% of RD applicants in 2025-26 (all applicants, not international)."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 215,
+   "avg_award": 87841,
+   "total_aid": 18885746,
+   "h7_forms": [
+    "CSS Profile",
+    "International Student's Financial Aid Form"
+   ],
+   "note": "H6 covers all undergraduate nonresidents."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 73740,
+   "fees": 2635,
+   "room_board": 20222,
+   "coa": 96597,
+   "gap": 8756,
+   "note": "First-year column; excludes books, travel, personal expenses."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "International applicants who indicate interest in financial aid are considered in a separate admission pool",
+     "url": "https://admissions.duke.edu/financial-support/"
+    },
+    {
+     "text": "we meet full demonstrated need",
+     "url": "https://admissions.duke.edu/resources/"
+    }
+   ],
+   "note": "No page uses the words need-aware/need-blind; need-aware is inferred from the statement that aid-interested internationals are considered in a separate admission pool. The 'meet full demonstrated need' sentence is general (not specific to internationals)."
+  },
+  "round_guidance": {
+   "category": "AID_SAME_ALL_ROUNDS",
+   "applies_to": "all aid applicants",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "There is no financial aid advantage or disadvantage in applying Early Decision, and we meet full demonstrated need. Students who wish to compare different schools’ financial aid packages should apply Regular Decision.",
+     "url": "https://admissions.duke.edu/resources/"
+    }
+   ],
+   "summary": "Duke says ED carries no aid advantage or disadvantage and it meets full need, but tells students who want to compare aid packages to apply RD. This is a general FAQ answer, not aimed at internationals, and Duke has no ED II. Admissions odds are noted as better in ED overall (13.7% vs 3.7%)."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 2, 2026",
+   "ed2": "None",
+   "ea": "None",
+   "rd": "January 4, 2027",
+   "aid_deadline_ed2": "None (no ED II); ED aid deadline November 3, 2026",
+   "aid_forms": [
+    "CSS Profile",
+    "FAFSA (US citizens/PRs only)",
+    "IDOC if requested"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision applications are due November 2.",
+     "url": "https://admissions.duke.edu/apply/"
+    },
+    {
+     "text": "Regular Decision applications are due January 4.",
+     "url": "https://admissions.duke.edu/apply/"
+    },
+    {
+     "text": "submit your 2026-27 CSS Profile Application online by Nov. 3rd.",
+     "url": "https://admissions.duke.edu/financial-support/"
+    }
+   ],
+   "note": "Apply page says its dates are for the 2026-27 admission cycle. No ED II is listed on the apply page. Financial-support page lists Feb 1 as the RD aid deadline."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://ir.provost.duke.edu/sites/default/files/CDS_PDF_2025-2026-20260622-website-published-version.pdf",
+   "https://admissions.duke.edu/financial-support/",
+   "https://admissions.duke.edu/apply",
+   "https://admissions.duke.edu/resources/",
+   "https://admissions.duke.edu/faqs"
+  ],
+  "flags": [
+   "Duke has no ED II, so the applicant cannot use Duke for ED II.",
+   "CDS international residency counts and ED counts blank; international admit rate unavailable from CDS."
+  ]
+ },
+ {
+  "name": "Washington and Lee University",
+  "unitid": 234207,
+  "state": "VA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://my.wlu.edu/document/2025-common-data-set",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": ""
+  },
+  "c1": {
+   "total_applied": 8963,
+   "total_applied_parts": [
+    4600,
+    4362,
+    1
+   ],
+   "total_admitted": 1214,
+   "total_admitted_parts": [
+    561,
+    653
+   ],
+   "intl_applied": 4472,
+   "intl_admitted": 80,
+   "intl_enrolled": 45,
+   "intl_admit_rate": 0.0179,
+   "overall_admit_rate": 0.1354,
+   "note": "Totals are men + women + unknown-sex rows. Residency: In-State 923/209/95, Out-of-State 3568/925/359, International 4472/80/45."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 1048,
+   "ed_admits": 289,
+   "ed_admit_rate": 0.2758,
+   "note": "Closing dates 11/1 and 1/5. Counts combine ED I + ED II for Fall 2025 entering class."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 160,
+   "avg_award": 90617,
+   "total_aid": 14498773,
+   "h7_forms": [
+    "Institution's own financial aid form",
+    "CSS Profile"
+   ],
+   "note": "H6 covers all undergraduate nonresidents."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 73575,
+   "fees": 1285,
+   "room_board": 20575,
+   "coa": 95435,
+   "gap": 4818,
+   "note": "First-year column; excludes books, travel and personal expenses."
+  },
+  "policy": {
+   "need_status": "need-blind",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "W&L is need-blind in its admissions decisions and meets 100% of demonstrated financial need without loans for every admitted student.",
+     "url": "https://www.wlu.edu/admissions/financial-aid/types-of-aid/international-student-aid"
+    }
+   ],
+   "note": "The sentence is on the page titled International Student Aid, so it is read as covering internationals. Note the CDS shows a very low international admit rate (80 of 4,472), and the same page says admission does not guarantee financial assistance."
+  },
+  "round_guidance": {
+   "category": "AID_SAME_ALL_ROUNDS",
+   "applies_to": "all aid applicants",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II",
+    "RD"
+   ],
+   "ed2_specific": true,
+   "quotes": [
+    {
+     "text": "If you apply on-time, your need-based grant will be the same for either the early or regular decision cycle.",
+     "url": "https://www.wlu.edu/admissions/financial-aid/common-questions"
+    },
+    {
+     "text": "Students who meet the Early Decision financial aid deadlines and are found to have financial need will receive financial aid awards when they are admitted.",
+     "url": "https://www.wlu.edu/admissions/apply/early-decision"
+    }
+   ],
+   "summary": "W&L says the need-based grant is the same in ED or RD if the aid application is on time, and ED admits with need get aid at admission. These are general aid-FAQ statements, not specific to internationals; the international aid page says need-blind and full need for every admitted student. Deadlines are listed separately for ED I and ED II."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1, 2026",
+   "ed2": "January 5, 2027",
+   "ea": "None",
+   "rd": "January 5, 2027",
+   "aid_deadline_ed2": "January 15, 2027",
+   "aid_forms": [
+    "CSS Profile (or fee-waiver request)"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision I (application deadline: November 1) Early Decision II (application deadline: January 5)",
+     "url": "https://www.wlu.edu/admissions/apply/early-decision"
+    },
+    {
+     "text": "Early Decision II JAN 5 JAN 15 JAN 15 Late January",
+     "url": "https://www.wlu.edu/admissions/apply/international-applicants"
+    }
+   ],
+   "note": "International-applicants table (note says first-year Class of 2031 = Fall 2027): ED II application Jan 5, supplemental materials Jan 15, financial aid Jan 15. ED I: Nov 1 / Nov 15 / Dec 1. RD: Jan 5 / Feb 1 / Feb 15. Years inferred from Class of 2031."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://my.wlu.edu/document/2025-common-data-set",
+   "https://www.wlu.edu/admissions/apply/international-applicants",
+   "https://www.wlu.edu/admissions/financial-aid/types-of-aid/international-student-aid",
+   "https://www.wlu.edu/admissions/apply/early-decision",
+   "https://www.wlu.edu/admissions/apply/for-international-applicants/common-questions",
+   "https://www.wlu.edu/admissions/financial-aid/common-questions",
+   "https://www.wlu.edu/office-of-financial-aid/how-to-apply/important-dates"
+  ],
+  "flags": [
+   "W&L Promise (full tuition for families under $200K assets-based income) starts 2027-28; check applicability to internationals."
+  ]
+ },
+ {
+  "name": "Dartmouth College",
+  "unitid": 182670,
+  "state": "NH",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.dartmouth.edu/oir/pdfs/cds_2025-26.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Linked from https://www.dartmouth.edu/oir/data-reporting/cds/index.html (updated 04/16/2026). International admitted count is blank in the residency table (only the total 1699 is given)."
+  },
+  "c1": {
+   "total_applied": 28230,
+   "total_admitted": 1699,
+   "intl_applied": 8163,
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": 154,
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.0602,
+   "note": "Residency applicants: In-State 516, Out-of-State 19551, International 8163, total 28230. Enrolled: 27 / 1024 / 154, total 1205. Admits by residency not given, only total 1699."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 3552,
+   "ed_admits": 768,
+   "ed_admit_rate": 0.2162,
+   "note": "Only a first ED closing date (11/1) is given; no other ED date. EA section shows no plan."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 483,
+   "avg_award": 87562,
+   "total_aid": 42292307,
+   "h7_forms": [
+    "CSS Profile",
+    "Other: parent's tax return from country of residence or statement of employee"
+   ],
+   "note": "H6 covers all undergraduate nonresidents."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 69207,
+   "fees": 2318,
+   "room_board": 20920,
+   "coa": 92445,
+   "gap": 4883,
+   "note": "First-year column; excludes books, travel, personal expenses."
+  },
+  "policy": {
+   "need_status": "need-blind",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Dartmouth's admissions policy is need-blind for all applicants, regardless of citizenship.",
+     "url": "https://admissions.dartmouth.edu/node/32991"
+    },
+    {
+     "text": "Dartmouth has expanded its longstanding need-blind admissions policy to include all international citizens, beginning with the Class of 2026.",
+     "url": "https://financialaid.dartmouth.edu/apply-aid/international-students"
+    },
+    {
+     "text": "Dartmouth's financial aid program will meet your family's demonstrated financial need.",
+     "url": "https://admissions.dartmouth.edu/apply-dartmouth"
+    }
+   ],
+   "note": "Need-blind for all applicants including internationals. The 'will meet your family's demonstrated financial need' line is on the apply page and is general (not international-specific); no page captured says '100%' explicitly."
+  },
+  "round_guidance": {
+   "category": "AID_SAME_ALL_ROUNDS",
+   "applies_to": "all applicants",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "Dartmouth has no preference for one application option over another, and all students are eligible for the same need-based financial aid, regardless of how or when they apply.",
+     "url": "https://admissions.dartmouth.edu/apply-dartmouth"
+    }
+   ],
+   "summary": "Dartmouth is need-blind for everyone including internationals and says aid eligibility is the same however or whenever students apply. The sentence sits on the QuestBridge section of the apply page, so it is general rather than international-specific. Dartmouth has only one ED round (no ED II)."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1, 2026",
+   "ed2": "None",
+   "ea": "None",
+   "rd": "January 1, 2027",
+   "aid_deadline_ed2": "None (no ED II); ED aid deadline November 1, 2026",
+   "aid_forms": [
+    "CSS Profile (Dartmouth code 3351)",
+    "ISFAA if Profile fee is a hardship",
+    "IDOC / parents' tax statements"
+   ],
+   "css_code": "3351",
+   "quotes": [
+    {
+     "text": "Early Decision (ED) is an early admission round in which students submit their application by November 1",
+     "url": "https://admissions.dartmouth.edu/apply-dartmouth"
+    },
+    {
+     "text": "Regular Decision (RD) is an admission round in which students submit their application by January 1",
+     "url": "https://admissions.dartmouth.edu/apply-dartmouth"
+    },
+    {
+     "text": "November 1st Early Decision",
+     "url": "https://admissions.dartmouth.edu/estimate-your-cost/apply-financial-aid"
+    }
+   ],
+   "note": "Aid page references 2027-2028 FAFSA and parents' 2025 tax statements, so it is the Fall 2027 cycle. A QuestBridge paragraph on the same page says the RD deadline is January 2 (internal inconsistency). RD aid deadline February 1."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.dartmouth.edu/oir/data-reporting/cds/index.html",
+   "https://www.dartmouth.edu/oir/pdfs/cds_2025-26.pdf",
+   "https://financialaid.dartmouth.edu/apply-aid/international-students",
+   "https://admissions.dartmouth.edu/node/32991",
+   "https://admissions.dartmouth.edu/node/28241",
+   "https://admissions.dartmouth.edu/apply-dartmouth",
+   "https://admissions.dartmouth.edu/estimate-your-cost/apply-financial-aid",
+   "https://admissions.dartmouth.edu/estimate-your-cost/financial-aid-faqs",
+   "https://admissions.dartmouth.edu/apply-dartmouth/admissions-glossary",
+   "https://admissions.dartmouth.edu/admissions-faqs"
+  ],
+  "flags": [
+   "Dartmouth has no ED II.",
+   "Apply page gives RD deadline as January 1 in one place and January 2 in another."
+  ]
+ }
+]

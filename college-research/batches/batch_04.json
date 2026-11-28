@@ -259,5 +259,1400 @@
    "No ED at all; REA is restrictive and excludes applying to any binding ED school (ED I or ED II).",
    "RD date differs: Jan 4 (admissions) vs Jan 1 (aid page)."
   ]
+ },
+ {
+  "name": "Kenyon College",
+  "unitid": 203535,
+  "state": "OH",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.kenyon.edu/files/resources/cds-2025-26-kenyon.xlsx",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "XLSX; layout interleaved, values read by question number."
+  },
+  "c1": {
+   "total_applied": 7091,
+   "total_admitted": 2138,
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "note": "Nonresident residency rows C.125-C.127 are empty in the CDS.",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.3015
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 663,
+   "ed_admits": 231,
+   "note": "ED I closing 11/15, notification 12/15; other ED plan closing 1/15, notification 2/1 (ED counts combine ED I + ED II). EA fields blank.",
+   "ed_admit_rate": 0.3484
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 149,
+   "avg_award": 73082,
+   "total_aid": 10889270,
+   "h7_forms": [
+    "Institution's own financial aid form",
+    "CSS Profile",
+    "Other"
+   ],
+   "note": "Counts need-based or non-need-based aid."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 72880,
+   "fees": 350,
+   "room_board": "BLANK IN CDS",
+   "note": "Combined food-and-housing line is blank; CDS gives housing only 9080 and food only 10780 (sum 19860, so tuition+fees+these = 93090 and gap vs avg award 73082 = 20008). Not entered as coa because the checker needs a single CDS figure."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "That’s why we commit to meeting 100% of demonstrated financial need for qualifying students, for all four years of college.",
+     "url": "https://www.kenyon.edu/admissions-aid/financial-aid-scholarships/"
+    }
+   ],
+   "note": "Kenyon's Early Aid Assessment page (kenyon.edu/.../estimate-financial-aid/early-aid-assessment), which web search snippets say describes need-aware international admission, meeting 100% of need for admitted internationals and under 5% of aided international applicants admitted, now returns 404, so it could not be fetched or quoted. Current pages do not state need-blind/aware for internationals."
+  },
+  "round_guidance": {
+   "applies_to": "all applicants",
+   "category": "AID_SAME_ALL_ROUNDS",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "You’ll be considered on the same terms as all other applicants. That includes your eligibility for merit scholarships and financial aid.",
+     "url": "https://www.kenyon.edu/admissions-aid/apply-to-kenyon/early-decision/"
+    }
+   ],
+   "summary": "Kenyon's ED page says ED applicants are considered on the same terms as other applicants, including for merit and aid; nothing intl-specific. ED is binding and 40 to 45 percent of each class enrolls via ED."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15, 2026",
+   "ed2": "January 15, 2027",
+   "ea": "None",
+   "rd": "January 15, 2027",
+   "aid_deadline_ed2": "January 15 (CSS Profile and tax documents)",
+   "aid_forms": [
+    "CSS Profile",
+    "Kenyon International Financial Aid Application (ISFAA-type, outside US/Canada)"
+   ],
+   "css_code": "1370",
+   "quotes": [
+    {
+     "text": "Early Decision 2: The deadline is January 15, and decisions will be released in mid-February.",
+     "url": "https://www.kenyon.edu/admissions-aid/apply-to-kenyon/early-decision/"
+    }
+   ],
+   "note": "Pages do not print the year; CSS wording is 2027-28 so treated as Fall 2027 cycle."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.kenyon.edu/files/resources/cds-2025-26-kenyon.xlsx",
+   "https://www.kenyon.edu/admissions-aid/apply-to-kenyon/early-decision/",
+   "https://www.kenyon.edu/admissions-aid/apply-to-kenyon/",
+   "https://www.kenyon.edu/admissions-aid/financial-aid-scholarships/apply-for-financial-aid/",
+   "https://www.kenyon.edu/admissions-aid/financial-aid-scholarships/",
+   "https://www.kenyon.edu/admissions-aid/apply-to-kenyon/deadlines-requirements/",
+   "https://www.kenyon.edu/admissions-aid/financial-aid-scholarships/estimate-financial-aid/",
+   "https://www.kenyon.edu/offices-and-services/office-of-institutional-research/common-data-sets/"
+  ],
+  "flags": [
+   "Need-aware status for internationals could not be verified: Early Aid Assessment page now 404 (search snippet claims need-aware, <5% of aided intl admitted).",
+   "CDS has no international admit data."
+  ]
+ },
+ {
+  "name": "University of Richmond",
+  "unitid": 233374,
+  "state": "VA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://ifx.richmond.edu/pdfs/CDS2025-2026SectionC.pdf",
+   "status": "FOUND",
+   "section_urls": [
+    "https://ifx.richmond.edu/pdfs/CDS2025-2026SectionC.pdf",
+    "https://ifx.richmond.edu/pdfs/CDS2025-2026SectionG.pdf",
+    "https://ifx.richmond.edu/pdfs/CDS2025-2026SectionH.pdf"
+   ],
+   "note": "Richmond publishes the 2025-26 CDS as separate section PDFs (C, G, H used). Section G footer shows 'in progress' per a search snippet; values were read from the PDFs. C21 text still says 'For the Fall 2024 entering class' (template wording) so ED counts may be from Fall 2024 or 2025."
+  },
+  "c1": {
+   "total_applied": 16560,
+   "total_admitted": 3683,
+   "intl_applied": 4104,
+   "intl_admitted": 280,
+   "intl_enrolled": 72,
+   "note": "Men+women+unknown applied 6840+9717+3 = 16560; admitted 1633+2050+0 = 3683.",
+   "intl_admit_rate": 0.0682,
+   "overall_admit_rate": 0.2224
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 1154,
+   "ed_admits": 421,
+   "note": "ED I closes Nov 1, notified Dec 15; other ED plan closes Jan 1, notified Feb 15 (counts combine ED I + ED II). EA closes Nov 1.",
+   "ed_admit_rate": 0.3648
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 187,
+   "avg_award": 67911,
+   "total_aid": 12699322,
+   "h7_forms": [
+    "Institution's own financial aid form",
+    "CSS Profile"
+   ],
+   "note": "Counts need-based or non-need-based aid."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 70725,
+   "fees": 0,
+   "room_board": 18815,
+   "note": "Required fees blank; CDS lists 'Other: Fees included in tuition', so fees entered as 0.",
+   "coa": 89540,
+   "gap": 21629
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "For non-U.S. citizens/non-U.S. permanent residents, the University of Richmond is need-aware in admission, which means that we consider a student’s financial information when reviewing the application.",
+     "url": "https://admission.richmond.edu/process/international/"
+    },
+    {
+     "text": "The University of Richmond is committed to meeting the full demonstrated financial need of all admitted domestic and international applicants.",
+     "url": "https://financialaid.richmond.edu/applying/international.html"
+    }
+   ],
+   "note": "Admissions staff say the acceptance rate for aid-seeking internationals is lower than for non-aid internationals; no number given."
+  },
+  "round_guidance": {
+   "applies_to": "aided internationals",
+   "category": "AIDED_INTL_NOT_CONSIDERED_IN_ED",
+   "recommends_rd_over_ed2": true,
+   "rounds_covered": [
+    "ED I",
+    "ED II",
+    "EA",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "While the most competitive Early Decision applicants may be admitted and offered financial aid, other applicants may be deferred to Regular Decision to ensure that, if admitted, Richmond is able to meet 100% of demonstrated financial need.",
+     "url": "https://admission.richmond.edu/process/international/"
+    },
+    {
+     "text": "Please note that the earlier you apply, the stronger your chances are of receiving need-based financial aid. We encourage you to consider our early admission plans for top consideration.",
+     "url": "https://admission.richmond.edu/process/international/"
+    }
+   ],
+   "summary": "For aid-seeking internationals only the most competitive ED applicants are admitted with aid; others are deferred to RD. The same page also says earlier application gives stronger chances for aid and encourages early plans, so the page is internally mixed; the specific ED statement is a disadvantage. Domestic ED page says ED does not disadvantage aid, but that is not about internationals."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1, 2026 (aid application due November 15, 2026)",
+   "ed2": "January 1, 2027",
+   "ea": "November 1, 2026 (aid due November 15, 2026)",
+   "rd": "January 1, 2027 (aid due February 1, 2027)",
+   "aid_deadline_ed2": "February 1, 2027",
+   "aid_forms": [
+    "CSS Profile",
+    "Certification of Financial Responsibility",
+    "IDOC tax documents"
+   ],
+   "css_code": "5569",
+   "quotes": [
+    {
+     "text": "Students who apply by December 1 and later wish to switch application plans (from Regular Decision to Early Decision II or vice-versa) may do so up until the January 1 final application deadline",
+     "url": "https://admission.richmond.edu/process/early-decision.html"
+    },
+    {
+     "text": "Early Decision II February 1, 2027",
+     "url": "https://financialaid.richmond.edu/applying/international.html"
+    }
+   ],
+   "note": "ED II admission application due Jan 1; need-based aid application due Feb 1 (ED II notification Feb 13-15)."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://ifx.richmond.edu/pdfs/CDS2025-2026SectionC.pdf",
+   "https://ifx.richmond.edu/pdfs/CDS2025-2026SectionG.pdf",
+   "https://ifx.richmond.edu/pdfs/CDS2025-2026SectionH.pdf",
+   "https://ifx.richmond.edu/research/common-data.html",
+   "https://admission.richmond.edu/process/international/",
+   "https://admission.richmond.edu/process/early-decision.html",
+   "https://financialaid.richmond.edu/applying/international.html",
+   "https://financialaid.richmond.edu/applying/faq.html"
+  ],
+  "flags": [
+   "Aid-seeking internationals in ED may be deferred to RD; judgement call on recommends_rd_over_ed2 since the same page also encourages early plans.",
+   "Richmond ED rule: binding ED means no other binding ED application."
+  ]
+ },
+ {
+  "name": "Claremont McKenna College",
+  "unitid": 112260,
+  "state": "CA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.cmc.edu/sites/default/files/CDS_2025-26_Annotated(Updated20260605).pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Used the annotated 2025-26 PDF because the plain CDS_2025-26.pdf has an empty G1 table in text extraction; C1, C21 values are identical in both, but H6 differs: the original PDF says 53 / $64,997 / $3,444,848, the annotated version updated 2026-06-05 says 50 / $72,273 / $3,613,633. The updated figures are used. Some page footers still say 2024-2025."
+  },
+  "c1": {
+   "total_applied": 6939,
+   "total_admitted": 655,
+   "intl_applied": 2344,
+   "intl_admitted": 115,
+   "intl_enrolled": 57,
+   "note": "",
+   "intl_admit_rate": 0.0491,
+   "overall_admit_rate": 0.0944
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 978,
+   "ed_admits": 216,
+   "note": "ED I closes 11/1 (notified 12/15); other ED plan closes 1/10 (notified 2/15). Counts combine ED I + ED II.",
+   "ed_admit_rate": 0.2209
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 50,
+   "avg_award": 72273,
+   "total_aid": 3613633,
+   "h7_forms": [
+    "CSS Profile",
+    "Other: CMC Financial Aid Form for International Students, International Student's Certification of Finances"
+   ],
+   "note": "Counts need-based or non-need-based aid. H7 ticks CSS Profile but the current international page says CSS Profile is not accepted for internationals."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 75300,
+   "fees": 420,
+   "room_board": 23270,
+   "note": "Other: one-time New Student Orientation Fee $500 not included.",
+   "coa": 98990,
+   "gap": 26717
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Claremont McKenna College (CMC) is need-aware in its admission process for all international students (non-U.S. citizens and non-U.S. permanent residents).",
+     "url": "https://cmc.edu/admission/international"
+    },
+    {
+     "text": "However, if admitted, CMC is committed to meeting demonstrated need as determined at the time of admission.",
+     "url": "https://cmc.edu/admission/international"
+    }
+   ],
+   "note": "Aid is based only on the CMC Financial Aid Application for International Students; family contribution fixed for four years; no appeals; aid form is needed before the application is reviewed."
+  },
+  "round_guidance": {
+   "applies_to": "aided internationals",
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "Read the international page, aid deadlines page and FAQ: nothing says which round aided internationals should use. ED candidates get their aid package only after admission, and international aid applications must be filed by the published deadlines."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1",
+   "ed2": "January 10",
+   "ea": "None",
+   "rd": "January 10",
+   "aid_deadline_ed2": "January 17 (CSS Profile & FAFSA per general page; internationals use the CMC international aid form 'by the published deadlines')",
+   "aid_forms": [
+    "CMC Financial Aid Application for International Students",
+    "International Student's Certification of Finances"
+   ],
+   "css_code": "NOT USED FOR INTERNATIONALS",
+   "quotes": [
+    {
+     "text": "Early Decision II Application due Jan. 10",
+     "url": "https://www.cmc.edu/admission/first-year-application-instructions"
+    },
+    {
+     "text": "Early Decision II CSS Profile & FAFSA due Jan. 17.",
+     "url": "https://www.cmc.edu/admission/first-year-application-instructions"
+    }
+   ],
+   "note": "Page does not print the year; matches CSS 2027-28 cycle language on aid page. Intl aid-form deadline not separately stated."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.cmc.edu/sites/default/files/CDS_2025-26_Annotated(Updated20260605).pdf",
+   "https://www.cmc.edu/sites/default/files/CDS_2025-26.pdf",
+   "https://cmc.edu/admission/international",
+   "https://cmc.edu/financial-aid/frequently-asked-questions",
+   "https://www.cmc.edu/admission/first-year-application-instructions",
+   "https://www.cmc.edu/financial-aid/applications-and-deadlines-prospective-and-new-students",
+   "https://cmc.edu/admission/apply"
+  ],
+  "flags": [
+   "CMC published two 2025-26 CDS files with different H6 (53 aided, $64,997 avg in the original; 50 aided, $72,273 avg in the 2026-06-05 update); the update is recorded.",
+   "CSS Profile not accepted for internationals; CMC's own aid form is required with the application.",
+   "Round statement: none found."
+  ]
+ },
+ {
+  "name": "The University of the South",
+  "unitid": 221519,
+  "state": "TN",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://new.sewanee.edu/files/resources/sewanee-cds-2025-2026.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "C21 text still says 'For the Fall 2024 entering class' (template wording)."
+  },
+  "c1": {
+   "total_applied": 4555,
+   "total_admitted": 2570,
+   "intl_applied": 1581,
+   "intl_admitted": 130,
+   "intl_enrolled": 20,
+   "note": "Totals from residency table; equal men+women (2142+2413 applied, 1071+1499 admitted).",
+   "intl_admit_rate": 0.0822,
+   "overall_admit_rate": 0.5642
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 248,
+   "ed_admits": 176,
+   "note": "ED I closes 11/15 (notified 12/15); other ED plan closes 1/15 (notified 1/31). EA closes 12/1. Counts combine ED I + ED II.",
+   "ed_admit_rate": 0.7097
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 57,
+   "avg_award": 63559,
+   "total_aid": 3622890,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": "Counts need-based or non-need-based aid."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 60088,
+   "fees": 320,
+   "room_board": 17272,
+   "note": "",
+   "coa": 77680,
+   "gap": 14121
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "To guarantee equity in awarding institutional funds, Sewanee considers two factors when determining how to allocate institutional need-based aid:",
+     "url": "https://new.sewanee.edu/admission-aid/application-process/application-review/international-applicant/international-aid/"
+    },
+    {
+     "text": "Priority consideration is given to students with a complete file by the deadline corresponding to their admission round.",
+     "url": "https://new.sewanee.edu/admission-aid/application-process/application-review/international-applicant/international-aid/"
+    }
+   ],
+   "note": "No page says need-blind/need-aware or promises to meet full need for internationals. Aid is allocated (not guaranteed) by need eligibility from CSS Profile plus a complete file by round deadline; no loans for internationals; 7 Global Scholarships cover full direct costs."
+  },
+  "round_guidance": {
+   "applies_to": "all applicants",
+   "category": "AID_SAME_ALL_ROUNDS",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II",
+    "EA",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "All applicants, no matter their admission round, are fully eligible for need-based aid and scholarship consideration so as long as they submit all requirements by their admission deadline.",
+     "url": "https://new.sewanee.edu/admission-aid/application-process/application-options-deadlines/"
+    },
+    {
+     "text": "Applying Early Decision does not affect your eligibility for financial aid.",
+     "url": "https://new.sewanee.edu/admission-aid/application-process/application-options-deadlines/early-decision/"
+    }
+   ],
+   "summary": "Sewanee says every round is equally eligible for need-based aid if the file is complete by that round's deadline; ED does not change aid eligibility. General statements, not intl-specific."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15",
+   "ed2": "January 15",
+   "ea": "December 1",
+   "rd": "February 1",
+   "aid_deadline_ed2": "January 15 (complete file by admission round deadline; supporting documents Jan. 21)",
+   "aid_forms": [
+    "CSS Profile",
+    "Certificate of Finances"
+   ],
+   "css_code": "1842",
+   "quotes": [
+    {
+     "text": "Complete the Common Application and submit all required materials by the ED I deadline of November 15 or the ED II deadline of January 15.",
+     "url": "https://new.sewanee.edu/admission-aid/application-process/application-options-deadlines/early-decision/"
+    }
+   ],
+   "note": "Pages do not print the year; treated as current cycle (CSS 2027-28 not named)."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://new.sewanee.edu/files/resources/sewanee-cds-2025-2026.pdf",
+   "https://new.sewanee.edu/admission-aid/application-process/application-review/international-applicant/international-aid/",
+   "https://new.sewanee.edu/admission-aid/application-process/application-review/international-applicant/",
+   "https://new.sewanee.edu/admission-aid/application-process/application-options-deadlines/early-decision/",
+   "https://new.sewanee.edu/admission-aid/application-process/application-options-deadlines/",
+   "https://new.sewanee.edu/offices/university-offices/ir/common-data-set/"
+  ],
+  "flags": [
+   "Sewanee does not state need-blind/aware or full-need commitment for internationals.",
+   "International admit rate 130/1581 = 8.2% vs overall 56.4%."
+  ]
+ },
+ {
+  "name": "Trinity College",
+  "unitid": 130590,
+  "state": "CT",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.trincoll.edu/asic/wp-content/uploads/sites/125/2026/06/CDS-2025-2026-Trinity-College.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "From the Trinity ASIC factbook page (2026/06 upload; an earlier 2026/04 URL returns 404)."
+  },
+  "c1": {
+   "total_applied": 7273,
+   "total_admitted": 2148,
+   "intl_applied": 3348,
+   "intl_admitted": 167,
+   "intl_enrolled": 47,
+   "note": "Totals from residency table; equal men+women+unknown (3393+3879+1 applied; 922+1226+0 admitted).",
+   "intl_admit_rate": 0.0499,
+   "overall_admit_rate": 0.2953
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 643,
+   "ed_admits": 261,
+   "note": "ED I closes 11/15 (notified 12/15); other ED plan closes 1/12 (notified 2/10). Counts combine ED I + ED II.",
+   "ed_admit_rate": 0.4059
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 295,
+   "avg_award": 70437,
+   "total_aid": 20779007,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": "Counts need-based or non-need-based aid."
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 72820,
+   "fees": 3330,
+   "room_board": 20330,
+   "note": "The CDS G1 prompt for this file says FULL 2025-2026 academic year (other schools' 2025-26 CDS list 2026-27).",
+   "coa": 96480,
+   "gap": 26043
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Although the College is need-aware in its admissions practice, it is committed to meeting 100% of calculated financial need for all of its admitted students.",
+     "url": "https://www.trincoll.edu/dean-of-students/daca-undocumented-students/admissions-and-financial-aid/"
+    },
+    {
+     "text": "If you are admitted to Trinity, we will meet your full, demonstrated need.",
+     "url": "https://www.trincoll.edu/admissions/finaid/international-students/"
+    }
+   ],
+   "note": "The need-aware sentence is on the Dean of Students DACA/undocumented page and is worded for all admitted students, not specifically for international applicants; no current international admissions page states need-aware or need-blind. Bulletin: need-based aid is available to a limited number of students."
+  },
+  "round_guidance": {
+   "applies_to": "aided internationals",
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "Read the international aid page, application process, early decision page and bulletin: no statement about which round aided internationals should use."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15",
+   "ed2": "January 15",
+   "ea": "None",
+   "rd": "January 15",
+   "aid_deadline_ed2": "January 15",
+   "aid_forms": [
+    "CSS Profile",
+    "Noncustodial Profile (if applicable)"
+   ],
+   "css_code": "3899",
+   "quotes": [
+    {
+     "text": "Early Decision II January 15 Mid-February",
+     "url": "https://www.trincoll.edu/admissions/undergraduate-admissions/application-process/"
+    }
+   ],
+   "note": "Application page header reads 2026-27 Deadlines. CDS ED II date is 1/12. The aid page's school code 3899 is described as the CSS code; the same number is the CEEB code on the application page. Search snippet said 6831; not found on any fetched Trinity page."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.trincoll.edu/asic/wp-content/uploads/sites/125/2026/06/CDS-2025-2026-Trinity-College.pdf",
+   "https://www.trincoll.edu/admissions/finaid/international-students/",
+   "https://www.trincoll.edu/admissions/undergraduate-admissions/application-process/",
+   "https://www.trincoll.edu/dean-of-students/daca-undocumented-students/admissions-and-financial-aid/",
+   "https://bulletin.trincoll.edu/general-information/admission-to-the-college",
+   "https://www.trincoll.edu/admissions/international-admissions/",
+   "https://www.trincoll.edu/admissions/undergraduate-admissions/early-decision/",
+   "https://www.trincoll.edu/asic/factbook/"
+  ],
+  "flags": [
+   "CDS ED II closing date 1/12 vs website January 15.",
+   "Need-aware wording found only on the DACA page; international page says full demonstrated need met if admitted.",
+   "Intl admit rate 167/3348 = 5.0% vs overall 29.5%."
+  ]
+ },
+ {
+  "name": "University of Pennsylvania",
+  "unitid": 215062,
+  "state": "PA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://upenn.box.com/shared/static/woo7d85yxpol6j9e2o121aucjc6dc1k5.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Official 2025-26 CDS listed on ira.upenn.edu/penn-numbers/common-data-set via a Box shared link (upenn.box.com/s/woo7d85yxpol6j9e2o121aucjc6dc1k5); fetched through the box static-download form of that link. PDF dated 23 June 2026."
+  },
+  "c1": {
+   "total_applied": 72544,
+   "total_admitted": 3570,
+   "intl_applied": 17882,
+   "intl_admitted": 441,
+   "intl_enrolled": 318,
+   "note": "International column of the residency table (in-state 5,411; out-of-state 49,251; international 17,882).",
+   "intl_admit_rate": 0.0247,
+   "overall_admit_rate": 0.0492
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 9503,
+   "ed_admits": 1266,
+   "note": "Single ED plan: closes 11/1, notified 12/15; no other ED plan listed.",
+   "ed_admit_rate": 0.1332
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 448,
+   "avg_award": 80607,
+   "total_aid": 36111968,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": "CDS H6: only the need-based line is ticked (x); non-need-based line is not ticked."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 65670,
+   "fees": 8308,
+   "room_board": "BLANK IN CDS",
+   "note": "CDS gives room only 13,644 and board only 6,960 (sum 20,604) but no combined room-and-board line, so room_board and coa are not entered. By those parts tuition+fees+room+board = 94,582 and gap vs avg award 80,607 = 13,975."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Penn is need-aware for international applicants, who are defined as non-citizens, and non-permanent residents of the United States, Canada, and Mexico.",
+     "url": "https://admissions.upenn.edu/affording-penn/international-aid"
+    },
+    {
+     "text": "International students admitted as financial aid recipients will receive need-based aid that covers 100% of their demonstrated need, just like domestic students.",
+     "url": "https://admissions.upenn.edu/affording-penn/international-aid"
+    }
+   ],
+   "note": "Penn: 'Penn will only admit financial aid candidates for whom we can commit to providing aid. Due to the limited funds available for international aid, ... some otherwise qualified candidates may not be admitted.' Canada and Mexico are treated as need-blind."
+  },
+  "round_guidance": {
+   "applies_to": "aided internationals",
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "Penn says need-aware for internationals in admissions generally and discourages families who can afford it from requesting aid, but no page found says which of ED or RD aided internationals should use. Penn has only ED I (Nov 1) and RD, so there is no ED II."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1, 2026",
+   "ed2": "None",
+   "ea": "None",
+   "rd": "January 5, 2027",
+   "aid_deadline_ed2": "N/A (no ED II); ED I aid materials due November 6, 2026",
+   "aid_forms": [
+    "CSS Profile",
+    "IDOC/tax documents (international checklist on srfs.upenn.edu, page returned 403)"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision Deadline: November 1, 2026",
+     "url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants"
+    },
+    {
+     "text": "Due: November 6 for Early Decision, February 1 for Regular Decision",
+     "url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants/application-requirements"
+    }
+   ],
+   "note": "srfs.upenn.edu pages returned 403 so the international aid checklist and CSS code could not be read."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://upenn.box.com/shared/static/woo7d85yxpol6j9e2o121aucjc6dc1k5.pdf",
+   "https://admissions.upenn.edu/affording-penn/international-aid",
+   "https://ask.admissions.upenn.edu/support/solutions/articles/157000361174-does-penn-consider-my-ability-to-pay-when-making-admissions-decisions-",
+   "https://admissions.upenn.edu/how-to-apply/first-year-applicants",
+   "https://admissions.upenn.edu/how-to-apply/first-year-applicants/application-requirements",
+   "https://admissions.upenn.edu/how-to-apply/international-applicants",
+   "https://ira.upenn.edu/penn-numbers/common-data-set"
+  ],
+  "flags": [
+   "No ED II at Penn; ED I deadline (Nov 1, 2026) has already passed.",
+   "Intl aid-seekers: need-aware, limited funds, aid must be requested at application.",
+   "srfs.upenn.edu returned 403; CSS code not found."
+  ]
+ },
+ {
+  "name": "Davidson College",
+  "unitid": 198385,
+  "state": "NC",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.davidson.edu/media/9718/download",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Linked from davidson.edu/offices-and-services/institutional-effectiveness/common-data-set as 'Common Data Set 2025-2026 (PDF)'. C21 text still says 'For the Fall 2024 entering class'."
+  },
+  "c1": {
+   "total_applied": 8933,
+   "total_admitted": 1127,
+   "intl_applied": 3574,
+   "intl_admitted": 85,
+   "intl_enrolled": 52,
+   "note": "Totals from residency table; equal men+women+unknown (4325+4606+1 applied; 527+600+0 admitted).",
+   "intl_admit_rate": 0.0238,
+   "overall_admit_rate": 0.1262
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 1232,
+   "ed_admits": 358,
+   "note": "ED I closes 11/15 (notified 12/15); other ED plan closes 1/5 (notified 1/7). Counts combine ED I + ED II.",
+   "ed_admit_rate": 0.2906
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 201,
+   "avg_award": 60298,
+   "total_aid": 12246462,
+   "h7_forms": [
+    "CSS Profile",
+    "Other: International Student Financial Application"
+   ],
+   "note": "Counts need-based or non-need-based aid."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 73090,
+   "fees": 900,
+   "room_board": 18780,
+   "note": "First-year column used (fees 900 first-year vs 650 all undergraduates; food and housing 18,780 vs 19,400).",
+   "coa": 92770,
+   "gap": 32472
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "While we consider financial need during the admission process and are need-aware for applicants who are not citizens of the United States, we meet 100% of the calculated need for all admitted students.",
+     "url": "https://www.davidson.edu/admission-and-financial-aid/admission-process-help/frequently-asked-questions/international-admission-aid-faqs"
+    },
+    {
+     "text": "Although not need blind for international students, Davidson commits to meeting 100 percent of the calculated financial need for those who are both admitted and eligible for support.",
+     "url": "https://davidson.edu/admission-and-financial-aid/financial-aid/policies-resources"
+    }
+   ],
+   "note": "Aid for internationals is 'limited and competitive'. Not available to international transfers."
+  },
+  "round_guidance": {
+   "applies_to": "aided internationals",
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "Financial aid is available for early- and regular-decision admission applicants.",
+     "url": "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/international-students"
+    }
+   ],
+   "summary": "No statement favors a round: aid is available in ED and RD, must be applied for with the admission application by that round's deadline, and Davidson is need-aware for internationals in every round."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15",
+   "ed2": "January 4",
+   "ea": "None",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "Same as admission deadline (January 4)",
+   "aid_forms": [
+    "Financial Verification Form (all internationals)",
+    "CSS Profile (family contribution over $5,000/yr)",
+    "Alternative form on admission portal (family contribution under $5,000/yr)"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Financial aid is limited and competitive; international students seeking financial assistance are required to submit financial aid application documents by the same deadline as their chosen admission period.",
+     "url": "https://www.davidson.edu/admission-and-financial-aid/admission-process-help/frequently-asked-questions/international-admission-aid-faqs"
+    },
+    {
+     "text": "Deadline: January 4",
+     "url": "https://www.davidson.edu/admission-and-financial-aid/apply/early-decision"
+    }
+   ],
+   "note": "ED page gives ED II Deadline: January 4 (year not printed); CDS 2025-26 lists 1/5. RD date and CSS code not captured."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED (alternative form exists if family contribution is under $5,000 per year)",
+   "quotes": [
+    {
+     "text": "If your family's financial contribution for your education will be less than $5,000 per year, you will have access to an alternative form on your Davidson admission portal.",
+     "url": "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/international-students"
+    }
+   ]
+  },
+  "sources_checked": [
+   "https://www.davidson.edu/media/9718/download",
+   "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/international-students",
+   "https://www.davidson.edu/admission-and-financial-aid/admission-process-help/frequently-asked-questions/international-admission-aid-faqs",
+   "https://davidson.edu/admission-and-financial-aid/financial-aid/policies-resources",
+   "https://www.davidson.edu/admission-and-financial-aid/apply/early-decision",
+   "https://www.davidson.edu/admission-and-financial-aid/admission-aid-timeline",
+   "https://www.davidson.edu/admission-and-financial-aid/apply/international-applicants",
+   "https://www.davidson.edu/offices-and-services/institutional-effectiveness/common-data-set"
+  ],
+  "flags": [
+   "Family contribution under $5,000/yr is explicitly accommodated with an alternative aid form (applicant's $4,000 case).",
+   "ED II date: website January 4 vs CDS 1/5.",
+   "Intl admit rate 85/3574 = 2.4% vs overall 12.6%."
+  ]
+ },
+ {
+  "name": "Macalester College",
+  "unitid": 173902,
+  "state": "MN",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.macalester.edu/institutional-research/wp-content/uploads/sites/515/CDS_2025-2026_Macalester-College_completed-1.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Linked from the Macalester IR institutional data page. C21 text still says 'For the Fall 2024 entering class'. H6 checkboxes are not legible in the text extraction."
+  },
+  "c1": {
+   "total_applied": 8819,
+   "total_admitted": 2481,
+   "total_applied_parts": [
+    4067,
+    4738,
+    14
+   ],
+   "total_admitted_parts": [
+    995,
+    1478,
+    8
+   ],
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "note": "Residency table is empty in the CDS. Totals are men+women+unknown.",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.2813
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 479,
+   "ed_admits": 201,
+   "note": "ED I closes 11/1 (notified 12/7); other ED plan closes 1/1 (notified 1/25). EA closes 11/1. Counts combine ED I + ED II.",
+   "ed_admit_rate": 0.4196
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 287,
+   "avg_award": 59839,
+   "total_aid": 17173928,
+   "h7_forms": [
+    "CSS Profile",
+    "Other: CSS Profile or ISAFA"
+   ],
+   "note": "H6 boxes not legible in text; need-based and merit availability taken from Macalester's international aid pages (all awards are need-based; a merit scholarship for internationals exists per search of the site)."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 70632,
+   "fees": 230,
+   "room_board": 16476,
+   "note": "CDS comprehensive figure 87,338 also shown; tuition includes required course materials.",
+   "coa": 87338,
+   "gap": 27499
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Financial need also plays a role in admission decisions. This is necessary in order for Macalester to make sure our financial aid budget meets our promise of meeting 100% of demonstrated need for every student we admit.",
+     "url": "https://www.macalester.edu/admissions/international/faq/"
+    },
+    {
+     "text": "International students with the highest levels of financial need (contributions of less than $40,000 USD) face the greatest levels of competition in the selection process.",
+     "url": "https://www.macalester.edu/admissions/international/faq/"
+    }
+   ],
+   "note": "Need is a factor in admission for internationals; aid-seekers must submit CSS Profile or ISAFA with the application."
+  },
+  "round_guidance": {
+   "applies_to": "aided internationals",
+   "category": "ED_SMALL_EDGE_FOR_AIDED_INTL",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED (unspecified)"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "In recent years, Macalester has given extra consideration to international students needing significant financial aid who apply in an Early Decision round. While competition for admission remains quite high, Early Decision can provide a small edge.",
+     "url": "https://www.macalester.edu/admissions/international/faq/"
+    }
+   ],
+   "summary": "User note confirmed: Macalester's international FAQ says it has given extra consideration to internationals needing significant aid who apply ED, a small edge. It says 'an Early Decision round' without naming ED I or ED II."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1, 2026",
+   "ed2": "January 1, 2027",
+   "ea": "November 1, 2026",
+   "rd": "January 15, 2027",
+   "aid_deadline_ed2": "January 8, 2027",
+   "aid_forms": [
+    "CSS Profile or International Student Application for Financial Assistance (ISAFA)",
+    "Financial Obligations Agreement (if not applying for aid)"
+   ],
+   "css_code": "6390",
+   "quotes": [
+    {
+     "text": "January 8 (Early Decision II)",
+     "url": "https://www.macalester.edu/financial-aid/apply/international/"
+    },
+    {
+     "text": "Early Decision II January 1",
+     "url": "https://www.macalester.edu/admissions/international/first-year/"
+    }
+   ],
+   "note": "Aid page: Nov 9 (ED I and EA), Jan 8 (ED II), Jan 22 (RD). CSS code 6390 from the domestic prospective-aid page."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED (highest-need internationals, contributions under $40,000 USD, face greatest competition)",
+   "quotes": [
+    {
+     "text": "International students with the highest levels of financial need (contributions of less than $40,000 USD) face the greatest levels of competition in the selection process.",
+     "url": "https://www.macalester.edu/admissions/international/faq/"
+    }
+   ]
+  },
+  "sources_checked": [
+   "https://www.macalester.edu/institutional-research/wp-content/uploads/sites/515/CDS_2025-2026_Macalester-College_completed-1.pdf",
+   "https://www.macalester.edu/admissions/international/faq/",
+   "https://www.macalester.edu/financial-aid/apply/international/",
+   "https://www.macalester.edu/admissions/international/first-year/",
+   "https://www.macalester.edu/financial-aid/apply/prospective/",
+   "https://www.macalester.edu/admissions/financial-aid/",
+   "https://www.macalester.edu/admissions/international/",
+   "https://www.macalester.edu/institutional-research/institutionaldata/"
+  ],
+  "flags": [
+   "User note verified: ED 'small edge' for internationals needing significant aid.",
+   "Family contributions under $40,000 are the most competitive band, which includes the applicant's range.",
+   "CDS international residency rows are blank."
+  ]
+ },
+ {
+  "name": "Bard College",
+  "unitid": 189088,
+  "state": "NY",
+  "cds": {
+   "year": "2022-23",
+   "url": "https://docs.google.com/spreadsheets/d/1rWhCTutQYJNzo0CP2lElP2vScNihAtJt/export?format=xlsx",
+   "status": "PARTIAL",
+   "section_urls": [],
+   "note": "Newest Bard CDS posted is 2022-23 (Fall 2022 data; Google Sheet linked from bard.edu/about/disclosures, fetched via the sheet's xlsx export). The IR common-data-set page lists only 2011-16 PDFs; no 2023-24, 2024-25 or 2025-26 file found. G1 prompt in this file says FULL 2023-2024 academic year."
+  },
+  "c1": {
+   "total_applied": 6482,
+   "total_admitted": 2987,
+   "total_applied_parts": [
+    2078,
+    4404
+   ],
+   "total_admitted_parts": [
+    853,
+    2134
+   ],
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "note": "No total row and no residency table in this file; totals are men+women. Data is Fall 2022.",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.4608
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 57,
+   "ed_admits": 32,
+   "note": "Fall 2022 entering class, so old. CDS lists both ED closing dates as 11/1 (the 'other plan' date appears to be a copy); website now has ED I (Nov 1) and ED II (Jan 15 intl). EA also offered.",
+   "ed_admit_rate": 0.5614
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 211,
+   "avg_award": 58322,
+   "total_aid": 12306053,
+   "h7_forms": [
+    "Other: Bard International Student Financial Aid Application"
+   ],
+   "note": "Fall 2022-era data; only the need-based box is ticked in H6."
+  },
+  "g1": {
+   "year_of_costs": "2023-24",
+   "tuition": 62790,
+   "fees": 822,
+   "room_board": 19930,
+   "note": "First-year room and board 19,930 (undergraduates 18,040). Costs are two cycles old; the current Bard cost of attendance was not read from a current CDS.",
+   "coa": 83542,
+   "gap": 25220
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "PARTIAL",
+   "quotes": [
+    {
+     "text": "It is Bard’s policy not to offer admission to any international student who is unable to demonstrate sufficient funding.",
+     "url": "https://www.bard.edu/sfs/international"
+    },
+    {
+     "text": "Bard guarantees to meet full demonstrated financial need for all students admitted via the Early Decision I, the Immediate Decision Plan or the Early Action application rounds, regardless of citizenship.",
+     "url": "https://www.bard.edu/sfs/international"
+    },
+    {
+     "text": "Bard does not guarantee to meet full demonstrated need for students admitted via the ED II or Regular Decision rounds.",
+     "url": "https://www.bard.edu/sfs/international"
+    }
+   ],
+   "note": "Bard says its aid budget is limited and typically expects internationals to contribute at least $30,000 per year. International packages generally do not go beyond full tuition."
+  },
+  "round_guidance": {
+   "applies_to": "all applicants",
+   "category": "AID_GUARANTEE_ONLY_IN_CERTAIN_ROUNDS",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "Immediate Decision Plan",
+    "EA"
+   ],
+   "ed2_specific": true,
+   "quotes": [
+    {
+     "text": "Bard guarantees to meet full demonstrated financial need for all students admitted via the Early Decision I, the Immediate Decision Plan or the Early Action application rounds, regardless of citizenship.",
+     "url": "https://www.bard.edu/sfs/international"
+    },
+    {
+     "text": "Bard does not guarantee to meet full demonstrated need for students admitted via the ED II or Regular Decision rounds.",
+     "url": "https://www.bard.edu/sfs/international"
+    }
+   ],
+   "summary": "User note confirmed: full need is guaranteed only for ED I, the Immediate Decision Plan and EA; ED II and RD have no guarantee. ED II is therefore a risky round for an aid-dependent applicant (binding, no full-need promise). ED I (Nov 1, 2026) has already passed."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1",
+   "ed2": "January 15 (international page); January 1 on aid page for international regular decision",
+   "ea": "November 1",
+   "rd": "January 15 (international page)",
+   "aid_deadline_ed2": "January 15 (BISFAA, international)",
+   "aid_forms": [
+    "Bard International Student Financial Aid Application (BISFAA)"
+   ],
+   "css_code": "NOT USED FOR INTERNATIONALS",
+   "quotes": [
+    {
+     "text": "For international students applying Early Decision II and Regular Decision Jan. 15 Applications Due",
+     "url": "https://www.bard.edu/admission/international"
+    }
+   ],
+   "note": "sfs/international says BISFAA by 'November 1 for early applicants, and January 1 for Regular Decision applicants' while the admission pages say Jan. 15; sources disagree."
+  },
+  "min_family_contribution": {
+   "amount": "at least $30,000 per year (typical expectation)",
+   "quotes": [
+    {
+     "text": "Bard typically expects that international students contribute at least $30,000 per year towards the total of their educational expenses",
+     "url": "https://www.bard.edu/sfs/international"
+    }
+   ]
+  },
+  "sources_checked": [
+   "https://docs.google.com/spreadsheets/d/1rWhCTutQYJNzo0CP2lElP2vScNihAtJt/export?format=xlsx",
+   "https://www.bard.edu/sfs/international",
+   "https://www.bard.edu/admission/international",
+   "https://www.bard.edu/sfs/prospective/dates-deadlines",
+   "https://www.bard.edu/admission/applying/first-year/",
+   "https://www.bard.edu/institutionalresearch/common-data-set/",
+   "https://www.bard.edu/about/disclosures/"
+  ],
+  "flags": [
+   "Bard typically expects at least $30,000/yr from internationals: above the applicant's $4,000 to $25,000 budget.",
+   "CDS is 2022-23 only; no current CDS posted.",
+   "BISFAA / ED II / RD date mismatch (Jan 1 vs Jan 15)."
+  ]
+ },
+ {
+  "name": "Whitman College",
+  "unitid": 237057,
+  "state": "WA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.whitman.edu/documents/offices/institutional-research/2026/CDS-2025-26-Whitman-College-Final-V2.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Linked from whitman.edu/institutional-research/common-data-set as 'Common Data Set 2025-26' (the link's /institutional-research/documents/ path 404s; the /documents/offices/... path works). G1 left blank: page 19 of the CDS has a box ticked saying 2026-27 costs are not available yet and will be available 1-Mar."
+  },
+  "c1": {
+   "total_applied": 6950,
+   "total_admitted": 2791,
+   "intl_applied": 3265,
+   "intl_admitted": 253,
+   "intl_enrolled": 40,
+   "note": "Totals from residency table; equal men+women+unknown (3136+3799+15 applied; 987+1792+12 admitted).",
+   "intl_admit_rate": 0.0775,
+   "overall_admit_rate": 0.4016
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "BLANK IN CDS",
+   "ea_restrictive": "BLANK IN CDS",
+   "ed_applicants": 542,
+   "ed_admits": 114,
+   "note": "ED I closes 11/15 (notified mid December); other ED plan closes 1/10 (notified mid February). Counts combine ED I + ED II. EA fields blank in CDS although the website lists Early Action Dec 1.",
+   "ed_admit_rate": 0.2103
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 201,
+   "avg_award": 51730,
+   "total_aid": 10397671,
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
+   "note": "Counts need-based or non-need-based aid."
+  },
+  "g1": {
+   "year_of_costs": "NOT REPORTED",
+   "tuition": "BLANK IN CDS",
+   "fees": "BLANK IN CDS",
+   "room_board": "BLANK IN CDS",
+   "note": "CDS G1 table is empty: the school ticked that 2026-27 costs are not yet available (to be published 1-Mar). coa and gap not computed."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Whitman is highly need-aware for international students.",
+     "url": "https://www.whitman.edu/admission-and-aid/financial-aid-and-costs/international-and-daca-students"
+    },
+    {
+     "text": "Whitman College meets 100% of demonstrated need for international students from outside the U.S.",
+     "url": "https://www.whitman.edu/admission-and-aid/financial-aid-and-costs/international-and-daca-students"
+    }
+   ],
+   "note": "Fewer than 2% of internationals who need full support and have no outside funding are offered admission."
+  },
+  "round_guidance": {
+   "applies_to": "aided internationals",
+   "category": "RECOMMENDS_RD",
+   "recommends_rd_over_ed2": true,
+   "rounds_covered": [
+    "ED (unspecified)"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "International students seeking financial aid are encouraged to apply for Regular Decision.",
+     "url": "https://www.whitman.edu/admission-and-aid/financial-aid-and-costs/international-and-daca-students"
+    },
+    {
+     "text": "it is possible that your application will be deferred to Regular Decision for consideration with the entire international applicant pool.",
+     "url": "https://www.whitman.edu/admission-and-aid/applying-to-whitman/early-decision"
+    }
+   ],
+   "summary": "User note confirmed: Whitman tells aid-seeking internationals to apply Regular Decision and warns that ED applications may be deferred to RD to be read with the whole international pool. ED I/ED II are not distinguished."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15",
+   "ed2": "January 5",
+   "ea": "December 1",
+   "rd": "January 15",
+   "aid_deadline_ed2": "January 5 (all application materials and financial aid forms due with the ED II application)",
+   "aid_forms": [
+    "Whitman International Student Financial Aid Application (WISFAA)"
+   ],
+   "css_code": "NOT USED FOR INTERNATIONALS",
+   "quotes": [
+    {
+     "text": "We offer two Early Decision application dates: Nov. 15 (Early Decision I) and Jan. 5 (Early Decision II).",
+     "url": "https://www.whitman.edu/admission-and-aid/applying-to-whitman/early-decision"
+    }
+   ],
+   "note": "CDS lists the other ED plan as closing 1/10; the website says Jan. 5."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.whitman.edu/documents/offices/institutional-research/2026/CDS-2025-26-Whitman-College-Final-V2.pdf",
+   "https://www.whitman.edu/admission-and-aid/financial-aid-and-costs/international-and-daca-students",
+   "https://www.whitman.edu/admission-and-aid/applying-to-whitman/international-students/financial-aid",
+   "https://www.whitman.edu/admission-and-aid/applying-to-whitman/early-decision",
+   "https://www.whitman.edu/institutional-research/common-data-set"
+  ],
+  "flags": [
+   "User note verified: Whitman encourages aid-seeking internationals to apply RD; ED may be deferred.",
+   "Fewer than 2% of aid-needing internationals without outside funding are admitted.",
+   "ED II date: website Jan 5 vs CDS 1/10.",
+   "CDS G1 costs blank (2026-27 not yet available)."
+  ]
+ },
+ {
+  "name": "Grinnell College",
+  "unitid": 153384,
+  "state": "IA",
+  "cds": {
+   "year": "2024-25",
+   "url": "https://www.grinnell.edu/doc/grinnell-college-common-data-set-2024-2025",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Newest public CDS on Grinnell's IR page is 2024-25 (it redirects to /sites/default/files/docs/2025-03/Grinnell-2024-2025-Common-Data-Set.pdf). The page says recent CDS files go to external requesters on request; 2025-26 was not posted and guessed URLs return 404."
+  },
+  "c1": {
+   "total_applied": 9758,
+   "total_admitted": 1416,
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "note": "International residency rows C126-C128 are empty.",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.1451
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 828,
+   "ed_admits": 283,
+   "note": "ED I closes 5-Nov (notified 15-Dec); other ED plan closes 5-Jan (notified 31-Jan) per CDS 2024-25. Counts combine ED I + ED II.",
+   "ed_admit_rate": 0.3418
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 243,
+   "avg_award": 56853,
+   "total_aid": 13815175,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": "Fall 2024-era CDS. H6 ticks only the need-based box; counts cover need-based or non-need-based aid."
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 71788,
+   "fees": 558,
+   "room_board": 17348,
+   "note": "The G1 prompt in this CDS says FULL 2025-2026 academic year (one year older than the 2026-27 costs in newer CDS files). Comprehensive fee also listed: 89,694.",
+   "coa": 89694,
+   "gap": 32841
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Most schools in the United States use what we call a need-aware international admission policy — this means that in addition to evaluating your academic and extracurricular credentials, we’ll also look at how much financial aid you will need.",
+     "url": "https://www.grinnell.edu/admission/apply/tips/intl-aid"
+    },
+    {
+     "text": "We are committed to meeting the full demonstrated financial need of all admitted students without the use of loans.",
+     "url": "https://www.grinnell.edu/admission/apply/first-year/early-decision"
+    }
+   ],
+   "note": "International admissions page hedges: 'We want to meet your full need, in most cases'. 'Typically, the more aid you require, the more competitive admission becomes.'"
+  },
+  "round_guidance": {
+   "applies_to": "all applicants",
+   "category": "AID_SAME_ALL_ROUNDS",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "the aid package you receive under Early Decision at Grinnell is the same as you would receive if admitted under the Regular Decision plan.",
+     "url": "https://www.grinnell.edu/admission/apply/first-year/early-decision"
+    },
+    {
+     "text": "Students who apply Early Decision are eligible for the same need-based financial aid as students who apply Regular Decision.",
+     "url": "https://www.grinnell.edu/admission/apply/first-year/early-decision"
+    }
+   ],
+   "summary": "User note confirmed: Grinnell says an ED aid package equals the RD package. These lines are general (not intl-specific), and the international page says internationals needing more aid face more competition in admission in any round. Admission rate is higher in ED (33% combined)."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15",
+   "ed2": "January 5",
+   "ea": "None",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "January 5",
+   "aid_forms": [
+    "CSS Profile"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision I candidates must submit their financial aid forms by Nov. 15. Early Decision II candidates must submit their financial aid forms by Jan. 5.",
+     "url": "https://www.grinnell.edu/admission/apply/first-year/early-decision"
+    }
+   ],
+   "note": "Page header reads 'Early Decision Deadlines, 2026–27', the application cycle in progress now (apply fall 2026, enter fall 2027). The CDS lists the ED II closing date as 5-Jan."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.grinnell.edu/doc/grinnell-college-common-data-set-2024-2025",
+   "https://www.grinnell.edu/admission/apply/first-year/early-decision",
+   "https://www.grinnell.edu/admission/apply/tips/intl-aid",
+   "https://www.grinnell.edu/about/offices-services/institutional-research/common-data-set"
+  ],
+  "flags": [
+   "User note verified: aid is the same in ED and RD.",
+   "International admissions page: more aid needed means more competitive admission (need-aware).",
+   "CDS is 2024-25; 2025-26 not publicly posted."
+  ]
  }
 ]
