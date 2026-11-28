@@ -1196,5 +1196,127 @@
    "No CDS",
    "No ED II; Minerva's binding round (EA, Nov 1) has passed"
   ]
+ },
+ {
+  "name": "Sarah Lawrence College",
+  "unitid": 195304,
+  "state": "NY",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://assets.sarahlawrence.io/pdf/cds-2025-26.final.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Full PDF linked from the CDS page."
+  },
+  "c1": {
+   "total_applied": 4085,
+   "total_admitted": 2694,
+   "intl_applied": 668,
+   "intl_admitted": 241,
+   "intl_enrolled": 32,
+   "intl_admit_rate": 0.3608,
+   "overall_admit_rate": 0.6595,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 117,
+   "ed_admits": 58,
+   "ed_admit_rate": 0.4957,
+   "note": "ED I closing 11/1, other ED closing 1/15. Counts combine both rounds."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 69,
+   "avg_award": 50153,
+   "total_aid": 3460570,
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
+   "note": "Extracted text places the average and total on either side of a page break; 69 x $50,153 = $3,460,557, consistent."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 73088,
+   "fees": 612,
+   "room_board": 20316,
+   "coa": 94016,
+   "gap": 43863,
+   "note": "First-year column."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Sarah Lawrence College offers a combination of merit and need-based scholarships to international citizens.",
+     "url": "https://www.sarahlawrence.edu/financial-aid/undergraduate/international-applicants.html"
+    },
+    {
+     "text": "These funds are highly competitive",
+     "url": "https://www.sarahlawrence.edu/financial-aid/undergraduate/international-applicants.html"
+    }
+   ],
+   "note": "No need-blind/need-aware wording or full-need promise found. The international admission page says citizenship matters at the aid stage only, which hints at need-blind but is not a statement of policy."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II",
+    "EA"
+   ],
+   "ed2_specific": false,
+   "applies_to": "all aid applicants",
+   "quotes": [
+    {
+     "text": "All financial aid awarded during the Early Action and Early Decision application rounds process is based on an estimated cost of attendance, and therefore, subject to revision.",
+     "url": "https://www.sarahlawrence.edu/financial-aid/undergraduate/deadlines.html"
+    }
+   ],
+   "summary": "No statement favoring any round for aided internationals. Aid for early rounds is provisional, based on an estimated cost of attendance."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "November 1",
+   "ed2": "January 15",
+   "ea": "November 1",
+   "rd": "January 15",
+   "aid_deadline_ed2": "Within 10 days of the January 15 application deadline",
+   "aid_forms": [
+    "Sarah Lawrence International Student Financial Aid Application"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision II ... January 15",
+     "url": "https://www.sarahlawrence.edu/financial-aid/undergraduate/international-applicants.html"
+    },
+    {
+     "text": "as long as they are received within 10 days of the application deadline there will be no impact on your application for admission and/or financial aid",
+     "url": "https://www.sarahlawrence.edu/financial-aid/undergraduate/international-applicants.html"
+    }
+   ],
+   "note": "Page shows 2026-27 cost of attendance; no explicit entry year on the deadline table. CDS H7 lists only the school's own aid form (no CSS Profile)."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://assets.sarahlawrence.io/pdf/cds-2025-26.final.pdf",
+   "https://www.sarahlawrence.edu/about/data-reporting/cds.html",
+   "https://www.sarahlawrence.edu/financial-aid/undergraduate/international-applicants.html",
+   "https://www.sarahlawrence.edu/financial-aid/undergraduate/deadlines.html",
+   "https://www.sarahlawrence.edu/admission/apply/international/apply.html"
+  ],
+  "flags": [
+   "Need-aware/need-blind status not stated on pages read"
+  ]
  }
 ]

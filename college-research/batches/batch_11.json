@@ -695,5 +695,139 @@
   "flags": [
    "juniata.edu blocks automated fetching (403); needs manual check."
   ]
+ },
+ {
+  "name": "Loyola University Maryland",
+  "unitid": 163046,
+  "state": "MD",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.loyola.edu/_media/department/institutional-research/documents/cds/CDS_2025-2026-PDF_FINAL_20260715.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "C21 header says 'Fall 2024 entering class' for the ED counts (157 / 62); school began ED in the Fall 2024 cycle, so these look like first-year ED counts, as printed."
+  },
+  "c1": {
+   "total_applied": 11850,
+   "total_admitted": 8278,
+   "total_applied_parts": [
+    4395,
+    7450,
+    5
+   ],
+   "total_admitted_parts": [
+    3170,
+    5105,
+    3
+   ],
+   "intl_applied": 1143,
+   "intl_admitted": 308,
+   "intl_enrolled": 35,
+   "intl_admit_rate": 0.2695,
+   "overall_admit_rate": 0.6986,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 157,
+   "ed_admits": 62,
+   "ed_admit_rate": 0.3949,
+   "note": "ED counts combine ED I + ED II (other ED closing date 1/15); EA closes 11/15, nonrestrictive."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 79,
+   "avg_award": 54967,
+   "total_aid": 4342376,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": ""
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 61810,
+   "fees": 0,
+   "room_board": 19630,
+   "coa": 81440,
+   "gap": 26473,
+   "note": "Required fees $0 in CDS."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "PARTIAL",
+   "quotes": [
+    {
+     "text": "However, a need-aware approach is used for a small group of applicants, including Early Decision applicants, international students, and students on the waitlist.",
+     "url": "https://www.loyola.edu/department/financial-aid/undergraduate/faqs/general.html"
+    }
+   ],
+   "note": "100% of demonstrated need (toward direct costs) is promised only for ED I / ED II admits, starting with Fall 2027 entrants; no such promise found for RD."
+  },
+  "round_guidance": {
+   "category": "AID_GUARANTEE_ONLY_IN_CERTAIN_ROUNDS",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II"
+   ],
+   "ed2_specific": true,
+   "applies_to": "all internationals",
+   "quotes": [
+    {
+     "text": "Beginning with students entering Loyola in Fall 2027, Loyola will meet 100% of demonstrated financial need for students admitted through Early Decision I or Early Decision II who submit the FAFSA (or CSS Profile for international students) and all required financial aid materials by the published deadlines.",
+     "url": "https://www.loyola.edu/admission/undergraduate/application-process/first-year/early-decision/"
+    },
+    {
+     "text": "Regardless of demonstrated financial need, every student admitted through Early Decision I or Early Decision II will receive at least $40,000 annually in scholarships and grants.",
+     "url": "https://www.loyola.edu/admission/undergraduate/application-process/first-year/early-decision/"
+    }
+   ],
+   "summary": "Full-need (toward direct costs) commitment plus a $40,000/yr scholarship floor applies to ED I and ED II admits, explicitly including international CSS Profile filers; it is a feature of ED only. ED and international applicants are also reviewed need-aware."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "December 1",
+   "ed2": "January 15",
+   "ea": "November 15",
+   "rd": "January 15",
+   "aid_deadline_ed2": "January 15",
+   "aid_forms": [
+    "CSS Profile (international)"
+   ],
+   "css_code": "5370",
+   "quotes": [
+    {
+     "text": "Application deadline: January 15",
+     "url": "https://www.loyola.edu/admission/undergraduate/application-process/first-year/early-decision/"
+    },
+    {
+     "text": "Financial aid application* and materials: January 15",
+     "url": "https://www.loyola.edu/admission/undergraduate/application-process/first-year/early-decision/"
+    },
+    {
+     "text": "Loyola’s CSS code is 5370.",
+     "url": "https://www.loyola.edu/department/financial-aid/undergraduate/faqs/general.html"
+    }
+   ],
+   "note": "Search snippets mentioned a Nov 15 ED I date on some pages, but the live ED and international pages read December 1; the CDS (earlier cycle) shows 11/15."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.loyola.edu/_media/department/institutional-research/documents/cds/CDS_2025-2026-PDF_FINAL_20260715.pdf",
+   "https://www.loyola.edu/admission/undergraduate/application-process/international/first-year/",
+   "https://www.loyola.edu/admission/undergraduate/application-process/first-year/early-decision/",
+   "https://www.loyola.edu/department/financial-aid/undergraduate/faqs/general.html"
+  ],
+  "flags": [
+   "ED page: 100% of need met toward direct costs only; ED I applicants may be deferred to RD."
+  ]
  }
 ]

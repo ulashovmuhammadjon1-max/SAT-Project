@@ -590,5 +590,47 @@
    }
   ],
   "notes": "AID_SAME_ALL_ROUNDS and recommends_rd_over_ed2=false confirmed: 'WashU will meet 100% of demonstrated financial need for all admitted undergraduate students, regardless of your chosen decision plan' is live on the international applicants page, in a paragraph that encourages first-choice applicants to use ED I or ED II. The merit-scholarship advice (apply RD if attendance depends on a merit scholarship) is real but about merit, not need aid. Need-aware for internationals confirmed on the need-blind policy page. CDS 2025-26 rows correct: International column 7,830/575/275; ED 4,934/1,333 (ED II closes Jan 4); H6 30/$71,003/$2,130,097, so only about 30 aided nonresident undergraduates; G1 71,310/1,412/24,272."
+ },
+ {
+  "unitid": 168148,
+  "name": "Tufts University",
+  "picked_because": "round statement: AID_SAME_ALL_ROUNDS",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote + category",
+   "deadlines"
+  ],
+  "corrections": [
+   {
+    "path": "round_guidance.rounds_covered",
+    "old": [
+     "ED (unspecified)",
+     "RD"
+    ],
+    "new": [
+     "ED I",
+     "ED II",
+     "RD"
+    ],
+    "evidence": "The FAQ says 'apply to Tufts Early Decision as an international aid applicant'; Tufts' Early Decision Program has two rounds (ED I Nov 2, 2026; ED II Jan 4, 2027) and the answer does not limit it to one."
+   },
+   {
+    "path": "deadlines.rd",
+    "old": "NOT FOUND",
+    "new": "January 4, 2027 (CSS Profile February 1)",
+    "evidence": "First-year page table: 'Regular Decision | January 4, 2027 | By April 1'; aid page table: 'Regular Decision | February 1 | February 1 | February 15'."
+   },
+   {
+    "path": "deadlines.note",
+    "old": "Aid page table gives Jan 15 for both CSS Profile and tax documents (IDOC) for ED II (tax form label says 2025 forms).",
+    "new": "Aid page table columns are FAFSA | CSS Profile | 2025 federal tax forms through IDOC. ED II row: January 15 | January 15 | February 1, so CSS Profile is due Jan 15 and IDOC tax documents Feb 1 (not Jan 15). RD row: February 1 | February 1 | February 15.",
+    "evidence": "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/ deadline table."
+   }
+  ],
+  "notes": "AID_SAME_ALL_ROUNDS (applies_to aided internationals) and recommends_rd_over_ed2=false confirmed: the FAQ answer to 'Can I apply Early Decision and be considered for financial aid as an international student?' is live and says the package is identical to RD; the ED page adds that ED applicants are held to the same standard and deferred ED applicants are released from the binding commitment. No contradicting page found. CDS 2025-26 (font-garbled header, but columns decode as In-state/Out-of-state/International/Unknown/Total): 9260/531/268 international, ED 3344/1071, H6 214/$83,901/$17,954,997, G1 74,862/1,696/20,594 all correct."
  }
 ]
