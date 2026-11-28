@@ -82,10 +82,23 @@ def check_school(r):
     secs = None
     if status in ('FOUND', 'PARTIAL'):
         text = cached_text(uid, cds.get('url', ''), idx)
+        extra = []
+        for su in cds.get('section_urls') or []:
+            t2 = cached_text(uid, su, idx)
+            if t2 is None: errs.append(f'cds.section_urls entry not in evidence cache: {su}')
+            else: extra.append(t2)
+        if text is None and extra:
+            text = ''
         if text is None:
             errs.append(f'CDS url not in evidence cache: {cds.get("url")}')
         else:
-            secs = find_sections(text); secs['_ALL'] = text
+            secs = find_sections(text)
+            for t2 in extra:  # section files: fill any section the main file lacks, or extend it
+                s2 = find_sections(t2)
+                for k, b in s2.items():
+                    if b: secs[k] = (secs.get(k) or '') + '\n' + b
+            text = text + '\n'.join([''] + extra)
+            secs['_ALL'] = text
             if not cds.get('year'): errs.append('cds.year missing')
     else:
         if not cds.get('note'): errs.append('CDS not found but cds.note (why / what was tried) is empty')

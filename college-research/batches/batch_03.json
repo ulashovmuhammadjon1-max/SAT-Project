@@ -1559,5 +1559,150 @@
   "flags": [
    "No ED II. CDS only 2023-24."
   ]
+ },
+ {
+  "name": "California Institute of Technology",
+  "unitid": 110404,
+  "state": "CA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://iro.caltech.edu/documents/35129/Caltech_CDS_2025-26_August_2026.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "PDF has garbled font encoding in places (some words and the year digit); numbers extract fine. IR 'data' page links this file."
+  },
+  "c1": {
+   "total_applied": 11285,
+   "total_admitted": 428,
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.0379,
+   "note": "Residency table is all 0 (blank). Totals are men + women rows (unknown-sex cells empty).",
+   "total_applied_parts": [
+    7772,
+    3513
+   ],
+   "total_admitted_parts": [
+    224,
+    204
+   ]
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "YES",
+   "ed_applicants": "NOT REPORTED",
+   "ed_admits": "NOT REPORTED",
+   "ed_admit_rate": null,
+   "note": "No Early Decision. Restrictive Early Action, closing 11/1, notification 12/15."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 59,
+   "avg_award": 85696,
+   "total_aid": 5056044,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": "All nonresident undergrads."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 68574,
+   "fees": 3255,
+   "room_board": 21996,
+   "coa": 93825,
+   "gap": 8129,
+   "note": "First-year fees $3,255 (undergraduates column $2,655)."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "We are need-aware for international students because the total amount of financial aid funds for international students is limited.",
+     "url": "https://www.admissions.caltech.edu/afford"
+    },
+    {
+     "text": "Caltech is committed to meeting the full demonstrated financial need of all admitted students.",
+     "url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants"
+    }
+   ],
+   "note": "Aid package includes grants, scholarships, work-study AND loans. Strict rule: internationals must apply for aid at admission; not offered aid in year 1 means no aid ever (no appeal), and international transfer/3-2 applicants get no aid."
+  },
+  "round_guidance": {
+   "category": "AID_SAME_ALL_ROUNDS",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "REA",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "You may apply either Restrictive Early Action or Regular Decision.",
+     "url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants"
+    },
+    {
+     "text": "Other than financial need consideration for international students, the application and review processes are the same for all applicants",
+     "url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants"
+    }
+   ],
+   "summary": "Caltech has no ED at all. Aided internationals may use Restrictive Early Action (Nov 1) or Regular Decision (Jan 4) and need is a factor in admission either way. No round advantage stated; cannot serve as an ED II school."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "November 1, 2026 (Restrictive Early Action)",
+   "rd": "January 4, 2027",
+   "aid_deadline_ed2": "None",
+   "aid_forms": [
+    "CSS Profile",
+    "Parents' national tax return / non-filer statement",
+    "Caltech Scholarship Data Form & Addendum"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Restrictive Early Action deadline",
+     "url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants"
+    },
+    {
+     "text": "November 1, 2026",
+     "url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants"
+    },
+    {
+     "text": "Regular Decision deadline",
+     "url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants"
+    },
+    {
+     "text": "January 4, 2027",
+     "url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants"
+    }
+   ],
+   "note": "The financial aid office page for fall 2027 lists a priority deadline of December 15, 2026 and a CSS Profile deadline (layout ambiguous: November 15 / December 15, 2026). The older Statement of Intent PDF gives CSS Profile due Feb 1 and tax return/data form July 15 - treat the aid-office page as current."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://iro.caltech.edu/documents/35129/Caltech_CDS_2025-26_August_2026.pdf",
+   "https://iro.caltech.edu/data",
+   "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants",
+   "https://www.admissions.caltech.edu/afford",
+   "https://www.finaid.caltech.edu/applying/how/newinternationalrea",
+   "https://www.admissions.caltech.edu/documents/6959/International_Financial_Aid_Statement_of_Intent.pdf"
+  ],
+  "flags": [
+   "Caltech has no ED/ED II (restrictive EA + RD only).",
+   "Aid packages include loans."
+  ]
  }
 ]

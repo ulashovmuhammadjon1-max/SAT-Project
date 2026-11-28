@@ -46,7 +46,8 @@ Do **not** use WebFetch for quotes or numbers: its output is a summary, not the 
 2. Run `tools/cds.py`. Confirm the year from the header.
 3. If the CDS is a Tableau/Box/Google viewer or a JavaScript page: try `--browser`; look for a direct download link on the IR
    page; try the Wayback Machine (`https://web.archive.org/web/2026/<pdf url>`); try a section-by-section HTML CDS (some
-   schools publish C, G, H as separate pages or PDFs: fetch each one and cite each URL in `cds.section_urls`). If it is
+   schools publish C, G, H as separate pages or PDFs: fetch each one and list each URL in `cds.section_urls`; the checker
+   reads `cds.url` plus every section URL, so record the numbers in the normal fields). If it is
    still unreadable, use the newest year you *can* read and say so in `cds.note`. If nothing is readable, `status:"UNREADABLE"`.
 4. Record:
    * **C1**: total first-year applied / admitted; the **International** column of the residency table (applied, admitted,

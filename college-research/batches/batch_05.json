@@ -1,0 +1,144 @@
+[
+ {
+  "name": "Barnard College",
+  "unitid": 189097,
+  "state": "NY",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://barnard.edu/sites/default/files/2026-10/Barnard_CDS_2025-2026II.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Posted on barnard.edu IR page (file path dated 2026-10)."
+  },
+  "c1": {
+   "total_applied": 10426,
+   "total_admitted": 1048,
+   "total_applied_parts": [
+    0,
+    10426,
+    0
+   ],
+   "total_admitted_parts": [
+    0,
+    1048,
+    0
+   ],
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.1005,
+   "note": "Residency table left blank. Barnard is women's college so men rows are 0."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 1437,
+   "ed_admits": 476,
+   "ed_admit_rate": 0.3313,
+   "note": "CDS gives ED counts for the Fall 2024 entering class; only one ED closing date (Nov 1) listed, other ED date blank. Barnard website lists ED (Nov 1) and RD (Jan 1) only; no ED II."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 31,
+   "avg_award": 80574,
+   "total_aid": 2497802,
+   "h7_forms": [
+    "CSS Profile",
+    "Documentation of Foreign Income Translated to Dollars"
+   ],
+   "note": "Nonresident undergrads."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 73120,
+   "fees": 2472,
+   "room_board": 23258,
+   "coa": 98850,
+   "gap": 18276,
+   "note": "Direct costs only (no books/travel/personal)."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Barnard will meet 100% of the financial need of admitted students. For those students seeking financial aid, we are need-blind for U.S. citizens and permanent residents. We are need-aware for non-U.S. citizens and non-permanent residents.",
+     "url": "https://barnard.edu/admissions/internationalstudents"
+    },
+    {
+     "text": "Barnard College is able to award a small number of need-based scholarships for international students in each first-year entering class.",
+     "url": "https://barnard.edu/finaid/apply-for-aid"
+    }
+   ],
+   "note": "Only a small number of international scholarships; the CDS shows 31 aided nonresidents."
+  },
+  "round_guidance": {
+   "category": "AID_SAME_ALL_ROUNDS",
+   "applies_to": "all aid applicants",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "Students who apply for aid and are eligible for need-based institutional financial aid receive the same financial aid award regardless of whether they apply early or regular decision.",
+     "url": "https://barnard.edu/finaid/FAQs"
+    },
+    {
+     "text": "if financial aid is a concern and you would like the opportunity to compare financial aid packages with other schools, it may be advisable to apply Regular Decision.",
+     "url": "https://barnard.edu/finaid/FAQs"
+    }
+   ],
+   "summary": "Aid methodology is the same in ED and RD; general advice that those wanting to compare offers may prefer RD. Not specific to internationals. Barnard has no ED II (ED Nov 1, RD Jan 1)."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1, 2026",
+   "ed2": "NONE",
+   "ea": "None",
+   "rd": "January 1, 2027",
+   "aid_deadline_ed2": "NOT APPLICABLE",
+   "aid_forms": [
+    "CSS Profile",
+    "FAFSA (US only)",
+    "Documentation of Foreign Income Translated to Dollars"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Deadline: November 1, 2026",
+     "url": "https://barnard.edu/admissions/application-rounds"
+    },
+    {
+     "text": "Deadline: January 1, 2027",
+     "url": "https://barnard.edu/admissions/application-rounds"
+    }
+   ],
+   "note": "Aid deadlines for ED: Nov 1, 2026; RD Jan 15, 2027 (apply-for-aid page)."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://barnard.edu/institutional-effectiveness/common-data-set",
+   "https://barnard.edu/sites/default/files/2026-10/Barnard_CDS_2025-2026II.pdf",
+   "https://barnard.edu/admissions/application-rounds",
+   "https://barnard.edu/finaid/FAQs",
+   "https://barnard.edu/finaid/apply-for-aid",
+   "https://barnard.edu/finaid/general-policies",
+   "https://barnard.edu/admissions/internationalstudents",
+   "https://barnard.edu/admissions/the-application-process"
+  ],
+  "flags": [
+   "Barnard has no ED II; applicant cannot use it as ED II choice",
+   "CDS ED counts are for Fall 2024 entering class"
+  ]
+ }
+]

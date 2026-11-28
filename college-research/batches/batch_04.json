@@ -1654,5 +1654,134 @@
    "International admissions page: more aid needed means more competitive admission (need-aware).",
    "CDS is 2024-25; 2025-26 not publicly posted."
   ]
+ },
+ {
+  "name": "Union College",
+  "unitid": 196866,
+  "state": "NY",
+  "cds": {
+   "year": "2024-25",
+   "url": "https://www.union.edu/sites/default/files/institutional-research/202505/common-data-set-2024-2025-final-website-march-2025.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Union posted a 2025-26 CDS (https://www.union.edu/sites/default/files/institutional-research/202603/25-26common-data-set-pdf-website-wo-tuition_0.pdf) but its PDF text is garbled (font encoding; unreadable by fetch, browser and pdftotext; no OCR available), so the readable 2024-25 CDS is used. The 2025-26 file is titled 'wo tuition'."
+  },
+  "c1": {
+   "total_applied": 8210,
+   "total_admitted": 3606,
+   "intl_applied": 3204,
+   "intl_admitted": 524,
+   "intl_enrolled": 75,
+   "note": "Residency table of CDS 2024-25 (Fall 2024): in-state 1,777; out-of-state 3,229; international 3,204; total 8,210.",
+   "intl_admit_rate": 0.1635,
+   "overall_admit_rate": 0.4392
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 389,
+   "ed_admits": 164,
+   "note": "CDS 2024-25: ED I closes Nov 1 (notified Dec 15); other ED plan Jan 15 (notified Feb 8). EA closes Nov 1; 3107 EA applications, 1650 admitted. ED counts combine ED I + ED II.",
+   "ed_admit_rate": 0.4216
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 206,
+   "avg_award": 57884,
+   "total_aid": 11924198,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": "CDS 2024-25. Counts need-based or non-need-based aid."
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 71226,
+   "fees": 450,
+   "room_board": 17640,
+   "note": "The CDS 2024-25 G1 prompt says FULL 2025-2026 academic year.",
+   "coa": 89316,
+   "gap": 31432
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Admission to Union is need-aware, meaning that a family's ability to contribute toward the cost of education is one factor considered in the admission process.",
+     "url": "https://www.union.edu/admissions/apply/international"
+    },
+    {
+     "text": "Limited financial aid is available to non-U.S. citizens, and therefore, competition for funding is selective.",
+     "url": "https://catalog.union.edu/content.php?catoid=29&navoid=1334"
+    }
+   ],
+   "note": "Union's 'meets demonstrated need' language is written for U.S. applicants (financial aid page: 'The information above applies to U.S. applicants'); no full-need promise for internationals was found."
+  },
+  "round_guidance": {
+   "applies_to": "all internationals",
+   "category": "FAVORS_ED_FOR_AIDED_INTL",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "Preference for admission, scholarships and need-based financial aid is given to international students who apply in one of our binding Early Decision rounds, so international students who know Union is their first choice are strongly encouraged to apply Early Decision.",
+     "url": "https://www.union.edu/admissions/apply/international"
+    }
+   ],
+   "summary": "User note confirmed: Union gives preference in admission, scholarships and need-based aid to internationals who apply in a binding ED round and strongly encourages ED. Statement says 'one of our binding Early Decision rounds' so it covers ED I and ED II without naming ED II."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15",
+   "ed2": "January 15",
+   "ea": "None listed on the first-year page snapshot (CDS 2024-25 shows EA Nov 1)",
+   "rd": "January 15",
+   "aid_deadline_ed2": "January 15",
+   "aid_forms": [
+    "CSS Profile",
+    "Certification of Finances"
+   ],
+   "css_code": "2920",
+   "quotes": [
+    {
+     "text": "ED I applications are due by November 15 and ED II applications are due by January 15.",
+     "url": "https://www.union.edu/admissions/apply/first-year"
+    }
+   ],
+   "note": "Financial aid deadline equals the admissions application deadline (Jan 15 for ED II)."
+  },
+  "min_family_contribution": {
+   "amount": "$7,500 (USD) per year minimum",
+   "quotes": [
+    {
+     "text": "Union expects international applicants to contribute a minimum of $7,500 (USD) per year toward the cost of attendance.",
+     "url": "https://catalog.union.edu/content.php?catoid=29&navoid=1334"
+    }
+   ]
+  },
+  "sources_checked": [
+   "https://www.union.edu/sites/default/files/institutional-research/202505/common-data-set-2024-2025-final-website-march-2025.pdf",
+   "https://www.union.edu/sites/default/files/institutional-research/202603/25-26common-data-set-pdf-website-wo-tuition_0.pdf",
+   "https://www.union.edu/admissions/apply/international",
+   "https://www.union.edu/admissions/apply/first-year",
+   "https://catalog.union.edu/content.php?catoid=29&navoid=1334",
+   "https://union.edu/financial-aid-family-financing/apply-financial-aid/new-students",
+   "https://www.union.edu/admissions/finaid",
+   "https://www.union.edu/sites/default/files/admissions/202607/union-certification-finances0.pdf",
+   "https://www.union.edu/institutional-research/common-data-set-cds"
+  ],
+  "flags": [
+   "User note verified: ED preference for internationals and $7,500/yr minimum family contribution (from the Union academic catalog admissions page).",
+   "Union does not promise full need for internationals; limited aid and competitive funding.",
+   "2025-26 CDS unreadable; 2024-25 used."
+  ]
  }
 ]
