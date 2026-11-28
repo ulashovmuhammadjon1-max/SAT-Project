@@ -1,0 +1,186 @@
+[
+ {
+  "unitid": 130697,
+  "name": "Wesleyan University",
+  "picked_because": "round statement: ED_NO_ADVANTAGE",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote + category",
+   "deadlines",
+   "search for a deferral statement"
+  ],
+  "corrections": [
+   {
+    "path": "round_guidance.rounds_covered",
+    "old": [
+     "ED (unspecified)",
+     "RD"
+    ],
+    "new": [
+     "ED I",
+     "ED II",
+     "RD"
+    ],
+    "evidence": "The quote says 'apply through our Early Decision rounds' (plural); Wesleyan's only ED rounds are ED I (Nov 15) and ED II (Jan 1), so the statement covers both."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "round_guidance.quotes",
+    "text": "While most admission offers made to international students applying for financial aid are through Regular Decision, we will also consider aid-seeking international students through Early Decision.",
+    "url": "https://wesleyan.edu/admission/undergraduate-admission/international/index.html"
+   }
+  ],
+  "notes": "Category ED_NO_ADVANTAGE confirmed, recommends_rd_over_ed2=false confirmed, NOT a CONFLICT. CDS 2025-26 xlsx rows check out (C.125-127 are the Nonresidents column: 5102/249/87; H.604-606 91/96349/8767802; G1 first-year 72438/690/20668; ED 1220/522). I re-fetched the CDS from the cache only (SharePoint download is a one-off browser step), but rows were re-read. The same 'we will also consider aid-seeking international students through Early Decision' sentence is on BOTH current pages (first-year and international). I fetched every Wesleyan URL that web search associates with the 'deferred to RD' wording: international_students/early_decision.html and international_students/applying.html both 404; the old informationfor/cof-instruction.html, afford-aid/process-international.html, informationfor/firstyear.html and applying/admission_types/early_decision_students.html all now redirect to current pages that do not contain it; Wayback returned 502. Search-engine snippets still repeat the old 'may not apply Early Decision ... automatically deferred' text, which is why the applicant heard it, but no live page says it. ED II deadline Jan 1 and ED II aid deadline Jan 1 confirmed on the first-year page table."
+ },
+ {
+  "unitid": 190150,
+  "name": "Columbia University in the City of New York",
+  "picked_because": "round statement: AIDED_INTL_NOT_CONSIDERED_IN_ED",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote + category",
+   "deadlines"
+  ],
+  "notes": "Re-fetched the 2025-26 CC/SEAS CDS: residency table is labelled In-State / Out-of-State / International and 15,380 / 407 / 275 sit in the International column; ED 5,868/819 and only one ED date (no ED II); H6 248 / $92,699 / $22,989,258; G1 first-year column 72,800 / 4,160 / 19,650. Both round quotes are live (apply/international FAQ and early-decision page). The 'may be deferred to Regular Decision' wording is softer than 'not considered', but it is an explicit ED penalty for aided internationals, so the category and recommends_rd_over_ed2=true stand. Moot for ED II anyway: Columbia has no ED II. Deadlines (ED Nov 1 / aid Nov 15; RD Jan 1 / aid Feb 15, 2027) confirmed on the admissions home page."
+ },
+ {
+  "unitid": 217402,
+  "name": "Providence College",
+  "picked_because": "round statement: RECOMMENDS_RD",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote + category",
+   "deadlines",
+   "search for newer CDS"
+  ],
+  "corrections": [
+   {
+    "path": "round_guidance.quotes",
+    "old": "[\"If you want need-based financial aid, don’t apply for Early Decision.\", \"You will receive the same need-based award ...\"]",
+    "new": [
+     {
+      "text": "You will receive the same need-based award at Early Decision you would receive during Early Action or Regular Decision. At Providence, we are committed to providing all applicants with the appropriate financial assistance package regardless of application round.",
+      "url": "https://admission.providence.edu/deadlines/early-decision/"
+     }
+    ],
+    "evidence": "On the live page the sentence 'If you want need-based financial aid, don’t apply for Early Decision.' sits in a 'Myths Debunked' table under the column 'Myth'; the 'Veritas/Truth' column answers it with the same-award sentence. The researcher quoted the myth as if it were advice."
+   },
+   {
+    "path": "round_guidance.rounds_covered",
+    "old": [
+     "ED I",
+     "ED II"
+    ],
+    "new": [
+     "ED I",
+     "ED II",
+     "EA",
+     "RD"
+    ],
+    "evidence": "'regardless of application round'; the page lists Early Decision I and Early Decision II, and names Early Action and Regular Decision in the same sentence."
+   },
+   {
+    "path": "round_guidance.summary",
+    "old": "The ED page tells anyone wanting need-based aid not to apply ED...",
+    "new": "The ED page lists 'If you want need-based financial aid, don't apply for Early Decision' as a MYTH and answers that the need-based award is the same in ED, EA and RD. General statement (all aid applicants); for internationals admission is need-aware and aid is capped at tuition.",
+    "evidence": "Myths Debunked table on https://admission.providence.edu/deadlines/early-decision/"
+   },
+   {
+    "path": "flags",
+    "old": "[... 'Early Decision page says both ... don't apply ... and same award']",
+    "new": [
+     "CDS is a third-party mirror of the 2024-25 file; no 2025-26 CDS found.",
+     "VERIFIER: the 'don't apply for Early Decision' sentence is a debunked myth on the page, not advice; category changed to AID_SAME_ALL_ROUNDS."
+    ],
+    "evidence": "Same page, Myth / Veritas-Truth columns."
+   }
+  ],
+  "category_change": {
+   "from": "RECOMMENDS_RD",
+   "to": "AID_SAME_ALL_ROUNDS",
+   "recommends_rd_over_ed2": false,
+   "why": "The only 'don't apply ED' sentence is labelled a Myth and refuted on the same page: 'You will receive the same need-based award at Early Decision you would receive during Early Action or Regular Decision.' Nothing on the international cost/aid or requirements pages mentions rounds."
+  },
+  "notes": "Major category error: Providence does NOT tell aid applicants to avoid ED; it debunks that as a myth and says the award is the same in every round. It is a general statement (all aid applicants), not international-specific. CDS 2024-25 mirror re-read: residency columns In-State/Out-of-State/International/Unknown give 441/59/19; ED 538/460; H6 83/72,095/5,931,698; G1 genuinely blank. No 2025-26 Providence CDS found. ED II application due Jan 15 confirmed on the deadlines page."
+ },
+ {
+  "unitid": 233374,
+  "name": "University of Richmond",
+  "picked_because": "round statement: AIDED_INTL_NOT_CONSIDERED_IN_ED",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote + category",
+   "deadlines"
+  ],
+  "notes": "Judgement call confirmed: AIDED_INTL_NOT_CONSIDERED_IN_ED with recommends_rd_over_ed2=true, the same treatment as Columbia's 'may be deferred' wording. Both quotes are live on the international page; the deferral sentence is the direct answer to the international FAQ 'If I apply Early Decision, can I receive financial aid?', so it is the specific ED rule for aided internationals and is not contradicted. The 'earlier you apply ... consider our early admission plans' sentence is general aid timing advice covering EA as well as ED; read together the page favours applying early but warns that in ED only the most competitive aided internationals are admitted and the rest are deferred to RD. That is weaker than 'not considered' (they are considered) and EA (Nov 1, non-restrictive) is the early plan without that warning; the summary says this correctly. The general ED page line 'Richmond does not disadvantage Early Decision applicants in need-based financial aid' is about aid amounts for all applicants, not about admission of aided internationals, so no CONFLICT. CDS 2025-26 section PDFs re-fetched: International column 4104/280/72, ED 1154/421 (C21 header still reads 'Fall 2024 entering class'), H6 187/$67,911/$12,699,322, G1 70,725 tuition, fees blank, 18,815 food and housing. ED II application Jan 1, 2027 and ED II aid deadline Feb 1, 2027 confirmed; CSS code 5569 confirmed."
+ },
+ {
+  "unitid": 173902,
+  "name": "Macalester College",
+  "picked_because": "round statement: ED_SMALL_EDGE_FOR_AIDED_INTL",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote + category",
+   "deadlines"
+  ],
+  "corrections": [
+   {
+    "path": "round_guidance.rounds_covered",
+    "old": [
+     "ED (unspecified)"
+    ],
+    "new": [
+     "ED I",
+     "ED II"
+    ],
+    "evidence": "Quote says 'who apply in an Early Decision round' (either round), and the same FAQ says acceptance rates for internationals 'tend to be a bit higher in the binding early decision rounds' (plural). Macalester has exactly two ED rounds (Nov 1, Jan 1), so ED II is covered."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "round_guidance.quotes",
+    "text": "acceptance rates for international students tend to be a bit higher in the binding early decision rounds due to the relatively small size of the ED pool and the knowledge that Macalester is a first-choice school.",
+    "url": "https://www.macalester.edu/admissions/international/faq/"
+   }
+  ],
+  "notes": "Category ED_SMALL_EDGE_FOR_AIDED_INTL and recommends_rd_over_ed2=false confirmed; quote is live. Only fix: the edge applies to any ED round, so ED II is covered (useful for an ED II decision). CDS 2025-26 re-read: residency table empty (total column 0), totals 8819/2481 from gender rows, ED 479/201, H6 287/$59,839/$17,173,928, G1 70,632/230/16,476. ED II Jan 1 and ED II aid deadline Jan 8 confirmed."
+ },
+ {
+  "unitid": 196866,
+  "name": "Union College",
+  "picked_because": "round statement: FAVORS_ED_FOR_AIDED_INTL",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote + category",
+   "minimum family contribution",
+   "deadlines",
+   "newer CDS readability"
+  ],
+  "notes": "Preference quote is live on the international admissions page ('Preference for admission, scholarships and need-based financial aid is given to international students who apply in one of our binding Early Decision rounds'), so FAVORS_ED_FOR_AIDED_INTL, ED I + ED II, recommends_rd_over_ed2=false stand. The $7,500 minimum is confirmed verbatim in the CURRENT Academic Catalog 2026-2027 (catoid=29 is the 2026-27 catalog, not an archived one); no other Union page I found gives a different figure. 2025-26 CDS re-fetched and is still font-garbled, so 2024-25 is the right fallback: In-State/Out-of-State/International columns 1,777/3,229/3,204 applied, 524 intl admitted, 75 enrolled; ED 389/164; H6 206/$57,884/$11,924,198; G1 (2025-26 costs) 71,226/450/17,640. First-year page confirms ED II due Jan 15."
+ }
+]

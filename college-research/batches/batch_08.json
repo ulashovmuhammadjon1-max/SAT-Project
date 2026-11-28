@@ -239,5 +239,220 @@
   "flags": [
    "International scholarship deadline inconsistent: March 1 (scholarships page, catalog) vs April 1 (dates page)"
   ]
+ },
+ {
+  "name": "Robert Morris University",
+  "unitid": 215655,
+  "state": "PA",
+  "cds": {
+   "year": "NOT FOUND",
+   "url": "",
+   "status": "NOT FOUND",
+   "section_urls": [],
+   "note": "No Common Data Set found: searched the web, the RMU institutional research pages (retention, NSSE, job placement only), guessed common-data-set paths (404) and ir.rmu.edu. RMU does not appear to publish a CDS."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": "No CDS."
+  },
+  "c21_c22": {
+   "ed_offered": "NOT FOUND",
+   "ed2_offered": "NOT FOUND",
+   "ea_offered": "NOT FOUND",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": "No CDS; RMU's pages show no early decision plan."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": "No CDS."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "No CDS; costs not fetched."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "RMU offers academic scholarships to undergraduate international students at the point of acceptance to the university.",
+     "url": "https://www.rmu.edu/admissions/international/requirements"
+    }
+   ],
+   "note": "Only academic (merit) scholarships are described for international undergraduates; no need-based aid for internationals mentioned on the international pages."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all internationals",
+   "quotes": [],
+   "summary": "No early decision statement found on the international pages; scholarships are merit awarded at acceptance."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "NOT FOUND",
+   "rd": "May 1",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Application Deadlines: May 1 for Fall attendance and November 1 for Spring attendance",
+     "url": "https://www.rmu.edu/admissions/international/requirements"
+    }
+   ],
+   "note": "International application deadline given; no ED round found."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://rmu.edu/admissions/international",
+   "https://www.rmu.edu/admissions/international/requirements",
+   "https://www.rmu.edu/about/institutional-research",
+   "http://ir.rmu.edu/"
+  ],
+  "flags": [
+   "No CDS published; all CDS fields NOT FOUND"
+  ]
+ },
+ {
+  "name": "Washington & Jefferson College",
+  "unitid": 216667,
+  "state": "PA",
+  "cds": {
+   "year": "2024-25",
+   "url": "https://www.washjeff.edu/files/common-data-set/",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Institutional Effectiveness page lists 2024-2025 as the current version; no 2025-26 CDS posted. G1 lists 2025-26 costs."
+  },
+  "c1": {
+   "total_applied": 3947,
+   "total_admitted": 3183,
+   "intl_applied": 422,
+   "intl_admitted": 68,
+   "intl_enrolled": 6,
+   "intl_admit_rate": 0.1611,
+   "overall_admit_rate": 0.8064,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 55,
+   "ed_admits": 30,
+   "ed_admit_rate": 0.5455,
+   "note": "CDS gives only one ED closing date (12/1) and an EA closing date 1/15 with notification 2/15; check-mark columns in the extracted text are ambiguous for C22 but the dates are present."
+  },
+  "h6": {
+   "need_based_available": false,
+   "non_need_available": true,
+   "aided_count": 19,
+   "avg_award": 17166,
+   "total_aid": 309000,
+   "h7_forms": [
+    "Institution's own financial aid form",
+    "International student certification of finances"
+   ],
+   "note": "Avg award ~ the $17,000 flat international grant."
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 29430,
+   "fees": 850,
+   "room_board": 15151,
+   "coa": 45431,
+   "gap": 28265,
+   "note": "First-year column."
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Respectfully, W&J does not offer need-based aid to non-US citizens/permanent residents.",
+     "url": "https://www.washjeff.edu/questionsanswers/is-financial-aid-available-for-international-students/"
+    },
+    {
+     "text": "all admitted international students will receive an international grant valued at $17,000",
+     "url": "https://www.washjeff.edu/questionsanswers/is-financial-aid-available-for-international-students/"
+    }
+   ],
+   "note": "Flat grant, not need-based. FAQ is dated May 2021 but matches CDS 2024-25 H6."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all internationals",
+   "quotes": [
+    {
+     "text": "If you are certain that W&J is the school you will attend if you are admitted, you should consider applying Early Decision.",
+     "url": "https://www.washjeff.edu/questionsanswers/there-are-so-many-options-for-applying-how-do-i-choose-between-early-decision-early-action-and-regular-decision/"
+    }
+   ],
+   "summary": "No aid-specific round guidance because there is no need-based aid for internationals; every admitted international gets the same flat grant. Only one ED round."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "December 1 (CDS) / December 15 (2021 FAQ)",
+   "ed2": "None",
+   "ea": "January 15",
+   "rd": "April 1 (2021 FAQ)",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "Certification of Financial Support"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision (binding) Application Deadline: December 15th",
+     "url": "https://www.washjeff.edu/questionsanswers/there-are-so-many-options-for-applying-how-do-i-choose-between-early-decision-early-action-and-regular-decision/"
+    }
+   ],
+   "note": "No ED II. FAQ dated 2021 says Dec 15; CDS 2024-25 says 12/1. Current deadline not confirmed on a current page."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.washjeff.edu/files/common-data-set/",
+   "https://www.washjeff.edu/questionsanswers/is-financial-aid-available-for-international-students/",
+   "https://www.washjeff.edu/questionsanswers/there-are-so-many-options-for-applying-how-do-i-choose-between-early-decision-early-action-and-regular-decision/",
+   "https://www.washjeff.edu/future-students/international-admission/",
+   "https://www.washjeff.edu/future-students/financial-aid-affordability/how-to-apply-for-financial-aid/"
+  ],
+  "flags": [
+   "ED deadline CONFLICT between CDS 2024-25 (12/1) and 2021 FAQ (Dec 15); no ED II"
+  ]
  }
 ]

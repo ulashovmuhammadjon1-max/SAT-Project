@@ -1165,5 +1165,606 @@
    "CDS is the 2024-25 edition (labelled 2023_2024 in file names)",
    "Section H footer says 2023-2024"
   ]
+ },
+ {
+  "name": "Hollins University",
+  "unitid": 232308,
+  "state": "VA",
+  "cds": {
+   "year": "NOT FOUND",
+   "url": "https://registrar.press.hollins.edu/common-data-sets/",
+   "status": "UNREADABLE",
+   "section_urls": [],
+   "note": "Hollins posts 2025-26 and 2024-25 CDS PDFs on registrar.press.hollins.edu (e.g. .../wp-content/uploads/sites/47/2025/04/CDS-2024-2025-Hollins.pdf), but every request to that host failed in this session (connection reset / HTTP 502 via curl, browser and Wayback). Nothing was read, so no CDS numbers are recorded."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": "CDS unreadable."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": "From the website admissions table, not the CDS: ED Oct 15 (binding), EA Nov 1, RD Feb 1; no ED II listed."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": "CDS unreadable."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "CDS unreadable."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Hollins awards scholarships starting at $25,000 USD per year for international students with demonstrated academic success.",
+     "url": "https://www.hollins.edu/admission-aid/undergraduate-financial-aid-scholarships/scholarships-and-cost-of-attendance-for-international-students/"
+    },
+    {
+     "text": "In addition, there are a limited number of student jobs on the Hollins campus available for international students with financial need.",
+     "url": "https://www.hollins.edu/admission-aid/undergraduate-financial-aid-scholarships/scholarships-and-cost-of-attendance-for-international-students/"
+    }
+   ],
+   "note": "International support appears to be merit-based (International Friendship Grant, set at admission) with no stated promise to meet need. Search summaries of a Hollins FAQ say internationals are not eligible for the need-based HOPE scholarship; that page text was not captured, so it is not quoted."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "all applicants",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "Pages read (international scholarship page, admission and aid page, financial aid page) say nothing about which round aided internationals should use. Hollins has only ED (Oct 15), EA and RD, no ED II. Hollins' registrar catalog (unreadable here) may contain more."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "October 15",
+   "ed2": "NONE",
+   "ea": "November 1",
+   "rd": "February 1",
+   "aid_deadline_ed2": "NOT APPLICABLE",
+   "aid_forms": [
+    "NOT FOUND"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision October 15 Yes October 15",
+     "url": "https://www.hollins.edu/admission-aid/"
+    }
+   ],
+   "note": "Table on the admission page has no year; the ED I date has already passed. International admission applicants are routed through the Common App; no international aid form identified."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://registrar.press.hollins.edu/common-data-sets/",
+   "https://registrar.press.hollins.edu/wp-content/uploads/sites/47/2025/04/CDS-2024-2025-Hollins.pdf",
+   "https://www.hollins.edu/admission-aid/",
+   "https://www.hollins.edu/admission-aid/undergraduate-financial-aid-scholarships/scholarships-and-cost-of-attendance-for-international-students/",
+   "https://www.hollins.edu/admission-aid/international-students/",
+   "https://www.hollins.edu/admission-aid/financial-aid/",
+   "https://www.hollins.edu/admission-aid/tuition-fees/",
+   "https://www.hollins.edu/resources-for/international-students/"
+  ],
+  "flags": [
+   "CDS unreadable: registrar.press.hollins.edu unreachable from this session",
+   "No ED II at Hollins",
+   "Aid for internationals is merit-based"
+  ]
+ },
+ {
+  "name": "Bennington College",
+  "unitid": 230816,
+  "state": "VT",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.bennington.edu/doc/96309",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Linked from the Commonly Requested Data page; redirects to cds_2025-2026_bennington_final.pdf."
+  },
+  "c1": {
+   "total_applied": 2709,
+   "total_admitted": 1008,
+   "total_applied_parts": [
+    1076,
+    1633,
+    0
+   ],
+   "total_admitted_parts": [
+    221,
+    787,
+    0
+   ],
+   "intl_applied": 1431,
+   "intl_admitted": 111,
+   "intl_enrolled": 30,
+   "intl_admit_rate": 0.0776,
+   "overall_admit_rate": 0.3721,
+   "note": "Fall 2025; International column of the residency table."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 272,
+   "ed_admits": 47,
+   "ed_admit_rate": 0.1728,
+   "note": "ED closing 11/1 and 1/10; ED counts are labelled 'Fall 2024 entering class' in this CDS and look low-yield (272 applications, 47 admits); treat with care. EA closing 11/1."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 87,
+   "avg_award": 70598,
+   "total_aid": 6141999,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": "Nonresident degree-seeking undergraduates."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 71700,
+   "fees": 1700,
+   "room_board": 20100,
+   "coa": 93500,
+   "gap": 22902,
+   "note": "First-year column. Direct costs only."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "As a need-aware institution, a student’s ability to fund their education will be a factor in the admission decision for international candidates.",
+     "url": "https://www.bennington.edu/admissions/apply/financing-your-education/financial-aid-undergraduates/apply-financial-aid-international"
+    },
+    {
+     "text": "Unfortunately, we cannot guarantee that we will be able to meet a student’s full financial need.",
+     "url": "https://www.bennington.edu/admissions/apply/financing-your-education"
+    }
+   ],
+   "note": "Aid to internationals is limited; Global Scholars Program offers up to full aid to a small number of admitted students."
+  },
+  "round_guidance": {
+   "category": "AID_SAME_ALL_ROUNDS",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II",
+    "EA",
+    "RD"
+   ],
+   "ed2_specific": true,
+   "quotes": [
+    {
+     "text": "Financial aid is available to applicants in all decision rounds: Early Decision I, Early Decision II, Early Action, and Regular Decision.",
+     "url": "https://www.bennington.edu/admissions/apply/applying-international-student"
+    },
+    {
+     "text": "Financial Aid deadlines are the same as Admissions deadlines.",
+     "url": "https://www.bennington.edu/admissions/apply/applying-international-student"
+    }
+   ],
+   "summary": "Bennington says aid is available in every decision round, including ED II, and does not favour any round. International applicants must apply for aid before admission and are admitted need-aware."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "November 1",
+   "ed2": "January 10",
+   "ea": "November 1",
+   "rd": "January 10",
+   "aid_deadline_ed2": "January 20",
+   "aid_forms": [
+    "CSS Profile for International Applicants",
+    "Confirmation of Finances",
+    "International Student Certification of Finances (after admission)"
+   ],
+   "css_code": "3080",
+   "quotes": [
+    {
+     "text": "Early Decision II: Admission due Jan 10; Financial aid due Jan 20",
+     "url": "https://www.bennington.edu/understanding-finaid"
+    }
+   ],
+   "note": "Dates have no year; this page also says aid letters for ED II come late February. Another dated page (Dimensional Application) and an older CDS gave 11/15 for ED I; the current pages say Nov 1."
+  },
+  "min_family_contribution": {
+   "amount": "At least $30,000 per year",
+   "quotes": [
+    {
+     "text": "Bennington typically expects international students to contribute at least $30,000 per year towards the direct costs of their education (tuition, housing and food, and mandatory fees).",
+     "url": "https://www.bennington.edu/admissions/apply/financing-your-education/financial-aid-undergraduates/apply-financial-aid-international"
+    },
+    {
+     "text": "Applicants who are unable to contribute $30,000 per year towards their education will be automatically considered for the highly selective Bennington College Global Scholars Program, which offers up to full financial aid for a small number of admitted students each year.",
+     "url": "https://www.bennington.edu/admissions/apply/financing-your-education/financial-aid-undergraduates/apply-financial-aid-international"
+    }
+   ]
+  },
+  "sources_checked": [
+   "https://www.bennington.edu/commonly-requested-data",
+   "https://www.bennington.edu/doc/96309",
+   "https://www.bennington.edu/admissions/apply/applying-international-student",
+   "https://www.bennington.edu/admissions/apply/financing-your-education/financial-aid-undergraduates/financial-aid-deadlines",
+   "https://www.bennington.edu/admissions/apply/financing-your-education/financial-aid-undergraduates/apply-financial-aid",
+   "https://www.bennington.edu/admissions/apply/financing-your-education/financial-aid-undergraduates/apply-financial-aid-international",
+   "https://www.bennington.edu/understanding-finaid",
+   "https://www.bennington.edu/admissions/apply/financing-your-education"
+  ],
+  "flags": [
+   "Bennington expects at least $30,000 a year from internationals; family cap $4,000 would only fit the Global Scholars Program",
+   "Explicitly need-aware for internationals"
+  ]
+ },
+ {
+  "name": "Spelman College",
+  "unitid": 141060,
+  "state": "GA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.spelman.edu/_1_Docs-and-Files/about/institutional-research/common-data-set/cds_2025-2026_spelman_college_1.26.2026.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Women's college: male rows are blank. Residency table lists only a total for applied/admitted; only enrolled is broken out."
+  },
+  "c1": {
+   "total_applied": 11533,
+   "total_admitted": 2743,
+   "total_applied_parts": [
+    11533
+   ],
+   "total_admitted_parts": [
+    2743
+   ],
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": 5,
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.2378,
+   "note": "Residency table has International only for enrolled (5); applied and admitted are blank."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 437,
+   "ed_admits": 70,
+   "ed_admit_rate": 0.1602,
+   "note": "One ED closing date (1-Nov); no other ED date listed. EA closing 1-Nov (5282 applications, 1599 admits)."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": 10,
+   "avg_award": 48041,
+   "total_aid": 432372,
+   "h7_forms": [],
+   "note": "Check marks for the H6 policy boxes and H7 forms are not extractable from the PDF text. 10 nonresidents with an average of 48041 does not multiply out to the stated total of 432372 (CDS internal inconsistency)."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 29025,
+   "fees": 3445,
+   "room_board": 18924,
+   "coa": 51394,
+   "gap": 3353,
+   "note": "First-year column. Direct costs only. Gap uses the H6 average, which conflicts with the website statement that internationals get no aid beyond merit scholarships."
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "The only form of aid available to our international students is our merit-based scholarships. Spelman College does not offer any financial aid to international students.",
+     "url": "https://www.spelman.edu/admissions/applying-to-spelman/international-students.html"
+    }
+   ],
+   "note": "Page also says a limited number of merit scholarships go to new first-year internationals."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "all internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "No statement on rounds for aided internationals; the school says it gives no financial aid to internationals, only limited merit scholarships. Spelman has no ED II (ED and EA both close Nov 1)."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "November 1",
+   "ed2": "NONE",
+   "ea": "November 1",
+   "rd": "February 1",
+   "aid_deadline_ed2": "NOT APPLICABLE",
+   "aid_forms": [
+    "Financial statement for I-20 (from international student services)"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "The application must be submitted by Nov. 1.",
+     "url": "https://www.spelman.edu/admissions/applying-to-spelman/first-time-student-applicant.html"
+    }
+   ],
+   "note": "Dates have no year. Page says Regular Decision applications are due February 1. No ED II."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.spelman.edu/about/institutional-research/common-data-set/index.html",
+   "https://www.spelman.edu/_1_Docs-and-Files/about/institutional-research/common-data-set/cds_2025-2026_spelman_college_1.26.2026.pdf",
+   "https://www.spelman.edu/admissions/applying-to-spelman/international-students.html",
+   "https://www.spelman.edu/admissions/applying-to-spelman/first-time-student-applicant.html"
+  ],
+  "flags": [
+   "Website says no financial aid for internationals (merit only) but CDS H6 reports 10 aided nonresidents",
+   "No ED II",
+   "Women's college"
+  ]
+ },
+ {
+  "name": "The University of Alabama",
+  "unitid": 100751,
+  "state": "AL",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://oira.ua.edu/d/sites/all/files/reports26/CDS%202025-26%20FINAL%209Dec2025.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Posted on oira.ua.edu. Check-box marks (ED/EA yes-no, H6 policy boxes) are not extractable from the PDF text."
+  },
+  "c1": {
+   "total_applied": 61994,
+   "total_admitted": 44124,
+   "total_applied_parts": [
+    25528,
+    36466,
+    0
+   ],
+   "total_admitted_parts": [
+    17977,
+    26147,
+    0
+   ],
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.7117,
+   "note": "No residency table values in this CDS."
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": "NOT REPORTED",
+   "ed_admits": "NOT REPORTED",
+   "ed_admit_rate": null,
+   "note": "All ED/EA closing dates and counts are blank; yes/no boxes not readable, so No is inferred from the blanks and from the website, which lists only priority deadlines."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": 213,
+   "avg_award": 33933,
+   "total_aid": 7227788,
+   "h7_forms": [
+    "Application for Academic Scholarships"
+   ],
+   "note": "Nonresident degree-seeking undergraduates. H6 policy check boxes not readable; H7 'Other' reads 'Application for Academic Scholarships'."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 34542,
+   "fees": 800,
+   "room_board": 13616,
+   "coa": 48958,
+   "gap": 15025,
+   "note": "Out-of-state/nonresident tuition. G1 text says FULL 2026-2027 year but the table cell carries a '2025-26' caution. Direct costs only."
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Out-of-state and international students are eligible for automatic merit and competitive scholarships, based on academic achievements and other accomplishments.",
+     "url": "https://admissions.ua.edu/freshman/"
+    }
+   ],
+   "note": "International aid is merit scholarships only; the FAFSA-based aid route is for US students. No need-based or full-need promise for internationals found."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "all internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "UA has no ED or ED II; only priority deadlines. No round guidance for aided internationals found; merit scholarships depend on meeting the priority deadline."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "NONE",
+   "ed2": "NONE",
+   "ea": "NONE",
+   "rd": "December 4, 2026 (priority)",
+   "aid_deadline_ed2": "NOT APPLICABLE",
+   "aid_forms": [
+    "Application for Academic Scholarships",
+    "UA Undergraduate App"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Summer / Fall 2027 priority deadline: December 4, 2026",
+     "url": "https://admissions.ua.edu/freshman/"
+    }
+   ],
+   "note": "UA does not offer ED. Priority date also governs automatic merit scholarship consideration (SAT/ACT official scores by that date); later applicants are considered on a funds-available basis."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://oira.ua.edu/d/sites/all/files/reports26/CDS%202025-26%20FINAL%209Dec2025.pdf",
+   "https://admissions.ua.edu/international/freshman/",
+   "https://afford.ua.edu/scholarships/international/",
+   "https://afford.ua.edu/scholarships/faq/",
+   "https://admissions.ua.edu/freshman/"
+  ],
+  "flags": [
+   "No ED/ED II at Alabama",
+   "International aid is merit-only"
+  ]
+ },
+ {
+  "name": "Hood College",
+  "unitid": 162760,
+  "state": "MD",
+  "cds": {
+   "year": "NOT FOUND",
+   "url": "https://www.hood.edu/offices-services/office-institutional-research-assessment/factbook",
+   "status": "NOT FOUND",
+   "section_urls": [],
+   "note": "The Institutional Research factbook page and facts-and-figures page link no Common Data Set, and a web search for a Hood CDS PDF found none (only older fact sheets, which are not CDS fields). No CDS numbers recorded."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": "No CDS."
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "NOT REPORTED",
+   "ed_admits": "NOT REPORTED",
+   "ed_admit_rate": null,
+   "note": "From website, not CDS: first-year page lists Early Action I (Nov 1) and Early Action II (Dec 15), Regular Decision Feb 1; no Early Decision listed. EA restrictive status not stated; NO is assumed from 'Early Action' wording only."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": "No CDS."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "No CDS."
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Hood is not able to offer additional stackable awards or need-based financial aid to non-U.S. citizens.",
+     "url": "https://www.hood.edu/sites/default/files/Admission/International%20Student%20PDF%20FAQ.pdf"
+    },
+    {
+     "text": "Please be aware that even after merit aid is applied, international students are typically responsible for $35,000-$50,000 USD per year.",
+     "url": "https://www.hood.edu/sites/default/files/Admission/International%20Student%20PDF%20FAQ.pdf"
+    }
+   ],
+   "note": "International merit scholarships run 15,000 to 30,000 a year; Hood says it is unlikely to be affordable if a family cannot pay that amount."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "all internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "Hood has no ED or ED II and gives no round guidance for aided internationals; it offers no need-based aid to non-citizens."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "NONE",
+   "ed2": "NONE",
+   "ea": "November 1 (EA II December 15)",
+   "rd": "February 1",
+   "aid_deadline_ed2": "NOT APPLICABLE",
+   "aid_forms": [
+    "Certification of Finances / Affidavit of Support"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "November 1 - Early Action I",
+     "url": "https://www.hood.edu/admission-aid/admission/first-year-students"
+    }
+   ],
+   "note": "International application deadline listed as June 15 for fall (page text, no year). Applicant cannot use Hood as an ED II school."
+  },
+  "min_family_contribution": {
+   "amount": "$35,000-$50,000 USD per year (typical, after merit aid)",
+   "quotes": [
+    {
+     "text": "Please be aware that even after merit aid is applied, international students are typically responsible for $35,000-$50,000 USD per year.",
+     "url": "https://www.hood.edu/sites/default/files/Admission/International%20Student%20PDF%20FAQ.pdf"
+    }
+   ]
+  },
+  "sources_checked": [
+   "https://www.hood.edu/offices-services/office-institutional-research-assessment/factbook",
+   "https://www.hood.edu/discover/about-college/facts-figures",
+   "https://www.hood.edu/sites/default/files/Admission/International%20Student%20PDF%20FAQ.pdf",
+   "https://www.hood.edu/admission-aid/admission/undergraduate-international-students",
+   "https://www.hood.edu/admission-aid/admission/first-year-students"
+  ],
+  "flags": [
+   "No public CDS found",
+   "No need-based aid for internationals; typical family cost 35,000-50,000",
+   "No ED at Hood"
+  ]
  }
 ]

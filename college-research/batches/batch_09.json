@@ -1,0 +1,478 @@
+[
+ {
+  "name": "Mount Holyoke College",
+  "unitid": 166939,
+  "state": "MA",
+  "cds": {
+   "year": "2024-25",
+   "url": "https://isduwmygvmdozhpvzaix.supabase.co/storage/v1/object/public/sources/mount-holyoke-college/2024-25/162fef57ae8254884c8dbb544e9667707a1b00c1c9270e9fafd441b49a98f2c5.pdf",
+   "status": "PARTIAL",
+   "section_urls": [],
+   "note": "School's IR page links the CDS only via Google Drive (404 to fetch, Wayback 502). Read a third-party mirror of the school's 2024-25 CDS; 2025-26 not obtained. G1 in this file lists 2025-26 costs."
+  },
+  "c1": {
+   "total_applied": 5226,
+   "total_admitted": 1883,
+   "intl_applied": 1766,
+   "intl_admitted": 288,
+   "intl_enrolled": 85,
+   "intl_admit_rate": 0.1631,
+   "overall_admit_rate": 0.3603,
+   "note": "Women's college; only the women row is filled, equal to the total."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 483,
+   "ed_admits": 223,
+   "ed_admit_rate": 0.4617,
+   "note": "ED counts combine ED I + ED II (Fall 2024 entering class)"
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 246,
+   "avg_award": 54530,
+   "total_aid": 13414463,
+   "h7_forms": [
+    "CSS Profile",
+    "Certified Verification of Income"
+   ],
+   "note": "2024-25 CDS"
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 67782,
+   "fees": 238,
+   "room_board": 20373,
+   "coa": 88393,
+   "gap": 33863,
+   "note": "Food and housing $20,373; excludes books/personal."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Mount Holyoke promises to meet the demonstrated financial need (as determined by Student Financial Services through its assessment of the financial aid application) for each admitted student.",
+     "url": "https://www.mtholyoke.edu/admission/international/faq"
+    }
+   ],
+   "note": "No explicit need-blind/need-aware wording found on the pages read."
+  },
+  "round_guidance": {
+   "applies_to": "all internationals",
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "Yes. International students are welcome to apply as Early Decision (ED) candidates if they are certain that Mount Holyoke is their first choice.",
+     "url": "https://www.mtholyoke.edu/admission/international/faq"
+    }
+   ],
+   "summary": "International FAQ welcomes international ED applicants; no statement favoring or disfavoring any round for aided internationals. Aid must be applied for with the admission application."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15",
+   "ed2": "January 5",
+   "ea": "None",
+   "rd": "January 15",
+   "aid_deadline_ed2": "January 5",
+   "aid_forms": [
+    "CSS Profile",
+    "Parental tax return"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early decision II",
+     "url": "https://www.mtholyoke.edu/admission/apply-undergraduate-first-year/affording-mount-holyoke/financial-aid/applying-aid/financial-aid-deadlines"
+    },
+    {
+     "text": "The 2027-2028 Free Application for Federal Student Aid (FAFSA) and the 2027-2028 CSS Profile are now available.",
+     "url": "https://www.mtholyoke.edu/admission/apply-undergraduate-first-year/affording-mount-holyoke/financial-aid/applying-aid/financial-aid-deadlines"
+    }
+   ],
+   "note": "ED II app, CSS Profile and parental tax return all due January 5 per international aid table (cells split across lines on page); ISFAA not accepted."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.mtholyoke.edu/directory/departments-offices-centers/institutional-planning-and-research/common-data-set",
+   "https://www.mtholyoke.edu/admission/international/faq",
+   "https://www.mtholyoke.edu/admission/apply-undergraduate-first-year/application-process/international-admission",
+   "https://www.mtholyoke.edu/admission/apply-undergraduate-first-year/application-process/international-admission/international-student-financial-aid-application-faq",
+   "https://www.mtholyoke.edu/admission/apply-undergraduate-first-year/affording-mount-holyoke/financial-aid/applying-aid/financial-aid-deadlines"
+  ],
+  "flags": [
+   "CDS is 2024-25 third-party mirror; school's Drive link unreadable"
+  ]
+ },
+ {
+  "name": "Ohio Wesleyan University",
+  "unitid": 204909,
+  "state": "OH",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.owu.edu/files/resources/cds-2025-2026-owu.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": ""
+  },
+  "c1": {
+   "total_applied": 5707,
+   "total_admitted": 3681,
+   "total_applied_parts": [
+    2635,
+    3065,
+    7
+   ],
+   "total_admitted_parts": [
+    1547,
+    2127,
+    7
+   ],
+   "intl_applied": 1999,
+   "intl_admitted": 451,
+   "intl_enrolled": 23,
+   "intl_admit_rate": 0.2256,
+   "overall_admit_rate": 0.645,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 155,
+   "ed_admits": 64,
+   "ed_admit_rate": 0.4129,
+   "note": "Single ED plan (closing 10/15 in CDS; website says Nov 15); 'Other early decision plan closing date' blank so no ED II. EA closes 12/1, non-restrictive."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 76,
+   "avg_award": 46281,
+   "total_aid": 3517383,
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
+   "note": "Non-need box unchecked in CDS although the school gives a $37,000 international scholarship."
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 55416,
+   "fees": 624,
+   "room_board": 15882,
+   "coa": 71922,
+   "gap": 25641,
+   "note": "CDS header says FULL 2025-2026 year in G1; website total billed cost also $71,922."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Although OWU strives to meet need for accepted international students, full need is not guaranteed and need based aid awards are limited.",
+     "url": "https://www.owu.edu/admission/apply/international-students/international-scholarships-and-need-based-aid/"
+    }
+   ],
+   "note": "Need-aware inferred: aid is limited and not guaranteed; no explicit label used on the pages."
+  },
+  "round_guidance": {
+   "applies_to": "aided internationals",
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "Application for financial aid is reviewed only at time of admission.",
+     "url": "https://www.owu.edu/admission/apply/international-students/international-scholarships-and-need-based-aid/"
+    }
+   ],
+   "summary": "No statement about which round aided internationals should use. Need-based aid is competitive and not guaranteed; OWU has no ED II at all."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "November 15",
+   "ed2": "None",
+   "ea": "December 1",
+   "rd": "March 1",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "OWU online international financial form"
+   ],
+   "css_code": "N/A",
+   "quotes": [
+    {
+     "text": "Early Decision -  November 15",
+     "url": "https://www.owu.edu/admission/apply/international-students/how-to-apply/"
+    }
+   ],
+   "note": "No ED II. Financial form is a checklist item in the application portal."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": [
+    {
+     "text": "International Students are required to contribute towards their educational expenses.",
+     "url": "https://www.owu.edu/admission/apply/international-students/how-to-apply/"
+    }
+   ]
+  },
+  "sources_checked": [
+   "https://www.owu.edu/files/resources/cds-2025-2026-owu.pdf",
+   "https://www.owu.edu/admission/apply/international-students/how-to-apply/",
+   "https://www.owu.edu/admission/apply/international-students/international-scholarships-and-need-based-aid/"
+  ],
+  "flags": [
+   "No ED II offered",
+   "Full need not guaranteed; $37,000 Bashford scholarship is the standard international award"
+  ]
+ },
+ {
+  "name": "Santa Clara University",
+  "unitid": 122931,
+  "state": "CA",
+  "cds": {
+   "year": "NOT FOUND",
+   "url": "https://www.scu.edu/institutional-research/data/common-data-set-cds/",
+   "status": "UNREADABLE",
+   "section_urls": [],
+   "note": "SCU IR CDS page has no readable PDF link via fetch (guessed rba13-Common_Data_Set_2025-2026.pdf URL from a search snippet returns 404); Wayback returned 502. No CDS numbers recorded."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": "CDS unreadable"
+  },
+  "c21_c22": {
+   "ed_offered": "NOT FOUND",
+   "ed2_offered": "NOT FOUND",
+   "ea_offered": "NOT FOUND",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": "CDS unreadable; school's key-deadlines page shows ED I, ED II and EA exist"
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": "CDS unreadable"
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "CDS unreadable"
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "SCU does not offer need-based financial aid to international students.",
+     "url": "https://www.scu.edu/admission/choosing-scu/scu-admission-blog/authors/becky-/fafsa-css-efc-financial-aid-decoded.html"
+    },
+    {
+     "text": "Santa Clara University is need-aware for international students as no need-based financial aid is offered.",
+     "url": "http://www.scu.edu/appdata/pub/bulletin/undergraduate/2026-27/chapter-7-admission-of-undergraduate-students/index.html?c=1734554648"
+    }
+   ],
+   "note": "Only merit scholarships for international undergraduates."
+  },
+  "round_guidance": {
+   "applies_to": "all internationals",
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "International students are not eligible to receive federal or state aid. Santa Clara University does provide merit-based scholarships to undergraduate international students.",
+     "url": "https://www.scu.edu/financialaid/financial-aid-basics/citizenship/"
+    }
+   ],
+   "summary": "No round statement; the decisive fact is that SCU gives no need-based aid to internationals in any round, so it cannot meet the applicant's need."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1",
+   "ed2": "January 7",
+   "ea": "November 1",
+   "rd": "January 7",
+   "aid_deadline_ed2": "January 15 (CSS Profile, domestic aid applicants)",
+   "aid_forms": [
+    "International Student Financial Resource Form (proof of funds, not aid)"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "January 7 Deadline for Early Decision II application",
+     "url": "https://scu.edu/admission/undergraduate/first-year-students/fy-key-deadlines"
+    }
+   ],
+   "note": "Cycle year not stated on page. CSS code not verified on a fetched page. Internationals do not get need-based aid."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.scu.edu/institutional-research/data/common-data-set-cds/",
+   "https://www.scu.edu/admission/undergraduate/international-students/",
+   "https://www.scu.edu/admission/undergraduate/international-students/application-requirements/",
+   "https://scu.edu/admission/undergraduate/first-year-students/fy-key-deadlines",
+   "https://www.scu.edu/financialaid/undergraduate/first-year--transfer/faq-for-new-students/",
+   "https://www.scu.edu/financialaid/financial-aid-basics/citizenship/",
+   "https://www.scu.edu/admission/choosing-scu/scu-admission-blog/authors/becky-/fafsa-css-efc-financial-aid-decoded.html",
+   "http://www.scu.edu/appdata/pub/bulletin/undergraduate/2026-27/chapter-7-admission-of-undergraduate-students/index.html?c=1734554648"
+  ],
+  "flags": [
+   "DISQUALIFYING: no need-based aid for international undergraduates",
+   "CDS unreadable"
+  ]
+ },
+ {
+  "name": "Bradley University",
+  "unitid": 143358,
+  "state": "IL",
+  "cds": {
+   "year": "2024-25",
+   "url": "https://www.bradley.edu/wp-content/uploads/CDS_2024_2025-1.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Newest CDS on the school's IR page is 2024-25 (no 2025-26 listed)."
+  },
+  "c1": {
+   "total_applied": 9459,
+   "total_admitted": 7260,
+   "total_applied_parts": [
+    3984,
+    5474,
+    0,
+    1
+   ],
+   "total_admitted_parts": [
+    2956,
+    4304,
+    0,
+    0
+   ],
+   "intl_applied": 1174,
+   "intl_admitted": 300,
+   "intl_enrolled": 15,
+   "intl_admit_rate": 0.2555,
+   "overall_admit_rate": 0.7675,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": "N/A",
+   "ed_admits": "N/A",
+   "ed_admit_rate": null,
+   "note": "CDS marks No for both ED and EA, but the school's website offers a non-binding Early Action (Nov 1)."
+  },
+  "h6": {
+   "need_based_available": false,
+   "non_need_available": true,
+   "aided_count": 79,
+   "avg_award": 37680,
+   "total_aid": 2976708,
+   "h7_forms": [
+    "International Student's Certification of Finances"
+   ],
+   "note": "Only the non-need-based box is checked for nonresidents."
+  },
+  "g1": {
+   "year_of_costs": "2024-25",
+   "tuition": 41210,
+   "fees": 950,
+   "room_board": 13500,
+   "coa": 55660,
+   "gap": 17980,
+   "note": "CDS G1 says FULL 2024-2025 year."
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Institutional non-need-based scholarship or grant aid is available",
+     "url": "https://www.bradley.edu/wp-content/uploads/CDS_2024_2025-1.pdf"
+    }
+   ],
+   "note": "CDS H6 ticks only non-need-based aid for nonresidents. A search-result snippet attributed 'Bradley University does not provide need-based financial assistance for international students' to the international undergrad checklist page, but that URL returned 404 when fetched, so it is not quoted."
+  },
+  "round_guidance": {
+   "applies_to": "all internationals",
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "No ED at Bradley and no statement about rounds for aided internationals; need-based aid appears unavailable to internationals."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "November 1",
+   "rd": "Rolling",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "International Student's Certification of Finances"
+   ],
+   "css_code": "N/A",
+   "quotes": [
+    {
+     "text": "First-Year Students: Apply by Nov. 1 for Early Action",
+     "url": "https://bradley.edu/admissions/freshman/apply"
+    }
+   ],
+   "note": "No Early Decision. EA is non-binding."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.bradley.edu/academics/academic-offices/institutional-effectiveness/",
+   "https://www.bradley.edu/wp-content/uploads/CDS_2024_2025-1.pdf",
+   "https://bradley.edu/admissions/freshman/apply",
+   "https://www.bradley.edu/?p=47",
+   "https://www.bradley.edu/admissions/financial-aid/",
+   "https://www.bradley.edu/admissions/financial-aid/policies/",
+   "https://www.bradley.edu/admissions/international/undergrad/checklist"
+  ],
+  "flags": [
+   "Likely no need-based aid for internationals: DISQUALIFYING for this applicant",
+   "No ED I/ED II"
+  ]
+ }
+]

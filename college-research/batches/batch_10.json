@@ -1,0 +1,468 @@
+[
+ {
+  "name": "Gustavus Adolphus College",
+  "unitid": 173647,
+  "state": "MN",
+  "cds": {
+   "year": "NOT FOUND",
+   "url": "",
+   "status": "NOT FOUND",
+   "section_urls": [],
+   "note": "Institutional Research page (gustavus.edu/about/administrative-offices/institutional-research) lists 'Institutional Facts' but no Common Data Set link; guessed CDS URLs returned 404; search found no Gustavus CDS; Wayback returned 502."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": "No CDS found."
+  },
+  "c21_c22": {
+   "ed_offered": "NOT FOUND",
+   "ed2_offered": "NOT FOUND",
+   "ea_offered": "NOT FOUND",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": "No CDS found. Current admission pages show no ED plan, only Common App with rolling-style deadlines."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": "No CDS found."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "No CDS found."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "international students are automatically reviewed for the $43,000 Count Folke Bernadotte Scholarship. You must prove the ability to pay a minimum of $33,800 per year in order to be considered for admission.",
+     "url": "https://gustavus.edu/admission-aid/apply/international-student-admission"
+    }
+   ],
+   "note": "Merit scholarship plus proof of funds; no need-blind/need-aware or full-need statement found."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "International admission page read in full; no statement about rounds for aided internationals and no ED listed.",
+   "applies_to": "all internationals"
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "None found",
+   "ed2": "None found",
+   "ea": "NOT FOUND",
+   "rd": "April 1 (Fall entry, completed applications due)",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "April 1—Fall Entry Term: Completed applications due",
+     "url": "https://gustavus.edu/admission-aid/apply/international-student-admission"
+    }
+   ],
+   "note": "Page lists Nov 15 spring entry and April 1 fall entry only."
+  },
+  "min_family_contribution": {
+   "amount": "$33,800 per year proof of ability to pay",
+   "quotes": [
+    {
+     "text": "You must prove the ability to pay a minimum of $33,800 per year in order to be considered for admission.",
+     "url": "https://gustavus.edu/admission-aid/apply/international-student-admission"
+    }
+   ]
+  },
+  "sources_checked": [
+   "https://gustavus.edu/admission/apply/intlfinance.php",
+   "https://gustavus.edu/admission-aid/apply/international-student-admission",
+   "https://gustavus.edu/about/administrative-offices/institutional-research",
+   "https://gustavus.edu/admission-aid/apply/first-year-student-admission"
+  ],
+  "flags": [
+   "No CDS found; ED/EA unconfirmed; international minimum ability-to-pay $33,800/yr is far above applicant's $4-25K budget."
+  ]
+ },
+ {
+  "name": "Lawrence University",
+  "unitid": 239017,
+  "state": "WI",
+  "cds": {
+   "year": "2024-25",
+   "url": "https://inside.lawrence.edu/sites/default/files/2025-09/CDS%202024-2025.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "IR page heading lists 'CDS 2025-26' but has no link to it; newest linked file is 2024-25. Footer in H section still says 2023-2024 (template leftover). G1 costs are labeled 2025-2026."
+  },
+  "c1": {
+   "total_applied": 3270,
+   "total_admitted": 2091,
+   "intl_applied": 1013,
+   "intl_admitted": 212,
+   "intl_enrolled": 39,
+   "intl_admit_rate": 0.2093,
+   "overall_admit_rate": 0.6394,
+   "note": "Fall 2024 entering class."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 62,
+   "ed_admits": 45,
+   "ed_admit_rate": 0.7258,
+   "note": "CDS C21 leaves 'Other early decision plan closing date' blank, but the school's 2026-27 deadlines page lists Early Decision 2 (binding) Jan 15, 2027. Fall 2024 ED counts."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 153,
+   "avg_award": 40919,
+   "total_aid": 6260576,
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
+   "note": "H6 covers all degree-seeking nonresident undergrads."
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 58482,
+   "fees": 312,
+   "room_board": "NOT REPORTED",
+   "coa": null,
+   "gap": null,
+   "note": "Combined Food and Housing row is blank; CDS gives housing only $6,840 and food only $6,132 (sum 12,972). Implied COA = 71,766 and gap vs avg award 40,919 = 30,847, not stored because the checker cannot verify a summed value."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "All admitted students are automatically considered for generous merit scholarships and need-based financial aid.",
+     "url": "https://www.lawrence.edu/admissions-aid/apply/international/"
+    },
+    {
+     "text": "students must complete the Lawrence University Certification of Finances form and submit supporting financial documents within five days of the application deadline. No substitute forms will be accepted.",
+     "url": "https://www.lawrence.edu/admissions-aid/apply/international/"
+    }
+   ],
+   "note": "No explicit need-blind/need-aware wording or 100%-of-need claim found on the international pages; need_status set from no statement - classified need-aware as CDS avg award ($40,919) is well under COA. Treat as unconfirmed."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all applicants",
+   "quotes": [
+    {
+     "text": "Early Decision applicants also receive financial aid offers and select housing early, making senior year feel more settled.",
+     "url": "https://www.lawrence.edu/admissions-aid/apply/"
+    }
+   ],
+   "summary": "No statement on which round aided internationals should use; the school only says ED applicants get aid offers early, and aid is notified at the time of admission in every round."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1, 2026",
+   "ed2": "January 15, 2027",
+   "ea": "December 1, 2026",
+   "rd": "January 15, 2027",
+   "aid_deadline_ed2": "January 22, 2027",
+   "aid_forms": [
+    "Certification of Finances (international)",
+    "FAFSA (domestic page)",
+    "CSS Profile or Lawrence Financial Aid Application (domestic checklist)"
+   ],
+   "css_code": "1398",
+   "quotes": [
+    {
+     "text": "Early Decision 2 (binding)",
+     "url": "https://www.lawrence.edu/admissions-aid/apply/"
+    },
+    {
+     "text": "Early Decision 2 & Regular Decision",
+     "url": "https://www.lawrence.edu/offices/financial-aid/apply-aid/prospective-students"
+    }
+   ],
+   "note": "International page says Certification of Finances is due within five days of the application deadline (so ~Jan 20, 2027 for ED2); the January 22 date is from the general aid checklist. CSS code 1398 is on the general checklist; the international page says no substitute forms accepted."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.lawrence.edu/info/offices/ora/institutional-data",
+   "https://inside.lawrence.edu/offices/office-institutional-research/sharing-data",
+   "https://inside.lawrence.edu/sites/default/files/2025-09/CDS%202024-2025.pdf",
+   "https://www.lawrence.edu/admissions-aid/apply/international/",
+   "https://www.lawrence.edu/admissions-aid/international-admissions/scholarships-aid",
+   "https://www.lawrence.edu/offices/financial-aid/apply-aid/prospective-students",
+   "https://www.lawrence.edu/admissions-aid/apply/",
+   "https://www.lawrence.edu/articles/early-decision-vs-early-action-whats-the-difference/"
+  ],
+  "flags": [
+   "CDS 2025-26 listed but not linked; used 2024-25.",
+   "International page's aid form (Certification of Finances only) differs from the general checklist (FAFSA + CSS/Lawrence form)."
+  ]
+ },
+ {
+  "name": "University of Dayton",
+  "unitid": 202480,
+  "state": "OH",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://docs.google.com/document/d/1LcfkO0vQyFI2JUUA9rgVqINRu6XkSagx/export?format=pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "School's CDS page links a Google Doc; fetched its PDF export. Residency breakdown (in-state/international) left blank in CDS."
+  },
+  "c1": {
+   "total_applied": 22247,
+   "total_admitted": 14814,
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.6659,
+   "note": "Residency table has only the Total column filled."
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "NOT REPORTED",
+   "ed_admits": "NOT REPORTED",
+   "ed_admit_rate": null,
+   "note": "No ED plan. Non-binding EA closes 11/01, notification 12/01 per CDS."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 97,
+   "avg_award": 18607,
+   "total_aid": 1804921,
+   "h7_forms": [],
+   "note": "H7 boxes all unchecked. Avg award of $18,607 for nonresident undergrads is low relative to COA."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 51910,
+   "fees": 600,
+   "room_board": 17190,
+   "coa": 69700,
+   "gap": 51093,
+   "note": "Fee is the $600 Health and Wellbeing Fee."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Merit scholarships are worth up to $34,000 per year towards tuition costs.",
+     "url": "https://udayton.edu/tuition-aid/international/undergraduate.php"
+    },
+    {
+     "text": "The University of Dayton does not offer full tuition scholarships.",
+     "url": "https://udayton.edu/tuition-aid/international/undergraduate.php"
+    }
+   ],
+   "note": "International undergraduate aid is merit scholarships; no need-based aid or full-need pledge stated on the international aid page."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all internationals",
+   "quotes": [],
+   "summary": "No ED at all; international pages say nothing about rounds for aided students; merit scholarship considered automatically on application."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "November 1 (non-binding, domestic page)",
+   "rd": "February 1 (domestic page); international fall-term applications due May 1",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [
+    "FAFSA (domestic)"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Applications are due by May 1 for the fall term and Nov. 1 for the spring term.",
+     "url": "https://udayton.edu/apply/international/undergraduate/index.php"
+    }
+   ],
+   "note": "No ED I or ED II."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://udayton.edu/provost/ods/common_data_set.php",
+   "https://docs.google.com/document/d/1LcfkO0vQyFI2JUUA9rgVqINRu6XkSagx/export?format=pdf",
+   "https://udayton.edu/tuition-aid/international/undergraduate.php",
+   "https://udayton.edu/apply/international/undergraduate/index.php",
+   "https://udayton.edu/apply/undergraduate/admission-process.php"
+  ],
+  "flags": [
+   "No ED I/ED II; international need-based aid not offered per international page (merit only, no full-tuition awards)."
+  ]
+ },
+ {
+  "name": "The College of Wooster",
+  "unitid": 206589,
+  "state": "OH",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://livewooster-my.sharepoint.com/:x:/g/personal/dputman_wooster_edu/IQA0c3gOux4aTpuHNjX2mFlLAVtn0CUphLxNoJsnHKYCAeU?e=AXMe9C&download=1",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "XLSX from the school's Common Data Sets page (inside.wooster.edu), fetched via the SharePoint share link's download parameter. C21 closing dates print as 2026 dates (Nov 1 / Jan 15) though the data are Fall 2025 entrants."
+  },
+  "c1": {
+   "total_applied": 4568,
+   "total_admitted": 2941,
+   "intl_applied": 1814,
+   "intl_admitted": 471,
+   "intl_enrolled": 24,
+   "intl_admit_rate": 0.2597,
+   "overall_admit_rate": 0.6438,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 173,
+   "ed_admits": 110,
+   "ed_admit_rate": 0.6358,
+   "note": "ED counts combine ED I + ED II (Fall 2025 entering class)."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 181,
+   "avg_award": 43844,
+   "total_aid": 7935723,
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
+   "note": "All nonresident undergrads."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 65510,
+   "fees": 780,
+   "room_board": 16050,
+   "coa": 82340,
+   "gap": 38496,
+   "note": ""
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "PARTIAL",
+   "quotes": [
+    {
+     "text": "The College of Wooster practices a need-aware admissions policy for international students.",
+     "url": "https://wooster.edu/admissions/international/financial-aid-for-international-students/"
+    },
+    {
+     "text": "We do our best to meet an international student’s institutionally determined need for students who accurately represent their finances upon application. If we feel we are not able to meet a student’s financial needs, it is our practice not to offer admission.",
+     "url": "https://wooster.edu/admissions/international/financial-aid-for-international-students/"
+    },
+    {
+     "text": "we are not able to offer full-ride scholarships for international students",
+     "url": "https://wooster.edu/admissions/international/financial-aid-for-international-students/"
+    }
+   ],
+   "note": "Need-aware; tries to meet institutionally determined need but families typically pay 40-50% of COA."
+  },
+  "round_guidance": {
+   "category": "FAVORS_ED_FOR_AIDED_INTL",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED (unspecified)",
+    "earlier round"
+   ],
+   "ed2_specific": false,
+   "applies_to": "aided internationals",
+   "quotes": [
+    {
+     "text": "Applicants who indicate strong affinity and complete the application process in an earlier round will be considered for the maximum amount of scholarships.",
+     "url": "https://wooster.edu/admissions/international/financial-aid-for-international-students/"
+    }
+   ],
+   "summary": "Wooster says international applicants who show strong affinity and apply in an earlier round are considered for the maximum scholarship; it does not name ED II specifically. Binding ED also releases you only if aid is insufficient for domestic FAFSA filers."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1, 2026",
+   "ed2": "January 15, 2027",
+   "ea": "November 1, 2026",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "January 15, 2027 (scholarship deadlines coincide with application deadlines)",
+   "aid_forms": [
+    "Wooster Certification of Finances (CSS Profile accepted in its place)"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision II: Apply by January 15 and learn of an admission decision by February 1",
+     "url": "https://wooster.edu/apply/early-decision/"
+    },
+    {
+     "text": "Deadlines for the Wooster International Scholarship coincide with our admissions application deadlines.",
+     "url": "https://wooster.edu/admissions/international/financial-aid-for-international-students/"
+    }
+   ],
+   "note": "RD deadline not captured from the table."
+  },
+  "min_family_contribution": {
+   "amount": "Typically 40-50% of predicted cost of attendance",
+   "quotes": [
+    {
+     "text": "Typically, we ask that students and their families be prepared to pay 40-50% of the predicted cost of attendance.",
+     "url": "https://wooster.edu/admissions/international/financial-aid-for-international-students/"
+    }
+   ]
+  },
+  "sources_checked": [
+   "https://inside.wooster.edu/consumer-and-accreditation-information/common-data-sets/",
+   "https://livewooster-my.sharepoint.com/:x:/g/personal/dputman_wooster_edu/IQA0c3gOux4aTpuHNjX2mFlLAVtn0CUphLxNoJsnHKYCAeU?e=AXMe9C&download=1",
+   "https://wooster.edu/admissions/international/financial-aid-for-international-students/",
+   "https://wooster.edu/apply/early-decision/",
+   "https://www.wooster.edu/admissions/international/aid/"
+  ],
+  "flags": [
+   "Family expected to pay 40-50% of COA (~$33-41K), far above applicant's budget; no full rides for internationals."
+  ]
+ }
+]
