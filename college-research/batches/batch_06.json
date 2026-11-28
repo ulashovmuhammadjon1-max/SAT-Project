@@ -1,0 +1,125 @@
+[
+ {
+  "name": "Connecticut College",
+  "unitid": 128902,
+  "state": "CT",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.conncoll.edu/media/Common-Data-Set-2025-26.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "G1 cost rows are empty in the published PDF text (no tuition/fees/room-board values extracted)."
+  },
+  "c1": {
+   "total_applied": 7338,
+   "total_admitted": 2875,
+   "intl_applied": 2552,
+   "intl_admitted": 115,
+   "intl_enrolled": 38,
+   "intl_admit_rate": 0.0451,
+   "overall_admit_rate": 0.3918,
+   "note": "Residency table: International column."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 546,
+   "ed_admits": 222,
+   "ed_admit_rate": 0.4066,
+   "note": "CDS C21 lists ED closing 11/15 and other ED closing 1/15; counts combine ED I + ED II for Fall 2025. CDS C22 says no early action, but the college's financial aid page lists an Early Action deadline (conflict between CDS and website)."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 111,
+   "avg_award": 69638,
+   "total_aid": 7729861,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": "Nonresident degree-seeking undergraduates. Which H6 policy box is checked was not confirmed from text beyond the need-based line."
+  },
+  "g1": {
+   "year_of_costs": "BLANK IN CDS",
+   "tuition": "BLANK IN CDS",
+   "fees": "BLANK IN CDS",
+   "room_board": "BLANK IN CDS",
+   "coa": null,
+   "gap": null,
+   "note": "G1 rows are blank in the PDF. The college website states a comprehensive fee for 2026-27 of $92,800 (https://www.conncoll.edu/admission/tuition-fees/), which is not CDS data."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Connecticut College meets demonstrated need for all admitted students regardless of citizenship.",
+     "url": "https://www.conncoll.edu/admission/international-applicants/faq/"
+    }
+   ],
+   "note": "No explicit need-blind or need-aware statement found on the pages read."
+  },
+  "round_guidance": {
+   "category": "AID_SAME_ALL_ROUNDS",
+   "applies_to": "all applicants",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II"
+   ],
+   "ed2_specific": true,
+   "quotes": [
+    {
+     "text": "International students are welcome to apply under either Early Decision option.",
+     "url": "https://www.conncoll.edu/admission/international-applicants/requirements-and-deadlines/"
+    },
+    {
+     "text": "you’ll receive the same consideration for merit and financial aid as every other applicant.",
+     "url": "https://www.conncoll.edu/admission/apply/"
+    }
+   ],
+   "summary": "Conn says ED applicants get the same merit and aid consideration as any other applicant and internationals may use either ED round; no caveat for aided internationals."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 16, 2026",
+   "ed2": "January 15, 2027",
+   "ea": "November 16, 2026",
+   "rd": "January 15, 2027",
+   "aid_deadline_ed2": "January 15, 2027",
+   "aid_forms": [
+    "CSS Profile",
+    "Verification of Financial Support"
+   ],
+   "css_code": "3284",
+   "quotes": [
+    {
+     "text": "Early Decision 2 Applicants\n\nJanuary 15, 2027",
+     "url": "https://www.conncoll.edu/financial-aid/applying-for-financial-aid/international-students/"
+    }
+   ],
+   "note": "Admission requirements page (transfer table) shows Nov 1 for ED I with Jan 15 for ED II; financial aid page shows Nov 16, 2026 for ED I."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.conncoll.edu/media/Common-Data-Set-2025-26.pdf",
+   "https://www.conncoll.edu/financial-aid/applying-for-financial-aid/international-students/",
+   "https://www.conncoll.edu/admission/international-applicants/faq/",
+   "https://www.conncoll.edu/admission/international-applicants/requirements-and-deadlines/",
+   "https://www.conncoll.edu/admission/apply/",
+   "https://www.conncoll.edu/financial-aid/applying-for-financial-aid/",
+   "https://www.conncoll.edu/financial-aid/applying-for-financial-aid/first-year-and-transfer-students/",
+   "https://www.conncoll.edu/admission/tuition-fees/",
+   "https://www.conncoll.edu/media/website-media/financialaiddocs/2026-2027-International-Applicants.pdf"
+  ],
+  "flags": [
+   "CDS G1 blank",
+   "CDS says no EA but website lists EA"
+  ]
+ }
+]

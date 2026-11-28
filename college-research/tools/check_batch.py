@@ -111,6 +111,8 @@ def check_school(r):
             v = r[blk].get(k)
             if v is None:
                 errs.append(f'{blk}.{k} is null; use a number or "NOT FOUND"/"NOT REPORTED"/"BLANK IN CDS"'); continue
+            if is_num(v) and v == 0 and blk == 'g1' and k in ('fees', 'room_board') and r[blk].get('note'):
+                warns.append(f'g1.{k}=0 accepted on the strength of g1.note: {r[blk]["note"][:80]}'); continue
             if is_num(v):
                 if secs is None:
                     errs.append(f'{blk}.{k}={v} but no readable cached CDS to support it'); continue

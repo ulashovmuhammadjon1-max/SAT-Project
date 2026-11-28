@@ -737,5 +737,106 @@
    "Dartmouth has no ED II.",
    "Apply page gives RD deadline as January 1 in one place and January 2 in another."
   ]
+ },
+ {
+  "name": "Haverford College",
+  "unitid": 212911,
+  "state": "PA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://haverford.edu/sites/default/files/Office/President/CDS-2025-26.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "File name taken from the Esslo summary page; the PDF itself downloads from haverford.edu (redirects to www.haverford.edu)."
+  },
+  "c1": {
+   "total_applied": 6730,
+   "total_admitted": 896,
+   "intl_applied": 3254,
+   "intl_admitted": 124,
+   "intl_enrolled": 44,
+   "intl_admit_rate": 0.0381,
+   "overall_admit_rate": 0.1331,
+   "note": "Residency: In-State 626/108/57, Out-of-State 2850/664/296, International 3254/124/44, total 6730/896/397."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 702,
+   "ed_admits": 229,
+   "ed_admit_rate": 0.3262,
+   "note": "Closing dates 11/15 and 1/5. Counts combine ED I + ED II for Fall 2025 entering class."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 55,
+   "avg_award": 92126,
+   "total_aid": 5066953,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": "H6 covers all undergraduate nonresidents. Only need-based box ticked."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 74930,
+   "fees": 863,
+   "room_board": 20554,
+   "coa": 96347,
+   "gap": 4221,
+   "note": "First-year column; excludes books, travel, personal expenses."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [],
+   "note": "Every haverford.edu page (admission, financial aid, FAQ nodes) returned a Cloudflare security-verification 403 through tools/fetch.py in both curl and headless modes; I did not try to get around the bot check. Only the CDS PDF was retrievable. Search-engine summaries said aid for internationals is limited, need is met in full for aided admits, and aid is the same in ED and RD, but none of that could be quoted from a fetched page."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "Official Haverford pages could not be fetched (blocked), so no round statement is verified. The user's note (aid is the same in every round) is NOT confirmed or refuted by a quote; unverified search snippets point the same way. Needs a manual check at haverford.edu."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "NOT FOUND",
+   "ed2": "NOT FOUND",
+   "ea": "NOT FOUND",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [],
+   "css_code": "NOT FOUND",
+   "quotes": [],
+   "note": "Pages blocked. CDS shows ED closing dates 11/15 and 1/5 for the Fall 2025 class only."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://haverford.edu/sites/default/files/Office/President/CDS-2025-26.pdf",
+   "https://haverford.edu/node/46491",
+   "https://haverford.edu/node/45841",
+   "https://haverford.edu/node/45849",
+   "https://haverford.edu/node/45838",
+   "https://haverford.edu/node/45846",
+   "https://haverford.edu/node/45842",
+   "https://haverford.edu/node/45847",
+   "https://haverford.edu/node/45817",
+   "https://haverford.edu/node/45820",
+   "https://www.haverford.edu/admission/apply",
+   "https://www.haverford.edu/financial-aid",
+   "https://issuu.com/haverfordedu/docs/financial-aid-brochure"
+  ],
+  "flags": [
+   "haverford.edu pages blocked by Cloudflare; policy, round guidance and deadlines need a manual check. User note 'aid is the same in every round' unverified (search snippet only)."
+  ]
  }
 ]
