@@ -1,0 +1,62 @@
+[
+ {
+  "unitid": 163046,
+  "name": "Loyola University Maryland",
+  "picked_because": "round statement: AID_GUARANTEE_ONLY_IN_CERTAIN_ROUNDS; top-5 ED II candidate",
+  "verdict": "FLAGGED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quotes + category + context (full ED page)",
+   "policy quote",
+   "international aid page",
+   "international admission FAQ",
+   "aid FAQ",
+   "deadlines",
+   "search for contradicting statement"
+  ],
+  "corrections": [
+   {
+    "path": "deadlines.ea",
+    "old": "November 15",
+    "new": "December 1",
+    "evidence": "The international first-year deadlines table lists 'Early Action ... December 1' and the aid FAQ says 'Early Action & Early Decision: December 1'. November 15 is the older-cycle date printed in the CDS."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "round_guidance.quotes",
+    "text": "Yes. International students are welcome to apply through Early Decision I or Early Decision II. International applicants seeking financial aid must submit the CSS Profile by the financial aid application deadline for their chosen Early Decision plan.",
+    "url": "https://www.loyola.edu/admission/undergraduate/application-process/first-year/early-decision/"
+   },
+   {
+    "path": "round_guidance.quotes",
+    "text": "Students who are deferred or waitlisted during Early Decision and later admitted are not eligible for the Early Decision Commitment, including the commitment to meet 100% of demonstrated financial need.",
+    "url": "https://www.loyola.edu/admission/undergraduate/application-process/first-year/early-decision/"
+   },
+   {
+    "path": "round_guidance.quotes",
+    "text": "Direct charges include the published annual tuition and food and housing costs.",
+    "url": "https://www.loyola.edu/admission/undergraduate/application-process/first-year/early-decision/"
+   },
+   {
+    "path": "policy.quotes",
+    "text": "Loyola is able to provide a limited amount of need-based aid to international students. Need-based awards are intended to supplement the amount that a student can pay in order to reach the full cost of attendance. Our need-based awards can cover up to the cost of full tuition, though these cases are extremely rare.",
+    "url": "https://www.loyola.edu/department/financial-aid/undergraduate/process/international.html"
+   },
+   {
+    "path": "policy.quotes",
+    "text": "Loyola is unable to increase scholarship awards once they are allocated, and we are also unable to guarantee that we will meet 100% of a student's financial need.",
+    "url": "https://www.loyola.edu/department/financial-aid/undergraduate/process/international.html"
+   },
+   {
+    "path": "deadlines.quotes",
+    "text": "Early Action & Early Decision: December 1",
+    "url": "https://www.loyola.edu/department/financial-aid/undergraduate/faqs/general.html"
+   }
+  ],
+  "notes": "Answer to the priority question: YES on the ED page itself -- the 100%-of-need (direct costs) + $40,000/yr floor commitment names international CSS Profile filers, an FAQ says internationals may apply ED I or ED II, and another FAQ says ED I and ED II get the same commitment; Fall 2027 entrants; ED II app + CSS Profile both Jan 15; only students admitted initially in ED (not deferred/waitlisted) qualify. FLAG: the international aid page (current, shows 2026-27 costs) and the international admission FAQ still say need-based aid for internationals is limited, 'can cover up to the cost of full tuition, though these cases are extremely rare', Loyola is 'unable to guarantee that we will meet 100%', and high-need internationals may be denied for lack of funds -- not reconciled with the ED page. Also 'direct charges' = tuition + food/housing only ($81,440; health insurance $2,406, books, travel extra), and the ED package examples include $5,500 Federal Direct Loans that internationals cannot take, with no word on what replaces them. Applicant should get written confirmation from Loyola aid before using ED II here. CDS 2025-26 (re-fetched) right row/column throughout: C1 Intl 1143/308/35 of 11850/8278 (sex parts sum); ED 157/62 (C21 says Fall 2024 class); H6 79 / $54,967 / $4,342,376; G1 first-year 61,810 / 0 / 19,630 for 2026-27."
+ }
+]

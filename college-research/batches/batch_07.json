@@ -176,6 +176,10 @@
     {
      "text": "We offer need-based financial aid to a select group of international students each year.",
      "url": "https://apply.emory.edu/apply/international"
+    },
+    {
+     "text": "Emory meets 100 percent of demonstrated need for all admitted domestic students.",
+     "url": "https://apply.emory.edu/apply/faqs"
     }
    ],
    "note": "No explicit need-aware wording found; classified need-aware because aid goes only to a 'select group' and the aid page steers aid seekers to RD. Full need for internationals not promised."
@@ -193,6 +197,10 @@
     {
      "text": "To be considered for need-based financial aid, please apply under our Regular Decision plan.",
      "url": "https://studentaid.emory.edu/undergraduate/apply/new-students/international.html"
+    },
+    {
+     "text": "If your ability to enroll depends on receiving a specific amount of merit scholarships or need-based financial aid, we strongly encourage you to apply Regular Decision.",
+     "url": "https://apply.emory.edu/apply/faqs"
     }
    ],
    "summary": "Emory's international aid page tells internationals who want need-based aid to apply Regular Decision, which effectively excludes ED I/ED II for aid seekers."
@@ -232,6 +240,11 @@
   ],
   "flags": [
    "Emory ED II aid deadline differs between plans-deadlines page (Jan 6) and early-decision page (Jan 7)"
+  ],
+  "verification_log": [
+   "CONFIRMED: The quote is live on the international aid page and reads as an instruction, not a myth or aside: 'To be considered for need-based financial aid, please apply under our Regular Decision plan', directly after 'Each year we offer need-based financial aid packages to a select group of international students'. It is aimed at internationals and covers every binding round (ED I and ED II); RECOMMENDS_RD and recommends_rd_over_ed2=true are right. The admissions FAQ adds a general (all-applicant) 'strongly encourage you to apply Regular Decision' if aid decides enrollment, and limits the 100%-of-need promise to domestic students, so meets_full_need_intl NOT STATED is right. No contradicting current page found. CDS 2025-26: International column 9207/576/198, ED 11/1 and 1/1 with 4728/1049, H6 101/$62,950/$6,357,902, G1 70,300/1,148/22,406. ED II deadline Jan 1; ED II aid deadline Jan 7 on the ED page vs Jan 6 on plans-deadlines (already flagged).",
+   "added quote to round_guidance.quotes",
+   "added quote to policy.quotes"
   ]
  },
  {
@@ -322,9 +335,13 @@
     {
      "text": "ED applicants are twice as likely to be admitted.",
      "url": "https://www.reed.edu/admission-aid/how-to-apply/early-decision.html"
+    },
+    {
+     "text": "*EDAR is currently available to U.S. citizens only.",
+     "url": "https://www.reed.edu/admission-aid/how-to-apply/early-decision/early-decision-financial-aid.html"
     }
    ],
-   "summary": "Reed says its aid commitment (100% of demonstrated need) is the same in every round, offers an Early Decision Aid Review giving an estimated package before committing, and says ED applicants are twice as likely to be admitted. No international-specific round statement."
+   "summary": "Reed says its aid commitment (100% of demonstrated need) is the same in every round and that ED applicants are twice as likely to be admitted. Its Early Decision Aid Review (a pre-commitment aid estimate) is for U.S. citizens only, so internationals get no estimate before binding themselves. The international FAQ separately says Reed meets 100% of need for admitted international aid applicants and that the process is need-sensitive. No international-specific round statement."
   },
   "deadlines": {
    "cycle": "Fall 2027",
@@ -344,7 +361,7 @@
      "url": "https://www.reed.edu/admission-aid/how-to-apply/early-decision.html"
     }
    ],
-   "note": "CSS Profile due Jan 15 for ED II per dates-and-deadlines page; optional Early Decision Aid Review for ED II submit by January 8, estimate by January 15. International aid applicants not required to submit IDOC or noncustodial parent profile."
+   "note": "CSS Profile due Jan 15 for ED II per dates-and-deadlines page. The optional Early Decision Aid Review (ED II: submit by January 8, estimate by January 15) is available to U.S. citizens only, not internationals. International aid applicants not required to submit IDOC or noncustodial parent profile."
   },
   "min_family_contribution": {
    "amount": "NOT STATED",
@@ -359,7 +376,13 @@
    "https://www.reed.edu/admission-aid/how-to-apply/first-year.html",
    "https://www.reed.edu/admission-aid/costs-and-financial-aid/financial-aid/dates-and-deadlines.html"
   ],
-  "flags": []
+  "flags": [],
+  "verification_log": [
+   "CORRECTED: Both round quotes are live and used in their real sense: 'In every admission round, Reed's commitment is the same: we meet 100% of demonstrated financial need' (general, applies_to 'all aid applicants' is right) and 'ED applicants are twice as likely to be admitted'. Category AID_SAME_ALL_ROUNDS and recommends_rd_over_ed2=false stand, consistent with the international FAQ (100% of need for admitted aid applicants, need-sensitive) and the international apply page ('Reed meets the full demonstrated need of all admitted students'). The one miss was the EDAR footnote: the pre-ED aid estimate the record presents as an option is U.S.-citizens-only. CDS confirmed: International 4485/295/32, ED counts blank, H6 71/$65,475/$4,648,738, G1 73,960/310/9,720+8,750 (CDS G1 is the 2025-26 year). CDS ED dates (11/15, 12/20) are older than the website's (Nov 1, Jan 15).",
+   "round_guidance.summary: 'Reed says its aid commitment (100% of demonstrated need) is the same in every round, offers an Early Decision Aid Review giving an estimated package before committing, and says ED applicants are twice as likely to be admitted. No international-specific round statement.' -> 'Reed says its aid commitment (100% of demonstrated need) is the same in every round and that ED applicants are twice as likely to be admitted. Its Early Decision Aid Review (a pre-commitment aid estimate) is for U.S. citizens only, so internationals get no estimate before binding themselves. The international FAQ separately says Reed meets 100% of need for admitted international aid applicants and that the process is need-sensitive. No international-specific round statement.' (The early-decision-financial-aid page, directly under the quoted sentence: '*EDAR is currently available to U.S. citizen)",
+   "deadlines.note: 'CSS Profile due Jan 15 for ED II per dates-and-deadlines page; optional Early Decision Aid Review for ED II submit by January 8, estimate by January 15. International aid applicants not required to submit IDOC or noncustodial parent profile.' -> 'CSS Profile due Jan 15 for ED II per dates-and-deadlines page. The optional Early Decision Aid Review (ED II: submit by January 8, estimate by January 15) is available to U.S. citizens only, not internationals. International aid applicants not required to submit IDOC or noncustodial parent profile.' ('*EDAR is currently available to U.S. citizens only.' on https://www.reed.edu/admission-aid/how-to-apply/early-decision/)",
+   "added quote to round_guidance.quotes"
+  ]
  },
  {
   "name": "Knox College",
@@ -1136,9 +1159,17 @@
     {
      "text": "In other words, applying Early Decision guarantees you will receive our strongest financial aid offer.",
      "url": "https://college.lclark.edu/offices/admissions/apply/early-decision-benefits/"
+    },
+    {
+     "text": "While much of this information may apply to transfer students and international students, this FAQ mainly applies to first-year students applying as U.S. citizens.",
+     "url": "https://college.lclark.edu/offices/admissions/apply/FAQs/"
+    },
+    {
+     "text": "If admitted under Early Decision, you will receive a guaranteed minimum $35,000/year scholarship, 100% of your demonstrated financial need met (using the FAFSA)",
+     "url": "https://college.lclark.edu/offices/admissions/apply/FAQs/"
     }
    ],
-   "summary": "L&C promises 100% of demonstrated need plus a minimum $35,000 merit scholarship only to Early Decision applicants, and says ED gives the strongest aid offer. Not stated for internationals specifically, and the page bases need on the FAFSA, so it is unclear internationals get the guarantee; ask admissions."
+   "summary": "L&C promises ED 1 and ED 2 admits 100% of demonstrated need (computed from the FAFSA) plus a $35,000 minimum merit scholarship. No page extends this to internationals: the admissions FAQ that repeats it says it 'mainly applies to first-year students applying as U.S. citizens', and the international admissions page lists only one Early Decision round (Nov 1) with international aid deadlines only for ED/EA (Nov 1) and RD (Jan 15). Treat the guarantee as unconfirmed for internationals and ED 2 as unconfirmed for internationals; ask admissions in writing."
   },
   "deadlines": {
    "cycle": "Fall 2027",
@@ -1161,9 +1192,17 @@
     {
      "text": "Note: we cannot accept the CSS Profile in place of the International Student Financial Aid Application.",
      "url": "https://college.lclark.edu/offices/admissions/international-students/financial-aid/"
+    },
+    {
+     "text": "November 1 for Early Decision, Early Action ... January 15 for Regular Decision Applicants",
+     "url": "https://college.lclark.edu/offices/admissions/international-students/financial-aid/"
+    },
+    {
+     "text": "Early Decision (binding) ... Deadline: November 1 at 11:59 p.m. Pacific Time ... Regular Decision (nonbinding) ... Deadline: January 15 at 11:59 p.m. Pacific Time",
+     "url": "https://college.lclark.edu/offices/admissions/international-students/"
     }
    ],
-   "note": "Page dates are undated to a cycle but use the current Nov 1 / Jan 15 pattern."
+   "note": "ED 2 (Jan 15) appears on the general Apply, FAQ and ED-benefits pages but NOT on the international admissions page, whose table lists only Early Decision (binding) Nov 1, Early Action Nov 1 and Regular Decision Jan 15; the international aid page gives aid deadlines only for ED/EA (Nov 1) and RD (Jan 15)."
   },
   "min_family_contribution": {
    "amount": "NOT STATED",
@@ -1181,7 +1220,17 @@
    "https://college.lclark.edu/offices/admissions/international-students/"
   ],
   "flags": [
-   "ED page's 100%-of-need guarantee is computed from FAFSA; unclear whether it applies to internationals (who use a different aid form) - confirm with L&C admissions"
+   "ED page's 100%-of-need guarantee is computed from FAFSA; unclear whether it applies to internationals (who use a different aid form) - confirm with L&C admissions",
+   "VERIFIER FLAG: All CDS numbers confirmed in the section PDFs (template header says 2024-2025 but content is Fall 2025 / 2026-27 costs): residency columns In-State/Out-of-State/International 958/212/35; ED 98/73 with no 'other ED' date; H6 126/$53,236/$6,707,712; G1 70,657/434/16,892. Both round quotes are live and say what the record claims, but neither page mentions internationals; need is 'determined using the information provided on your FAFSA', which internationals cannot file (they use the ISAFA; CSS not accepted). Cannot settle from official pages whether internationals get the 100%/$35K guarantee or can even use ED 2, so FLAGGED; category AID_GUARANTEE_ONLY_IN_CERTAIN_ROUNDS stays right for domestic FAFSA filers, recommends_rd_over_ed2=false stands. Fact sheet is stale (2021-22 figures, Jan 15 2024 deadline)."
+  ],
+  "verification_log": [
+   "FLAGGED: All CDS numbers confirmed in the section PDFs (template header says 2024-2025 but content is Fall 2025 / 2026-27 costs): residency columns In-State/Out-of-State/International 958/212/35; ED 98/73 with no 'other ED' date; H6 126/$53,236/$6,707,712; G1 70,657/434/16,892. Both round quotes are live and say what the record claims, but neither page mentions internationals; need is 'determined using the information provided on your FAFSA', which internationals cannot file (they use the ISAFA; CSS not accepted). Cannot settle from official pages whether internationals get the 100%/$35K guarantee or can even use ED 2, so FLAGGED; category AID_GUARANTEE_ONLY_IN_CERTAIN_ROUNDS stays right for domestic FAFSA filers, recommends_rd_over_ed2=false stands. Fact sheet is stale (2021-22 figures, Jan 15 2024 deadline).",
+   "round_guidance.summary: 'L&C promises 100% of demonstrated need plus a minimum $35,000 merit scholarship only to Early Decision applicants, and says ED gives the strongest aid offer. Not stated for internationals specifically, and the page bases need on the FAFSA, so it is unclear internationals get the guarantee; ask admissions.' -> \"L&C promises ED 1 and ED 2 admits 100% of demonstrated need (computed from the FAFSA) plus a $35,000 minimum merit scholarship. No page extends this to internationals: the admissions FAQ that repeats it says it 'mainly applies to first-year students applying as U.S. citizens', and the international admissions page lists only one Early Decision round (Nov 1) with international aid deadlines only for ED/EA (Nov 1) and RD (Jan 15). Treat the guarantee as unconfirmed for internationals and ED 2 as unconfirmed for internationals; ask admissions in writing.\" (FAQ line 57 and 71 of the FAQs page; international-students page deadline table (Early Decision (binding) Nov 1 / Early )",
+   "deadlines.note: 'Page dates are undated to a cycle but use the current Nov 1 / Jan 15 pattern.' -> 'ED 2 (Jan 15) appears on the general Apply, FAQ and ED-benefits pages but NOT on the international admissions page, whose table lists only Early Decision (binding) Nov 1, Early Action Nov 1 and Regular Decision Jan 15; the international aid page gives aid deadlines only for ED/EA (Nov 1) and RD (Jan 15).' (Live re-fetch of college.lclark.edu/offices/admissions/international-students/ and .../international-students/financial-)",
+   "added quote to round_guidance.quotes",
+   "added quote to round_guidance.quotes",
+   "added quote to deadlines.quotes",
+   "added quote to deadlines.quotes"
   ]
  },
  {

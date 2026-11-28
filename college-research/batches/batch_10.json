@@ -409,8 +409,9 @@
    "category": "FAVORS_ED_FOR_AIDED_INTL",
    "recommends_rd_over_ed2": false,
    "rounds_covered": [
-    "ED (unspecified)",
-    "earlier round"
+    "ED I",
+    "EA",
+    "ED II"
    ],
    "ed2_specific": false,
    "applies_to": "aided internationals",
@@ -418,6 +419,10 @@
     {
      "text": "Applicants who indicate strong affinity and complete the application process in an earlier round will be considered for the maximum amount of scholarships.",
      "url": "https://wooster.edu/admissions/international/financial-aid-for-international-students/"
+    },
+    {
+     "text": "International Early Decision applicants will be considered for the Wooster International Scholarship and are also eligible to apply for select interest-based scholarships.",
+     "url": "https://wooster.edu/apply/early-decision/"
     }
    ],
    "summary": "Wooster says international applicants who show strong affinity and apply in an earlier round are considered for the maximum scholarship; it does not name ED II specifically. Binding ED also releases you only if aid is insufficient for domestic FAFSA filers."
@@ -427,7 +432,7 @@
    "ed1": "November 1, 2026",
    "ed2": "January 15, 2027",
    "ea": "November 1, 2026",
-   "rd": "NOT FOUND",
+   "rd": "February 15, 2027 (international, Fall 2027)",
    "aid_deadline_ed2": "January 15, 2027 (scholarship deadlines coincide with application deadlines)",
    "aid_forms": [
     "Wooster Certification of Finances (CSS Profile accepted in its place)"
@@ -441,6 +446,10 @@
     {
      "text": "Deadlines for the Wooster International Scholarship coincide with our admissions application deadlines.",
      "url": "https://wooster.edu/admissions/international/financial-aid-for-international-students/"
+    },
+    {
+     "text": "Regular Decision ... February 15",
+     "url": "https://www.wooster.edu/admissions/international/"
     }
    ],
    "note": "RD deadline not captured from the table."
@@ -463,6 +472,13 @@
   ],
   "flags": [
    "Family expected to pay 40-50% of COA (~$33-41K), far above applicant's budget; no full rides for internationals."
+  ],
+  "verification_log": [
+   "CORRECTED: Numbers all confirmed in the 2025-26 XLSX (residency table header In-State/Out-of-State/International: 1814/471/24; ED 173/110; H6 181/$43,844/$7,935,723; G1 2026-27 65,510/780/16,050). The quote is live and is about aided internationals: what is favored is the SIZE of the Wooster International Scholarship (a combined need+merit award) for applicants showing 'strong affinity' in 'an earlier round', not admission and not a fixed grant. It is not ED-specific (EA qualifies equally) and does not name ED II; ED II (Jan 15) precedes international RD (Feb 15), so it plausibly counts, but that is an inference. Category FAVORS_ED_FOR_AIDED_INTL kept as the nearest fit; recommends_rd_over_ed2=false correct. The record's fallback URL www.wooster.edu/admissions/international/ now redirects to /admissions/international-students. Note also 'Early Decision applicants must complete all interest-based scholarship applications by November 1' on the ED page.",
+   "round_guidance.rounds_covered: ['ED (unspecified)', 'earlier round'] -> ['ED I', 'EA', 'ED II'] (The quote names no round, only 'an earlier round'. The Fall 2027 international deadline table on wooster.edu/admissions/)",
+   "deadlines.rd: 'NOT FOUND' -> 'February 15, 2027 (international, Fall 2027)' (International admissions page table 'Fall 2027 start': Regular Decision / February 15 / April 1 / May 1.)",
+   "added quote to deadlines.quotes",
+   "added quote to round_guidance.quotes"
   ]
  },
  {
@@ -1447,6 +1463,10 @@
     {
      "text": "If financial aid is a factor in your college plans, apply Early Action.",
      "url": "https://news.miami.edu/admissions/stories/2026/07/should-you-apply-early-decision-i-or-early-action.html"
+    },
+    {
+     "text": "Students applying EDII are considered for merit scholarships.",
+     "url": "https://admissions.miami.edu/undergraduate/application-process/options-and-deadlines/index.html"
     }
    ],
    "summary": "Miami explicitly tells anyone whose decision depends on financial aid to apply EA (Nov) or RD rather than ED I/ED II; the advice is for all aid applicants, not specific to internationals, but internationals are need-aware."
@@ -1456,7 +1476,7 @@
    "ed1": "November 1, 2026",
    "ed2": "January 5, 2027",
    "ea": "November 1, 2026",
-   "rd": "January 5, 2027 (aid deadline; RD application date not captured)",
+   "rd": "January 5, 2027",
    "aid_deadline_ed2": "January 5, 2027",
    "aid_forms": [
     "CSS Profile",
@@ -1468,6 +1488,10 @@
     {
      "text": "Apply by the January 5 Early Decision II deadline if you need more time to build a stronger application and you’re sure UM is where you want to be no matter what.",
      "url": "https://news.miami.edu/admissions/stories/2026/07/should-you-apply-early-decision-i-or-early-action.html"
+    },
+    {
+     "text": "The deadline to apply for Regular Decision is January 5.",
+     "url": "https://admissions.miami.edu/undergraduate/application-process/options-and-deadlines/index.html"
     }
    ],
    "note": "Aid deadline table: ED I and EA November 15, 2026; ED II and RD January 5, 2027."
@@ -1487,6 +1511,12 @@
   ],
   "flags": [
    "CDS numbers only readable from page images (unverified). Need-aware for internationals; school tells aid-dependent applicants to use EA or RD, not ED."
+  ],
+  "verification_log": [
+   "CORRECTED: Round quote is live in a 2026 admissions article and is plain advice to every applicant (not a myth): 'If financial aid is a factor, apply Regular Decision' for the ED II vs RD choice, and EA over ED I. RECOMMENDS_RD, applies_to 'all aid applicants', ed2_specific=true, recommends_rd_over_ed2=true all stand; finaid separately says UM is need-aware for internationals. Same article notes most admits come from ED I, EA or ED II. Scholarships: ED I and EA applicants get Premier Scholarship consideration, ED II and RD only 'merit scholarships', so ED II carries no scholarship edge over RD. CDS still unreadable as text, but rendered pages confirm the visual readings: International 8552/808/205, totals 58167/10245; H6 595 aided, $44,190 avg. Minor: the international FAQ still says ED II/RD deadline 'January 6' while the Fall 2027 table says January 5 (ED II aid deadline also Jan 5).",
+   "deadlines.rd: 'January 5, 2027 (aid deadline; RD application date not captured)' -> 'January 5, 2027' (Fall 2027 First-Year: Admission Plans & Deadlines table: REGULAR DECISION Application Deadline January 5, Financial Aid )",
+   "added quote to deadlines.quotes",
+   "added quote to round_guidance.quotes"
   ]
  },
  {

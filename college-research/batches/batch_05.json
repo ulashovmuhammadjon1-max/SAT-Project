@@ -139,6 +139,9 @@
   "flags": [
    "Barnard has no ED II; applicant cannot use it as ED II choice",
    "CDS ED counts are for Fall 2024 entering class"
+  ],
+  "verification_log": [
+   "CONFIRMED: Both quotes are live and sit together in the aid FAQ answer to 'Will my aid be different if I apply Early Decision vs. Regular Decision?': ED and RD use the same methodology and give the same award; the RD sentence is only a caveat for applicants who want to compare offers, not a recommendation to aided internationals. AID_SAME_ALL_ROUNDS, applies_to 'all aid applicants', recommends_rd_over_ed2=false are right; the international page adds 100% of need for admitted students and need-aware for non-citizens. Barnard has only ED (Nov 1, 2026) and RD (Jan 1, 2027): no ED II, so it cannot be the applicant's ED II school. CDS 2025-26 confirmed: women 10,426/1,048 (men 0), residency table blank (total cells 0), one ED date 11/1 with 1,437/476 labelled Fall 2024 class, H6 need-based only, 31/$80,574/$2,497,802, G1 73,120/2,472/23,258."
   ]
  },
  {
@@ -218,6 +221,14 @@
     {
      "text": "We recommend that international applicants who need significant financial aid should apply through our Early Action or Regular Decision application plans to allow appropriate time to apply separately for scholarship programs.",
      "url": "https://www.centre.edu/admission-aid/international-applicants/international-student-financial-aid"
+    },
+    {
+     "text": "Applicants may select any application plan (an early plan isn’t required) but all application materials must be submitted by December 1 to be eligible.",
+     "url": "https://www.centre.edu/admission-aid/scholarships-fellowships/lincoln-scholars-program"
+    },
+    {
+     "text": "International students should be prepared to contribute approximately $25,000 per year toward the cost of attendance. If that is not possible, applying for the Lincoln Scholars Program is your best path forward.",
+     "url": "https://www.centre.edu/admission-aid/international-applicants/international-student-financial-aid"
     }
    ],
    "summary": "User note confirmed: Centre recommends EA or RD (not ED) to internationals needing significant aid, citing time to apply for scholarship programs such as Lincoln Scholars. Elsewhere Centre says it gives equal consideration to both ED plans."
@@ -267,6 +278,11 @@
    "CDS unreadable (WAF); no CDS numbers",
    "Applicant expected to contribute ~$25,000/yr: above the family's $4-25K range",
    "Early Decision page says Centre gives $5,000 extra scholarship for ED and 'meets 100% of demonstrated need'"
+  ],
+  "verification_log": [
+   "CONFIRMED: Quote is live and is real advice aimed at internationals needing 'significant financial aid': apply EA or RD 'to allow appropriate time to apply separately for scholarship programs'. It covers both ED rounds by implication; FAVORS_EA_OR_RD and recommends_rd_over_ed2=true stand, and EA (Nov 15) has passed, so for this applicant it means RD (Feb 1). The reason is the full-cost Lincoln Scholars Program, which the same page calls the best path for families who cannot pay ~$25,000/yr: Lincoln needs a separate scholarship application and ALL admission materials by December 1, 2026 (any plan), with finalists notified in early February, after an ED II commitment would be made. This is time-critical for the applicant (deadline in 3 days). The general ED page (ED gives a higher admit chance, a $5,000 Front and Centre Scholarship, 'equal consideration' to ED I/ED II, '100% of demonstrated need') is not international-specific and does not contradict. ED II Jan 15 and its aid deadline Jan 15 confirmed. CDS still unreadable; no numbers to check.",
+   "added quote to round_guidance.quotes",
+   "added quote to round_guidance.quotes"
   ]
  },
  {
@@ -331,6 +347,10 @@
     {
      "text": "Emory meets 100 percent of demonstrated need for all admitted domestic students.",
      "url": "https://apply.emory.edu/apply/faqs"
+    },
+    {
+     "text": "That’s why we’re committed to meeting 100 percent of demonstrated financial need for all accepted domestic students.",
+     "url": "https://oxford.emory.edu/admission/index.html"
     }
    ],
    "note": "The 100%-of-need promise is stated only for domestic students; international aid goes to a select group. No page I read says need-blind or need-aware for internationals."
@@ -393,6 +413,10 @@
   "flags": [
    "CDS is Emory University-wide; no Oxford-specific CDS",
    "Emory tells aid-seeking internationals to apply RD; ED II is a poor fit"
+  ],
+  "verification_log": [
+   "CONFIRMED: Both quotes are live: the Emory Office of Financial Aid international page ('To be considered for need-based financial aid, please apply under our Regular Decision plan') and the admissions FAQ (general, all-applicant 'strongly encourage you to apply Regular Decision'). Oxford has no separate international aid page; its admission page and its 2025-26 catalog say nothing about international aid rounds, and Oxford applicants use the same Emory application, ED I/ED II plans and Office of Financial Aid, so the Emory-wide RD instruction governs Oxford too. It covers both ED rounds; RECOMMENDS_RD with recommends_rd_over_ed2=true is right. Oxford's own page also limits the 100%-of-need promise to domestic students and still lists last cycle's aid dates (FAFSA January 8, 2025), so the record's use of the Emory plans-deadlines table (ED II Jan 1, aid Jan 6) is correct. CDS numbers are university-wide, correctly flagged; they match the Emory record I re-checked.",
+   "added quote to policy.quotes"
   ]
  },
  {
@@ -602,23 +626,33 @@
    "note": "Contradicts the Step 1 screen: the 100% promise is for US citizens/PRs only. 'Need-aware' is my inference: no page I read uses the term, but need-based aid is capped at a handful of internationals and the page says need-based aid is extremely limited and competitive."
   },
   "round_guidance": {
-   "category": "AID_SAME_ALL_ROUNDS",
+   "category": "FAVORS_ED_FOR_AIDED_INTL",
    "applies_to": "all aid applicants",
    "recommends_rd_over_ed2": false,
    "rounds_covered": [
     "ED I",
-    "ED II",
-    "EA",
-    "RD"
+    "ED II"
    ],
-   "ed2_specific": false,
+   "ed2_specific": true,
    "quotes": [
     {
      "text": "But if you’re still exploring your options or need to compare financial aid offers, Early Action and Regular Decision offer more flexibility. Either way, you’ll be considered for admission and financial aid with the same level of care and attention.",
      "url": "https://www.oxy.edu/admission-aid/first-year"
+    },
+    {
+     "text": "All students admitted through Early Decision I or Early Decision II will receive the Occidental Commitment Scholarship—a guaranteed minimum $20,000 annual scholarship, renewable for a total of four years ($80,000 total).",
+     "url": "https://www.oxy.edu/admission-aid/affordability/scholarship"
+    },
+    {
+     "text": "Unfortunately, only applicants admitted in the Early Decision rounds will qualify for the Commitment Scholarship.",
+     "url": "https://www.oxy.edu/admission-aid/affordability/scholarship"
+    },
+    {
+     "text": "The Commitment Scholarship is the minimum amount you would receive in institutional funds.",
+     "url": "https://www.oxy.edu/admission-aid/affordability/scholarship"
     }
    ],
-   "summary": "General statement, not aimed at internationals: EA and RD give flexibility for comparing aid, but all rounds get the same care. Separately, need-based aid for internationals is extremely limited in any round."
+   "summary": "Occidental gives every ED I and ED II admit a guaranteed Commitment Scholarship of at least $20,000 a year (new minimum from Fall 2027 entry), available only in the ED rounds, and says ED interest 'can strengthen your application'; the first-year page adds that EA/RD give flexibility to compare offers and that every round gets 'the same level of care'. No citizenship limit is stated on the scholarship. For an international, whose need is not guaranteed to be met and for whom need-based aid goes to only a handful, the $20K floor is a real ED-only aid advantage; for a high-need applicant it is the minimum institutional award, not an addition to need-based aid."
   },
   "deadlines": {
    "cycle": "Fall 2027",
@@ -655,6 +689,16 @@
   "flags": [
    "Step 1 screen said Oxy meets full need for internationals; official pages say it does NOT (handful of need-based awards, not guaranteed full need)",
    "Early Decision commitment scholarship min $20,000/yr is first-year page claim"
+  ],
+  "verification_log": [
+   "CORRECTED: CDS sections re-read: C1 International 1542/249/25 (full-time row), totals 7490/3359, ED dates 11/1 and 1/10 with counts blank, H6 51/$36,111/$1,841,686, H7 own international aid form + certification of finances, G1 70,492/611/21,022 for 2026-27. International aid page confirms need-based aid for 'no more than a handful' and 'not guaranteed to meet full demonstrated need'. ED II and aid deadline Jan 10 confirmed on the international admission page.",
+   "round_guidance.rounds_covered: ['ED I', 'ED II', 'EA', 'RD'] -> ['ED I', 'ED II'] (The decisive statement is the ED-only Commitment Scholarship: 'All students admitted through Early Decision I or Early D)",
+   "round_guidance.ed2_specific: False -> True (The Commitment Scholarship page names 'Early Decision II' explicitly.)",
+   "round_guidance.summary: 'General statement, not aimed at internationals: EA and RD give flexibility for comparing aid, but all rounds get the same care. Separately, need-based aid for internationals is extremely limited in any round.' -> \"Occidental gives every ED I and ED II admit a guaranteed Commitment Scholarship of at least $20,000 a year (new minimum from Fall 2027 entry), available only in the ED rounds, and says ED interest 'can strengthen your application'; the first-year page adds that EA/RD give flexibility to compare offers and that every round gets 'the same level of care'. No citizenship limit is stated on the scholarship. For an international, whose need is not guaranteed to be met and for whom need-based aid goes to only a handful, the $20K floor is a real ED-only aid advantage; for a high-need applicant it is the minimum institutional award, not an addition to need-based aid.\" (Re-read of https://www.oxy.edu/admission-aid/affordability/scholarship (lines 28-30 and FAQ) and https://www.oxy.edu/adm)",
+   "added quote to round_guidance.quotes",
+   "added quote to round_guidance.quotes",
+   "added quote to round_guidance.quotes",
+   "category AID_SAME_ALL_ROUNDS -> FAVORS_ED_FOR_AIDED_INTL (The recorded quote is live, but in context it is the end of a paragraph that says ED 'can strengthen your application' and that EA/RD only add flexibi)"
   ]
  },
  {
@@ -1332,7 +1376,8 @@
    "applies_to": "aided internationals",
    "recommends_rd_over_ed2": true,
    "rounds_covered": [
-    "ED (unspecified)"
+    "ED I",
+    "ED II"
    ],
    "ed2_specific": false,
    "quotes": [
@@ -1343,6 +1388,14 @@
     {
      "text": "During Early Decision a very limited number of full and partial international student scholarships will be awarded.",
      "url": "https://www.carleton.edu/international/applying/"
+    },
+    {
+     "text": "We may choose to admit a few exceptionally qualified international scholarship applicants for Early Decision. Our offer of admission is binding. You must withdraw all other applications when you accept our offer of admission. During Early Decision, we award a very limited number of international scholarships.",
+     "url": "https://www.carleton.edu/admissions/apply/steps/international/"
+    },
+    {
+     "text": "We defer many highly-qualified candidates to Regular Decision.",
+     "url": "https://www.carleton.edu/admissions/apply/steps/international/"
     }
    ],
    "summary": "Carleton traditionally asks internationals who need scholarships to use RD; only a few exceptionally qualified aided internationals are considered in ED and very few scholarships go out in ED. Statement says 'Early Decision' without naming fall vs winter."
@@ -1388,6 +1441,12 @@
   "flags": [
    "Carleton asks aided internationals to use RD; ED only for a few exceptional scholarship applicants",
    "Aid is fixed at offer: no new or revised aid application after admission"
+  ],
+  "verification_log": [
+   "CORRECTED: Both quoted sentences are live and in context (a 'Notice to International First-Year Applicants' on the Office of International Student Life page): ED is welcomed for non-aided internationals, aided ones are 'traditionally asked' to use RD, and only a few exceptional scholarship applicants are considered in ED. The admissions office's own international page (current) says the same in softer words without the 'use Regular Decision' line, so RECOMMENDS_RD / recommends_rd_over_ed2=true stand, no conflict. CDS 2025-26 confirmed: residency columns 3290/132/54, ED 11/15 and 1/15, 760/263 (CDS labels the ED counts 'Fall 2024 entering class', apparently a stale template label), H6 need-based only, 63/$81,596/$5,140,528, H7 own form + CSS, G1 75,186/486/19,314. Winter ED deadline and aid deadline both Jan 15; CSS code 6081 on the aid page (updated 10 Nov 2026).",
+   "round_guidance.rounds_covered: ['ED (unspecified)'] -> ['ED I', 'ED II'] (Carleton's only ED plans are 'Fall Early Decision' (Nov 15) and 'Winter Early Decision' (Jan 15) on the materials page; )",
+   "added quote to round_guidance.quotes",
+   "added quote to round_guidance.quotes"
   ]
  },
  {
@@ -1521,6 +1580,9 @@
   "flags": [
    "No ED II at Northwestern",
    "Need-aware for internationals: aid request makes admission more competitive"
+  ],
+  "verification_log": [
+   "CONFIRMED: Quote is live in the 'Selecting Early or Regular Decision' tip on the requirements page: ED 'best positions you within a competitive applicant pool', and for aid applicants 'your aid package will be the same regardless of when you apply'; the next paragraph says the same review criteria apply in both rounds and ~50% of the class comes from ED. AID_SAME_ALL_ROUNDS, applies_to 'all aid applicants', recommends_rd_over_ed2=false are right; the international page says first-years apply ED or RD, guarantees 100% of need for admitted first-years and is need-aware for internationals, with no round caveat. Northwestern has no ED II (CDS 'other ED date' is the template placeholder; site lists ED Nov 1 and RD only), so it cannot be the ED II choice. CDS 2025-26 confirmed: residency table is unfilled template ('C or t'), C1 sums 25,258+27,390+28 / 1,828+2,105+0, ED 5,939/1,212, H6 297/$74,186/$22,033,357, G1 71,802/1,260/22,941."
   ]
  },
  {

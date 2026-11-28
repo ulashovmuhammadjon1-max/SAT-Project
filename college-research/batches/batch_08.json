@@ -825,6 +825,9 @@
   "flags": [
    "CDS 2025-26 numbers not machine-readable; visual readings in cds.note only",
    "ED II date differs between pages (Jan 2 vs Jan 4)"
+  ],
+  "verification_log": [
+   "CONFIRMED: Round restriction confirmed on both the international-aid page and the Global Scholars page: 'Students interested in the Global Scholars Program must apply for admission through either Early Decision or Regular Decision', with CSS Profile due Nov 15 for ED and Feb 1 for RD. So the only restriction is NO Early Action for need-based internationals; Global Scholars (full tuition, plus need-based grants for higher need) is the only need-based route, admission need-aware. ED II is not named on either Global Scholars page, but it is a binding Early Decision plan and the general aid table puts 'Early Decision II and Regular Decision Candidates' at a Feb 1 CSS deadline, so ED II is presumably allowed with Feb 1 aid forms (rounds_covered ['ED (unspecified)','RD'] is accurate). ED II Jan 4 confirmed on how-to-apply. CDS answers are still drawn text (checker cannot read them), but I rendered the pages and the visual readings in cds.note are correct: International 3,745/426/179, totals 10,552/1,705; ED closing 11/1 and other ED 1/2, 1,339/340; G1 $60,288/$0/$23,218 (2026-27 marked pending Feb 2026); H6 170 aided, $46,246 avg. Minor inconsistency: the aid page prose says CSS is due 'November 15 for Early Decision and Early Action candidates' while its own table gives ED II Feb 1."
   ]
  },
  {

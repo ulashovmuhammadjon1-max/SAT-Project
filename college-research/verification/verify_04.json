@@ -335,5 +335,66 @@
    }
   ],
   "notes": "Re-fetched the international FAQ: 'International Deadline: November 30', 'Applicants wishing to be considered must submit all application components by November 30', 'We are unable to grant extensions beyond the deadline', and 'All admitted international students receive financial aid and scholarships that cover 100% of tuition, housing, food, and fees' are all live; the $2,200 deposit can be reduced for need. Neither the FAQ nor the deadlines page prints a year; the only dating is 'The 2026 Worldwide Wednesday dates have passed', which fits Nov 30 being the Fall 2027 deadline (i.e. Nov 30, 2026, two days from today) but does not state it. The deadlines page agrees: International Students, Application Deadline November 30, Decision Notification Mid-March, Commit May 1 (domestic EA I Nov 1, EA II Jan 31, Regular Mar 31). No CDS found on the IR pages or by search. Added quote: the international committee weighs financial need in admission (Berea's need-based mission), which the record's need_status 'NOT FOUND' could cite."
+ },
+ {
+  "unitid": 170532,
+  "name": "Kalamazoo College",
+  "picked_because": "random 20% sample",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "newer CDS search (none)",
+   "round quotes in context",
+   "international FAQ",
+   "ED page",
+   "deadlines page"
+  ],
+  "corrections": [
+   {
+    "path": "deadlines.cycle",
+    "old": "Fall 2026 (2027 dates not yet posted)",
+    "new": "Fall 2027",
+    "evidence": "The how-to-apply deadline list (Nov 15 ED, Dec 1 EA, Feb 1 RD) carries 'Updated October 26, 2026 by Jonathan Nord', and the international FAQ 'Updated November 3, 2026'; dated before the Nov 15 ED deadline, these are the Fall 2027 dates."
+   },
+   {
+    "path": "deadlines.ed2",
+    "old": "NOT FOUND",
+    "new": "None",
+    "evidence": "The current deadline list has only 'Early Decision application deadline' (Nov 15), EA (Dec 1) and RD (Feb 1); the international FAQ names only 'Early Decision, Early Action, or Regular Decision'. The 2/1 'other early decision' date exists only in the 2022-23 CDS."
+   },
+   {
+    "path": "c21_c22.ed2_offered",
+    "old": "YES",
+    "new": "NO (current cycle; only the 2022-23 CDS listed an other-ED date of 2/1)",
+    "evidence": "As above. Left as YES, tools/ed2_table.py lists Kalamazoo as an ED II school, which it no longer is."
+   },
+   {
+    "path": "min_family_contribution.amount",
+    "old": "NOT STATED",
+    "new": "Most families pay $25,000-$35,000 a year (no set minimum)",
+    "evidence": "International FAQ: 'while we don’t set a minimum standard for an international student’s family contribution ... In general, most families are required to pay between $25,000-$35,000 to attend Kalamazoo College.'"
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "round_guidance.quotes",
+    "text": "All applications submitted by the appropriate deadlines receive the same consideration for admittance.",
+    "url": "https://admission.kzoo.edu/how-to-apply-2/international-students/faq"
+   },
+   {
+    "path": "round_guidance.quotes",
+    "text": "If, in the end, your financial aid package does not meet your family’s perceived need, then you can be released from the Early Decision agreement.",
+    "url": "https://admission.kzoo.edu/early-decision-program"
+   },
+   {
+    "path": "min_family_contribution.quotes",
+    "text": "In general, most families are required to pay between $25,000-$35,000 to attend Kalamazoo College.",
+    "url": "https://admission.kzoo.edu/how-to-apply-2/international-students/faq"
+   }
+  ],
+  "notes": "CDS 2022-23 is still the newest (IR page and search). Rows right: men/women/another gender 1486+1970+108=3564 and 1138+1619+88=2845, residency blank, ED counts blank, H6 51/$48,063/$2,451,234, H7 own form only, G1 first-year 58,185/579/12,084 (2023-24). NEUTRAL_NO_STATEMENT kept, but read in context the two round quotes pull slightly apart: the international FAQ answer ('no special consideration or priority given to applications received early', followed by the added sentence) is about admission and reads as round-neutral, while the general ED page says 'we are particularly receptive' to ED applicants and ED applicants are 'among the first to be considered for merit-based scholarships'. Neither is about aided internationals, so not a CONFLICT."
  }
 ]

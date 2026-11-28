@@ -457,5 +457,143 @@
    }
   ],
   "notes": "Both round quotes are live. In context the apply page says ED lets the committee 'factor in your commitment', may give 'a competitive advantage', and 'you'll receive the same consideration for merit and financial aid as every other applicant'; ED II 'offers the same benefits as Early Decision I'. The international requirements page says internationals may use either ED option, and the international FAQ says Conn meets full need regardless of citizenship. So aid is the same in every round while ED/ED II carry an admission edge; AID_SAME_ALL_ROUNDS, recommends_rd_over_ed2=false, ed2_specific=true all stand (applies_to 'all applicants' is right). CDS confirmed: International 2,552/115/38, ED 11/15 and 1/15, 546/222, H6 111/$69,638/$7,729,861; G1 is genuinely blank (the CDS ticks 'costs not available ... May 2026'). Conn now offers Early Action for Fall 2027 (apply page and aid table, Nov 16, 2026); the CDS 'No' reflects the Fall 2025 cycle, so not a conflict. ED II and its aid deadline Jan 15, 2027 confirmed; CSS code 3284."
+ },
+ {
+  "unitid": 209922,
+  "name": "Reed College",
+  "picked_because": "round statement: AID_SAME_ALL_ROUNDS",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quotes + category + context",
+   "international FAQ",
+   "international apply page",
+   "ED aid review page"
+  ],
+  "corrections": [
+   {
+    "path": "round_guidance.summary",
+    "old": "Reed says its aid commitment (100% of demonstrated need) is the same in every round, offers an Early Decision Aid Review giving an estimated package before committing, and says ED applicants are twice as likely to be admitted. No international-specific round statement.",
+    "new": "Reed says its aid commitment (100% of demonstrated need) is the same in every round and that ED applicants are twice as likely to be admitted. Its Early Decision Aid Review (a pre-commitment aid estimate) is for U.S. citizens only, so internationals get no estimate before binding themselves. The international FAQ separately says Reed meets 100% of need for admitted international aid applicants and that the process is need-sensitive. No international-specific round statement.",
+    "evidence": "The early-decision-financial-aid page, directly under the quoted sentence: '*EDAR is currently available to U.S. citizens only.'"
+   },
+   {
+    "path": "deadlines.note",
+    "old": "CSS Profile due Jan 15 for ED II per dates-and-deadlines page; optional Early Decision Aid Review for ED II submit by January 8, estimate by January 15. International aid applicants not required to submit IDOC or noncustodial parent profile.",
+    "new": "CSS Profile due Jan 15 for ED II per dates-and-deadlines page. The optional Early Decision Aid Review (ED II: submit by January 8, estimate by January 15) is available to U.S. citizens only, not internationals. International aid applicants not required to submit IDOC or noncustodial parent profile.",
+    "evidence": "'*EDAR is currently available to U.S. citizens only.' on https://www.reed.edu/admission-aid/how-to-apply/early-decision/early-decision-financial-aid.html"
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "round_guidance.quotes",
+    "text": "*EDAR is currently available to U.S. citizens only.",
+    "url": "https://www.reed.edu/admission-aid/how-to-apply/early-decision/early-decision-financial-aid.html"
+   }
+  ],
+  "notes": "Both round quotes are live and used in their real sense: 'In every admission round, Reed's commitment is the same: we meet 100% of demonstrated financial need' (general, applies_to 'all aid applicants' is right) and 'ED applicants are twice as likely to be admitted'. Category AID_SAME_ALL_ROUNDS and recommends_rd_over_ed2=false stand, consistent with the international FAQ (100% of need for admitted aid applicants, need-sensitive) and the international apply page ('Reed meets the full demonstrated need of all admitted students'). The one miss was the EDAR footnote: the pre-ED aid estimate the record presents as an option is U.S.-citizens-only. CDS confirmed: International 4485/295/32, ED counts blank, H6 71/$65,475/$4,648,738, G1 73,960/310/9,720+8,750 (CDS G1 is the 2025-26 year). CDS ED dates (11/15, 12/20) are older than the website's (Nov 1, Jan 15)."
+ },
+ {
+  "unitid": 189097,
+  "name": "Barnard College",
+  "picked_because": "round statement: AID_SAME_ALL_ROUNDS",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quotes + category + context",
+   "international admissions page",
+   "deadlines (no ED II)"
+  ],
+  "notes": "Both quotes are live and sit together in the aid FAQ answer to 'Will my aid be different if I apply Early Decision vs. Regular Decision?': ED and RD use the same methodology and give the same award; the RD sentence is only a caveat for applicants who want to compare offers, not a recommendation to aided internationals. AID_SAME_ALL_ROUNDS, applies_to 'all aid applicants', recommends_rd_over_ed2=false are right; the international page adds 100% of need for admitted students and need-aware for non-citizens. Barnard has only ED (Nov 1, 2026) and RD (Jan 1, 2027): no ED II, so it cannot be the applicant's ED II school. CDS 2025-26 confirmed: women 10,426/1,048 (men 0), residency table blank (total cells 0), one ED date 11/1 with 1,437/476 labelled Fall 2024 class, H6 need-based only, 31/$80,574/$2,497,802, G1 73,120/2,472/23,258."
+ },
+ {
+  "unitid": 120254,
+  "name": "Occidental College",
+  "picked_because": "round statement: AID_SAME_ALL_ROUNDS",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote + category + context",
+   "international aid page",
+   "Commitment Scholarship page and FAQ",
+   "international admission page deadlines"
+  ],
+  "corrections": [
+   {
+    "path": "round_guidance.rounds_covered",
+    "old": [
+     "ED I",
+     "ED II",
+     "EA",
+     "RD"
+    ],
+    "new": [
+     "ED I",
+     "ED II"
+    ],
+    "evidence": "The decisive statement is the ED-only Commitment Scholarship: 'All students admitted through Early Decision I or Early Decision II will receive the Occidental Commitment Scholarship' and 'only applicants admitted in the Early Decision rounds will qualify'."
+   },
+   {
+    "path": "round_guidance.ed2_specific",
+    "old": false,
+    "new": true,
+    "evidence": "The Commitment Scholarship page names 'Early Decision II' explicitly."
+   },
+   {
+    "path": "round_guidance.summary",
+    "old": "General statement, not aimed at internationals: EA and RD give flexibility for comparing aid, but all rounds get the same care. Separately, need-based aid for internationals is extremely limited in any round.",
+    "new": "Occidental gives every ED I and ED II admit a guaranteed Commitment Scholarship of at least $20,000 a year (new minimum from Fall 2027 entry), available only in the ED rounds, and says ED interest 'can strengthen your application'; the first-year page adds that EA/RD give flexibility to compare offers and that every round gets 'the same level of care'. No citizenship limit is stated on the scholarship. For an international, whose need is not guaranteed to be met and for whom need-based aid goes to only a handful, the $20K floor is a real ED-only aid advantage; for a high-need applicant it is the minimum institutional award, not an addition to need-based aid.",
+    "evidence": "Re-read of https://www.oxy.edu/admission-aid/affordability/scholarship (lines 28-30 and FAQ) and https://www.oxy.edu/admission-aid/first-year line 223."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "round_guidance.quotes",
+    "text": "All students admitted through Early Decision I or Early Decision II will receive the Occidental Commitment Scholarship—a guaranteed minimum $20,000 annual scholarship, renewable for a total of four years ($80,000 total).",
+    "url": "https://www.oxy.edu/admission-aid/affordability/scholarship"
+   },
+   {
+    "path": "round_guidance.quotes",
+    "text": "Unfortunately, only applicants admitted in the Early Decision rounds will qualify for the Commitment Scholarship.",
+    "url": "https://www.oxy.edu/admission-aid/affordability/scholarship"
+   },
+   {
+    "path": "round_guidance.quotes",
+    "text": "The Commitment Scholarship is the minimum amount you would receive in institutional funds.",
+    "url": "https://www.oxy.edu/admission-aid/affordability/scholarship"
+   }
+  ],
+  "category_change": {
+   "from": "AID_SAME_ALL_ROUNDS",
+   "to": "FAVORS_ED_FOR_AIDED_INTL",
+   "recommends_rd_over_ed2": false,
+   "why": "The recorded quote is live, but in context it is the end of a paragraph that says ED 'can strengthen your application' and that EA/RD only add flexibility to compare offers; 'the same level of care' is not a statement that aid is the same. Occidental's own Commitment Scholarship page then guarantees a $20,000/yr minimum to ED I and ED II admits only. That is an ED (incl. ED II) aid and admission advantage, stated for all applicants (applies_to stays 'all applicants'-type, consistent with how Rhodes' ED grant was categorised). If the coordinator prefers to keep the category for international-specific statements only, the scholarship should at minimum be recorded as an ED-only award."
+  },
+  "notes": "CDS sections re-read: C1 International 1542/249/25 (full-time row), totals 7490/3359, ED dates 11/1 and 1/10 with counts blank, H6 51/$36,111/$1,841,686, H7 own international aid form + certification of finances, G1 70,492/611/21,022 for 2026-27. International aid page confirms need-based aid for 'no more than a handful' and 'not guaranteed to meet full demonstrated need'. ED II and aid deadline Jan 10 confirmed on the international admission page."
+ },
+ {
+  "unitid": 147767,
+  "name": "Northwestern University",
+  "picked_because": "round statement: AID_SAME_ALL_ROUNDS",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote + category + context",
+   "international admissions page",
+   "international aid FAQ"
+  ],
+  "notes": "Quote is live in the 'Selecting Early or Regular Decision' tip on the requirements page: ED 'best positions you within a competitive applicant pool', and for aid applicants 'your aid package will be the same regardless of when you apply'; the next paragraph says the same review criteria apply in both rounds and ~50% of the class comes from ED. AID_SAME_ALL_ROUNDS, applies_to 'all aid applicants', recommends_rd_over_ed2=false are right; the international page says first-years apply ED or RD, guarantees 100% of need for admitted first-years and is need-aware for internationals, with no round caveat. Northwestern has no ED II (CDS 'other ED date' is the template placeholder; site lists ED Nov 1 and RD only), so it cannot be the ED II choice. CDS 2025-26 confirmed: residency table is unfilled template ('C or t'), C1 sums 25,258+27,390+28 / 1,828+2,105+0, ED 5,939/1,212, H6 297/$74,186/$22,033,357, G1 71,802/1,260/22,941."
  }
 ]
