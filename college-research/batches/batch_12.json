@@ -1,0 +1,120 @@
+[
+ {
+  "name": "Rollins College",
+  "unitid": 136950,
+  "state": "FL",
+  "cds": {
+   "year": "2024-25",
+   "url": "https://api.collegedata.fyi/storage/v1/object/public/sources/rollins-college/2024-25/649a530909bda8db3713df351b029bebf6b3e4b7bec2a966abe3ee6bad0d93f5.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Rollins' own CDS page (rollins.edu/institutional-analytics/public-reports/common-data-set/) shows no download link; the 2024-25 Rollins CDS PDF was fetched from the collegedata.fyi archive copy. No 2025-26 CDS found. Costs listed are 2025-26."
+  },
+  "c1": {
+   "total_applied": 8860,
+   "total_admitted": 4213,
+   "intl_applied": 1860,
+   "intl_admitted": 322,
+   "intl_enrolled": 55,
+   "note": "Fall 2024 entering class",
+   "intl_admit_rate": 0.1731,
+   "overall_admit_rate": 0.4755
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 548,
+   "ed_admits": 222,
+   "note": "Yes/No checkbox columns are hard to read in the PDF text; ED/EA treated as offered because closing dates are given (ED 11/15, other ED 1/5, EA 11/15) and the school site confirms. EA not restrictive per CDS 'x' placement. ED counts combine ED I + ED II.",
+   "ed_admit_rate": 0.4051
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 168,
+   "avg_award": 36627,
+   "total_aid": 6153339,
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
+   "note": "H6 covers all degree-seeking nonresident undergraduates."
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 62950,
+   "fees": 0,
+   "room_board": 17990,
+   "note": "First-year food and housing figure.",
+   "coa": 80940,
+   "gap": 44313
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Yes. Rollins takes into account a family’s contribution towards financing your education.",
+     "url": "https://www.rollins.edu/apply/international/faqs/"
+    },
+    {
+     "text": "the level of support provided from Rollins ranges widely, depending on particular family circumstances",
+     "url": "https://www.rollins.edu/apply/international/faqs/"
+    }
+   ],
+   "note": "Need-aware; no statement that full need is met for internationals; aid is limited and tied to the amount of academic scholarship received."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I"
+   ],
+   "ed2_specific": false,
+   "applies_to": "all applicants",
+   "quotes": [
+    {
+     "text": "If you apply by the EDI deadline on November 15, you’ll be considered for the full range of available scholarships.",
+     "url": "https://www.rollins.edu/apply/early-decision/"
+    }
+   ],
+   "summary": "No statement about rounds for aided internationals. General ED page says ED I applicants (by Nov 15) are considered for the full range of scholarships, implying ED II applicants may not be; applies to all applicants, scholarships not need-based aid. International page says international aid applicants must apply for aid at the same time as admission."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15",
+   "ed2": "January 5",
+   "ea": "November 15",
+   "rd": "February 1",
+   "aid_deadline_ed2": "February 1 (priority date for the international aid application; apply within a few days of applying)",
+   "aid_forms": [
+    "Non-U.S. Citizen Financial Aid Application (ISFAA)"
+   ],
+   "css_code": "NOT REQUIRED",
+   "quotes": [
+    {
+     "text": "Apply By\nJanuary 5",
+     "url": "https://www.rollins.edu/apply/international/"
+    }
+   ],
+   "note": "Pages give month/day with no year; treated as the current cycle. RD row: FAQ says all international students must apply by February 1. CSS Profile not required."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.rollins.edu/apply/international/",
+   "https://www.rollins.edu/apply/international/faqs/",
+   "https://www.rollins.edu/apply/early-decision/",
+   "https://rollins.edu/apply/first-time/faqs/early-decision/",
+   "https://rollins.edu/institutional-analytics/public-reports/common-data-set/",
+   "https://www.collegedata.fyi/schools/rollins-college"
+  ],
+  "flags": [
+   "CDS is from archive copy not rollins.edu; 2024-25 year",
+   "Rollins international page says scholarships $15,000-$32,000 vs FAQ '$15,000 per year up to full tuition' (minor inconsistency)"
+  ]
+ }
+]

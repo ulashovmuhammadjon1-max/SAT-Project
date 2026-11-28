@@ -829,5 +829,199 @@
   "flags": [
    "ED page: 100% of need met toward direct costs only; ED I applicants may be deferred to RD."
   ]
+ },
+ {
+  "name": "Wartburg College",
+  "unitid": 154527,
+  "state": "IA",
+  "cds": {
+   "year": "NOT FOUND",
+   "url": "https://www.wartburg.edu/academic-affairs/consumer-information/",
+   "status": "UNREADABLE",
+   "section_urls": [],
+   "note": "wartburg.edu serves a 'confirm you are human' security check to tools/fetch.py; Wayback returned 502; web search found no CDS file. Not worked around. Needs manual check."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": "CDS unreadable."
+  },
+  "c21_c22": {
+   "ed_offered": "NOT FOUND",
+   "ed2_offered": "NOT FOUND",
+   "ea_offered": "NOT FOUND",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": "CDS unreadable."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": "CDS unreadable."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "CDS unreadable."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [],
+   "note": "wartburg.edu serves a 'confirm you are human' security check to tools/fetch.py; Wayback returned 502; web search found no CDS file. Not worked around. Needs manual check."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all applicants",
+   "quotes": [],
+   "summary": "Pages could not be read, so no round statement was recorded; this is not a finding that none exists."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "NOT FOUND",
+   "ed2": "NOT FOUND",
+   "ea": "NOT FOUND",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [],
+   "css_code": "NOT FOUND",
+   "quotes": [],
+   "note": "Site unreadable."
+  },
+  "min_family_contribution": {
+   "amount": "NOT FOUND",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.wartburg.edu/academic-affairs/consumer-information/",
+   "https://www.wartburg.edu/institutional-research/",
+   "https://www.wartburg.edu/",
+   "https://web.archive.org/web/2026/https://www.wartburg.edu/academic-affairs/consumer-information/"
+  ],
+  "flags": [
+   "wartburg.edu serves a 'confirm you are human' security check to tools/fetch.py; Wayback returned 502; web search found no CDS file. Not worked around. Needs manual check."
+  ]
+ },
+ {
+  "name": "Southeastern Louisiana University",
+  "unitid": 160612,
+  "state": "LA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.southeastern.edu/wp-content/uploads/institutional-research/CDS-2025-C-First-time-First-year-Admissions.pdf",
+   "status": "PARTIAL",
+   "section_urls": [
+    "https://www.southeastern.edu/wp-content/uploads/institutional-research/CDS-2025-C-First-time-First-year-Admissions.pdf",
+    "https://www.southeastern.edu/wp-content/uploads/institutional-research/CDS-2025-G-Annual-Expense.pdf",
+    "https://www.southeastern.edu/wp-content/uploads/institutional-research/CDS-2025-H-Financial-Aid.pdf"
+   ],
+   "note": "Published as separate section PDFs. C is Fall 2025, G is 2025-26 costs; the posted H file is for 2024-2025 (its own header), so H6 figures are one year older."
+  },
+  "c1": {
+   "total_applied": 6790,
+   "total_admitted": 6213,
+   "intl_applied": 308,
+   "intl_admitted": 288,
+   "intl_enrolled": 26,
+   "intl_admit_rate": 0.9351,
+   "overall_admit_rate": 0.915,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": "N/A",
+   "ed_admits": "N/A",
+   "ed_admit_rate": null,
+   "note": "No early decision or early action plan."
+  },
+  "h6": {
+   "need_based_available": false,
+   "non_need_available": true,
+   "aided_count": 229,
+   "avg_award": 15939,
+   "total_aid": 3649929,
+   "h7_forms": [
+    "International Student's Certification of Finances"
+   ],
+   "note": "H6 data year 2024-2025; only non-need-based aid is checked for nonresident aliens."
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 18255,
+   "fees": 3266,
+   "room_board": 10200,
+   "coa": 31721,
+   "gap": 15782,
+   "note": "Public university; tuition is the nonresident-alien rate. Gap uses the 2024-25 H6 average against 2025-26 costs."
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "The first step to admission is completing the online application, which covers admission to the university and all university-sponsored scholarships.",
+     "url": "https://www.southeastern.edu/apply/international/"
+    }
+   ],
+   "note": "Based on CDS H6 (only non-need-based aid for nonresident aliens)."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all applicants",
+   "quotes": [],
+   "summary": "Public university with no ED/EA plan; no round statement for aided internationals."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "None",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "International Student's Certification of Finances"
+   ],
+   "css_code": "N/A",
+   "quotes": [],
+   "note": "No ED plan, so no ED II date."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.southeastern.edu/admin/ir/cds/",
+   "https://www.southeastern.edu/wp-content/uploads/institutional-research/CDS-2025-C-First-time-First-year-Admissions.pdf",
+   "https://www.southeastern.edu/wp-content/uploads/institutional-research/CDS-2025-G-Annual-Expense.pdf",
+   "https://www.southeastern.edu/wp-content/uploads/institutional-research/CDS-2025-H-Financial-Aid.pdf",
+   "https://www.southeastern.edu/apply/international/"
+  ],
+  "flags": [
+   "Public school with no ED and no need-based aid for internationals."
+  ]
  }
 ]

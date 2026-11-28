@@ -1363,5 +1363,252 @@
   "flags": [
    "No need-based aid for internationals."
   ]
+ },
+ {
+  "name": "University of Miami",
+  "unitid": 135726,
+  "state": "FL",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://irsa.miami.edu/facts-and-information/common-data-set/cds2526.pdf",
+   "status": "UNREADABLE",
+   "section_urls": [],
+   "note": "The 2025-26 CDS PDF extracts as text with every number and checkbox missing (tools/fetch.py, cds.py and pdftotext all return only labels; 2024-25 file has the same problem). The values are visible only on the rendered page images, so they are not machine-verifiable. Read visually from the rendered 2025-26 PDF pages, UNVERIFIED by the checker: C1 applied 58167 / admitted 10245 (men+women+unknown); international applied 8552 / admitted 808 / enrolled 205; ED applications 2395 / admitted 1062 (ED I closes 11/1, ED II closes 1/5, EA closes 11/1 non-restrictive); G1 2026-27 tuition 66312, fees 2030, food and housing 26358; H6 need and non-need both available, 595 nonresidents aided, average 44190, total 26293108; H7 CSS Profile only."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": "Numbers not extractable as text; see cds.note for the visually read values (unverified)."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": "ED I/ED II/EA confirmed by the school's admission-plan pages; EA non-restrictive per the CDS page image. Counts see cds.note."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": "Not extractable as text; see cds.note. School FAQ says UM offers internationals both merit and need-based aid with CSS Profile."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "Not extractable as text; see cds.note for visually read 2026-27 values."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "The University of Miami is need-aware for first-year and transfer international undergraduate degree-seeking applicants. This means that, for a portion of international applicants, the Admission Committee will consider that student's ability to pay tuition without the need for financial aid.",
+     "url": "https://finaid.miami.edu/applying-for-aid/prospective-current-student/index.html"
+    },
+    {
+     "text": "Yes, the University of Miami offers international students both merit and need-based aid. If you are applying for need-based financial aid, you must submit the CSS Profile by the stated deadlines.",
+     "url": "https://admissions.miami.edu/undergraduate/about/FAQs/international-applicants/index.html"
+    }
+   ],
+   "note": "No statement that internationals' full need is met."
+  },
+  "round_guidance": {
+   "category": "RECOMMENDS_RD",
+   "recommends_rd_over_ed2": true,
+   "rounds_covered": [
+    "ED I",
+    "ED II",
+    "EA",
+    "RD"
+   ],
+   "ed2_specific": true,
+   "applies_to": "all aid applicants",
+   "quotes": [
+    {
+     "text": "The biggest factor in whether you apply Early Decision II or Regular Decision is whether or not the decision depends on financial aid. If financial aid is not a factor, apply Early Decision II. If financial aid is a factor, apply Regular Decision.",
+     "url": "https://news.miami.edu/admissions/stories/2026/07/should-you-apply-early-decision-i-or-early-action.html"
+    },
+    {
+     "text": "If financial aid is a factor in your college plans, apply Early Action.",
+     "url": "https://news.miami.edu/admissions/stories/2026/07/should-you-apply-early-decision-i-or-early-action.html"
+    }
+   ],
+   "summary": "Miami explicitly tells anyone whose decision depends on financial aid to apply EA (Nov) or RD rather than ED I/ED II; the advice is for all aid applicants, not specific to internationals, but internationals are need-aware."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1, 2026",
+   "ed2": "January 5, 2027",
+   "ea": "November 1, 2026",
+   "rd": "January 5, 2027 (aid deadline; RD application date not captured)",
+   "aid_deadline_ed2": "January 5, 2027",
+   "aid_forms": [
+    "CSS Profile",
+    "FAFSA (U.S. citizens and eligible noncitizens only)",
+    "tax documents"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Apply by the January 5 Early Decision II deadline if you need more time to build a stronger application and you’re sure UM is where you want to be no matter what.",
+     "url": "https://news.miami.edu/admissions/stories/2026/07/should-you-apply-early-decision-i-or-early-action.html"
+    }
+   ],
+   "note": "Aid deadline table: ED I and EA November 15, 2026; ED II and RD January 5, 2027."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://irsa.miami.edu/facts-and-information/common-data-set/cds2526.pdf",
+   "https://www.irsa.miami.edu/cds2425.pdf",
+   "https://admissions.miami.edu/undergraduate/about/FAQs/international-applicants/index.html",
+   "https://news.miami.edu/admissions/stories/2026/07/should-you-apply-early-decision-i-or-early-action.html",
+   "https://finaid.miami.edu/applying-for-aid/prospective-current-student/index.html",
+   "https://admissions.miami.edu/undergraduate/about/FAQs/financial-aid/index.html",
+   "https://admissions.miami.edu/undergraduate/application-process/admission-requirements/freshman/index.html"
+  ],
+  "flags": [
+   "CDS numbers only readable from page images (unverified). Need-aware for internationals; school tells aid-dependent applicants to use EA or RD, not ED."
+  ]
+ },
+ {
+  "name": "Augustana College",
+  "unitid": 143084,
+  "state": "IL",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.augustana.edu/files/2026-04/2025-26_CDS_Augustana_College_IL_V2.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "V2 (April 2026) revision of the Dec 2025 file; the C21 ED counts are labeled 'Fall 2024 entering class' (template carry-over)."
+  },
+  "c1": {
+   "total_applied": 7956,
+   "total_admitted": 5273,
+   "intl_applied": 2618,
+   "intl_admitted": 1328,
+   "intl_enrolled": 139,
+   "intl_admit_rate": 0.5073,
+   "overall_admit_rate": 0.6628,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 93,
+   "ed_admits": 87,
+   "ed_admit_rate": 0.9355,
+   "note": "One ED plan only (closing 11/1, notification 11/15); 'Other early decision' dates blank. EA closes 11/1 per CDS (school page says Nov. 15)."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 506,
+   "avg_award": 39902,
+   "total_aid": 20190639,
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
+   "note": "International Student Financial Aid application in the applicant portal."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 53186,
+   "fees": 160,
+   "room_board": 12862,
+   "coa": 66208,
+   "gap": 26306,
+   "note": "CDS also gives the comprehensive figure $66,208."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "is based upon overall academic strength as well as the financial ability to meet the cost of an Augustana education.",
+     "url": "https://www.augustana.edu/admissions/apply/international/procedure"
+    },
+    {
+     "text": "Augustana College offers both merit-based scholarships and need-based financial aid to international students.",
+     "url": "https://www.augustana.edu/admissions/apply/international/procedure"
+    }
+   ],
+   "note": "Admission of non-U.S. citizens weighs financial ability; no full-need pledge for internationals."
+  },
+  "round_guidance": {
+   "category": "FAVORS_ED_FOR_AIDED_INTL",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I"
+   ],
+   "ed2_specific": false,
+   "applies_to": "all internationals",
+   "quotes": [
+    {
+     "text": "Priority scholarship consideration and minimum scholarship of $35,500 annually for campus residents with a full meal plan",
+     "url": "https://www.augustana.edu/admissions/apply/international/procedure"
+    },
+    {
+     "text": "Our recommended pathway for all non-Early Decision applicants",
+     "url": "https://www.augustana.edu/admissions/apply/international/procedure"
+    }
+   ],
+   "summary": "On the international procedure page ED (Nov. 1, only ED plan) carries priority scholarship consideration and a $35,500 minimum scholarship; EA is recommended for everyone else. No ED II exists."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "Nov. 1",
+   "ed2": "None",
+   "ea": "Nov. 15",
+   "rd": "April 1",
+   "aid_deadline_ed2": "NOT FOUND (no ED II)",
+   "aid_forms": [
+    "International Student Financial Aid application"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision: Nov. 1 (binding, fall enrollment only)",
+     "url": "https://www.augustana.edu/admissions/apply/international/procedure"
+    }
+   ],
+   "note": "ED requires an admissions interview and signed ED agreement. No ED II."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.augustana.edu/academics/institutional-research/common-data-set",
+   "https://www.augustana.edu/files/2026-04/2025-26_CDS_Augustana_College_IL_V2.pdf",
+   "https://www.augustana.edu/admissions/apply/international/procedure",
+   "https://www.augustana.edu/admissions/apply/international",
+   "https://www.augustana.edu/admissions/apply/early-decision",
+   "https://augustana.edu/admissions/financial-aid/early-decision",
+   "https://www.augustana.edu/admissions/financial-aid/applying/new-student"
+  ],
+  "flags": [
+   "No ED II. ED has priority scholarship plus $35,500 minimum for campus residents; international need-based aid exists but admission is need-aware."
+  ]
  }
 ]

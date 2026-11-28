@@ -632,5 +632,81 @@
    }
   ],
   "notes": "AID_SAME_ALL_ROUNDS (applies_to aided internationals) and recommends_rd_over_ed2=false confirmed: the FAQ answer to 'Can I apply Early Decision and be considered for financial aid as an international student?' is live and says the package is identical to RD; the ED page adds that ED applicants are held to the same standard and deferred ED applicants are released from the binding commitment. No contradicting page found. CDS 2025-26 (font-garbled header, but columns decode as In-state/Out-of-state/International/Unknown/Total): 9260/531/268 international, ED 3344/1071, H6 214/$83,901/$17,954,997, G1 74,862/1,696/20,594 all correct."
+ },
+ {
+  "unitid": 160977,
+  "name": "Bates College",
+  "picked_because": "round statement: AID_SAME_ALL_ROUNDS",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote + category",
+   "deadlines"
+  ],
+  "corrections": [
+   {
+    "path": "deadlines.ed1",
+    "old": "November 20",
+    "new": "November 15",
+    "evidence": "The Nov 20 / Jan 15 / Jan 15 dates the researcher quoted are from the FAQ answer 'Applicants may submit portfolios up until the following dates' (ARTS PORTFOLIO deadlines). The Application Rounds and Timeline page says 'The deadline for EDI is November 15, and the EDII deadline is January 10.'"
+   },
+   {
+    "path": "deadlines.ed2",
+    "old": "January 15",
+    "new": "January 10",
+    "evidence": "Application Rounds and Timeline page (above); the CDS 2025-26 also gives the other ED plan closing date 1/10."
+   },
+   {
+    "path": "deadlines.rd",
+    "old": "January 15",
+    "new": "January 10",
+    "evidence": "Application Rounds and Timeline page: 'The application deadline for Regular Admission is January 10.'"
+   },
+   {
+    "path": "deadlines.aid_deadline_ed2",
+    "old": "NOT FOUND",
+    "new": "January 10",
+    "evidence": "Student Financial Services 'Financial Aid Deadlines' table (linked from the international undergraduates aid page): Early Decision I November 15 | Early Decision II January 10 | Regular Decision January 10."
+   },
+   {
+    "path": "deadlines.quotes",
+    "old": "[Early Decision I: November 20; Early Decision II: January 15 (FAQ arts-portfolio list); CSS Profile sentence]",
+    "new": [
+     {
+      "text": "The deadline for EDI is November 15, and the EDII deadline is January 10.",
+      "url": "https://www.bates.edu/admission/apply/application-options/"
+     },
+     {
+      "text": "The application deadline for Regular Admission is January 10.",
+      "url": "https://www.bates.edu/admission/apply/application-options/"
+     },
+     {
+      "text": "Early Decision II January 10",
+      "url": "https://www.bates.edu/financial-services/financial-aid/deadlines/"
+     },
+     {
+      "text": "The CSS Profile is not needed to apply to Bates as an international student.",
+      "url": "https://www.bates.edu/admission/apply/international-students/"
+     }
+    ],
+    "evidence": "Pages fetched live today."
+   },
+   {
+    "path": "deadlines.note",
+    "old": "BISAFA is 'part of an applicant's admission application' ... Year of dates not printed; page references 2027-28 forms.",
+    "new": "Application deadlines: ED I Nov 15, ED II Jan 10, RD Jan 10 (Application Rounds and Timeline page; same as CDS 2025-26). Financial-aid deadlines (SFS table) are the same dates; BISAFA is part of the admission application. The FAQ's Nov 20 / Jan 15 / Jan 15 list is for arts portfolios only. RD applicants can convert to ED II until Feb 1. CSS code 3076 applies to domestic/Canadian applicants only.",
+    "evidence": "application-options page, SFS deadlines page, admission FAQ."
+   },
+   {
+    "path": "c21_c22.note",
+    "old": "ED counts combine ED I + ED II. CDS text says 'Fall 2024 entering class' ... closing dates 11/15 and 1/10 are also older than the site's current dates.",
+    "new": "ED counts combine ED I + ED II. CDS text says 'Fall 2024 entering class' for these counts, probably a carried-over label. Closing dates 11/15 and 1/10 match the current Application Rounds and Timeline page.",
+    "evidence": "CDS 2025-26 C21 and application-options page."
+   }
+  ],
+  "notes": "Round guidance CONFIRMED (AID_SAME_ALL_ROUNDS, aided internationals, recommends_rd_over_ed2=false): the international FAQ 'Would my financial aid package be better if I applied Early or Regular Decision?' answer and the general FAQ 'never dependent upon admission round' are both live; need-aware for internationals confirmed. The real error is the deadlines: the record's ED II date Jan 15 is an arts-portfolio date; the ED II application AND aid deadline is January 10 (five days earlier). CDS 2025-26 rows correct (International 5039/160/43; ED 949/318; G1 73,760/475/20,800)."
  }
 ]
