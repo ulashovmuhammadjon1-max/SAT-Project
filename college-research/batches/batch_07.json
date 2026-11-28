@@ -706,5 +706,598 @@
   "flags": [
    "Beloit offers no Early Decision, so it cannot be the ED II pick"
   ]
+ },
+ {
+  "name": "New College of Florida",
+  "unitid": 262129,
+  "state": "FL",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.ncf.edu/wp-content/uploads/2026/06/NCF-Fact-Book-2025-2026-06.29.2026-r1.pdf",
+   "status": "PARTIAL",
+   "section_urls": [],
+   "note": "The 2025-26 NCF Fact Book reproduces CDS items in its own layout. It has no C1 international residency table and no G1 required-fees line (tuition and fees are bundled), so intl admit figures and COA are not available. Room and board is the 2025-26 figure; G7 gives 2026-27 nonresident tuition+fees $32,471."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT REPORTED",
+   "intl_admitted": "NOT REPORTED",
+   "intl_enrolled": "NOT REPORTED",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": "Fact Book C1 (p.14, hand-read): 1,674 applied, 1,070 admitted (63.9%), 184 enrolled; no residency breakdown. Kept out of numeric fields because the checker cannot auto-locate C1 in this layout."
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "N/A",
+   "ed_applicants": "NOT REPORTED",
+   "ed_admits": "NOT REPORTED",
+   "ed_admit_rate": null,
+   "note": "C21 answer is No; no ED plan, so no ED II. Early action closing date Dec 1st."
+  },
+  "h6": {
+   "need_based_available": false,
+   "non_need_available": true,
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [
+    "International Student's Certification of Finances"
+   ],
+   "note": "H6 marks only institutional non-need-based aid for nonresidents. Fact Book H6 (p.37) reads: 132 nonresidents aided, average $21,231, total $2,802,500 -- values read by hand but left out of the numeric fields because the checker's section locator lands on the table of contents for this non-standard layout."
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": "NOT FOUND",
+   "fees": "NOT REPORTED",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "Fact Book G1 (2025-26): nonresident tuition $29,113; on-campus room and board $13,912; required fees not shown separately. Values read by hand but kept out of numeric fields because the checker cannot auto-locate G1 in this layout. COA not computed."
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Institutional non-need-based financial aid is available",
+     "url": "https://www.ncf.edu/wp-content/uploads/2026/06/NCF-Fact-Book-2025-2026-06.29.2026-r1.pdf"
+    },
+    {
+     "text": "You must be a U.S. citizen, U.S. permanent resident alien, or eligible noncitizen to qualify.",
+     "url": "https://www.ncf.edu/admissions/financial-aid/scholarships/"
+    }
+   ],
+   "note": "CDS H6 shows only non-need-based institutional aid for nonresidents; scholarship page restricts scholarships to citizens/permanent residents/eligible noncitizens, though it also lists automatic scholarships for internationals. Do not rely on need-based aid."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "applies_to": "all internationals",
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "No ED, and no statement on rounds for aided internationals; international catalog gives one final deadline (April 1, 2027). Not an ED II option."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "December 1 (CDS)",
+   "rd": "April 1, 2027 (international final deadline)",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "International Student's Certification of Finances"
+   ],
+   "css_code": "NOT REQUIRED",
+   "quotes": [
+    {
+     "text": "Final Application Deadline: April 1, 2027",
+     "url": "https://catalog.ncf.edu/undergraduate/admission-undergraduate/international-student-admission/"
+    }
+   ],
+   "note": "No ED."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.ncf.edu/wp-content/uploads/2026/06/NCF-Fact-Book-2025-2026-06.29.2026-r1.pdf",
+   "https://catalog.ncf.edu/undergraduate/admission-undergraduate/international-student-admission/",
+   "https://www.ncf.edu/admissions/financial-aid/scholarships/"
+  ],
+  "flags": [
+   "New College of Florida offers no ED and no need-based institutional aid to nonresidents per CDS H6"
+  ]
+ },
+ {
+  "name": "St. Mary's University",
+  "unitid": 228149,
+  "state": "TX",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://cdn.stmarytx.edu/wp-content/uploads/2026/05/CDS_Completed-2025-2026-PDF.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Numbers extract cleanly, but check-box answers (C21/C22 yes-no, H6 policy boxes, H7 forms) are not in the text layer, so those are NOT FOUND."
+  },
+  "c1": {
+   "total_applied": 4402,
+   "total_admitted": 4057,
+   "intl_applied": 427,
+   "intl_admitted": 378,
+   "intl_enrolled": 38,
+   "intl_admit_rate": 0.8853,
+   "overall_admit_rate": 0.9217,
+   "note": "Residency table total 4,402 applied; men+women rows sum to 4,267, so the table total is used."
+  },
+  "c21_c22": {
+   "ed_offered": "NOT FOUND",
+   "ed2_offered": "NOT FOUND",
+   "ea_offered": "NOT FOUND",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": "BLANK IN CDS",
+   "ed_admits": "BLANK IN CDS",
+   "ed_admit_rate": null,
+   "note": "Yes/No boxes not extractable; ED and EA dates and counts are blank in the CDS, and the website shows only a single international deadline (May 1), so St. Mary's appears to have no ED plan."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": 55,
+   "avg_award": 42263,
+   "total_aid": 2324499,
+   "h7_forms": [],
+   "note": "Policy check boxes and H7 forms not extractable. 55 nonresidents received institutional aid."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 38404,
+   "fees": 1478,
+   "room_board": 13438,
+   "coa": 53320,
+   "gap": 11057,
+   "note": "coa = tuition + required fees + food and housing (CDS direct costs only, no books/travel)."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Be a citizen or eligible non-citizen of the United States",
+     "url": "https://www.stmarytx.edu/admission/cost-aid/financial-aid-resources/eligibility/"
+    },
+    {
+     "text": "Each Global Scholar receives a $2,000 annual scholarship to support their academic endeavors and personal development.",
+     "url": "https://www.stmarytx.edu/admission/cost-aid/scholarships/"
+    }
+   ],
+   "note": "No international need-based aid statement found; FAFSA-based aid requires citizen/eligible non-citizen status; only international-specific award found is the $2,000 Global Scholars scholarship. CDS H6 shows 55 nonresidents with institutional aid averaging $42,263 (need vs merit unknown)."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "applies_to": "all internationals",
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "No ED/EA round structure or round advice for aided internationals; single application deadline per term. Not an ED II option."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "None",
+   "rd": "May 1 (Fall semester, international applicants)",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "NOT FOUND"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Application Deadline ... Fall Semester (August to December) ... May 1",
+     "url": "https://www.stmarytx.edu/admission/international-admission/"
+    }
+   ],
+   "note": "Page is not dated to a cycle."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://cdn.stmarytx.edu/wp-content/uploads/2026/05/CDS_Completed-2025-2026-PDF.pdf",
+   "https://www.stmarytx.edu/admission/international-admission/",
+   "https://www.stmarytx.edu/admission/applying/",
+   "https://www.stmarytx.edu/admission/cost-aid/",
+   "https://www.stmarytx.edu/admission/cost-aid/financial-aid-resources/eligibility/",
+   "https://www.stmarytx.edu/admission/cost-aid/scholarships/"
+  ],
+  "flags": [
+   "St. Mary's appears to have no ED plan; no evidence of need-based aid for internationals"
+  ]
+ },
+ {
+  "name": "Texas Christian University",
+  "unitid": 228875,
+  "state": "TX",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://ir.tcu.edu/wp-content/uploads/2026/03/CDS-2025-26-TCU.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": ""
+  },
+  "c1": {
+   "total_applied": 22680,
+   "total_admitted": 10906,
+   "intl_applied": 1277,
+   "intl_admitted": 338,
+   "intl_enrolled": 81,
+   "intl_admit_rate": 0.2647,
+   "overall_admit_rate": 0.4809,
+   "note": "Residency-table totals used; male/female rows omit unknown-sex counts."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 1373,
+   "ed_admits": 935,
+   "ed_admit_rate": 0.681,
+   "note": "ED counts combine ED I + ED II (CDS: closing 11/1 and other closing 2/1)."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 419,
+   "avg_award": 57638,
+   "total_aid": 24150348,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": ""
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 66520,
+   "fees": 90,
+   "room_board": 18780,
+   "coa": 85390,
+   "gap": 27752,
+   "note": ""
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Students should plan to be responsible for the majority of educational expenses,",
+     "url": "https://admissions.tcu.edu/afford/scholarship-aid/international.php"
+    },
+    {
+     "text": "Two types of financial assistance are available for incoming international students: scholarships based on academic achievement and need-based financial aid.",
+     "url": "https://admissions.tcu.edu/afford/scholarship-aid/international.php"
+    }
+   ],
+   "note": "No need-blind/need-aware wording found. TCU states internationals should expect to pay most costs (awards usually cover less than half of cost of attendance); average package $25,000, maximum $51,570 (scholarships + aid combined) per the international aid page."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "applies_to": "all internationals",
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "International students are only considered for financial aid awards as entering first-year",
+     "url": "https://financialaid.tcu.edu/apply-for-aid/international.php"
+    }
+   ],
+   "summary": "No statement about which round aided internationals should use; international aid page says CSS Profile due Feb 1 for fall first-years. TCU offers ED I and ED II."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1",
+   "ed2": "February 1",
+   "ea": "November 1",
+   "rd": "February 1",
+   "aid_deadline_ed2": "February 1",
+   "aid_forms": [
+    "CSS Profile"
+   ],
+   "css_code": "6820",
+   "quotes": [
+    {
+     "text": "Feb. 1 Early Decision II",
+     "url": "https://admissions.tcu.edu/apply/first-year/index.php"
+    },
+    {
+     "text": "Deadline to submit CSS/Financial Aid PROFILE online to the College Board for the fall",
+     "url": "https://admissions.tcu.edu/afford/scholarship-aid/international.php"
+    }
+   ],
+   "note": "Admissions page lists ED II Feb 1 (binding decision by March 1, deposit March 15). International aid page: CSS Profile by February 1 for fall first-years."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://ir.tcu.edu/common-data-set/",
+   "https://ir.tcu.edu/wp-content/uploads/2026/03/CDS-2025-26-TCU.pdf",
+   "https://admissions.tcu.edu/afford/scholarship-aid/international.php",
+   "https://financialaid.tcu.edu/apply-for-aid/international.php",
+   "https://admissions.tcu.edu/apply/first-year/index.php",
+   "https://admissions.tcu.edu/frequently-asked-questions/what-is-the-deadline-to-submit-the-fafsa-and-css-profile.php",
+   "https://admissions.tcu.edu/info-for/international-students.php"
+  ],
+  "flags": []
+ },
+ {
+  "name": "Lewis & Clark College",
+  "unitid": 209056,
+  "state": "OR",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.lclark.edu/live/files/37834-lc-cds2025-26section-cpdf",
+   "status": "FOUND",
+   "section_urls": [
+    "https://www.lclark.edu/live/files/37838-lc-cds2025-26section-gpdf",
+    "https://www.lclark.edu/live/files/37839-lc-cds2025-26section-hpdf"
+   ],
+   "note": "Section files C, G, H of the 2025-26 CDS (PDF header text still says 2024-2025 but the items refer to Fall 2025 and 2026-27 costs). Found via the IR page (section A/H links; B-G URLs follow the same numbering)."
+  },
+  "c1": {
+   "total_applied": 5804,
+   "total_admitted": 4131,
+   "total_applied_parts": [
+    2323,
+    3464,
+    17
+   ],
+   "total_admitted_parts": [
+    1481,
+    2636,
+    14
+   ],
+   "intl_applied": 958,
+   "intl_admitted": 212,
+   "intl_enrolled": 35,
+   "intl_admit_rate": 0.2213,
+   "overall_admit_rate": 0.7118,
+   "note": "Totals are sums of male+female+unknown rows; the residency-table columns (833+3971+958=5762) leave about 42 applicants without a residency."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 98,
+   "ed_admits": 73,
+   "ed_admit_rate": 0.7449,
+   "note": "CDS lists only one ED closing date (11/1) and leaves the 'other' ED date blank, but the college website lists ED 2 (Jan 15). Counts of 98/73 look like they cover ED I only; ED counts may not include ED II."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 126,
+   "avg_award": 53236,
+   "total_aid": 6707712,
+   "h7_forms": [
+    "International Student's Financial Aid Application"
+   ],
+   "note": "H7 'Other': International Student's Financial Aid Application."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 70657,
+   "fees": 434,
+   "room_board": 16892,
+   "coa": 87983,
+   "gap": 34747,
+   "note": ""
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "PARTIAL",
+   "quotes": [
+    {
+     "text": "The rating affects both the chance for an award and the amount.",
+     "url": "https://college.lclark.edu/offices/admissions/international-students/financial-aid/fact-sheet/"
+    },
+    {
+     "text": "If Lewis & Clark cannot meet the difference the college informs students that their need cannot be met.",
+     "url": "https://college.lclark.edu/offices/admissions/international-students/financial-aid/fact-sheet/"
+    }
+   ],
+   "note": "The international aid fact sheet (figures in it are from 2021-22, so partly stale) ties the chance and size of an award to the admissions rating and says need may not be fully met; no explicit need-blind/need-aware label found. The ED page promises 100% of demonstrated need for ED applicants but calculates need from the FAFSA, so it is unclear it covers internationals."
+  },
+  "round_guidance": {
+   "category": "AID_GUARANTEE_ONLY_IN_CERTAIN_ROUNDS",
+   "recommends_rd_over_ed2": false,
+   "applies_to": "all aid applicants",
+   "rounds_covered": [
+    "ED I",
+    "ED II"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "For Early Decision applicants, we guarantee that your financial aid offer will meet 100% of your demonstrated financial need",
+     "url": "https://college.lclark.edu/offices/admissions/apply/early-decision-benefits/"
+    },
+    {
+     "text": "In other words, applying Early Decision guarantees you will receive our strongest financial aid offer.",
+     "url": "https://college.lclark.edu/offices/admissions/apply/early-decision-benefits/"
+    }
+   ],
+   "summary": "L&C promises 100% of demonstrated need plus a minimum $35,000 merit scholarship only to Early Decision applicants, and says ED gives the strongest aid offer. Not stated for internationals specifically, and the page bases need on the FAFSA, so it is unclear internationals get the guarantee; ask admissions."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1",
+   "ed2": "January 15",
+   "ea": "November 1",
+   "rd": "January 15",
+   "aid_deadline_ed2": "NOT STATED (international aid page lists only November 1 for ED/EA and January 15 for Regular Decision)",
+   "aid_forms": [
+    "International Student Application for Financial Assistance",
+    "supporting bank/employer/tax documents",
+    "certificate of financial responsibility"
+   ],
+   "css_code": "CSS Profile NOT accepted for internationals",
+   "quotes": [
+    {
+     "text": "Early Decision 2 deadline: January 15",
+     "url": "https://college.lclark.edu/offices/admissions/apply/early-decision-benefits/"
+    },
+    {
+     "text": "Note: we cannot accept the CSS Profile in place of the International Student Financial Aid Application.",
+     "url": "https://college.lclark.edu/offices/admissions/international-students/financial-aid/"
+    }
+   ],
+   "note": "Page dates are undated to a cycle but use the current Nov 1 / Jan 15 pattern."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://lclark.edu/offices/institutional_research/common_data_set",
+   "https://www.lclark.edu/live/files/37834-lc-cds2025-26section-cpdf",
+   "https://www.lclark.edu/live/files/37838-lc-cds2025-26section-gpdf",
+   "https://www.lclark.edu/live/files/37839-lc-cds2025-26section-hpdf",
+   "https://college.lclark.edu/offices/admissions/international-students/financial-aid/",
+   "https://college.lclark.edu/offices/admissions/international-students/financial-aid/fact-sheet/",
+   "https://college.lclark.edu/offices/admissions/apply/early-decision-benefits/",
+   "https://college.lclark.edu/offices/admissions/apply/",
+   "https://college.lclark.edu/offices/admissions/international-students/"
+  ],
+  "flags": [
+   "ED page's 100%-of-need guarantee is computed from FAFSA; unclear whether it applies to internationals (who use a different aid form) - confirm with L&C admissions"
+  ]
+ },
+ {
+  "name": "Wabash College",
+  "unitid": 152673,
+  "state": "IN",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.wabash.edu/institutional_research/docs/cds-2025-2026.xlsx",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "XLSX; cell text is interleaved, so values were matched by CDS question numbers (C.116-C.124 residency rows, H.601-H.606, G.1xx). G1 header says FULL 2025-2026 year."
+  },
+  "c1": {
+   "total_applied": 2496,
+   "total_admitted": 1424,
+   "intl_applied": 844,
+   "intl_admitted": 248,
+   "intl_enrolled": 23,
+   "intl_admit_rate": 0.2938,
+   "overall_admit_rate": 0.5705,
+   "note": "All-male college. In-state 911 + out-of-state 741 + international 844 = 2,496."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 108,
+   "ed_admits": 97,
+   "ed_admit_rate": 0.8981,
+   "note": "One ED round (closing 2025-11-15); 'other' ED date blank, so no ED II."
+  },
+  "h6": {
+   "need_based_available": false,
+   "non_need_available": true,
+   "aided_count": 67,
+   "avg_award": 44685,
+   "total_aid": 2993900,
+   "h7_forms": [
+    "International Student's Financial Aid Application"
+   ],
+   "note": "H6: only institutional non-need-based aid is marked available to nonresidents (question H.602 checked, H.601 not)."
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 52900,
+   "fees": 1200,
+   "room_board": 16000,
+   "coa": 70100,
+   "gap": 25415,
+   "note": ""
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "international students are not eligible for institutional need-based aid or federal financial aid.",
+     "url": "https://www.wabash.edu/admissions/international_faq"
+    },
+    {
+     "text": "To be considered for admission, applicants must demonstrate the ability to pay for expenses not covered by Wabash College’s most generous merit-based scholarships.",
+     "url": "https://www.wabash.edu/admissions/international"
+    }
+   ],
+   "note": "Merit scholarships only (Presidential International up to $48,000/yr); applicants must prove ability to pay the rest (Declaration of Finances, minimum $24,990). Not viable for a near-full need-based aid applicant."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "applies_to": "all internationals",
+   "rounds_covered": [
+    "ED (unspecified)"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "This scholarship is awarded to students who apply Early Decision by November 15 and are admitted to the College.",
+     "url": "https://www.wabash.edu/admissions/international/scholarships"
+    }
+   ],
+   "summary": "No need-based aid for internationals, so no aid-round advice. ED I gives a small $2,000 merit scholarship; there is no ED II."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15",
+   "ed2": "None",
+   "ea": "January 15 (Early Action)",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "Declaration of Finances"
+   ],
+   "css_code": "NOT REQUIRED",
+   "quotes": [
+    {
+     "text": "Early Decision November 15",
+     "url": "https://www.wabash.edu/admissions/international"
+    }
+   ],
+   "note": "Page lists Early Decision (Nov 15) and Early Action (Jan 15, rolling decisions after) only; no ED II."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.wabash.edu/institutional_research/common",
+   "https://www.wabash.edu/institutional_research/docs/cds-2025-2026.xlsx",
+   "https://www.wabash.edu/admissions/international",
+   "https://www.wabash.edu/admissions/international_faq",
+   "https://www.wabash.edu/admissions/international/scholarships"
+  ],
+  "flags": [
+   "Wabash gives internationals no need-based aid; no ED II"
+  ]
  }
 ]

@@ -1348,5 +1348,385 @@
    "Cornell has no ED II.",
    "Aid packages for internationals can include student loans (the page says 'reasonable student loans')."
   ]
+ },
+ {
+  "name": "Smith College",
+  "unitid": 167835,
+  "state": "MA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://drive.google.com/uc?export=download&id=1qDhlH43IbOCQzP6xtUHMzTmgEss1I-68",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Smith's IR page (https://www.smith.edu/your-campus/offices-services/institutional-research/data-about-smith) links a shared Google Drive folder; the file there named SmithCollege_CDS_2025-2026.pdf was downloaded by its Drive id. Its page headers still read 'Common Data Set 2024-2025', but the content is Fall 2025 admissions and 2026-27 costs, i.e. the 2025-26 edition."
+  },
+  "c1": {
+   "total_applied": 8102,
+   "total_admitted": 1816,
+   "intl_applied": 2987,
+   "intl_admitted": 147,
+   "intl_enrolled": 80,
+   "intl_admit_rate": 0.0492,
+   "overall_admit_rate": 0.2241,
+   "note": "Residency: In-State 716/197/84, Out-of-State 4399/1472/534, International 2987/147/80, total 8102/1816/698."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 1107,
+   "ed_admits": 371,
+   "ed_admit_rate": 0.3351,
+   "note": "Closing dates 11/15 and 1/5. Counts combine ED I + ED II for Fall 2025."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 155,
+   "avg_award": 89103,
+   "total_aid": 13810949,
+   "h7_forms": [
+    "CSS Profile",
+    "Other: International Certification of Finances, international income tax or proof of income"
+   ],
+   "note": "H6 covers all undergraduate nonresidents."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 70460,
+   "fees": 308,
+   "room_board": 24520,
+   "coa": 95288,
+   "gap": 6185,
+   "note": "First-year column. Food and housing (24,520) is as reported, although housing-only and food-only are both listed as 12,300. Excludes books, travel, personal expenses."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "The college will meet the full documented need, as determined by college policy, of all admitted students who apply for aid by the published deadlines.",
+     "url": "https://www.smith.edu/admission-aid/financial-aid/international"
+    },
+    {
+     "text": "International students who do not apply for aid prior to admission are not eligible to receive institutional aid at Smith at any time.",
+     "url": "https://www.smith.edu/admission-aid/financial-aid/international"
+    }
+   ],
+   "note": "No fetched Smith page uses 'need-aware' or 'need-blind' for internationals (a search summary attributed 'need-aware' to an archive.smith.edu page that could not be fetched, tunnel error). The aid page calls the international pool 'highly competitive'."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "Smith offers ED I, ED II and RD to everyone and says full documented need is met for all admitted aid applicants who meet published deadlines; no page says anything about which round aided internationals should choose. ED page only quotes the NACAC release clause for students whose aid does not make attendance possible."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15, 2026",
+   "ed2": "January 5, 2027",
+   "ea": "None",
+   "rd": "January 15, 2027",
+   "aid_deadline_ed2": "January 6, 2027",
+   "aid_forms": [
+    "CSS Profile",
+    "IDOC: translated parent tax return or International Parent Non-Filer Form",
+    "CSS Profile fee waiver request form"
+   ],
+   "css_code": "3762",
+   "quotes": [
+    {
+     "text": "Early Decision Agreement January 5",
+     "url": "https://smith.edu/node/3361"
+    },
+    {
+     "text": "Early Decision Agreement November 15",
+     "url": "https://smith.edu/node/3361"
+    },
+    {
+     "text": "Common Application or Coalition Application January 15",
+     "url": "https://smith.edu/node/3361"
+    },
+    {
+     "text": "Early Decision II Document Due CSS PROFILE ... January 6",
+     "url": "https://www.smith.edu/admission-aid/financial-aid/international"
+    },
+    {
+     "text": "Smith College Code: 3762",
+     "url": "https://www.smith.edu/admission-aid/financial-aid/international"
+    }
+   ],
+   "note": "Aid page is headed '2027-28 CSS Profile'. Admission pages show no year on dates; years are inferred."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.smith.edu/your-campus/offices-services/institutional-research/data-about-smith",
+   "https://drive.google.com/drive/folders/1yhtsw9GRf0e2yItkGXFJ6XuqzZxuN0Db?usp=sharing",
+   "https://drive.google.com/uc?export=download&id=1qDhlH43IbOCQzP6xtUHMzTmgEss1I-68",
+   "https://www.smith.edu/admission-aid/financial-aid/international",
+   "https://smith.edu/node/3361",
+   "https://new.smith.edu/admission-aid/how-apply/first-year-students",
+   "https://archive.smith.edu/node/14131",
+   "https://archive.smith.edu/node/4956"
+  ],
+  "flags": [
+   "Smith's need-blind/need-aware status for internationals not stated on any page that could be fetched.",
+   "Smith's international expected contribution is fixed for all years (aid pages say Smith Grant adjusts so family contribution stays stable)."
+  ]
+ },
+ {
+  "name": "Pitzer College",
+  "unitid": 121257,
+  "state": "CA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.pitzer.edu/documents/common-data-set-2025-2026",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "PDF dated 6/8/2026."
+  },
+  "c1": {
+   "total_applied": 3683,
+   "total_admitted": 989,
+   "intl_applied": 1352,
+   "intl_admitted": 81,
+   "intl_enrolled": 18,
+   "intl_admit_rate": 0.0599,
+   "overall_admit_rate": 0.2685,
+   "note": "Residency columns In-State / Out-of-State / International / Unknown / Total: applied 1420/911/1352/0/3683; admitted 504/404/81/0/989; enrolled 134/121/18/0/273."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 385,
+   "ed_admits": 167,
+   "ed_admit_rate": 0.4338,
+   "note": "Closing dates 11/15 and 1/6. Counts combine ED I + ED II for Fall 2025 entering class."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 46,
+   "avg_award": 81824,
+   "total_aid": 3763914,
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
+   "note": "H6 covers all undergraduate nonresidents. Own form = PIFAA."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 67484,
+   "fees": 308,
+   "room_board": 22926,
+   "coa": 90718,
+   "gap": 8894,
+   "note": "First-year column; excludes books, travel, personal expenses."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "PARTIAL",
+   "quotes": [
+    {
+     "text": "Because limited financial resources are available, Pitzer will only be able to offer financial aid to a small group of international students.",
+     "url": "https://catalog.pitzer.edu/content.php?catoid=32&navoid=2332&print="
+    },
+    {
+     "text": "We meet 100% of demonstrated financial need",
+     "url": "https://www.pitzer.edu/admission/?p=13739"
+    }
+   ],
+   "note": "Pitzer says it meets 100% of demonstrated need, but also that only a small group of internationals can be offered aid, so 'PARTIAL': full need is met for the few who get aid. No page fetched uses the terms need-aware/need-blind. The catalog edition year was not confirmed (likely 2025-26)."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "Pitzer's international and aid pages list ED I, ED II and RD dates but do not say which round aided internationals should use. The aid page says the admission deadline is also the aid deadline, and the catalog says aid goes to only a small group of internationals."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15, 2026",
+   "ed2": "January 10, 2027",
+   "ea": "None",
+   "rd": "January 10, 2027",
+   "aid_deadline_ed2": "January 10, 2027",
+   "aid_forms": [
+    "Pitzer International Financial Aid Application (PIFAA), not the CSS Profile or FAFSA",
+    "Tax documents after admission"
+   ],
+   "css_code": "N/A",
+   "quotes": [
+    {
+     "text": "Early Decision II January 10",
+     "url": "https://www.pitzer.edu/admission-aid/how-apply/international-applicants"
+    },
+    {
+     "text": "Early Decision II: January 10",
+     "url": "https://www.pitzer.edu/offices/financial-aid/apply-aid"
+    },
+    {
+     "text": "The Admission deadline is also the Financial Aid deadline.",
+     "url": "https://www.pitzer.edu/offices/financial-aid/apply-aid"
+    }
+   ],
+   "note": "Aid page is for the 2027-28 academic year (Fall 2027 entry), so dates are inferred as Nov 15 2026 and Jan 10 2027. The catalog states a January 12 deadline, which conflicts with the live pages (probably an older edition)."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.pitzer.edu/documents/common-data-set-2025-2026",
+   "https://www.pitzer.edu/admission-aid/how-apply/international-applicants",
+   "https://www.pitzer.edu/admission/?p=13739",
+   "https://www.pitzer.edu/financial-aid/",
+   "https://www.pitzer.edu/node/1535",
+   "https://www.pitzer.edu/offices/financial-aid/apply-aid",
+   "https://catalog.pitzer.edu/content.php?catoid=32&navoid=2332&print="
+  ],
+  "flags": [
+   "Pitzer international aid is limited to a small group (catalog), though it says it meets 100% of need for those aided.",
+   "Catalog says ED II/RD deadline January 12; live pages say January 10."
+  ]
+ },
+ {
+  "name": "Bowdoin College",
+  "unitid": 161004,
+  "state": "ME",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.bowdoin.edu/ir/pdf/bowdoin-cds_2025-2026.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Linked as 'Latest Common Data Set (2025-26)' from https://www.bowdoin.edu/ir/common-data/index.html. G1 in this file reports the CURRENT 2025-26 year costs (the file says 2026-27 fees were not yet available)."
+  },
+  "c1": {
+   "total_applied": 14045,
+   "total_admitted": 957,
+   "intl_applied": 6041,
+   "intl_admitted": 76,
+   "intl_enrolled": 37,
+   "intl_admit_rate": 0.0126,
+   "overall_admit_rate": 0.0681,
+   "note": "Residency columns In-State / Out-of-State / International / Unknown / Total: applied 540/7464/6041/0/14045; admitted 74/807/76/0/957; enrolled 51/427/37/0/515."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 1985,
+   "ed_admits": 296,
+   "ed_admit_rate": 0.1491,
+   "note": "Closing dates 11/15 and 1/5. ED count block is headed 'Fall 2024 entering class' in this 2025-26 file, so the counts may be a year old. Counts combine ED I + ED II."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 102,
+   "avg_award": 84882,
+   "total_aid": 8657920,
+   "h7_forms": [
+    "CSS Profile",
+    "Other: International Student Financial Aid Application (if unable to submit or pay for CSS Profile), certified income statements"
+   ],
+   "note": "H6 covers all undergraduate nonresidents."
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 71070,
+   "fees": 670,
+   "room_board": 19560,
+   "coa": 91300,
+   "gap": 6418,
+   "note": "G1 gives current-year (2025-26) charges because 2026-27 fees were not yet available; first-year column. Gap compares those charges with the 2025-26 H6 average. Excludes books, travel, personal expenses."
+  },
+  "policy": {
+   "need_status": "need-blind",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Bowdoin College is need blind for international students.",
+     "url": "https://www.bowdoin.edu/admissions/apply/international-students/"
+    },
+    {
+     "text": "meets the full calculated need of every student we admit, including international students.",
+     "url": "https://www.bowdoin.edu/admissions/apply/international-students/"
+    }
+   ],
+   "note": "Student aid FAQ notes that waitlisted and transfer students may be admitted under a need-aware policy; international transfer students are not aid-eligible per search summary (not fetched)."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "Bowdoin is need-blind and meets full need for internationals and offers ED 1, ED 2 and RD; no page tells aided internationals which round to use. Internationals only submit aid materials after they are admitted, so aid status is invisible at the admission stage in every round."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15, 2026",
+   "ed2": "January 5, 2027",
+   "ea": "None",
+   "rd": "January 5, 2027",
+   "aid_deadline_ed2": "None required before admission for internationals (general aid deadline for ED 2 is January 5, 2027)",
+   "aid_forms": [
+    "CSS Profile (code 3089)",
+    "International Student Financial Aid Application if Profile cannot be submitted",
+    "IDOC tax/income documents"
+   ],
+   "css_code": "3089",
+   "quotes": [
+    {
+     "text": "The Early Decision 1 deadline is November 15; Early Decision 2 and Regular Decision applications are due January 5.",
+     "url": "https://www.bowdoin.edu/admissions/apply/international-students/"
+    },
+    {
+     "text": "Early Decision 2: January 5",
+     "url": "https://www.bowdoin.edu/student-aid/apply-for-aid/index.html"
+    },
+    {
+     "text": "International applicants (excluding Canadians) only need to submit student aid application materials if admitted to Bowdoin.",
+     "url": "https://www.bowdoin.edu/student-aid/apply-for-aid/index.html"
+    },
+    {
+     "text": "2027–2028 CSS Profile (code 3089)",
+     "url": "https://www.bowdoin.edu/student-aid/apply-for-aid/index.html"
+    }
+   ],
+   "note": "Aid page is for 2027-28 and says the rule applies 'beginning with applicants for the Class of 2031' (Fall 2027 entry); years of the dates are inferred."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.bowdoin.edu/ir/common-data/index.html",
+   "https://www.bowdoin.edu/ir/pdf/bowdoin-cds_2025-2026.pdf",
+   "https://www.bowdoin.edu/admissions/apply/international-students/",
+   "https://www.bowdoin.edu/admissions/apply",
+   "https://www.bowdoin.edu/admissions/apply/dates-deadlines/index.html",
+   "https://www.bowdoin.edu/student-aid/",
+   "https://www.bowdoin.edu/student-aid/apply-for-aid/index.html",
+   "https://www.bowdoin.edu/student-aid/faqs/index.html"
+  ],
+  "flags": [
+   "Bowdoin: international applicants (excl. Canadians) submit aid materials only after admission; need-blind and meets full need."
+  ]
  }
 ]

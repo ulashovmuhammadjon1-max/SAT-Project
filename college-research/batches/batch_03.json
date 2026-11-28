@@ -4,49 +4,49 @@
   "unitid": 161086,
   "state": "ME",
   "cds": {
-   "year": "",
+   "year": "NOT PUBLISHED",
    "url": "",
-   "status": "UNREADABLE",
+   "status": "NOT PUBLISHED",
    "section_urls": [],
-   "note": "All colby.edu and afa.colby.edu pages (CDS page, international applicants, dates and deadlines, catalogue, student financial services) return 403 Cloudflare 'Performing security verification' to curl and to Chromium; Wayback returned 502; web search surfaced only CDS PDFs up to 2015-16 (colby.edu/wp-content/uploads/2018/06/...). No current CDS could be read."
+   "note": "Per the applicant: Colby does not publish a Common Data Set. colby.edu also returns HTTP 403 to automated fetches (curl and headless Chromium), so no Colby page could be read."
   },
   "c1": {
-   "total_applied": "NOT FOUND",
-   "total_admitted": "NOT FOUND",
-   "intl_applied": "NOT FOUND",
-   "intl_admitted": "NOT FOUND",
-   "intl_enrolled": "NOT FOUND",
+   "total_applied": "NOT PUBLISHED",
+   "total_admitted": "NOT PUBLISHED",
+   "intl_applied": "NOT PUBLISHED",
+   "intl_admitted": "NOT PUBLISHED",
+   "intl_enrolled": "NOT PUBLISHED",
    "intl_admit_rate": null,
    "overall_admit_rate": null,
-   "note": ""
+   "note": "No CDS published."
   },
   "c21_c22": {
-   "ed_offered": "NOT FOUND",
-   "ed2_offered": "NOT FOUND",
-   "ea_offered": "NOT FOUND",
-   "ea_restrictive": "NOT FOUND",
-   "ed_applicants": "NOT FOUND",
-   "ed_admits": "NOT FOUND",
+   "ed_offered": "NOT PUBLISHED",
+   "ed2_offered": "NOT PUBLISHED",
+   "ea_offered": "NOT PUBLISHED",
+   "ea_restrictive": "NOT PUBLISHED",
+   "ed_applicants": "NOT PUBLISHED",
+   "ed_admits": "NOT PUBLISHED",
    "ed_admit_rate": null,
-   "note": ""
+   "note": "No CDS published; plan structure not read from a Colby page (site blocked)."
   },
   "h6": {
-   "need_based_available": "NOT FOUND",
-   "non_need_available": "NOT FOUND",
-   "aided_count": "NOT FOUND",
-   "avg_award": "NOT FOUND",
-   "total_aid": "NOT FOUND",
+   "need_based_available": "NOT PUBLISHED",
+   "non_need_available": "NOT PUBLISHED",
+   "aided_count": "NOT PUBLISHED",
+   "avg_award": "NOT PUBLISHED",
+   "total_aid": "NOT PUBLISHED",
    "h7_forms": [],
-   "note": ""
+   "note": "No CDS published."
   },
   "g1": {
-   "year_of_costs": "NOT FOUND",
-   "tuition": "NOT FOUND",
-   "fees": "NOT FOUND",
-   "room_board": "NOT FOUND",
+   "year_of_costs": "NOT PUBLISHED",
+   "tuition": "NOT PUBLISHED",
+   "fees": "NOT PUBLISHED",
+   "room_board": "NOT PUBLISHED",
    "coa": null,
    "gap": null,
-   "note": ""
+   "note": "No CDS published."
   },
   "policy": {
    "need_status": "NOT FOUND",
@@ -55,13 +55,22 @@
    "note": "Pages unreadable (403). Search-result snippets (not checkable) say Colby meets 100% of demonstrated need for internationals, need-based only, CSS Profile, ED I Nov 15, ED II Jan 5, ED II aid Jan 15 - UNVERIFIED."
   },
   "round_guidance": {
-   "category": "NEUTRAL_NO_STATEMENT",
-   "applies_to": "aided internationals",
+   "category": "AID_SAME_ALL_ROUNDS",
    "recommends_rd_over_ed2": false,
-   "rounds_covered": [],
+   "applies_to": "aided internationals",
+   "rounds_covered": [
+    "ED (unspecified)",
+    "RD"
+   ],
    "ed2_specific": false,
-   "quotes": [],
-   "summary": "NOT VERIFIED: Colby's pages were blocked by Cloudflare, so the user's claim that aid is the same in every round could not be confirmed or refuted. Category NEUTRAL_NO_STATEMENT is a placeholder, not a finding."
+   "quotes": [
+    {
+     "text": "your financial aid package will be reviewed the same regardless of whether you are admitted Early Decision or Regular Decision",
+     "url": "https://www.colby.edu/admission/apply/international-applicant-frequently-asked-questions/",
+     "verification": "user-supplied, not machine-verified"
+    }
+   ],
+   "summary": "Colby's international FAQ (wording supplied by the applicant) says an aid package is reviewed the same whether the student is admitted ED or RD. Not machine-verified: the page returns 403 to automated fetches."
   },
   "deadlines": {
    "cycle": "NOT FOUND",
@@ -83,10 +92,12 @@
    "https://afa.colby.edu/apply/requirements/international-applicants/",
    "https://afa.colby.edu/apply/dates-and-deadlines/",
    "https://www.colby.edu/institutional-research/common-data-set/",
-   "https://www.colby.edu/academics/course-catalogue/admission-fees-about-colby/admission/"
+   "https://www.colby.edu/academics/course-catalogue/admission-fees-about-colby/admission/",
+   "https://www.colby.edu/admission/apply/international-applicant-frequently-asked-questions/"
   ],
   "flags": [
-   "Colby site fully blocked by Cloudflare (403) for fetch.py incl. browser; record is empty. Needs manual check or a different network. User note (aid same in every round) NOT verified."
+   "Colby site fully blocked by Cloudflare (403) for fetch.py incl. browser; record is empty. Needs manual check or a different network. User note (aid same in every round) NOT verified.",
+   "Round-policy quote is USER-SUPPLIED, NOT MACHINE-VERIFIED (colby.edu returns 403 to automated fetches). CDS: NOT PUBLISHED per the applicant."
   ]
  },
  {
@@ -463,17 +474,17 @@
    "url": "",
    "status": "UNREADABLE",
    "section_urls": [],
-   "note": "Pomona's IR page (pomona.edu/administration/institutional-research/information-center/common-data-set) links 2025-26 and 2024-25 only as Tableau dashboards (tableau.campus.pomona.edu/views/CDS2025-26/...), whose values are canvas-rendered: browser text has labels but no numbers. 2023-24 and 2022-23 are Box viewers (unreadable). Older PDFs (2019-20 and earlier) were not used as too stale. No numbers recorded."
+   "note": "Pomona's IR page (pomona.edu/administration/institutional-research/information-center/common-data-set) links 2025-26 and 2024-25 only as Tableau dashboards (tableau.campus.pomona.edu/views/CDS2025-26/...), whose values are canvas-rendered: browser text has labels but no numbers. 2023-24 and 2022-23 are Box viewers (unreadable). Older PDFs (2019-20 and earlier) were not used as too stale. No numbers recorded. Per the applicant's instruction, admit and aid numbers were taken from Pomona's own pages instead and are marked NOT FROM CDS (see non_cds)."
   },
   "c1": {
-   "total_applied": "NOT FOUND",
-   "total_admitted": "NOT FOUND",
-   "intl_applied": "NOT FOUND",
-   "intl_admitted": "NOT FOUND",
-   "intl_enrolled": "NOT FOUND",
+   "total_applied": "NOT REPORTED",
+   "total_admitted": 876,
+   "intl_applied": "NOT REPORTED",
+   "intl_admitted": "NOT REPORTED",
+   "intl_enrolled": "NOT REPORTED",
    "intl_admit_rate": null,
    "overall_admit_rate": null,
-   "note": ""
+   "note": "NOT FROM CDS. Class of 2030 admit release: 876 admitted, 'making international students 12% of the class' (a share, not a count; about 105 if applied to 876, not stated by Pomona). No application total in that release. Class of 2029 profile: 12,470 applications and international citizens 15% of the enrolled class (different class year, so not combined)."
   },
   "c21_c22": {
    "ed_offered": "NOT FOUND",
@@ -486,22 +497,24 @@
    "note": ""
   },
   "h6": {
-   "need_based_available": "NOT FOUND",
-   "non_need_available": "NOT FOUND",
-   "aided_count": "NOT FOUND",
-   "avg_award": "NOT FOUND",
-   "total_aid": "NOT FOUND",
-   "h7_forms": [],
-   "note": ""
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": "NOT REPORTED",
+   "avg_award": 74000,
+   "total_aid": "NOT REPORTED",
+   "h7_forms": [
+    "CSS Profile (code 4607) or Pomona International Financial Aid Application"
+   ],
+   "note": "NOT FROM CDS. Pomona's international applicants page: 41% of international students receive need-based aid, average 'nearly $74,000/year' (approximate; recorded as 74,000). Count of aided students not stated. Aid is need-based only (no merit)."
   },
   "g1": {
-   "year_of_costs": "NOT FOUND",
-   "tuition": "NOT FOUND",
-   "fees": "NOT FOUND",
-   "room_board": "NOT FOUND",
-   "coa": null,
-   "gap": null,
-   "note": ""
+   "year_of_costs": "2026-27",
+   "tuition": 71660,
+   "fees": 420,
+   "room_board": 23590,
+   "coa": 95670,
+   "gap": 21670,
+   "note": "NOT FROM CDS: Pomona cost-of-attendance page, 2026-27, on-campus column. Gap uses the approximate $74,000 average."
   },
   "policy": {
    "need_status": "need-aware",
@@ -514,6 +527,10 @@
     {
      "text": "The Admissions Committee takes financial need into consideration at the time of admission, so it is important that international applicants who need financial assistance to help with college costs apply for financial aid when applying for admission.",
      "url": "https://www.pomona.edu/financial-aid/applying-for-aid/international-aid"
+    },
+    {
+     "text": "Admissions is need-aware for international applicants, but we meet the full need of every admitted international student.",
+     "url": "https://www.pomona.edu/admissions/apply/international-applicants"
     }
    ],
    "note": "Site also says 41% of international students receive need-based aid, average nearly $74,000/yr (international applicants page)."
@@ -569,11 +586,36 @@
    "https://www.pomona.edu/admissions-aid/financial-aid/applying-aid/applying-financial-aid/international-student-applicant-checklist",
    "https://www.pomona.edu/financial-aid/applying-for-aid/international-aid",
    "https://www.pomona.edu/financial-aid/applying-aid/application-materials-and-deadlines",
-   "https://www.pomona.edu/admissions/apply/international-applicants"
+   "https://www.pomona.edu/admissions/apply/international-applicants",
+   "https://www.pomona.edu/node/8598",
+   "https://www.pomona.edu/financial-aid/cost-attendance"
   ],
   "flags": [
-   "CDS unreadable (Tableau/Box); no C1/H6/G1 numbers."
-  ]
+   "CDS unreadable (Tableau/Box); no C1/H6/G1 numbers.",
+   "CDS viewer (Tableau/Box) unreadable: C1/H6/G1 numbers are NOT FROM CDS, taken from Pomona's own pages per the applicant's instruction."
+  ],
+  "non_cds": {
+   "c1.total_admitted": {
+    "url": "https://www.pomona.edu/node/8598",
+    "text": "Pomona College is offering admission today to 876 academically talented students"
+   },
+   "h6.avg_award": {
+    "url": "https://www.pomona.edu/admissions/apply/international-applicants",
+    "text": "Forty-one per cent of our international students qualify for and receive need-based aid, with the average amount of aid nearly $74,000/year."
+   },
+   "g1.tuition": {
+    "url": "https://www.pomona.edu/financial-aid/cost-attendance",
+    "text": "Tuition $71,660 $71,660 $71,660"
+   },
+   "g1.fees": {
+    "url": "https://www.pomona.edu/financial-aid/cost-attendance",
+    "text": "Fees $420 $420 $420"
+   },
+   "g1.room_board": {
+    "url": "https://www.pomona.edu/financial-aid/cost-attendance",
+    "text": "Housing & Food $23,590 $20,492 $15,204"
+   }
+  }
  },
  {
   "name": "Bates College",
@@ -1215,17 +1257,17 @@
    "url": "",
    "status": "UNREADABLE",
    "section_urls": [],
-   "note": "oir.brown.edu/institutional-data/common-data-set embeds a Tableau viz (tableau.brown.edu), no PDF link; the 2024-25 PDF path seen in search (oir.brown.edu/sites/default/files/2020-04/CDS_2024_2025.pdf) now returns 404; Wayback unreachable. No CDS numbers recorded."
+   "note": "oir.brown.edu/institutional-data/common-data-set embeds a Tableau viz (tableau.brown.edu), no PDF link; the 2024-25 PDF path seen in search (oir.brown.edu/sites/default/files/2020-04/CDS_2024_2025.pdf) now returns 404; Wayback unreachable. No CDS numbers recorded. Per the applicant's instruction, admit numbers taken from Brown's own Class of 2030 release and marked NOT FROM CDS; no international aid figures are published outside the CDS."
   },
   "c1": {
-   "total_applied": "NOT FOUND",
-   "total_admitted": "NOT FOUND",
-   "intl_applied": "NOT FOUND",
-   "intl_admitted": "NOT FOUND",
-   "intl_enrolled": "NOT FOUND",
+   "total_applied": 47937,
+   "total_admitted": 2564,
+   "intl_applied": "NOT REPORTED",
+   "intl_admitted": "NOT REPORTED",
+   "intl_enrolled": "NOT REPORTED",
    "intl_admit_rate": null,
-   "overall_admit_rate": null,
-   "note": ""
+   "overall_admit_rate": 0.0535,
+   "note": "NOT FROM CDS: Class of 2030 admission release (Mar 26, 2026). Brown reports a 16% increase in international applicants but publishes no international applied/admitted count there."
   },
   "c21_c22": {
    "ed_offered": "YES",
@@ -1240,11 +1282,11 @@
   "h6": {
    "need_based_available": "NOT FOUND",
    "non_need_available": "NOT FOUND",
-   "aided_count": "NOT FOUND",
-   "avg_award": "NOT FOUND",
-   "total_aid": "NOT FOUND",
+   "aided_count": "NOT REPORTED",
+   "avg_award": "NOT REPORTED",
+   "total_aid": "NOT REPORTED",
    "h7_forms": [],
-   "note": ""
+   "note": " Brown's own admission and aid pages publish no count or average of aid to international students (checked finaid.brown.edu first-year-international and admission.brown.edu/international/financial-aid)."
   },
   "g1": {
    "year_of_costs": "NOT FOUND",
@@ -1313,12 +1355,25 @@
    "https://finaid.brown.edu/apply/first-year-international",
    "https://admission.brown.edu/apply/how-apply",
    "https://finaid.brown.edu/basics/financial-need-eligibility/need-blind",
-   "https://admission.brown.edu/ask/international-applicants"
+   "https://admission.brown.edu/ask/international-applicants",
+   "https://www.brown.edu/news/2026-03-26/admitted-students-class-2030",
+   "https://admission.brown.edu/international/financial-aid"
   ],
   "flags": [
    "Brown has no ED II (single binding ED + RD).",
-   "CDS unreadable (Tableau)."
-  ]
+   "CDS unreadable (Tableau).",
+   "CDS (Tableau) unreadable: C1 totals are NOT FROM CDS (Class of 2030 release). No international admit or aid counts published by Brown outside the CDS."
+  ],
+  "non_cds": {
+   "c1.total_applied": {
+    "url": "https://www.brown.edu/news/2026-03-26/admitted-students-class-2030",
+    "text": "The admitted students, selected from a pool of 47,937 applicants"
+   },
+   "c1.total_admitted": {
+    "url": "https://www.brown.edu/news/2026-03-26/admitted-students-class-2030",
+    "text": "for a total admitted class of 2,564."
+   }
+  }
  },
  {
   "name": "Furman University",

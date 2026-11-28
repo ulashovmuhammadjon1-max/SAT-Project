@@ -22,7 +22,7 @@ ROUND_CATS = {'FAVORS_ED_FOR_AIDED_INTL', 'ED_SMALL_EDGE_FOR_AIDED_INTL', 'FAVOR
               'ED_NO_ADVANTAGE', 'NEUTRAL_NO_STATEMENT', 'CONFLICT'}
 NEED_STATUS = {'need-blind', 'need-aware', 'no need-based aid for internationals', 'NOT FOUND', 'CONFLICT'}
 FULLNEED = {'YES', 'NO', 'PARTIAL', 'NOT STATED', 'CONFLICT'}
-MISSING = ('NOT FOUND', 'NOT REPORTED', 'BLANK IN CDS', 'N/A')
+MISSING = ('NOT FOUND', 'NOT REPORTED', 'BLANK IN CDS', 'N/A', 'NOT PUBLISHED')
 
 
 def nrm(s):
@@ -77,8 +77,8 @@ def check_school(r):
         if k not in r: errs.append(f'missing key {k}')
     if errs: return errs, warns
     cds = r['cds']; status = cds.get('status')
-    if status not in ('FOUND', 'NOT FOUND', 'UNREADABLE', 'PARTIAL'):
-        errs.append(f'cds.status must be FOUND/PARTIAL/NOT FOUND/UNREADABLE, got {status}')
+    if status not in ('FOUND', 'NOT FOUND', 'UNREADABLE', 'PARTIAL', 'NOT PUBLISHED'):
+        errs.append(f'cds.status must be FOUND/PARTIAL/NOT FOUND/UNREADABLE/NOT PUBLISHED, got {status}')
     secs = None
     if status in ('FOUND', 'PARTIAL'):
         text = cached_text(uid, cds.get('url', ''), idx)
@@ -113,6 +113,14 @@ def check_school(r):
                 errs.append(f'{blk}.{k} is null; use a number or "NOT FOUND"/"NOT REPORTED"/"BLANK IN CDS"'); continue
             if is_num(v) and v == 0 and blk == 'g1' and k in ('fees', 'room_board') and r[blk].get('note'):
                 warns.append(f'g1.{k}=0 accepted on the strength of g1.note: {r[blk]["note"][:80]}'); continue
+            src = (r.get('non_cds') or {}).get(f'{blk}.{k}')
+            if is_num(v) and src:
+                t = cached_text(uid, src.get('url', ''), idx)
+                if t is None: errs.append(f'{blk}.{k}={v} (not from CDS): source URL not in cache: {src.get("url")}')
+                elif nrm(src.get('text', '')) not in nrm(t): errs.append(f'{blk}.{k}={v} (not from CDS): quote not found verbatim at {src.get("url")}')
+                elif not num_regex(v).search(src.get('text', '')): errs.append(f'{blk}.{k}={v} (not from CDS): number not in its quote')
+                else: warns.append(f'{blk}.{k}={v} is NOT FROM CDS ({src.get("url")})')
+                continue
             if is_num(v):
                 if secs is None:
                     errs.append(f'{blk}.{k}={v} but no readable cached CDS to support it'); continue
@@ -180,6 +188,8 @@ def check_school(r):
     for where, q in quotes:
         if not isinstance(q, dict) or not q.get('text') or not q.get('url'):
             errs.append(f'{where}: each quote needs text and url'); continue
+        if q.get('verification') == 'user-supplied, not machine-verified':
+            warns.append(f'{where}: user-supplied quote, not machine-verified ({q["url"]})'); continue
         t = cached_text(uid, q['url'], idx)
         if t is None:
             errs.append(f'{where}: quote URL not in evidence cache (fetch it with tools/fetch.py): {q["url"]}'); continue

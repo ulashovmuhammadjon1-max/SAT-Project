@@ -918,5 +918,609 @@
   "flags": [
    "Not need-blind for internationals; only a small number of highly qualified aided internationals are chosen"
   ]
+ },
+ {
+  "name": "Stetson University",
+  "unitid": 137546,
+  "state": "FL",
+  "cds": {
+   "year": "NOT FOUND",
+   "url": "https://www.stetson.edu/administration/institutional-research/media/cds_2024_2025.pdf",
+   "status": "UNREADABLE",
+   "section_urls": [],
+   "note": "All stetson.edu and www2.stetson.edu URLs returned a bot-verification page (HTTP 403, 'Performing security verification') to curl and the headless browser; Wayback returned 502; catalog.stetson.edu PDF also 502. Search listing shows the newest CDS is 2024-2025 (no 2025-26). I did not try to bypass the check."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": "CDS unreadable."
+  },
+  "c21_c22": {
+   "ed_offered": "NOT FOUND",
+   "ed2_offered": "NOT FOUND",
+   "ea_offered": "NOT FOUND",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": "CDS unreadable."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": "CDS unreadable."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "CDS unreadable."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [],
+   "note": "Official pages unreachable. Unverified search-result snippets (not fetched, not quotable) say Stetson's undergraduate aid page states need-based aid may not be available to international students."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "all applicants",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "NOT READ: Stetson's site blocked every fetch, so no round statement could be checked. This is NOT a confirmed 'no statement'. Unverified search snippet: ED application Nov 1, aid deadline Jan 1 (FAFSA-based)."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "NOT FOUND",
+   "ed2": "NOT FOUND",
+   "ea": "NOT FOUND",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [],
+   "css_code": "NOT FOUND",
+   "quotes": [],
+   "note": "Not verifiable from fetched pages."
+  },
+  "min_family_contribution": {
+   "amount": "NOT FOUND",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.stetson.edu/administration/institutional-research/common-data-set.php",
+   "https://www.stetson.edu/administration/institutional-research/media/cds_2025_2026.pdf",
+   "https://www.stetson.edu/administration/institutional-research/media/cds_2024_2025.pdf",
+   "https://www.stetson.edu/administration/financial-aid/undergraduate-students.php",
+   "https://www.stetson.edu/administration/financial-aid/important-dates.php",
+   "https://catalog.stetson.edu/undergraduate/general-information/admissions/admissions.pdf"
+  ],
+  "flags": [
+   "Stetson fully unreachable (bot wall); needs a manual look by a human in a normal browser",
+   "Step 1 screen (2022-23) showed ~142 internationals aided, avg $52,935; unverified now"
+  ]
+ },
+ {
+  "name": "Lehigh University",
+  "unitid": 213543,
+  "state": "PA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://data.lehigh.edu/sites/data.lehigh.edu/files/1302026-CDS-2025-2026-FINAL.pdf",
+   "status": "PARTIAL",
+   "section_urls": [],
+   "note": "Sections C and E-J present. In the PDF text G1 cost cells are empty and no section H (financial aid) text appears at all, so G1 and H6 could not be read."
+  },
+  "c1": {
+   "total_applied": 19342,
+   "total_admitted": 5601,
+   "intl_applied": 4182,
+   "intl_admitted": 176,
+   "intl_enrolled": 71,
+   "intl_admit_rate": 0.0421,
+   "overall_admit_rate": 0.2896,
+   "note": "Residency table total equals male+female+unknown sums."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 2040,
+   "ed_admits": 966,
+   "ed_admit_rate": 0.4735,
+   "note": "ED counts combine ED I (11/1) + ED II (1/1), Fall 2025 entering class."
+  },
+  "h6": {
+   "need_based_available": "NOT REPORTED",
+   "non_need_available": "NOT REPORTED",
+   "aided_count": "NOT REPORTED",
+   "avg_award": "NOT REPORTED",
+   "total_aid": "NOT REPORTED",
+   "h7_forms": [],
+   "note": "No section H text in the 2025-26 CDS PDF as extracted."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "BLANK IN CDS",
+   "fees": "BLANK IN CDS",
+   "room_board": "BLANK IN CDS",
+   "coa": null,
+   "gap": null,
+   "note": "G1 cells empty in extracted text. Website: tuition, room and board 'can total over $98,900' per year (international page) vs 'upwards of $93,400' (same page, other paragraph) - website pages disagree."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "PARTIAL",
+   "quotes": [
+    {
+     "text": "Admissions decisions for non-US citizens are, however, need-aware.",
+     "url": "https://www2.lehigh.edu/admissions/international-students"
+    },
+    {
+     "text": "It is our goal to meet 100% of the demonstrated need (not including travel and personal expenses) for as many admitted students as possible with the limited funds available.",
+     "url": "https://www2.lehigh.edu/admissions/international-students"
+    },
+    {
+     "text": "Other candidates whom we would like to admit may be declined because we have exhausted our financial aid budget.",
+     "url": "https://www2.lehigh.edu/admissions/international-students"
+    }
+   ],
+   "note": "Need-aware; need is met for as many as limited funds allow, not guaranteed. Aid cannot be added after matriculation."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "all aid applicants",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "All early decision offers are considered binding. However, if you have applied for financial aid and have received your preliminary financial aid package, you will have two weeks to make a decision about whether you are able to afford the cost of attendance at Lehigh.",
+     "url": "https://www2.lehigh.edu/financial-aid/frequently-asked-questions"
+    }
+   ],
+   "summary": "No statement about which round aided internationals should choose. Lehigh gives ED applicants with aid a two-week window after a preliminary package to decline if unaffordable; CSS due by the round's own deadline."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1, 2026",
+   "ed2": "January 1, 2027",
+   "ea": "None",
+   "rd": "January 1, 2027",
+   "aid_deadline_ed2": "January 15, 2027",
+   "aid_forms": [
+    "CSS Profile",
+    "ISAFA (limited spaces, CSS preferred)"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision I deadline: November 1. Early Decision II deadline: January 1 (application).",
+     "url": "https://www2.lehigh.edu/admissions/admissions-requirements"
+    },
+    {
+     "text": "Early Decision II candidates must submit the CSS/Profile and send a copy of Federal Tax Forms, schedules and W-2 attachments by January 15.",
+     "url": "https://www2.lehigh.edu/admissions/admissions-requirements"
+    }
+   ],
+   "note": "Month/day only on pages; year assumed. International page also says CSS due Jan 15 for ED II or RD."
+  },
+  "min_family_contribution": {
+   "amount": "NONE (no minimum family contribution)",
+   "quotes": [
+    {
+     "text": "We do not have a minimum family contribution as financial aid packages range from full tuition, room and board to a few thousand dollars.",
+     "url": "https://www2.lehigh.edu/admissions/international-students"
+    }
+   ]
+  },
+  "sources_checked": [
+   "https://data.lehigh.edu/sites/data.lehigh.edu/files/1302026-CDS-2025-2026-FINAL.pdf",
+   "https://www2.lehigh.edu/admissions/international-students",
+   "https://www2.lehigh.edu/financial-aid/frequently-asked-questions",
+   "https://www2.lehigh.edu/admissions/admissions-requirements"
+  ],
+  "flags": [
+   "Lehigh page also says an application fee waiver applies to internationals unable to contribute more than $10,000 a year (fee-waiver context)",
+   "Number of aided non-US admits each year is 'very limited'",
+   "Website cost figures conflict ($98,900 vs $93,400)"
+  ]
+ },
+ {
+  "name": "Westmont College",
+  "unitid": 125727,
+  "state": "CA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.westmont.edu/institutional-portfolio/CDS%202025-26%20WESTMONT.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Page footers inside still read 'Common Data Set 2024-2025' but cover title, Fall 2025 cohort and 2026-27 costs identify the 2025-26 edition."
+  },
+  "c1": {
+   "total_applied": 2427,
+   "total_admitted": 1956,
+   "intl_applied": 204,
+   "intl_admitted": 38,
+   "intl_enrolled": 8,
+   "intl_admit_rate": 0.1863,
+   "overall_admit_rate": 0.8059,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "NOT REPORTED",
+   "ed_admits": "NOT REPORTED",
+   "ed_admit_rate": null,
+   "note": "Westmont does not offer Early Decision (C21 = No). Only non-restrictive Early Action (11/1 in CDS; website lists EA I 10/15 and EA II 11/1). It cannot serve as an ED II choice."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 23,
+   "avg_award": 52980,
+   "total_aid": 1218551,
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
+   "note": "Nonresident undergrads; need-based and non-need-based combined (mostly merit)."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 56630,
+   "fees": 1330,
+   "room_board": 18340,
+   "coa": 76300,
+   "gap": 23320,
+   "note": "Direct costs only."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "International students may receive up to $25,000 in merit-based scholarship aid.",
+     "url": "https://www.westmont.edu/admissions/international-students.html"
+    },
+    {
+     "text": "All international students are required to complete the Certification of Finances form to complete their application.",
+     "url": "https://www.westmont.edu/admissions/international-students.html"
+    }
+   ],
+   "note": "Page says Certification of Finances 'will not impact your admissions decision' (text wraps across lines), but I found no explicit need-blind/need-aware label and no statement that need-based aid or full need is available to internationals. Intl aid described as merit (up to $25,000) plus departmental awards."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "all applicants",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "EA"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "We strongly encourage students to apply Early Action, which is by November 1st!",
+     "url": "https://www.westmont.edu/admissions/first-year-students.html"
+    }
+   ],
+   "summary": "No ED at all. General encouragement to apply Early Action; no statement aimed at aided internationals."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "NONE",
+   "ed2": "NONE",
+   "ea": "October 15 (EA I) / November 1 (EA II)",
+   "rd": "January 15",
+   "aid_deadline_ed2": "NOT APPLICABLE",
+   "aid_forms": [
+    "Certification of Finances",
+    "Westmont's own financial aid form"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "We strongly encourage students to apply Early Action, which is by November 1st!",
+     "url": "https://www.westmont.edu/admissions/first-year-students.html"
+    }
+   ],
+   "note": "Deadline table on page is labelled for 2026 applicants (month/day only): EA I 10/15, EA II 11/1, RD 1/15; may be last cycle's table."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.westmont.edu/institutional-portfolio/institutional-data",
+   "https://www.westmont.edu/institutional-portfolio/CDS%202025-26%20WESTMONT.pdf",
+   "https://www.westmont.edu/admissions/international-students.html",
+   "https://www.westmont.edu/admissions/first-year-students.html",
+   "https://www.westmont.edu/admissions-aid/affording-college/financial-aid"
+  ],
+  "flags": [
+   "No Early Decision at Westmont - not an option for the ED II slot",
+   "International aid is mainly merit (up to $25,000)"
+  ]
+ },
+ {
+  "name": "Carleton College",
+  "unitid": 173258,
+  "state": "MN",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://carleton-wp-production.s3.amazonaws.com/uploads/sites/292/2026/06/CDS-PDF-2025-2026_PDF_Carleton_06242026.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": ""
+  },
+  "c1": {
+   "total_applied": 6796,
+   "total_admitted": 1480,
+   "intl_applied": 3290,
+   "intl_admitted": 132,
+   "intl_enrolled": 54,
+   "intl_admit_rate": 0.0401,
+   "overall_admit_rate": 0.2178,
+   "note": "Residency table total equals the sum of in-state, out-of-state and international."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 760,
+   "ed_admits": 263,
+   "ed_admit_rate": 0.3461,
+   "note": "CDS gives ED counts for the Fall 2024 entering class; ED closing dates 11/15 and 1/15 (fall and winter ED). Early action closing/notification dates are blank."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 63,
+   "avg_award": 81596,
+   "total_aid": 5140528,
+   "h7_forms": [
+    "Institution's own financial aid form",
+    "CSS Profile"
+   ],
+   "note": "Nonresident undergrads."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 75186,
+   "fees": 486,
+   "room_board": 19314,
+   "coa": 94986,
+   "gap": 13390,
+   "note": "Direct costs only. Carleton's own 2026-27 total cost of attendance (with books, travel etc.) is $104,746."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Carleton meets 100% of your demonstrated financial need, without loans.",
+     "url": "https://www.carleton.edu/admissions/apply/steps/international/"
+    },
+    {
+     "text": "We have limited funding available to international students.",
+     "url": "https://www.carleton.edu/admissions/apply/steps/international/"
+    }
+   ],
+   "note": "No fetched Carleton page states need-blind/need-aware wording for internationals; the limited-funding language and the ED/RD scholarship rules imply need is a factor. Search snippets called it 'need-sensitive' but that was not in a page I fetched."
+  },
+  "round_guidance": {
+   "category": "RECOMMENDS_RD",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": true,
+   "rounds_covered": [
+    "ED (unspecified)"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "However, we have traditionally asked students applying for international scholarships to use our Regular Decision option to allow all applicants to be considered at one time for scholarship assistance.",
+     "url": "https://www.carleton.edu/international/applying/"
+    },
+    {
+     "text": "During Early Decision a very limited number of full and partial international student scholarships will be awarded.",
+     "url": "https://www.carleton.edu/international/applying/"
+    }
+   ],
+   "summary": "Carleton traditionally asks internationals who need scholarships to use RD; only a few exceptionally qualified aided internationals are considered in ED and very few scholarships go out in ED. Statement says 'Early Decision' without naming fall vs winter."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15, 2026",
+   "ed2": "January 15, 2027",
+   "ea": "None",
+   "rd": "January 15, 2027",
+   "aid_deadline_ed2": "January 15, 2027",
+   "aid_forms": [
+    "CSS Profile",
+    "ISAFA",
+    "Certification of Finances"
+   ],
+   "css_code": "6081",
+   "quotes": [
+    {
+     "text": "Application materials submitted/postmarked: January 15",
+     "url": "https://www.carleton.edu/admissions/apply/steps/materials/"
+    },
+    {
+     "text": "Financial aid materials submitted: January 15",
+     "url": "https://www.carleton.edu/admissions/apply/steps/materials/"
+    }
+   ],
+   "note": "Winter Early Decision = ED II. Page shows month/day only (aid page updated 10 Nov 2026). CSS school code from aid page. ISAFA is free alternative to CSS per search snippet."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.carleton.edu/ira/institutional-data/cds1/",
+   "https://carleton-wp-production.s3.amazonaws.com/uploads/sites/292/2026/06/CDS-PDF-2025-2026_PDF_Carleton_06242026.pdf",
+   "https://www.carleton.edu/financial-aid/apply-for-aid/international-students/",
+   "https://www.carleton.edu/admissions/apply/steps/international/",
+   "https://www.carleton.edu/international/applying/",
+   "https://www.carleton.edu/admissions/visit/programming/admissions-frequently-asked-questions/",
+   "https://www.carleton.edu/admissions/apply/steps/materials/"
+  ],
+  "flags": [
+   "Carleton asks aided internationals to use RD; ED only for a few exceptional scholarship applicants",
+   "Aid is fixed at offer: no new or revised aid application after admission"
+  ]
+ },
+ {
+  "name": "Northwestern University",
+  "unitid": 147767,
+  "state": "IL",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://enrollment.northwestern.edu/data/2025-2026.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Residency table cells contain template placeholders ('C or t'), not data."
+  },
+  "c1": {
+   "total_applied": 52676,
+   "total_admitted": 3933,
+   "total_applied_parts": [
+    25258,
+    27390,
+    28
+   ],
+   "total_admitted_parts": [
+    1828,
+    2105,
+    0
+   ],
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.0747,
+   "note": "No total row in C1; sums of male+female+unknown rows. Residency table not filled in."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 5939,
+   "ed_admits": 1212,
+   "ed_admit_rate": 0.2041,
+   "note": "One ED plan (closing 11/1, notification 12/15); 'other early decision' date left as placeholder. Website lists ED (Nov 1) and RD only: no ED II."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 297,
+   "avg_award": 74186,
+   "total_aid": 22033357,
+   "h7_forms": [
+    "CSS Profile",
+    "Parent and Student Tax Forms"
+   ],
+   "note": "Nonresident undergrads. Website also accepts ISAFA in place of CSS."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 71802,
+   "fees": 1260,
+   "room_board": 22941,
+   "coa": 96003,
+   "gap": 21817,
+   "note": "Direct costs only."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "We guarantee to meet 100% of all admitted first-year students’ demonstrated financial need for all four years. We are need-aware for international students",
+     "url": "https://admissions.northwestern.edu/apply/identities/international.html"
+    },
+    {
+     "text": "International candidates seeking financial aid are evaluated in a need-aware manner, meaning that your request for financial aid will be taken into consideration by the admission committee and that the process will be more competitive.",
+     "url": "https://undergradaid.northwestern.edu/apply-for-aid/prospective-international-undocumented-students/"
+    }
+   ],
+   "note": "Must request aid on the application; no later aid if not first-year."
+  },
+  "round_guidance": {
+   "category": "AID_SAME_ALL_ROUNDS",
+   "applies_to": "all aid applicants",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "If you’re applying for financial aid, we use the same need-based process for financial aid awards for early decision and regular decision; your aid package will be the same regardless of when you apply.",
+     "url": "https://admissions.northwestern.edu/apply/requirements.html"
+    }
+   ],
+   "summary": "Aid package is the same in ED and RD, per the requirements page; page also says ED 'best positions you' and about half the class comes from ED. Not aimed only at internationals, who are need-aware in every round. Northwestern has no ED II."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1, 2026",
+   "ed2": "NONE",
+   "ea": "None",
+   "rd": "January 4, 2027",
+   "aid_deadline_ed2": "NOT APPLICABLE",
+   "aid_forms": [
+    "CSS Profile",
+    "ISAFA",
+    "Parent and student tax forms"
+   ],
+   "css_code": "1565",
+   "quotes": [
+    {
+     "text": "Early Decision First-Year Applicant ... November 1, 2026",
+     "url": "https://admissions.northwestern.edu/apply/"
+    }
+   ],
+   "note": "Aid due: ED Dec 1, 2026; RD Feb 1, 2027 per admissions table (the aid page shows RD Jan 2 for aid-interest request and Feb 5 for CSS)."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://enrollment.northwestern.edu/data/2025-2026.pdf",
+   "https://undergradaid.northwestern.edu/apply-for-aid/prospective-international-undocumented-students/",
+   "https://undergradaid.northwestern.edu/help-support/international-students/",
+   "https://admissions.northwestern.edu/apply/identities/international.html",
+   "https://admissions.northwestern.edu/apply/",
+   "https://admissions.northwestern.edu/apply/requirements.html",
+   "https://undergradaid.northwestern.edu/faqs/international-students/"
+  ],
+  "flags": [
+   "No ED II at Northwestern",
+   "Need-aware for internationals: aid request makes admission more competitive"
+  ]
  }
 ]

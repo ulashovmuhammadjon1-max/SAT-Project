@@ -21,6 +21,9 @@ school by Dec 15, 2026. Today is Nov 28, 2026, so the Fall 2027 cycle is the cur
    If you are stopped, only the school in progress is lost.
 5. Do **not** run git. Do not edit any file except your own `batches/batch_XX.json` and your temporary record files.
    Use `/tmp/claude-0/-home-user-SAT-Project/59701d79-40f4-557a-a564-90bb79f29042/scratchpad/rec_<unitid>.json` for those.
+7. **Never work around a site's blocking.** If a site returns 403 / Cloudflare to `tools/fetch.py` (which already tries a
+   normal browser), do not spoof headers, use proxies, reader services or caches to get past it. Record what you could
+   not read, try the Wayback Machine once, and move on. Search-result snippets are not quotable evidence.
 6. Time box: roughly 12–20 tool calls per school. If a source is truly unreachable after trying the fallbacks below, record
    NOT FOUND with what you tried and move on. Finishing every school matters more than perfecting one.
 

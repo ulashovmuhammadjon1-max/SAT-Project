@@ -886,5 +886,284 @@
    "CDS is 2021-22 (newest posted); data stale",
    "International aid page: aid only available if awarded at admission"
   ]
+ },
+ {
+  "name": "Franklin and Marshall College",
+  "unitid": 212577,
+  "state": "PA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://drive.google.com/uc?export=download&id=1CpyIXEDF-2bMSlt8qXimtThANg0xsUlw",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "2025-26 CDS is hosted on Google Drive and linked from https://www.fandm.edu/institutional-research/ (file id 1CpyIXEDF-2bMSlt8qXimtThANg0xsUlw). G1 figures are labelled 2025-26 costs in the CDS."
+  },
+  "c1": {
+   "total_applied": 9634,
+   "total_admitted": 3047,
+   "total_applied_parts": [
+    4775,
+    4854,
+    5
+   ],
+   "total_admitted_parts": [
+    1434,
+    1609,
+    4
+   ],
+   "intl_applied": 4658,
+   "intl_admitted": 627,
+   "intl_enrolled": 130,
+   "intl_admit_rate": 0.1346,
+   "overall_admit_rate": 0.3163,
+   "note": "Fall 2025; International column of the residency table."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": 860,
+   "ed_admits": 254,
+   "ed_admit_rate": 0.2953,
+   "note": "ED closing 11/15 and 1/15; counts combine ED I + ED II, Fall 2025."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 276,
+   "avg_award": 56601,
+   "total_aid": 15621833,
+   "h7_forms": [
+    "International Student's Certification of Finances"
+   ],
+   "note": "Nonresident degree-seeking undergraduates. H7 ticks only 'Other: International Student's Certification of Finances'; the college's own pages say CSS Profile (code 2261) or the institution's international aid form."
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 72950,
+   "fees": 470,
+   "room_board": 16710,
+   "coa": 90130,
+   "gap": 33529,
+   "note": "First-year column; CDS says these are 2025-26 costs. Direct costs only."
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "we will meet 100% of your institutionally determined financial need for all four years on campus.",
+     "url": "https://www.fandm.edu/apply/international-student-admission/"
+    },
+    {
+     "text": "Si un estudiante requiere un alto nivel de asistencia, el proceso de admisión se vuelve más competitivo.",
+     "url": "https://www.fandm.edu/apply/international-student-admission/es/international-admission.html"
+    }
+   ],
+   "note": "No explicit 'need-aware' wording; the Spanish international page says admission becomes more competitive for students needing a high level of aid, and aid is described as 'generous, but also limited'. Need-aware is inferred from that."
+  },
+  "round_guidance": {
+   "category": "ED_NO_ADVANTAGE",
+   "applies_to": "all internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II"
+   ],
+   "ed2_specific": true,
+   "quotes": [
+    {
+     "text": "Las solicitudes para la primera y segunda ronda de decisión temprana se tratan y evalúan con la misma consideración, y no se da preferencia a las becas ni a la asistencia financiera basada en necesidades.",
+     "url": "https://www.fandm.edu/apply/international-student-admission/es/international-admission.html"
+    },
+    {
+     "text": "Damos un valor excepcional a los estudiantes que solicitan una admisión temprana.",
+     "url": "https://www.fandm.edu/apply/international-student-admission/es/international-admission.html"
+    },
+    {
+     "text": "Please keep in mind that while the amount of aid is generous, it is also limited, so we encourage you to apply early.",
+     "url": "https://www.fandm.edu/apply/international-student-admission/"
+    }
+   ],
+   "summary": "F&M's Spanish international page says ED I and ED II are treated with the same consideration and no preference is given for scholarships or need-based aid in ED. English international page says aid is limited so apply early. Mixed signal: ED is valued in admission but not for aid."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15",
+   "ed2": "January 15",
+   "ea": "None",
+   "rd": "January 15",
+   "aid_deadline_ed2": "January 15",
+   "aid_forms": [
+    "CSS Profile",
+    "International institutional aid form (if Profile fee is a hardship)",
+    "IDOC tax documents"
+   ],
+   "css_code": "2261",
+   "quotes": [
+    {
+     "text": "Early Decision II Deadline January 15",
+     "url": "https://www.fandm.edu/apply/international-student-admission/"
+    },
+    {
+     "text": "Early Decision 2: January 14, 2027",
+     "url": "https://www.fandm.edu/financial-aid/early-financial-aid-estimate.html"
+    }
+   ],
+   "note": "The Jan 14, 2027 date is the cutoff for requesting an early aid estimate before committing to ED II. Aid documents are due with the application (Spanish page: aid documentation must be submitted before the application deadline); the international page lists RD January 15 per Spanish page."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.fandm.edu/institutional-research/",
+   "https://drive.google.com/uc?export=download&id=1CpyIXEDF-2bMSlt8qXimtThANg0xsUlw",
+   "https://www.fandm.edu/apply/international-student-admission/",
+   "https://www.fandm.edu/apply/international-student-admission/es/international-admission.html",
+   "https://www.fandm.edu/financial-aid/early-financial-aid-estimate.html",
+   "https://www.fandm.edu/apply/early-decision-application-checklist.html",
+   "https://www.fandm.edu/financial-aid/guidance-and-information.html"
+  ],
+  "flags": [
+   "Round statement is on the Spanish-language page; English page only says apply early because aid is limited",
+   "Need-aware status inferred, not stated in those words"
+  ]
+ },
+ {
+  "name": "Randolph-Macon College",
+  "unitid": 233295,
+  "state": "VA",
+  "cds": {
+   "year": "2024-25",
+   "url": "https://www.rmc.edu/wp-content/uploads/2024/05/CDS_2023_2024_C.pdf",
+   "status": "PARTIAL",
+   "section_urls": [
+    "https://www.rmc.edu/wp-content/uploads/2024/05/CDS_2023_2024_G.pdf",
+    "https://www.rmc.edu/wp-content/uploads/2024/06/CDS_2023_2024_extended_H.pdf"
+   ],
+   "note": "Newest CDS posted on the Consumer Information page: section PDFs named CDS_2023_2024_* but headed 'Common Data Set 2024-2025' (Fall 2024 entering class). Section H data is flagged '2024-2025 Estimated' but its page footer says 2023-2024. No 2025-26 CDS found."
+  },
+  "c1": {
+   "total_applied": 3242,
+   "total_admitted": 2808,
+   "total_applied_parts": [
+    1532,
+    1710
+   ],
+   "total_admitted_parts": [
+    1307,
+    1501
+   ],
+   "intl_applied": 125,
+   "intl_admitted": 67,
+   "intl_enrolled": 8,
+   "intl_admit_rate": 0.536,
+   "overall_admit_rate": 0.8661,
+   "note": "Fall 2024; International column of the residency table."
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 64,
+   "ed_admits": 59,
+   "ed_admit_rate": 0.9219,
+   "note": "One ED closing date (11/5) in the CDS; other ED date blank. EA closing 12/10. Website lists ED, EA and EA II, but says ED is not available to international students."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 16,
+   "avg_award": 32525,
+   "total_aid": 520406,
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
+   "note": "Nonresident degree-seeking undergraduates; year flagged 2024-2025 Estimated."
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 49100,
+   "fees": 1850,
+   "room_board": 14980,
+   "coa": 65930,
+   "gap": 33405,
+   "note": "CDS G1 header says the FULL 2025-2026 academic year (page footer says CDS 2024-2025). Direct costs only."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "As an institution that is unable to ensure meeting full financial need for every student, we are unable to provide waivers for English proficiency exams at this time.",
+     "url": "https://www.rmc.edu/admissions-and-aid/how-to-apply/international/"
+    },
+    {
+     "text": "Although RMC does not provide any scholarships that cover the full cost of attendance",
+     "url": "https://www.rmc.edu/admissions-and-aid/how-to-apply/international/"
+    }
+   ],
+   "note": "RMC says it cannot ensure meeting full need; international awards are merit scholarships up to 34,000 per year plus limited institutional grants."
+  },
+  "round_guidance": {
+   "category": "AIDED_INTL_NOT_CONSIDERED_IN_ED",
+   "applies_to": "all internationals",
+   "recommends_rd_over_ed2": true,
+   "rounds_covered": [
+    "ED (unspecified)"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "International students are not eligible to apply under our Early Decision application plan.",
+     "url": "https://www.rmc.edu/admissions-and-aid/how-to-apply/international/"
+    },
+    {
+     "text": "This plan is not available to international students.",
+     "url": "https://www.rmc.edu/admissions-and-aid/how-to-apply/"
+    }
+   ],
+   "summary": "RMC bars all international students from Early Decision; internationals choose Early Action or Regular Decision. No ED II exists."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "NONE for internationals (domestic ED: November 15)",
+   "ed2": "NONE",
+   "ea": "October 18 (EA II December 10)",
+   "rd": "March 1",
+   "aid_deadline_ed2": "NOT APPLICABLE",
+   "aid_forms": [
+    "International Student Application for Financial Assistance",
+    "Statement of Financial Support"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "First year applicants may choose between our Early Action or Regular Decision application plans.",
+     "url": "https://www.rmc.edu/admissions-and-aid/how-to-apply/international/"
+    }
+   ],
+   "note": "International deadlines table shows only Fall Entry May 15 (rolling) and Spring Entry November 15; first-year table lists EA October 18, EA II December 10, RD March 1 (dates have no year)."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.rmc.edu/about-rmc/offices-departments/institutional-effectiveness-and-research/consumer-information/",
+   "https://www.rmc.edu/wp-content/uploads/2024/05/CDS_2023_2024_C.pdf",
+   "https://www.rmc.edu/wp-content/uploads/2024/05/CDS_2023_2024_G.pdf",
+   "https://www.rmc.edu/wp-content/uploads/2024/06/CDS_2023_2024_extended_H.pdf",
+   "https://www.rmc.edu/admissions-and-aid/how-to-apply/international/",
+   "https://www.rmc.edu/admissions-and-aid/how-to-apply/"
+  ],
+  "flags": [
+   "Internationals not eligible for ED at all",
+   "CDS is the 2024-25 edition (labelled 2023_2024 in file names)",
+   "Section H footer says 2023-2024"
+  ]
  }
 ]
