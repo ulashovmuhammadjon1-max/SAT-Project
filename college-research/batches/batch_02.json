@@ -1,0 +1,133 @@
+[
+ {
+  "name": "Georgetown University",
+  "unitid": 131496,
+  "state": "DC",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://georgetown.app.box.com/index.php?rm=box_download_shared_file&shared_name=0r8akn4cbm52zjkll6i7uttlb9k36px2&file_id=f_2200561738952",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Box shared-file download of CDS_2025-2026.pdf linked from https://oads.georgetown.edu/commondataset/"
+  },
+  "c1": {
+   "total_applied": 26822,
+   "total_admitted": 3618,
+   "total_applied_parts": [
+    11076,
+    15526,
+    220
+   ],
+   "total_admitted_parts": [
+    1502,
+    2094,
+    22
+   ],
+   "intl_applied": 3926,
+   "intl_admitted": 326,
+   "intl_enrolled": 133,
+   "note": "Fall 2025 entering class.",
+   "intl_admit_rate": 0.083,
+   "overall_admit_rate": 0.1349
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "YES",
+   "ed_applicants": "N/A",
+   "ed_admits": "N/A",
+   "note": "No early decision plan. EA closes 11/1, restrictive (single-choice) per CDS C22.",
+   "ed_admit_rate": null
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": false,
+   "aided_count": 48,
+   "avg_award": 75050,
+   "total_aid": 3602410,
+   "h7_forms": [
+    "CSS Profile",
+    "International Student Financial Aid Application"
+   ],
+   "note": "Institutional need-based aid box checked for nonresidents."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 74520,
+   "fees": 212,
+   "room_board": 22180,
+   "note": "First-year column.",
+   "coa": 96912,
+   "gap": 21862
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Georgetown University offers need-based financial aid, and meets full demonstrated financial need for all US citizens and permanent residents.",
+     "url": "https://uadmissions.georgetown.edu/faq/faq-financial-aid/"
+    },
+    {
+     "text": "Limited need-based financial aid is available for international citizens.",
+     "url": "https://uadmissions.georgetown.edu/faq/faq-financial-aid/"
+    },
+    {
+     "text": "Admitted students who have requested financial aid, and who are not US Citizens or Permanent Residents, will be considered for a limited number of need-based scholarship awards.",
+     "url": "https://uadmissions.georgetown.edu/financial-aid/"
+    }
+   ],
+   "note": "No explicit need-blind/need-aware statement for internationals found; aid is considered only after admission for a limited number of scholarships. Full need is not met for internationals."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "aided internationals",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "Whether admitted either under our Early Action or Regular Decision review periods, all candidates for financial aid will be notified about their eligibility for aid",
+     "url": "https://uadmissions.georgetown.edu/applying/international/"
+    }
+   ],
+   "summary": "No ED at all. Aid notification is the same for EA and RD admits; no advice on which round aided internationals should use."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "November 1",
+   "rd": "January 1",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "CSS Profile"
+   ],
+   "css_code": "5244",
+   "quotes": [
+    {
+     "text": "The application deadlines for all applicants are November 1 for Early Action, and January 1 for Regular Decision.",
+     "url": "https://uadmissions.georgetown.edu/applying/international/"
+    }
+   ],
+   "note": "Georgetown has no ED II. Aid priority deadline Feb 1 (FAFSA/CSS) per finaid page."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://georgetown.app.box.com/index.php?rm=box_download_shared_file&shared_name=0r8akn4cbm52zjkll6i7uttlb9k36px2&file_id=f_2200561738952",
+   "https://oads.georgetown.edu/commondataset",
+   "https://uadmissions.georgetown.edu/applying/international/",
+   "https://uadmissions.georgetown.edu/faq/faq-international-applicants/",
+   "https://uadmissions.georgetown.edu/faq/faq-financial-aid/",
+   "https://uadmissions.georgetown.edu/financial-aid/",
+   "https://finaid.georgetown.edu/?p=277"
+  ],
+  "flags": [
+   "Georgetown offers no Early Decision / ED II; restrictive EA only."
+  ]
+ }
+]

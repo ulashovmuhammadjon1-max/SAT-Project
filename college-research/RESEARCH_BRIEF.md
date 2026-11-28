@@ -97,6 +97,10 @@ Fetch, at minimum: the **international applicants** admissions page, the **inter
 
 Set `recommends_rd_over_ed2: true` when the school tells aided internationals to apply RD rather than ED (or ED II), or
 says they are not considered / are disadvantaged in ED. The applicant specifically wants every such school listed.
+`applies_to` (required): who the statement is about. One of `"aided internationals"` (internationals applying for aid),
+`"all internationals"`, `"all aid applicants"` (not specific to internationals), `"all applicants"`. A general
+statement such as "if you need to compare aid offers, consider EA" is still worth recording, but mark it
+`"all aid applicants"`. The report ranks statements aimed at aided internationals above general ones.
 `rounds_covered`: the rounds the statement names, e.g. `["ED I","ED II"]`, or `["ED (unspecified)"]`.
 `ed2_specific`: true only if the statement mentions ED II itself.
 

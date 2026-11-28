@@ -1,0 +1,263 @@
+[
+ {
+  "name": "Earlham College",
+  "unitid": 150455,
+  "state": "IN",
+  "cds": {
+   "year": "2024-25",
+   "url": "https://earlham.edu/wp-content/uploads/2025/01/CDS-2024-2025-PDF.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Latest CDS listed on Earlham's IR page is 2024-25 (no 2025-26 posted). H6 page footer says 'Common Data Set 2023-2024' (template residue)."
+  },
+  "c1": {
+   "total_applied": 2075,
+   "total_admitted": 1517,
+   "intl_applied": 748,
+   "intl_admitted": 228,
+   "intl_enrolled": 44,
+   "note": "Totals taken from the residency table TOTAL column (also equal to men+women+another gender rows).",
+   "intl_admit_rate": 0.3048,
+   "overall_admit_rate": 0.7311
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "BLANK IN CDS",
+   "ed_admits": "BLANK IN CDS",
+   "note": "CDS 2024-25 ticks No for early decision even though Earlham's website now describes a binding ED plan (Nov 1). EA closing date Nov 1 in CDS.",
+   "ed_admit_rate": null
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 101,
+   "avg_award": 35849,
+   "total_aid": 3643555,
+   "h7_forms": [
+    "Institution's own financial aid form"
+   ],
+   "note": "H6 counts need-based or non-need-based aid, so merit is mixed in."
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 54864,
+   "fees": 950,
+   "room_board": 14824,
+   "note": "CDS 2024-25 header text says costs are for FULL 2025-2026 academic year.",
+   "coa": 70638,
+   "gap": 34789
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Students and families need to be able to contribute at least $25,000.",
+     "url": "https://earlham.edu/cost-affordability/financial-aid-faq/"
+    },
+    {
+     "text": "Earlham does not award scholarships or grants for housing, food and other costs",
+     "url": "https://earlham.edu/admissions/how-to-apply/international-admissions/"
+    }
+   ],
+   "note": "Not need-blind: applications must show the minimum family financial support. Does not claim to meet full need; aid is merit scholarship plus institutional grant set by International Financial Aid Committee."
+  },
+  "round_guidance": {
+   "applies_to": "all aid applicants",
+   "category": "FAVORS_EA_OR_RD",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED (unspecified)",
+    "EA"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "It’s not the right fit if you’ll need to compare financial aid offers from several colleges — in that case, Early Action keeps you eligible for most Earlham scholarships without the binding commitment.",
+     "url": "https://earlham.edu/admissions/how-to-apply/undergraduate-admissions/early-decision/"
+    }
+   ],
+   "summary": "Earlham's ED page (not international-specific) says ED is not right if you need to compare aid offers and points those students to non-binding EA. There is no ED II at all; ED is Nov 1/Nov 15 only."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "CONFLICT: November 1 (undergraduate page) vs Nov. 15 (international page)",
+   "ed2": "None",
+   "ea": "EA I November 1 (undergrad page) / Nov. 15 (intl page); EA II December 1 (undergrad page) / Dec. 15 (intl page)",
+   "rd": "Jan. 15 (international page)",
+   "aid_deadline_ed2": "N/A (no ED II)",
+   "aid_forms": [
+    "International Student Financial Information Form"
+   ],
+   "css_code": "NOT USED",
+   "quotes": [
+    {
+     "text": "Early Decision & Early Action I: November 1",
+     "url": "https://earlham.edu/admissions/how-to-apply/undergraduate-admissions/"
+    },
+    {
+     "text": "Nov. 15",
+     "url": "https://earlham.edu/admissions/how-to-apply/international-admissions/"
+    }
+   ],
+   "note": "Domestic page and international page disagree on dates. Page does not show whether dates are for 2026 entry or 2027; treat as current cycle."
+  },
+  "min_family_contribution": {
+   "amount": "at least $25,000 a year (first year), plus yearly cost increases; non-UWC students",
+   "quotes": [
+    {
+     "text": "International students (non-UWC) and families need to be able to contribute at least $25,000 a year for the first year and then that amount plus yearly increases in cost of attendance.",
+     "url": "https://earlham.edu/admissions/how-to-apply/international-admissions/"
+    }
+   ]
+  },
+  "sources_checked": [
+   "https://earlham.edu/admissions/how-to-apply/international-admissions/",
+   "https://earlham.edu/cost-affordability/financial-aid-faq/",
+   "https://earlham.edu/admissions/how-to-apply/undergraduate-admissions/early-decision/",
+   "https://earlham.edu/admissions/how-to-apply/undergraduate-admissions/",
+   "https://earlham.edu/admissions/how-to-apply/undergraduate-admissions/late-decision/",
+   "https://earlham.edu/about/leadership-and-governance/administrative-departments/institutional-effectiveness/common-data-set/",
+   "https://earlham.edu/wp-content/uploads/2025/01/CDS-2024-2025-PDF.pdf"
+  ],
+  "flags": [
+   "Minimum family contribution $25,000/yr: above the applicant's $20-25K range edge; Earlham does not meet full need for internationals.",
+   "ED/EA dates differ between domestic page (Nov 1) and international page (Nov. 15).",
+   "CDS 2024-25 says no ED plan, website says binding ED exists."
+  ]
+ },
+ {
+  "name": "University of Notre Dame",
+  "unitid": 152080,
+  "state": "IN",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://drive.google.com/uc?export=download&id=1jFtuEmv7OPCTq9e8kD90I7CByERcMBty",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Official CDS_2025-2026.pdf from the Google Drive folder linked on iris.nd.edu/institutional-research/common-data-set-cds/ (file id 1jFtuEmv7OPCTq9e8kD90I7CByERcMBty)."
+  },
+  "c1": {
+   "total_applied": 35401,
+   "total_admitted": 3320,
+   "intl_applied": 6784,
+   "intl_admitted": 288,
+   "intl_enrolled": 174,
+   "note": "Totals as printed in the C1 total column.",
+   "intl_admit_rate": 0.0425,
+   "overall_admit_rate": 0.0938
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "YES",
+   "ed_applicants": "N/A",
+   "ed_admits": "N/A",
+   "note": "No ED plan. Restrictive EA closing date Nov 01, notification Dec 16.",
+   "ed_admit_rate": null
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 363,
+   "avg_award": 68653,
+   "total_aid": 24921171,
+   "h7_forms": [
+    "CSS Profile",
+    "International Student's Certification of Finances"
+   ],
+   "note": "Counts need-based or non-need-based aid."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 69280,
+   "fees": 514,
+   "room_board": 18992,
+   "note": "",
+   "coa": 88786,
+   "gap": 20133
+  },
+  "policy": {
+   "need_status": "need-blind",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "The University of Notre Dame admissions evaluation process for undergraduate international applicants is need-blind.",
+     "url": "https://admissions.nd.edu/information-for/international-applicants/international-faqs/"
+    },
+    {
+     "text": "We offer need-based financial aid that meets the full demonstrated need of all undergraduate students, domestic and international.",
+     "url": "https://admissions.nd.edu/information-for/international-applicants/international-faqs/"
+    }
+   ],
+   "note": "Older third-party pages say need-aware; current official pages say need-blind for internationals."
+  },
+  "round_guidance": {
+   "applies_to": "aided internationals",
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "REA",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "A student applying Restrictive Early Action to Notre Dame may apply to other Early Action programs, but not to any college or university that has a binding Early Decision program.",
+     "url": "https://admissions.nd.edu/information-for/international-applicants/application-information/"
+    }
+   ],
+   "summary": "No statement favoring any round for aided internationals (need-blind, full need in all rounds). Key constraint: Notre Dame has no ED; its REA bars applying ED I or ED II anywhere else, so ND REA and an ED II school are mutually exclusive."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "Restrictive EA November 1, 2026",
+   "rd": "January 4, 2027 (admissions page); January 1, 2027 (financial aid page)",
+   "aid_deadline_ed2": "N/A (no ED II)",
+   "aid_forms": [
+    "CSS Profile",
+    "International Student's Certification of Finances",
+    "IDOC"
+   ],
+   "css_code": "1841",
+   "quotes": [
+    {
+     "text": "Restrictive Early Action: November 1",
+     "url": "https://admissions.nd.edu/information-for/international-applicants/application-information/"
+    },
+    {
+     "text": "Regular Decision: January 4",
+     "url": "https://admissions.nd.edu/information-for/international-applicants/application-information/"
+    },
+    {
+     "text": "Complete 2027-28 CSS Profile - School Code 1841",
+     "url": "https://financialaid.nd.edu/apply-or-renew/international-students/"
+    }
+   ],
+   "note": "CSS Profile due Nov 15, 2026 for REA, Jan 15, 2027 for RD. Aid page lists Jan 1, 2027 as RD admission due date vs admissions page Jan 4."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://admissions.nd.edu/information-for/international-applicants/application-information/",
+   "https://financialaid.nd.edu/apply-or-renew/international-students/",
+   "https://admissions.nd.edu/information-for/international-applicants/international-faqs/",
+   "https://admissions.nd.edu/information-for/international-applicants/",
+   "https://financialaid.nd.edu/costs-and-affordability/",
+   "https://iris.nd.edu/institutional-research/common-data-set-cds/",
+   "https://drive.google.com/uc?export=download&id=1jFtuEmv7OPCTq9e8kD90I7CByERcMBty"
+  ],
+  "flags": [
+   "No ED at all; REA is restrictive and excludes applying to any binding ED school (ED I or ED II).",
+   "RD date differs: Jan 4 (admissions) vs Jan 1 (aid page)."
+  ]
+ }
+]

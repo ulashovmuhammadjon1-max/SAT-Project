@@ -139,6 +139,8 @@ def check_school(r):
     if pol.get('need_status') not in NEED_STATUS: errs.append(f'policy.need_status {pol.get("need_status")!r} not in {sorted(NEED_STATUS)}')
     if pol.get('meets_full_need_intl') not in FULLNEED: errs.append(f'policy.meets_full_need_intl {pol.get("meets_full_need_intl")!r} not in {sorted(FULLNEED)}')
     if rg.get('category') not in ROUND_CATS: errs.append(f'round_guidance.category {rg.get("category")!r} not allowed')
+    if rg.get('applies_to') not in ('aided internationals', 'all internationals', 'all aid applicants', 'all applicants'):
+        errs.append(f'round_guidance.applies_to {rg.get("applies_to")!r} must be aided internationals / all internationals / all aid applicants / all applicants')
     if not isinstance(rg.get('recommends_rd_over_ed2'), bool): errs.append('round_guidance.recommends_rd_over_ed2 must be true/false')
     if rg.get('category') not in ('NEUTRAL_NO_STATEMENT', None) and not rg.get('quotes'):
         errs.append(f'round category {rg.get("category")} needs at least one quote')
