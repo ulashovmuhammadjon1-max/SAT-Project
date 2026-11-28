@@ -118,5 +118,126 @@
    "https://www.dickinson.edu/info/20084/institutional_research/3487/statistics"
   ],
   "flags": []
+ },
+ {
+  "name": "Creighton University",
+  "unitid": 181002,
+  "state": "NE",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.creighton.edu/sites/default/files/CDS_2025-2026_C.pdf",
+   "status": "FOUND",
+   "section_urls": [
+    "https://www.creighton.edu/sites/default/files/CDS_2025-2026_G.pdf",
+    "https://www.creighton.edu/sites/default/files/CDS_2025-2026_H.pdf"
+   ],
+   "note": "Published as separate section files (C, G, H). PDF text is partly garbled by font encoding (headings), but numbers and checkmarks read clearly; year digits in the C text are garbled, file name and G1 (2026-27 costs) indicate 2025-26."
+  },
+  "c1": {
+   "total_applied": 6389,
+   "total_admitted": 5888,
+   "intl_applied": 145,
+   "intl_admitted": 126,
+   "intl_enrolled": 16,
+   "intl_admit_rate": 0.869,
+   "overall_admit_rate": 0.9216,
+   "note": "International column of the residency table."
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "NOT REPORTED",
+   "ed_admits": "NOT REPORTED",
+   "ed_admit_rate": null,
+   "note": "No early decision plan; non-binding EA closing Nov 1, notification Dec 15."
+  },
+  "h6": {
+   "need_based_available": false,
+   "non_need_available": true,
+   "aided_count": 75,
+   "avg_award": 41313,
+   "total_aid": 3098457,
+   "h7_forms": [
+    "Certificate of Available Finances"
+   ],
+   "note": "Only the non-need-based box is checked in H6."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 50580,
+   "fees": 2322,
+   "room_board": 14930,
+   "coa": 67832,
+   "gap": 26519,
+   "note": "First-year column."
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Institutional non-need-based scholarship or grant aid is available",
+     "url": "https://www.creighton.edu/sites/default/files/CDS_2025-2026_H.pdf"
+    },
+    {
+     "text": "international applicants are automatically considered for merit-based scholarships",
+     "url": "https://www.creighton.edu/cost-aid/types-aid/scholarships"
+    }
+   ],
+   "note": "CDS H6 checks only non-need-based aid for nonresidents. The international FAQ answer on need-based aid is in a collapsed accordion not captured by the fetch tool, so no direct page quote on need-based aid."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all internationals",
+   "quotes": [
+    {
+     "text": "all international students who apply to Creighton before March 1 are automatically considered for Matteo Ricci, S.J. Awards",
+     "url": "https://www.creighton.edu/cost-aid/types-aid/scholarships"
+    }
+   ],
+   "summary": "Creighton has no ED. Internationals get merit only; there is no round statement for aided internationals. Not a fit for a need-based applicant."
+  },
+  "deadlines": {
+   "cycle": "Fall 2026 (2027 dates not yet posted)",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "November 1",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "Certification of Available Finances"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Action application deadline: Submit an Application for Undergraduate Admission and all required credentials to the Office of Admissions to receive an admissions decision by December 15. All decisions are non-binding.",
+     "url": "https://www.creighton.edu/admissions/dates-deadlines"
+    }
+   ],
+   "note": "Dates page example references fall 2026 entry; international scholarship deadline on the dates page is April 1, while the scholarships page says before March 1 and catalog says March 1."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.creighton.edu/sites/default/files/CDS_2025-2026_C.pdf",
+   "https://www.creighton.edu/sites/default/files/CDS_2025-2026_G.pdf",
+   "https://www.creighton.edu/sites/default/files/CDS_2025-2026_H.pdf",
+   "https://www.creighton.edu/about/analytics-institutional-research-office/common-datasets-facts-books",
+   "https://www.creighton.edu/admissions/admissions-requirements/international",
+   "https://www.creighton.edu/admissions/dates-deadlines",
+   "https://www.creighton.edu/cost-aid/types-aid/scholarships",
+   "https://catalog.creighton.edu/undergraduate/admissions/international-students/",
+   "https://www.creighton.edu/cost-aid/applying-aid"
+  ],
+  "flags": [
+   "International scholarship deadline inconsistent: March 1 (scholarships page, catalog) vs April 1 (dates page)"
+  ]
  }
 ]
