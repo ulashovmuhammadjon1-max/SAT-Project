@@ -1,0 +1,76 @@
+[
+ {
+  "unitid": 221351,
+  "name": "Rhodes College",
+  "picked_because": "round statement: FAVORS_ED_FOR_AIDED_INTL",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote + category + context",
+   "meets-full-need quote",
+   "deadlines",
+   "catalog cross-check"
+  ],
+  "new_quotes": [
+   {
+    "path": "policy.quotes",
+    "text": "Rhodes strives to meet the demonstrated financial need of admitted international applicants on F-1 student visas.",
+    "url": "https://catalog.rhodes.edu/general-information/admission"
+   }
+  ],
+  "notes": "Re-fetched the 2026-27 XLSX: C.125-127 are coded AP_RECD_INTL/AP_ADMT_INTL/EN_TOT_INTL (2141/257/26), so the International column is right; ED 398/177; H6 154/$51,370/$7,910,968; G1 first-year 60,240/820/15,196 (2027-28 costs). Both round quotes are live on the early-decision page (now redirects to application-plans-deadlines), which says 'There are two Early Decision rounds', so 'priority consideration for admission, scholarships, and financial aid' and the renewable $3,000 ED Grant cover ED I and ED II. What is favored: admission + scholarship + aid priority, plus a fixed $3,000 grant; it is written for all ED applicants, not internationals specifically (applies_to 'all applicants' is right), and no page says whether internationals get the ED grant. Full need: the international aid page says 'Rhodes meets demonstrated need for admitted international students' (YES stands), but the 2026-27 catalog softens it to 'strives to meet'. ED II deadline Jan 15 confirmed; the ED page's FAFSA instruction does not apply to internationals, who file the Non-Citizen Financial Supplement + bank statement (no deadline stated for that form)."
+ },
+ {
+  "unitid": 206589,
+  "name": "The College of Wooster",
+  "picked_because": "round statement: FAVORS_ED_FOR_AIDED_INTL",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "newer CDS search (2025-26 is newest listed)",
+   "round quote + category + context",
+   "ED page",
+   "international deadlines table"
+  ],
+  "corrections": [
+   {
+    "path": "round_guidance.rounds_covered",
+    "old": [
+     "ED (unspecified)",
+     "earlier round"
+    ],
+    "new": [
+     "ED I",
+     "EA",
+     "ED II"
+    ],
+    "evidence": "The quote names no round, only 'an earlier round'. The Fall 2027 international deadline table on wooster.edu/admissions/international-students lists ED I Nov 1, EA Nov 1, ED II Jan 15, Regular Decision Feb 15, so every round before RD, including non-binding EA and ED II, is literally 'earlier'. The page does not say whether ED II counts; ED I/EA clearly do."
+   },
+   {
+    "path": "deadlines.rd",
+    "old": "NOT FOUND",
+    "new": "February 15, 2027 (international, Fall 2027)",
+    "evidence": "International admissions page table 'Fall 2027 start': Regular Decision / February 15 / April 1 / May 1."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "deadlines.quotes",
+    "text": "Regular Decision ... February 15",
+    "url": "https://www.wooster.edu/admissions/international/"
+   },
+   {
+    "path": "round_guidance.quotes",
+    "text": "International Early Decision applicants will be considered for the Wooster International Scholarship and are also eligible to apply for select interest-based scholarships.",
+    "url": "https://wooster.edu/apply/early-decision/"
+   }
+  ],
+  "notes": "Numbers all confirmed in the 2025-26 XLSX (residency table header In-State/Out-of-State/International: 1814/471/24; ED 173/110; H6 181/$43,844/$7,935,723; G1 2026-27 65,510/780/16,050). The quote is live and is about aided internationals: what is favored is the SIZE of the Wooster International Scholarship (a combined need+merit award) for applicants showing 'strong affinity' in 'an earlier round', not admission and not a fixed grant. It is not ED-specific (EA qualifies equally) and does not name ED II; ED II (Jan 15) precedes international RD (Feb 15), so it plausibly counts, but that is an inference. Category FAVORS_ED_FOR_AIDED_INTL kept as the nearest fit; recommends_rd_over_ed2=false correct. The record's fallback URL www.wooster.edu/admissions/international/ now redirects to /admissions/international-students. Note also 'Early Decision applicants must complete all interest-based scholarship applications by November 1' on the ED page."
+ }
+]

@@ -34,5 +34,102 @@
    "search for an international-specific ED statement"
   ],
   "notes": "CDS 2025-26 re-fetched: C1 men 25,641 + women 29,900 and 1,390 + 1,520, residency table and ED counts genuinely blank, only one ED closing date (Nov 1) so no ED II; H6 215 / $87,841 / $18,885,746; G1 first-year 73,740 / 2,635 / 20,222. The quote is live and verbatim on admissions.duke.edu/resources/ under the general FAQ 'IS THERE AN ADVANTAGE TO APPLYING THROUGH THE EARLY DECISION PROGRAM?', next to 'Apply Regular Decision if ... You want to be able to compare different schools' financial aid packages'. It is addressed to all applicants, not internationals, so applies_to='all aid applicants' and recommends_rd_over_ed2=false are right; the only international-specific text (financial-support page) is the 'separate admission pool' sentence, which says nothing about rounds. Deadlines ED Nov 2 / RD Jan 4 (page says 2026-27 cycle) and CSS by Nov 3 for ED confirmed."
+ },
+ {
+  "unitid": 182670,
+  "name": "Dartmouth College",
+  "picked_because": "round statement: AID_SAME_ALL_ROUNDS",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "h7",
+   "g1",
+   "round quote + category",
+   "context of quote",
+   "policy quotes",
+   "deadlines",
+   "search for a contradicting statement"
+  ],
+  "notes": "CDS 2025-26 re-fetched: residency table International column applied 8163 / admitted blank / enrolled 154 (In-State 516/-/27, Out-of-State 19551/-/1024, totals 28230/1699/1205); only one ED date 11/1 (no ED II), ED 3552/768; H6 483 / 87562 / $42,292,307; G1 first-year 69,207 / 2,318 / 20,920 (undergrad column differs for fees and food/housing; first-year correctly used). The quote is live and verbatim on admissions.dartmouth.edu/apply-dartmouth in the QuestBridge Non-Finalists section ('may still apply ... for Binding Early Decision or Regular Decision ... no preference for one application option over another ... regardless of how or when they apply'), so it does cover ED vs RD for all applicants; AID_SAME_ALL_ROUNDS with applies_to='all applicants' and recommends_rd_over_ed2=false are right. No contradicting international statement found (need-blind for all citizenships). ED Nov 1, RD Jan 1, aid Nov 1/Feb 1, CSS code 3351 confirmed."
+ },
+ {
+  "unitid": 212911,
+  "name": "Haverford College",
+  "picked_because": "random 20% sample",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22 (ED II existence)",
+   "h6",
+   "h7",
+   "g1",
+   "newer CDS search",
+   "round quote + category (site blocked)",
+   "deadlines (site blocked)"
+  ],
+  "notes": "Live re-fetch of the 2025-26 CDS matches every number: C1 International column 3254/124/44 (In-State 626/108/57, Out-of-State 2850/664/296, totals 6730/896/397); C21 ED Yes, first ED closing 11/15 and 'Other early decision plan closing date 1/5' (notification 2/15), so the CDS answers the ED II question and ed2_offered=YES is already correct; ED 702/229; C22 EA No; H6 need-based only, 55 / $92,126 / $5,066,953; H7 CSS Profile only; G1 first-year 74,930 / 863 / 20,554 (first-year column correctly used; undergrad fee is 552). No 2026-27 CDS found. haverford.edu admission/aid pages still return a Cloudflare 'Performing security verification' 403 to tools/fetch.py (re-tried /admission/apply), so per rule 7 nothing further was attempted: policy, round guidance and Fall 2027 deadlines remain NOT FOUND / NEUTRAL_NO_STATEMENT, which is the honest value. The CDS ED II date 1/5 belongs to the 2025-26 CDS cycle, so it was not copied into deadlines.ed2."
+ },
+ {
+  "unitid": 227757,
+  "name": "Rice University",
+  "picked_because": "random 20% sample",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "h7",
+   "g1 (column choice)",
+   "policy quotes",
+   "round statement search (NEUTRAL_NO_STATEMENT)",
+   "deadlines"
+  ],
+  "notes": "CDS 2025-26 (updated 8-3-2026) re-fetched: residency table International row 8,791/332/164 (In-State 10,610/847/447, Out-of-State 17,390/1,769/652, total 36,791/2,948); ED Yes with closing 1-Nov and other 4-Jan (ED II exists), 5,748/647; EA No; H6 164 / $79,444 / $13,028,832; H7 CSS PROFILE + Foreign Tax Return; G1 'UG Entered 2024 & Later' column 71,170 / 984 / 20,530 is the right one for a 2027 entrant. Both policy quotes and the ED I/ED II deadline quote are live and verbatim on the international applicants page; that page and the 2026-27 General Announcements PDF (ga.rice.edu admission.pdf, generated 10/08/26) repeat the same need-aware paragraph and say nothing about which round aided internationals should use, so NEUTRAL_NO_STATEMENT stands. financialaid.rice.edu still returns 406 and the GA financial-aid page 502, so the ED II aid deadline stays NOT FOUND (a search snippet says Jan 5, not quotable)."
+ },
+ {
+  "unitid": 166027,
+  "name": "Harvard University",
+  "picked_because": "round statement: AID_SAME_ALL_ROUNDS",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers (parts)",
+   "c21-c22",
+   "h6",
+   "h7",
+   "g1",
+   "policy quotes",
+   "round quote + category",
+   "deadlines + deadline quotes",
+   "search for an explicit early-vs-regular aid statement"
+  ],
+  "corrections": [
+   {
+    "path": "deadlines.quotes",
+    "old": [
+     {
+      "text": "Restrictive Early Action application deadline",
+      "url": "https://college.harvard.edu/admissions/apply"
+     },
+     {
+      "text": "Regular Decision application deadline",
+      "url": "https://college.harvard.edu/admissions/apply"
+     }
+    ],
+    "new": [
+     {
+      "text": "November 1 Restrictive Early Action application deadline",
+      "url": "https://college.harvard.edu/admissions/apply"
+     },
+     {
+      "text": "January 1 Regular Decision application deadline",
+      "url": "https://college.harvard.edu/admissions/apply"
+     }
+    ],
+    "evidence": "The old quotes contain no date, so they do not state the deadline as the brief requires. On the live apply page the date sits on the line directly above each label ('November 1' / 'Restrictive Early Action application deadline - learn more...'; 'January 1' / 'Regular Decision application deadline'); the checker collapses whitespace, so the new quotes match verbatim."
+   }
+  ],
+  "notes": "CDS 2025-26 re-fetched: C1 males 24000 + females 23872 + unknown 21 = 47893 and 968 + 1035 + 0 = 2003, residency table has only the Total column; C21 ED No; C22 EA Yes, 11/1, restrictive Yes; H6 805 / $83,013 / $66,826,244; H7 CSS Profile + tax documents; G1 genuinely blank. All three policy quotes and both round quotes are live and verbatim. Category AID_SAME_ALL_ROUNDS is acceptable but rests on inference: neither round quote literally says the award is the same in every round (one is about nationality, the other says the same CSS Profile + IDOC are required 'regardless of ... when you are applying'); combined with need-blind admission for all applicants it is the best fit, and no contradicting statement was found. Irrelevant to the ED II choice anyway: Harvard has no ED or ED II."
  }
 ]

@@ -1264,5 +1264,353 @@
   "flags": [
    "Calvin has no ED; not usable as an ED II choice."
   ]
+ },
+ {
+  "name": "Tulane University of Louisiana",
+  "unitid": 160755,
+  "state": "LA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://tulane.box.com/public/static/1dgaxpa2x2ie24zgglrg0puwm1h7xrt5",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "OAIR page links the Box viewer (tulane.box.com/s/1dgaxpa2x2ie24zgglrg0puwm1h7xrt5); the public/static form of the same Box shared link returns the PDF text."
+  },
+  "c1": {
+   "total_applied": 32942,
+   "total_admitted": 4763,
+   "total_applied_parts": [
+    12345,
+    20589,
+    8
+   ],
+   "total_admitted_parts": [
+    2000,
+    2761,
+    2
+   ],
+   "intl_applied": 4754,
+   "intl_admitted": 575,
+   "intl_enrolled": 98,
+   "intl_admit_rate": 0.1209,
+   "overall_admit_rate": 0.1446,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 2077,
+   "ed_admits": 1209,
+   "ed_admit_rate": 0.5821,
+   "note": "ED counts combine ED I + ED II (other ED closing date 1/15). EA closes 11/10, nonrestrictive."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 74,
+   "avg_award": 49005,
+   "total_aid": 4802516,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": ""
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": 67592,
+   "fees": 4406,
+   "room_board": 19630,
+   "coa": 91628,
+   "gap": 42623,
+   "note": "This CDS labels G1 as the full 2025-2026 year."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [],
+   "note": "tulane.edu admission and financial-aid pages (admission.tulane.edu/international*, financialaid.tulane.edu international aid page) returned 403 to tools/fetch.py incl. browser fallback; not worked around. CDS H6 shows need-based institutional aid is available to nonresidents and CSS Profile is the H7 form. Search snippets suggested need-aware review and a capped international need-based award, but they are not quotable and are unverified."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all applicants",
+   "quotes": [],
+   "summary": "Tulane pages were blocked, so no round statement was recorded; this is not a finding that none exists."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "November 1",
+   "ed2": "January 15",
+   "ea": "November 10",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [
+    "CSS Profile"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Other early decision plan closing date 1/15",
+     "url": "https://tulane.box.com/public/static/1dgaxpa2x2ie24zgglrg0puwm1h7xrt5"
+    }
+   ],
+   "note": "Dates are from the 2025-26 CDS (Fall 2025 entering class) only; Fall 2027 dates not read."
+  },
+  "min_family_contribution": {
+   "amount": "NOT FOUND",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://oair.tulane.edu/common-data-set",
+   "https://tulane.box.com/public/static/1dgaxpa2x2ie24zgglrg0puwm1h7xrt5",
+   "https://admission.tulane.edu/international/aid",
+   "https://financialaid.tulane.edu/apply/aid/international-student-aid",
+   "https://admission.tulane.edu/international",
+   "https://admission.tulane.edu/apply/deadlines"
+  ],
+  "flags": [
+   "Tulane admission/aid pages return 403; international aid policy and round guidance unread. Snippets hint at a per-student cap on international need-based aid, unverified; needs manual check."
+  ]
+ },
+ {
+  "name": "University of Maine",
+  "unitid": 161253,
+  "state": "ME",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://umainesystem.sharepoint.com/:w:/s/UM-OnlineDocs/IQCYu9y-4JopS6ix10u8ic6SAa6WqFIwW8gXeEB0_O3-cjc?e=jflznC&download=1",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Combined CDS for UMaine and UMaine Machias (page: umaine.edu/oira/resource/umaine-and-umaine-machias-combined-cds-2025-2026/, a SharePoint Word document; the download=1 form returns the text). All figures therefore cover both campuses."
+  },
+  "c1": {
+   "total_applied": 13828,
+   "total_admitted": 13223,
+   "total_applied_parts": [
+    5819,
+    7921,
+    88
+   ],
+   "total_admitted_parts": [
+    5583,
+    7558,
+    82
+   ],
+   "intl_applied": 533,
+   "intl_admitted": 470,
+   "intl_enrolled": 27,
+   "intl_admit_rate": 0.8818,
+   "overall_admit_rate": 0.9562,
+   "note": "Combined UMaine + Machias."
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NOT REPORTED",
+   "ed_applicants": "N/A",
+   "ed_admits": "N/A",
+   "ed_admit_rate": null,
+   "note": "No early decision. EA closing 12/1; restrictive question left blank."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 136,
+   "avg_award": 25787,
+   "total_aid": 3506984,
+   "h7_forms": [],
+   "note": "H7 boxes all unchecked."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 38340,
+   "fees": 1070,
+   "room_board": 14666,
+   "coa": 54076,
+   "gap": 28289,
+   "note": "Public university; tuition is the international (nonresident) rate."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Students who apply and submit all required documents before this deadline will be considered for additional merit scholarships.",
+     "url": "https://umaine.edu/admissions/apply/international-undergraduate-admissions/"
+    }
+   ],
+   "note": "CDS H6 says need-based institutional aid is available to nonresidents, but the international admission page read describes merit scholarships only; no need-blind/aware or full-need statement found."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "EA"
+   ],
+   "ed2_specific": false,
+   "applies_to": "all applicants",
+   "quotes": [],
+   "summary": "No ED. Early Action (Dec 1) unlocks additional merit scholarships, but nothing about aided internationals specifically."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "December 1",
+   "rd": "March 1",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [],
+   "css_code": "N/A",
+   "quotes": [
+    {
+     "text": "December 1: First-Year Early Action application deadline.",
+     "url": "https://umaine.edu/admissions/apply/international-undergraduate-admissions/"
+    },
+    {
+     "text": "March 1: Regular application deadline for both First-Year and Transfer students.",
+     "url": "https://umaine.edu/admissions/apply/international-undergraduate-admissions/"
+    }
+   ],
+   "note": "Page does not state the year."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://umaine.edu/oira/common-data-set/",
+   "https://umaine.edu/oira/resource/umaine-and-umaine-machias-combined-cds-2025-2026/",
+   "https://umaine.edu/admissions/apply/international-undergraduate-admissions/"
+  ],
+  "flags": [
+   "No ED; not usable as an ED II choice."
+  ]
+ },
+ {
+  "name": "Coe College",
+  "unitid": 153144,
+  "state": "IA",
+  "cds": {
+   "year": "NOT FOUND",
+   "url": "",
+   "status": "NOT FOUND",
+   "section_urls": [],
+   "note": "No Coe College Common Data Set found: coe.edu institutional-research URLs tried returned 404, the Consumer Information page (https://www.coe.edu/why-coe/consumer-information) has no CDS link, and web searches returned no Coe CDS file. Not found rather than blocked."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": "No CDS found, so no figures recorded."
+  },
+  "c21_c22": {
+   "ed_offered": "NOT FOUND",
+   "ed2_offered": "NOT FOUND",
+   "ea_offered": "NOT FOUND",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": "No CDS found, so no figures recorded."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": "No CDS found, so no figures recorded."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "No CDS found; the international tuition page lists only fees/living-expense estimates, so no figures recorded."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Coe cannot guarantee to meet the need of any student.",
+     "url": "https://www.coe.edu/admission/international-students/tuition-fees-scholarships"
+    }
+   ],
+   "note": "Need-based grants exist for internationals but need is not fully met; no need-blind/aware wording found."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "all applicants",
+   "quotes": [
+    {
+     "text": "Early Decision Plan - November 15 Deadline: This is a binding admission commitment for students who know Coe is their first choice.",
+     "url": "https://www.coe.edu/admission/first-year-students/apply-enroll"
+    }
+   ],
+   "summary": "Pages read give no round advice for aided internationals; only one ED plan (Nov 15) is listed and need is not guaranteed to be met."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "November 15",
+   "ed2": "None listed",
+   "ea": "December 10",
+   "rd": "March 1",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [
+    "International Student Financial Statement"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision Plan - November 15 Deadline:",
+     "url": "https://www.coe.edu/admission/first-year-students/apply-enroll"
+    },
+    {
+     "text": "Early Action Plan - December 10 Deadline:",
+     "url": "https://www.coe.edu/admission/first-year-students/apply-enroll"
+    },
+    {
+     "text": "Regular Decision Plan - March 1 Deadline:",
+     "url": "https://www.coe.edu/admission/first-year-students/apply-enroll"
+    }
+   ],
+   "note": "Only one ED plan appears on the first-year page; year not printed. International page gives Fall Term Deadline: March 1."
+  },
+  "min_family_contribution": {
+   "amount": "at least one half or more of college expenses (general expectation)",
+   "quotes": [
+    {
+     "text": "generally students should expect to pay for a portion of their college expenses (at least one half or more)",
+     "url": "https://www.coe.edu/admission/international-students/tuition-fees-scholarships"
+    }
+   ]
+  },
+  "sources_checked": [
+   "https://www.coe.edu/about/institutional-research",
+   "https://www.coe.edu/why-coe/consumer-information",
+   "https://www.coe.edu/admission/international-students",
+   "https://www.coe.edu/admission/international-students/tuition-fees-scholarships",
+   "https://www.coe.edu/admission/international-students/international-student-application-process",
+   "https://www.coe.edu/admission/first-year-students/apply-enroll"
+  ],
+  "flags": [
+   "No CDS found; Coe does not guarantee to meet need for internationals (expects families to pay at least half)."
+  ]
  }
 ]

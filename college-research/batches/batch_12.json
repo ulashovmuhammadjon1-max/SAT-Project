@@ -362,5 +362,581 @@
   "flags": [
    "CDS G1 and checkbox fields unreadable in PDF text; costs NOT FOUND"
   ]
+ },
+ {
+  "name": "University of North Carolina Asheville",
+  "unitid": 199111,
+  "state": "NC",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://drive.google.com/uc?export=download&id=1xcDyzTNNBYrHtrQIYrMPAx-JTJH0cddL",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Linked from https://www.unca.edu/irep/publications/common-data-set/ as a Google Drive file; PDF text has garbled headings (font encoding) but numbers are readable. Year inferred from 2026-27 costs and 'Students Applying for Fall 2026' in the file. Costs are 2026-27."
+  },
+  "c1": {
+   "total_applied": 14499,
+   "total_admitted": 12473,
+   "total_applied_parts": [
+    5200,
+    9299
+   ],
+   "total_admitted_parts": [
+    4379,
+    8094
+   ],
+   "intl_applied": "NOT REPORTED",
+   "intl_admitted": "NOT REPORTED",
+   "intl_enrolled": "NOT REPORTED",
+   "note": "Residency table prints only three numbers (6700 in-state, 7789 out-of-state, 10) before the total 14499, with the garbled header listing in-state, out-of-state, international, unknown, total; the '10' (applied 10, admitted 10, enrolled 10) cannot be assigned to international vs unknown, so international is not recorded.",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.8603
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "N/A",
+   "ed_admits": "N/A",
+   "note": "CDS: no early decision plan (box checked No); nonbinding early action offered, non-restrictive.",
+   "ed_admit_rate": null
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 0,
+   "avg_award": 0,
+   "total_aid": 0,
+   "h7_forms": [],
+   "note": "Box says institutional aid is available, but the CDS reports 0 nonresident undergraduates awarded, $0 average and $0 total. H7 boxes unchecked."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 21470,
+   "fees": 3529,
+   "room_board": 14246,
+   "note": "Public university: non-resident tuition ($21,470) used; in-state is $4,122. First-year required fees $3,529.",
+   "coa": 39245,
+   "gap": 39245
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [],
+   "note": "No UNCA page states a need-based aid policy for internationals. CDS H6 shows 0 nonresident students aided. The international page only requires proof of funds. Financial aid pages are FAFSA-based."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "aided internationals",
+   "quotes": [],
+   "summary": "UNCA has no Early Decision plan at all, so ED II is not an option. No statement about rounds for aided internationals."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "NOT FOUND",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [],
+   "css_code": "NOT FOUND",
+   "quotes": [],
+   "note": "No ED. Deadlines page for first-year applicants was not located; CDS C22 shows an early action closing date in November (garbled)."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://drive.google.com/uc?export=download&id=1xcDyzTNNBYrHtrQIYrMPAx-JTJH0cddL",
+   "https://www.unca.edu/irep/publications/common-data-set/",
+   "https://www.unca.edu/admission/international-students/",
+   "https://www.unca.edu/admission/financial-aid/paying-for-college/",
+   "https://www.unca.edu/admission/apply/"
+  ],
+  "flags": [
+   "No ED plan; effectively no institutional aid to internationals (0 aided in CDS H6); proof of $47,155 funds required"
+  ]
+ },
+ {
+  "name": "James Madison University",
+  "unitid": 232423,
+  "state": "VA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.jmu.edu/pair/ir/common-data-set/cds-2025.docx",
+   "status": "PARTIAL",
+   "section_urls": [],
+   "note": "2025-26 CDS (Word file). G1 values are blank in the extracted text, so costs are NOT FOUND."
+  },
+  "c1": {
+   "total_applied": 42595,
+   "total_admitted": 29300,
+   "total_applied_parts": [
+    17735,
+    24860
+   ],
+   "total_admitted_parts": [
+    11568,
+    17732
+   ],
+   "intl_applied": 149,
+   "intl_admitted": 131,
+   "intl_enrolled": 11,
+   "note": "Fall 2025; residency table International column.",
+   "intl_admit_rate": 0.8792,
+   "overall_admit_rate": 0.6879
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "N/A",
+   "ed_admits": "N/A",
+   "note": "CDS marks X on No for early decision; X on Yes for nonbinding early action, X on No for restrictive.",
+   "ed_admit_rate": null
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 36,
+   "avg_award": 5523,
+   "total_aid": 198825,
+   "h7_forms": [],
+   "note": "H7 boxes for nonresident forms are all unchecked."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "note": "G1 table cells are empty in the extracted text of the CDS Word file. School's I-20 financial certification amount for 2026-27 is $53,250 (international page).",
+   "coa": "NOT FOUNDNOT FOUNDNOT FOUND",
+   "gap": "NOT FOUND"
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Financial certification amount required for I-20 for the 2026-27 academic year: $53,250",
+     "url": "https://www.jmu.edu/admissions/apply/international/index.shtml"
+    }
+   ],
+   "note": "JMU international pages publish no need-based aid policy; CDS H6 shows 36 nonresident students receiving an average of $5,523, so aid is small."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "aided internationals",
+   "quotes": [],
+   "summary": "JMU has no Early Decision plan (only non-binding Early Action), so ED II is not an option. No statement about rounds for aided internationals."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "NOT FOUND",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [],
+   "css_code": "NOT FOUND",
+   "quotes": [],
+   "note": "International application deadlines on the international pages: June 1, October 1, February 15 (all pieces); the page does not label which term each is for."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.jmu.edu/pair/ir/common-data-set/cds-2025.docx",
+   "https://www.jmu.edu/admissions/apply/international/index.shtml",
+   "https://www.jmu.edu/admissions/apply/international/admissions-process.shtml",
+   "https://www.jmu.edu/pair/ir/common-data-set/index.shtml"
+  ],
+  "flags": [
+   "No ED plan; negligible institutional aid for internationals; I-20 funds required $53,250"
+  ]
+ },
+ {
+  "name": "Trinity University",
+  "unitid": 229267,
+  "state": "TX",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://drive.google.com/uc?export=download&id=1fr0Dv4n7kHxTzafo9dkIkRtnUv2lvciP",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Trinity's own Common Data Sets are a public Google Drive folder linked from trinity.edu/institutional-research ('CDS 2025.pdf'); file read via drive download link. PDF headings are garbled by font encoding but numbers read cleanly. Year inferred from 2026-27 costs and Fall 2025 enrollment; costs are 2026-27."
+  },
+  "c1": {
+   "total_applied": 11927,
+   "total_admitted": 2968,
+   "total_applied_parts": [
+    5354,
+    6571,
+    2
+   ],
+   "total_admitted_parts": [
+    1272,
+    1696
+   ],
+   "intl_applied": 3273,
+   "intl_admitted": 253,
+   "intl_enrolled": 26,
+   "note": "Residency table International column.",
+   "intl_admit_rate": 0.0773,
+   "overall_admit_rate": 0.2488
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 399,
+   "ed_admits": 210,
+   "note": "ED counts combine ED I (11/1) and ED II (2/1). The CDS labels the entering class with a garbled year.",
+   "ed_admit_rate": 0.5263
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 109,
+   "avg_award": 33971,
+   "total_aid": 3702828,
+   "h7_forms": [
+    "Other: International Student's Financial Aid Application"
+   ],
+   "note": "H6 covers all degree-seeking nonresident undergraduates; CSS Profile box not checked in CDS though the school site accepts it."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 59280,
+   "fees": "BLANK IN CDS",
+   "room_board": 16166,
+   "note": "Required fees row is blank in the CDS, so COA is not computed. Tuition plus food and housing alone is $75,446.",
+   "coa": "NOT FOUND",
+   "gap": "NOT FOUND"
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Trinity is need-aware in its review of international applications, meaning we consider a student’s financial circumstances when making admissions decisions.",
+     "url": "https://www.trinity.edu/directory/departments-offices/student-financial-services/financial-aid/international-financial-aid"
+    },
+    {
+     "text": "While need-based funding is limited and competitive",
+     "url": "https://www.trinity.edu/directory/departments-offices/student-financial-services/financial-aid/international-financial-aid"
+    }
+   ],
+   "note": "Need-based aid for internationals is described as limited and competitive; no promise of full need. Applicants who request aid get no decision until their aid application arrives."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "aided internationals",
+   "quotes": [
+    {
+     "text": "International first-year applicants follow the same decision plans and deadlines as other first-year applicants.",
+     "url": "https://trinity.edu/admissions-and-aid/guides-and-resources/guide-international-applicants"
+    }
+   ],
+   "summary": "No round-specific advice for aided internationals; they use the same plans and deadlines. The ED early-estimate form tells non-citizens to read the international aid policies first. The need-aware page says aid applicants fall in the most competitive pool."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1",
+   "ed2": "February 1",
+   "ea": "November 1",
+   "rd": "February 1",
+   "aid_deadline_ed2": "February 1 (aid materials due by the corresponding admissions deadline)",
+   "aid_forms": [
+    "CSS Profile for International Students",
+    "Trinity International Student Financial Aid Application",
+    "International Student Financial Aid Agreement"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Early Decision II\n\nFebruary 1",
+     "url": "https://trinity.edu/admissions-and-aid/guides-and-resources/guide-international-applicants"
+    },
+    {
+     "text": "Students should submit financial aid materials by their corresponding admissions application deadline.",
+     "url": "https://trinity.edu/directory/departments-offices/student-financial-services/financial-aid/applying-aid"
+    }
+   ],
+   "note": "Page gives month and day only. Regular Decision February 1 per same page."
+  },
+  "min_family_contribution": {
+   "amount": "At least $45,000 per year to be most competitive (not a hard minimum)",
+   "quotes": [
+    {
+     "text": "Applicants who can contribute at least $45,000 USD per year toward their educational expenses are the most competitive for admission.",
+     "url": "https://www.trinity.edu/directory/departments-offices/student-financial-services/financial-aid/international-financial-aid"
+    }
+   ]
+  },
+  "sources_checked": [
+   "https://drive.google.com/uc?export=download&id=1fr0Dv4n7kHxTzafo9dkIkRtnUv2lvciP",
+   "https://trinity.edu/institutional-research",
+   "https://trinity.edu/admissions-and-aid/guides-and-resources/guide-international-applicants",
+   "https://www.trinity.edu/directory/departments-offices/student-financial-services/financial-aid/international-financial-aid",
+   "https://trinity.edu/directory/departments-offices/student-financial-services/financial-aid/applying-aid",
+   "https://trinity.edu/admissions/aid/types/scholarships/international-scholarship",
+   "https://admissions.trinity.edu/register/edearlyestimate"
+  ],
+  "flags": [
+   "Aid-seeking internationals who can pay under about $45,000 are outside the most competitive pool",
+   "CDS needed font-garbled PDF; numbers verified in text"
+  ]
+ },
+ {
+  "name": "Johns Hopkins University",
+  "unitid": 162928,
+  "state": "MD",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://oira.jhu.edu/wp-content/uploads/2025-2026-CDS-Johns-Hopkins-University-v2.pdf",
+   "status": "UNREADABLE",
+   "section_urls": [],
+   "note": "oira.jhu.edu returned a bot-verification page (403) to tools/fetch.py, including in browser mode; the Wayback Machine attempt returned 502. No workaround attempted, per brief rule 7. The CDS was not read, so all CDS numbers are NOT FOUND."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "note": "CDS blocked.",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "note": "CDS unreadable; ED I, ED II and no EA taken from the school's Early Decision page ('Admission is only offered through the Early Decision and Regular Decision plans.').",
+   "ed_admit_rate": null
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": "CDS blocked. School site says need-based and merit scholarships are available to internationals."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "note": "CDS blocked.",
+   "coa": "NOT FOUNDNOT FOUNDNOT FOUND",
+   "gap": "NOT FOUND"
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "YES",
+   "quotes": [
+    {
+     "text": "Hopkins is need-aware for international students, meaning that financial circumstances are considered in the admissions process.",
+     "url": "https://apply.jhu.edu/international-applicants/"
+    },
+    {
+     "text": "Hopkins meets 100% of demonstrated need for all admitted students, including international students.",
+     "url": "https://apply.jhu.edu/international-applicants/"
+    },
+    {
+     "text": "About 10% of international students receive financial aid.",
+     "url": "https://apply.jhu.edu/international-applicants/"
+    }
+   ],
+   "note": "Promises to meet 100% of demonstrated need without loans; aid is limited in number and must be requested as a first-year applicant."
+  },
+  "round_guidance": {
+   "category": "AID_SAME_ALL_ROUNDS",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II",
+    "RD"
+   ],
+   "ed2_specific": true,
+   "applies_to": "all applicants",
+   "quotes": [
+    {
+     "text": "No matter which plan you choose, you’ll receive the same financial aid offer and consideration for merit scholarships.",
+     "url": "https://apply.jhu.edu/how-to-apply/application-deadlines-requirements/early-decision/"
+    },
+    {
+     "text": "Whether you apply Early Decision or Regular Decision, you’re eligible for the same types of need-based aid and merit scholarships.",
+     "url": "https://apply.jhu.edu/how-to-apply/application-deadlines-requirements/early-decision/"
+    }
+   ],
+   "summary": "Hopkins says the aid offer and merit consideration are the same in ED I, ED II and RD. Need-aware for internationals, so admission itself still weighs finances; no round-specific statement for aided internationals. ED I applicants can be deferred; ED II applicants admitted, waitlisted or denied."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1, 2026",
+   "ed2": "January 2, 2027",
+   "ea": "None",
+   "rd": "January 2, 2027",
+   "aid_deadline_ed2": "January 15, 2027",
+   "aid_forms": [
+    "CSS Profile",
+    "Certification of Finances (COF)",
+    "JHU International Student Financial Aid Application (alternative to CSS Profile)"
+   ],
+   "css_code": "5332",
+   "quotes": [
+    {
+     "text": "November 1, 2026\n\nJanuary 2, 2027\n\nJanuary 2, 2027",
+     "url": "https://apply.jhu.edu/how-to-apply/application-deadlines-requirements/"
+    },
+    {
+     "text": "Financial Aid Deadline\n\nNovember 15, 2026\n\nJanuary 15, 2027\n\nJanuary 15, 2027",
+     "url": "https://apply.jhu.edu/how-to-apply/application-deadlines-requirements/"
+    }
+   ],
+   "note": "Columns: Early Decision I, Early Decision II, Regular Decision, Transfer."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://oira.jhu.edu/wp-content/uploads/2025-2026-CDS-Johns-Hopkins-University-v2.pdf",
+   "https://web.archive.org/web/2026/https://oira.jhu.edu/wp-content/uploads/2025-2026-CDS-Johns-Hopkins-University-v2.pdf",
+   "https://apply.jhu.edu/international-applicants/",
+   "https://apply.jhu.edu/tuition-aid/common-financial-aid-questions/",
+   "https://apply.jhu.edu/how-to-apply/application-deadlines-requirements/early-decision/",
+   "https://apply.jhu.edu/how-to-apply/application-deadlines-requirements/",
+   "https://apply.jhu.edu/tuition-aid/how-to-apply-for-financial-aid/"
+  ],
+  "flags": [
+   "CDS blocked by bot verification; numbers NOT FOUND"
+  ]
+ },
+ {
+  "name": "Michigan Technological University",
+  "unitid": 171128,
+  "state": "MI",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.mtu.edu/institutional-research/cds/files/cds-2025-2026.xlsx",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Excel CDS. Costs are 2026-27."
+  },
+  "c1": {
+   "total_applied": 10359,
+   "total_admitted": 8853,
+   "total_applied_parts": [
+    6696,
+    3663
+   ],
+   "total_admitted_parts": [
+    5754,
+    3099
+   ],
+   "intl_applied": 884,
+   "intl_admitted": 845,
+   "intl_enrolled": 9,
+   "note": "Fall 2025; residency table: in-state 6047/5210/1095, out-of-state 3428/2798/344, international 884/845/9.",
+   "intl_admit_rate": 0.9559,
+   "overall_admit_rate": 0.8546
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": "N/A",
+   "ed_admits": "N/A",
+   "note": "The Excel file answers No to both early decision and early action (rolling admission).",
+   "ed_admit_rate": null
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 48,
+   "avg_award": 45456.47,
+   "total_aid": 2181910.87,
+   "h7_forms": [
+    "Other: Bank Statements"
+   ],
+   "note": "Average and total are printed with decimals in the Excel file. H6 covers all degree-seeking nonresident undergraduates."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 46294,
+   "fees": 382,
+   "room_board": 14321,
+   "note": "Public university: non-resident tuition used (in-state $20,396).",
+   "coa": 60997,
+   "gap": 15540.529999999999
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "Students are automatically considered for these awards after they are accepted for admission to Michigan Tech.",
+     "url": "https://www.mtu.edu/finaid/students/international/"
+    }
+   ],
+   "note": "The international aid page lists only merit awards (International Ambassador Scholarship $11,000-$14,300 per year; Business Dean's Award $2,000-$20,000). No need-based aid policy for internationals is stated. CDS H6 does show 48 aided nonresidents averaging $45,456, and H7 lists bank statements."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "aided internationals",
+   "quotes": [],
+   "summary": "Michigan Tech has no ED or EA plan (rolling admission), so there is no ED II option. No statement on rounds."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "None",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [],
+   "css_code": "NOT FOUND",
+   "quotes": [],
+   "note": "No ED/EA per CDS. Application deadline for internationals not located."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.mtu.edu/institutional-research/cds/files/cds-2025-2026.xlsx",
+   "https://www.mtu.edu/institutional-research/cds/",
+   "https://www.mtu.edu/finaid/students/international/",
+   "https://www.mtu.edu/admissions/apply/international/"
+  ],
+  "flags": [
+   "No ED plan; international aid appears to be merit-only on school pages"
+  ]
  }
 ]
