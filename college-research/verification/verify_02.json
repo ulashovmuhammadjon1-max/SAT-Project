@@ -133,94 +133,6 @@
   "notes": "CDS 2025-26 re-fetched: C1 males 24000 + females 23872 + unknown 21 = 47893 and 968 + 1035 + 0 = 2003, residency table has only the Total column; C21 ED No; C22 EA Yes, 11/1, restrictive Yes; H6 805 / $83,013 / $66,826,244; H7 CSS Profile + tax documents; G1 genuinely blank. All three policy quotes and both round quotes are live and verbatim. Category AID_SAME_ALL_ROUNDS is acceptable but rests on inference: neither round quote literally says the award is the same in every round (one is about nationality, the other says the same CSS Profile + IDOC are required 'regardless of ... when you are applying'); combined with need-blind admission for all applicants it is the best fit, and no contradicting statement was found. Irrelevant to the ED II choice anyway: Harvard has no ED or ED II."
  },
  {
-  "unitid": 190099,
-  "name": "Colgate University",
-  "picked_because": "random 20% sample",
-  "verdict": "CORRECTED",
-  "checked": [
-   "c1 numbers (parts)",
-   "c21-c22",
-   "h6",
-   "h7",
-   "g1",
-   "policy quotes",
-   "round statement search (was NEUTRAL_NO_STATEMENT)",
-   "deadlines",
-   "2024-25 CDS for the ED-count label"
-  ],
-  "corrections": [
-   {
-    "path": "h6.need_based_available",
-    "old": null,
-    "new": true,
-    "evidence": "H6 in the 2025-26 CDS prints a check mark on 'Institutional need-based scholarship or grant aid is available' (the unchecked 'not available' line has no mark); the same glyph marks 'Yes' in C21 and 'No' in C22."
-   },
-   {
-    "path": "h6.non_need_available",
-    "old": null,
-    "new": true,
-    "evidence": "H6 also prints the check mark on 'Institutional non-need-based scholarship or grant aid is available'."
-   },
-   {
-    "path": "h6.h7_forms",
-    "old": [],
-    "new": [
-     "CSS Profile"
-    ],
-    "evidence": "H7 shows the check mark only on 'CSS Profile' (institution's own form and Other unchecked)."
-   },
-   {
-    "path": "round_guidance.applies_to",
-    "old": "aided internationals",
-    "new": "all aid applicants",
-    "evidence": "The statement found (apply-aid page, 'Early decision applicants' section) is addressed to all early and regular decision aid applicants, not to internationals."
-   },
-   {
-    "path": "round_guidance.rounds_covered",
-    "old": [],
-    "new": [
-     "ED (unspecified)",
-     "RD"
-    ],
-    "evidence": "The quote says 'early decision' and 'regular decision' without naming ED I or ED II; Colgate's ED plan has both an ED I (Nov 1) and ED II (Jan 15) round."
-   },
-   {
-    "path": "round_guidance.quotes",
-    "old": [
-     {
-      "text": "However, our most competitive applicants are admitted regardless of whether they have applied for financial aid.",
-      "url": "https://www.colgate.edu/admission-aid/apply/international-applicants"
-     }
-    ],
-    "new": [
-     {
-      "text": "Applying for early decision does not impact eligibility to receive financial aid. Any regular decision or early decision candidate who applies for financial aid on time and demonstrates financial need will have their need met in full.",
-      "url": "https://www.colgate.edu/admission-aid/financial-aid/apply-aid"
-     },
-     {
-      "text": "Financial aid application requirements are the same for both early decision and regular decision candidates, only the deadlines are different.",
-      "url": "https://www.colgate.edu/admission-aid/financial-aid/apply-aid"
-     }
-    ],
-    "evidence": "The old quote is a need-aware sentence (already covered under policy) and says nothing about rounds; both new sentences are verbatim on the live apply-aid page."
-   }
-  ],
-  "new_quotes": [
-   {
-    "path": "round_guidance.quotes",
-    "text": "Applying for early decision does not impact eligibility to receive financial aid. Any regular decision or early decision candidate who applies for financial aid on time and demonstrates financial need will have their need met in full.",
-    "url": "https://www.colgate.edu/admission-aid/financial-aid/apply-aid"
-   }
-  ],
-  "category_change": {
-   "from": "NEUTRAL_NO_STATEMENT",
-   "to": "AID_SAME_ALL_ROUNDS",
-   "recommends_rd_over_ed2": false,
-   "why": "Colgate's apply-aid page says applying ED does not affect aid eligibility and that any ED or RD candidate who applies on time has need met in full. It is a general statement (all aid applicants), not international-specific; the international page adds nothing on rounds."
-  },
-  "notes": "CDS 2025-26 re-fetched: C1 men 8191 + women 9119 / 1253 + 1777, International column 6955/303/51; ED Yes, closing 11/1 and other 1/15 (ED II); G1 first-year 73,206 / 440 / 18,446; H6 119 / $86,649 / $10,311,209. DOUBT, not settled: the 2025-26 C21 ED counts sit under a 'For the Fall 2024 entering class' label and ED admits (477) are identical to the 2024-25 CDS (2,447 applications / 477 admits for Fall 2024) while applications fell to 1,342, so 1342/477 and the 0.3554 ED rate may mix years; treat the ED rate as unreliable. Deadlines confirmed (ED I Nov 1, ED II Jan 15, RD Jan 15, aid same day, CSS 2086; apply-aid page refers to 2027-28 so it is the current cycle). Minor inconsistency: the international page says the CSS fee-waiver request deadline is Jan. 22 for ED II/RD, the apply-aid page says Jan 15."
- },
- {
   "unitid": 174844,
   "name": "St Olaf College",
   "picked_because": "round statement: AID_SAME_ALL_ROUNDS",
@@ -483,5 +395,132 @@
    "search for need-aware / full-need wording"
   ],
   "notes": "CDS 2025-26 re-fetched: C1 INTERNATIONAL column 1581/130/20 (In-State 687/566/100, Out-of-State 2287/1874/334, totals 4555/2570/454); ED Yes 11/15 and other 1/15, 248/176 (template 'Fall 2024' label); EA Yes 12/1, not restrictive; H6 need + non-need ticked, 57 / $63,559 / $3,622,890; H7 CSS Profile; G1 60,088 / 320 / 17,272. Both round quotes are live and verbatim ('All applicants, no matter their admission round, are fully eligible for need-based aid...' on the timeline page; 'Applying Early Decision does not affect your eligibility for financial aid.' on the ED page), and the international aid page agrees (priority goes to 'a complete file by the deadline corresponding to their admission round', no round preference), so AID_SAME_ALL_ROUNDS / recommends_rd_over_ed2=false stand. Deadline note: the general timeline gives ED II supporting materials Jan. 22, but the international-applicant page has its own table with ED II Common App Jan. 15 and supporting documents (including financial documents) Jan. 21, so the record's Jan. 21 is the right figure for internationals. Need status stays NOT FOUND: no current page says need-aware or full need for internationals (the 'meeting-full-need' page now 404s; e-catalog 502)."
+ },
+ {
+  "unitid": 215062,
+  "name": "University of Pennsylvania",
+  "picked_because": "random 20% sample",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "h7",
+   "g1",
+   "policy quotes",
+   "round statement search (NEUTRAL_NO_STATEMENT)",
+   "deadlines"
+  ],
+  "corrections": [
+   {
+    "path": "g1.room_board",
+    "old": "BLANK IN CDS",
+    "new": 20604,
+    "evidence": "Penn's 2025-26 CDS uses the older 'room and board' G1 template: the combined row is empty, but 'ROOM ONLY: (on-campus) $ 13,644' and 'BOARD ONLY: (on-campus meal plan) $ 6,960' are filled in the first-year column. G1 defines room and board as double occupancy plus the maximum meal plan, so the two lines are its parts; record them with the checker's parts mechanism."
+   },
+   {
+    "path": "g1.room_board_parts",
+    "old": null,
+    "new": [
+     13644,
+     6960
+    ],
+    "evidence": "Both numbers appear in the G1 section; 13,644 + 6,960 = 20,604."
+   },
+   {
+    "path": "g1.coa",
+    "old": null,
+    "new": 94582,
+    "evidence": "65,670 + 8,308 + 20,604."
+   },
+   {
+    "path": "g1.gap",
+    "old": null,
+    "new": 13975,
+    "evidence": "94,582 - 80,607 (H6 average)."
+   }
+  ],
+  "notes": "CDS 2025-26 (23 June 2026, Box static link) re-fetched: C1 residency International column 17,882 / 441 / 318 (In-State 5,411/451/363, Out-of-State 49,251/2,678/1,739; totals 72,544/3,570/2,420); one ED date 11/1, no other ED plan, 9,503/1,266; H6 need-based only (x), 448 / $80,607 / $36,111,968; H7 CSS Profile; G1 first-year tuition 65,670, fees 8,308. Policy quotes live and verbatim; no current admissions page says which round aided internationals should use, so NEUTRAL_NO_STATEMENT stands. A search snippet attributes to srfs.upenn.edu/financial-aid/international-faq the line that international applicants 'are considered for financial aid under both our Early and Regular Decision programs', but that site still returns 403 to tools/fetch.py, so it is not quotable and I did not try to get around it; if someone can open it manually it would move Penn to AID_SAME_ALL_ROUNDS. Deadlines ED Nov 1, 2026 / RD Jan 5, 2027 / aid Nov 6 and Feb 1 confirmed. Penn has no ED II."
+ },
+ {
+  "unitid": 190099,
+  "name": "Colgate University",
+  "picked_because": "random 20% sample",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers (parts)",
+   "c21-c22",
+   "h6",
+   "h7",
+   "g1",
+   "policy quotes",
+   "round statement search (was NEUTRAL_NO_STATEMENT)",
+   "deadlines",
+   "2024-25 CDS for the ED-count label"
+  ],
+  "corrections": [
+   {
+    "path": "h6.need_based_available",
+    "old": null,
+    "new": true,
+    "evidence": "H6 in the 2025-26 CDS prints a check mark on 'Institutional need-based scholarship or grant aid is available' (the unchecked 'not available' line has no mark); the same glyph marks 'Yes' in C21 and 'No' in C22."
+   },
+   {
+    "path": "h6.non_need_available",
+    "old": null,
+    "new": true,
+    "evidence": "H6 also prints the check mark on 'Institutional non-need-based scholarship or grant aid is available'."
+   },
+   {
+    "path": "h6.h7_forms",
+    "old": [],
+    "new": [
+     "CSS Profile"
+    ],
+    "evidence": "H7 shows the check mark only on 'CSS Profile' (institution's own form and Other unchecked)."
+   },
+   {
+    "path": "round_guidance.applies_to",
+    "old": "aided internationals",
+    "new": "all aid applicants",
+    "evidence": "The statement found (apply-aid page, 'Early decision applicants' section) is addressed to all early and regular decision aid applicants, not to internationals."
+   },
+   {
+    "path": "round_guidance.rounds_covered",
+    "old": [],
+    "new": [
+     "ED (unspecified)",
+     "RD"
+    ],
+    "evidence": "The quote says 'early decision' and 'regular decision' without naming ED I or ED II; Colgate's ED plan has both an ED I (Nov 1) and ED II (Jan 15) round."
+   },
+   {
+    "path": "round_guidance.quotes",
+    "old": [
+     {
+      "text": "However, our most competitive applicants are admitted regardless of whether they have applied for financial aid.",
+      "url": "https://www.colgate.edu/admission-aid/apply/international-applicants"
+     }
+    ],
+    "new": [
+     {
+      "text": "Applying for early decision does not impact eligibility to receive financial aid. Any regular decision or early decision candidate who applies for financial aid on time and demonstrates financial need will have their need met in full.",
+      "url": "https://www.colgate.edu/admission-aid/financial-aid/apply-aid"
+     },
+     {
+      "text": "Financial aid application requirements are the same for both early decision and regular decision candidates, only the deadlines are different.",
+      "url": "https://www.colgate.edu/admission-aid/financial-aid/apply-aid"
+     }
+    ],
+    "evidence": "The old quote is a need-aware sentence (already covered under policy) and says nothing about rounds; both new sentences are verbatim on the live apply-aid page."
+   }
+  ],
+  "category_change": {
+   "from": "NEUTRAL_NO_STATEMENT",
+   "to": "AID_SAME_ALL_ROUNDS",
+   "recommends_rd_over_ed2": false,
+   "why": "Colgate's apply-aid page says applying ED does not affect aid eligibility and that any ED or RD candidate who applies on time has need met in full. It is a general statement (all aid applicants), not international-specific; the international page adds nothing on rounds."
+  },
+  "notes": "CDS 2025-26 re-fetched: C1 men 8191 + women 9119 / 1253 + 1777, International column 6955/303/51; ED Yes, closing 11/1 and other 1/15 (ED II); G1 first-year 73,206 / 440 / 18,446; H6 119 / $86,649 / $10,311,209. DOUBT, not settled: the 'For the Fall 2024 entering class' label above the ED counts is printed by this fillable CDS template (Vassar, Furman and Sewanee carry it too), but ED admits (477) are identical to the 2024-25 CDS (2,447 applications / 477 admits for Fall 2024) while applications fell to 1,342, so 1342/477 and the 0.3554 ED rate may mix years; treat the ED rate as unreliable. Deadlines confirmed (ED I Nov 1, ED II Jan 15, RD Jan 15, aid same day, CSS 2086; apply-aid page refers to 2027-28 so it is the current cycle). Minor inconsistency: the international page says the CSS fee-waiver request deadline is Jan. 22 for ED II/RD, the apply-aid page says Jan 15."
  }
 ]

@@ -238,5 +238,81 @@
    }
   ],
   "notes": "CDS 2024-25 is still the newest (no 2025-26 found). Rows check out: C1 residency International column 422/68/6 (In-State 1752, Out-of-State 1766, Unknown 7 sum to 3947); ED 55/30, one ED date; H6 only non-need box, 19 / $17,166 / $309,000; G1 first-year 29,430 / 850 / 15,151 for 2025-26 (W&J's reset tuition; fees differ for undergraduates, $750). The $17,000 grant and no-need-aid quotes are live, and also appear on the undated current International Student FAQ, so they are not just a 2021 artifact. NEUTRAL_NO_STATEMENT is right: the ED line is generic and every admitted international gets the same flat grant."
+ },
+ {
+  "unitid": 195216,
+  "name": "St Lawrence University",
+  "picked_because": "random 20% sample",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6 (swapped labels)",
+   "g1",
+   "international aid page",
+   "international applicants page",
+   "ED page in full",
+   "deadlines"
+  ],
+  "corrections": [
+   {
+    "path": "g1.room_board",
+    "old": "BLANK IN CDS",
+    "new": 18030,
+    "evidence": "G1 'Food and housing (on-campus)' is blank, but 'Housing Only (on-campus): $9,710' and 'Food Only (on-campus meal plan): $8,320' are given (first-year, 2026-27); add room_board_parts [9710, 8320], as done for Hampshire."
+   },
+   {
+    "path": "g1.room_board_parts",
+    "old": null,
+    "new": [
+     9710,
+     8320
+    ],
+    "evidence": "Same G1 rows."
+   },
+   {
+    "path": "g1.coa",
+    "old": null,
+    "new": 87965,
+    "evidence": "69,460 + 475 + 18,030 = 87,965."
+   },
+   {
+    "path": "g1.gap",
+    "old": null,
+    "new": 36767,
+    "evidence": "87,965 - 51,198 (H6 average) = 36,767."
+   },
+   {
+    "path": "g1.note",
+    "old": "Food and housing line is blank; housing only is $9,710 and food only is $8,320 (sum $18,030, so estimated COA $97,665 and gap about $46,467 vs avg award).",
+    "new": "Food and housing line is blank; room_board is housing only $9,710 + food only $8,320 = $18,030. COA 87,965; gap 36,767 vs avg award.",
+    "evidence": "The old note's arithmetic was off by $9,700: 69,460 + 475 + 18,030 is 87,965, not 97,665."
+   },
+   {
+    "path": "round_guidance.applies_to",
+    "old": "all internationals",
+    "new": "all aid applicants",
+    "evidence": "The new round quote is from the general Early Decision page (it goes on to recommend the FAFSA), not an international page."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "round_guidance.quotes",
+    "text": "Consideration of your financial need and eligibility for merit scholarships is the same whether you apply Early Decision, Early Action, or Regular Decision.",
+    "url": "https://www.stlawu.edu/applying-st-lawrence/early-decision"
+   },
+   {
+    "path": "round_guidance.quotes",
+    "text": "We also approach need-based aid the same way for every student.",
+    "url": "https://www.stlawu.edu/applying-st-lawrence/early-decision"
+   }
+  ],
+  "category_change": {
+   "from": "NEUTRAL_NO_STATEMENT",
+   "to": "AID_SAME_ALL_ROUNDS",
+   "recommends_rd_over_ed2": false,
+   "why": "The researcher missed the 'Four Myths Busted About Early Decision' section of the ED page: under 'Myth: My financial aid package won't be as competitive' it says need and merit consideration are the same in ED, EA and RD. The same page introduces 'two rounds of Early Decision' and the next myth is about ED 2, so it covers ED I and ED II: rounds_covered ['ED I','ED II','EA','RD'], ed2_specific false (it says 'Early Decision', not ED 2). It is a general statement (applies_to 'all aid applicants'); the international aid page adds only that the Certificate of Finance is due Feb 1 and later files are 'considered as funding allows'."
+  },
+  "notes": "CDS 2025-26 (SharePoint PDF re-fetched): C1 residency table blank; men+women 2546+2683=5229 and 1368+1551=2919 right; ED 11/2 and other ED 2/1, 276/139; EA 12/1 non-restrictive; H6 191 aided, and the school's own PDF prints $9,778,821 on the Average line and $51,198 on the Total line, so the researcher's swap (avg 51,198, total 9,778,821) is the right reading; G1 tuition 69,460 / fees 475 for 2026-27. Deadlines confirmed on the international page and the ED page: ED1 Nov 2, EA Dec 1, ED2 Feb 1, RD Mar 1 (no year printed; the ED page says ED II starts 'with the 2026-2027 application cycle'). The ED page tells ED aid applicants to file the FAFSA; internationals file only the Certificate of Finance (international aid page: 'we do not require the CSS profile or the ISFAA form')."
  }
 ]
