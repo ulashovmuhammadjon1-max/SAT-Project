@@ -426,5 +426,36 @@
    "ED II deadlines"
   ],
   "notes": "Both quotes are live on the international applicant page, in the 'Scholarships and Financial Aid for International Students' section: aid 'is available to applicants in all decision rounds: Early Decision I, Early Decision II, Early Action, and Regular Decision' and aid deadlines equal admission deadlines. Strictly this says aid is AVAILABLE in every round (including ED II, named), not that the odds are identical, but no page favours any round, so AID_SAME_ALL_ROUNDS, ed2_specific=true and recommends_rd_over_ed2=false stand. The need-aware statement, the 'at least $30,000 per year' expectation and automatic Global Scholars consideration (no round restriction stated) are live on the international aid page, whose URL now redirects to .../apply-financial-aid-0. CDS 2025-26 confirmed: International 1431/111/30, totals 2709/1008, ED 11/1 and 1/10, 272/47 (labelled Fall 2024 class), H6 87/$70,598/$6,141,999, G1 first-year 71,700/1,700/20,100. ED II admission Jan 10 and aid Jan 20 confirmed on understanding-finaid."
+ },
+ {
+  "unitid": 128902,
+  "name": "Connecticut College",
+  "picked_because": "round statement: AID_SAME_ALL_ROUNDS; random 20% sample",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6 (rendered page 22)",
+   "g1 (rendered page 18)",
+   "round quotes + category + context",
+   "international FAQ",
+   "international aid deadlines"
+  ],
+  "corrections": [
+   {
+    "path": "h6.non_need_available",
+    "old": false,
+    "new": "BLANK IN CDS",
+    "evidence": "Rendered page 22 of the 2025-26 CDS: all three H6 policy boxes (need-based / non-need-based / not available) are empty. need_based_available=true is still supported by the international FAQ ('meets demonstrated need for all admitted students regardless of citizenship') and the 111 aided nonresidents, but 'false' for non-need has no source."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "round_guidance.quotes",
+    "text": "We also offer an Early Decision II option, which gives you an additional two months to complete your application but offers the same benefits as Early Decision I: a competitive advantage over students applying Regular Decision due to your demonstrated commitment.",
+    "url": "https://www.conncoll.edu/admission/apply/"
+   }
+  ],
+  "notes": "Both round quotes are live. In context the apply page says ED lets the committee 'factor in your commitment', may give 'a competitive advantage', and 'you'll receive the same consideration for merit and financial aid as every other applicant'; ED II 'offers the same benefits as Early Decision I'. The international requirements page says internationals may use either ED option, and the international FAQ says Conn meets full need regardless of citizenship. So aid is the same in every round while ED/ED II carry an admission edge; AID_SAME_ALL_ROUNDS, recommends_rd_over_ed2=false, ed2_specific=true all stand (applies_to 'all applicants' is right). CDS confirmed: International 2,552/115/38, ED 11/15 and 1/15, 546/222, H6 111/$69,638/$7,729,861; G1 is genuinely blank (the CDS ticks 'costs not available ... May 2026'). Conn now offers Early Action for Fall 2027 (apply page and aid table, Nov 16, 2026); the CDS 'No' reflects the Fall 2025 cycle, so not a conflict. ED II and its aid deadline Jan 15, 2027 confirmed; CSS code 3284."
  }
 ]
