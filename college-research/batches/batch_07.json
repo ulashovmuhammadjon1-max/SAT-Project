@@ -1412,5 +1412,103 @@
   "flags": [
    "UNH offers no ED; international need-linked aid is partial-tuition only"
   ]
+ },
+ {
+  "name": "San Diego State University",
+  "unitid": 122409,
+  "state": "CA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://asir.sdsu.edu/Documents/CommonDataSets/CDS_2025-2026_updated%207-28.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Two SDSU files exist (CDS_2025-26.pdf and an 'updated 7-28' version); the updated one was read."
+  },
+  "c1": {
+   "total_applied": 95444,
+   "total_admitted": 35709,
+   "intl_applied": 1596,
+   "intl_admitted": 942,
+   "intl_enrolled": 143,
+   "intl_admit_rate": 0.5902,
+   "overall_admit_rate": 0.3741,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "NO",
+   "ed2_offered": "NO",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": "BLANK IN CDS",
+   "ed_admits": "BLANK IN CDS",
+   "ed_admit_rate": null,
+   "note": "Yes/No answers read from the X position in the extracted table (right-hand 'No' column) and consistent with the website, which lists only an Early Consideration deadline and a Regular deadline; verify by eye if it matters."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 73,
+   "avg_award": 29537,
+   "total_aid": 2156216,
+   "h7_forms": [
+    "Other (unspecified)"
+   ],
+   "note": "H7 'Other' is checked but the specify text is not in the file."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 20968,
+   "fees": 2824,
+   "room_board": 24749,
+   "coa": 48541,
+   "gap": 19004,
+   "note": "Nonresident tuition. CDS also lists a separate 'Out of State and International Student Fee' of $3,112 that is not in this sum, so true direct cost is about $51,653."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [],
+   "note": "No international financial-aid page found. International admissions pages say nothing about need-based aid; CDS H6 reports need-based and non-need institutional aid for 73 nonresidents (avg $29,537), but SDSU is a public university and its scholarship pages (Aztec Scholarships) are FAFSA/Dream Act-based for need awards, so near-full aid for an international is unlikely."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "applies_to": "all internationals",
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "quotes": [],
+   "summary": "No ED/EA; only an early consideration and a regular deadline, no statement about rounds for aided internationals. Not an ED II option."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "None",
+   "rd": "April 1 (Early consideration November 30)",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "NOT FOUND"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Regular Deadline: April 1.",
+     "url": "https://admissions.sdsu.edu/international/first-years"
+    }
+   ],
+   "note": "International first-year page: Early Consideration Deadline November 30."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://asir.sdsu.edu/Documents/CommonDataSets/CDS_2025-2026_updated%207-28.pdf",
+   "https://admissions.sdsu.edu/international",
+   "https://admissions.sdsu.edu/international/first-years"
+  ],
+  "flags": [
+   "SDSU has no ED; no international aid information found"
+  ]
  }
 ]

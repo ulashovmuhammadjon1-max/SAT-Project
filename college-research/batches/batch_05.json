@@ -1640,5 +1640,131 @@
   "flags": [
    "Need-aware; limited aid for internationals, no 100% need promise stated"
   ]
+ },
+ {
+  "name": "Fairfield University",
+  "unitid": 129242,
+  "state": "CT",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.fairfield.edu/_files/documents/pdfs/4447623414_about_offices-and-departments_institutional-research_common-data-sheet-2025-26_09212026.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": ""
+  },
+  "c1": {
+   "total_applied": 21299,
+   "total_admitted": 5336,
+   "intl_applied": 732,
+   "intl_admitted": 40,
+   "intl_enrolled": 20,
+   "intl_admit_rate": 0.0546,
+   "overall_admit_rate": 0.2505,
+   "note": ""
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 689,
+   "ed_admits": 566,
+   "ed_admit_rate": 0.8215,
+   "note": "ED counts combine ED I (11/15) and ED II (1/15). Note the very high ED admit rate."
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 97,
+   "avg_award": 56866,
+   "total_aid": 5516031,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": "Nonresident undergrads; includes merit."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 59460,
+   "fees": 1350,
+   "room_board": 20790,
+   "coa": 81600,
+   "gap": 24734,
+   "note": "First-year column; undergraduates column shows required fees $950. Direct costs only."
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "International and international transfer students are encouraged to apply for financial aid using the College Board's CSS Profile.",
+     "url": "https://www.fairfield.edu/admission-and-aid/apply/international-students/"
+    },
+    {
+     "text": "Need-based aid is awarded on a first-come, first-served basis, and funding is limited.",
+     "url": "https://www.fairfield.edu/admission-and-aid/financial-aid/policies/"
+    }
+   ],
+   "note": "No page I read states need-blind or need-aware for internationals, or a full-need promise. Fairfield does not negotiate or match aid offers."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "applies_to": "all aid applicants",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II",
+    "EA",
+    "RD"
+   ],
+   "ed2_specific": false,
+   "quotes": [
+    {
+     "text": "Need-based university aid is awarded until funding is exhausted.",
+     "url": "https://www.fairfield.edu/admission-and-aid/financial-aid/policies/"
+    }
+   ],
+   "summary": "No statement about which round aided internationals should use. Aid is first-come-first-served until funds run out, so earlier completed applications are favored implicitly; this is general, not international-specific."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 15, 2026",
+   "ed2": "January 15, 2027",
+   "ea": "November 1, 2026",
+   "rd": "January 15, 2027",
+   "aid_deadline_ed2": "January 15, 2027",
+   "aid_forms": [
+    "CSS Profile",
+    "FAFSA (US citizens/eligible non-citizens)"
+   ],
+   "css_code": "3390",
+   "quotes": [
+    {
+     "text": "The application deadline for Early Decision II admission is January 15, and candidates will be notified of their admission decision by February 15.",
+     "url": "https://catalog.fairfield.edu/undergraduate/admission/"
+    },
+    {
+     "text": "Regular Decision & Early Decision II: January 15",
+     "url": "https://www.fairfield.edu/admission-and-aid/financial-aid/"
+    }
+   ],
+   "note": "Month/day only; year assumed. Aid page deadline for EA & ED I is December 1. CDS C22 has EA close 11/1."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.fairfield.edu/about/offices-and-departments/institutional-research/common-data-sets/",
+   "https://www.fairfield.edu/_files/documents/pdfs/4447623414_about_offices-and-departments_institutional-research_common-data-sheet-2025-26_09212026.pdf",
+   "https://www.fairfield.edu/admission-and-aid/apply/international-students/",
+   "https://www.fairfield.edu/admission-and-aid/financial-aid/policies/",
+   "https://www.fairfield.edu/admission-and-aid/financial-aid/",
+   "https://catalog.fairfield.edu/undergraduate/admission/"
+  ],
+  "flags": [
+   "ED admit rate 82% (566 of 689): ED is heavily favored but no aid statement for internationals",
+   "Aid award dates conflict across pages (January vs February for ED)"
+  ]
  }
 ]

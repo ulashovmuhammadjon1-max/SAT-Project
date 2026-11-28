@@ -32,13 +32,20 @@ def find_sections(text):
     out = {}
     for name, start, soon, end in SECTIONS:
         best = None
+        toc = None
         for m in re.finditer(start, text):
             window = text[m.start(): m.start() + 900]
             if re.search(soon, window, re.I):
+                # a table-of-contents line has a dotted leader ("C1-C2: Applications ........ 15"); prefer a real heading
+                if re.search(r'\.{6,}|…{3,}', text[m.start(): m.start() + 200].split('\n')[0]):
+                    toc = toc if toc is not None else m.start()
+                    continue
                 # skip table-of-contents style hits: require some digits or Yes/No/X nearby
                 if not re.search(r'\d{2,}|\bX\b|Yes|No', text[m.start(): m.start() + 2500]):
                     continue
                 best = m.start(); break
+        if best is None:
+            best = toc
         if best is None:
             out[name] = None; continue
         em = None
