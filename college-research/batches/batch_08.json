@@ -1318,5 +1318,126 @@
   "flags": [
    "Need-aware/need-blind status not stated on pages read"
   ]
+ },
+ {
+  "name": "Soka University of America",
+  "unitid": 399911,
+  "state": "CA",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://soka.box.com/s/mftw5w4m97uccmsolzra4wd4frs8acpf",
+   "status": "UNREADABLE",
+   "section_urls": [],
+   "note": "CDS is only on a Box viewer (soka.box.com) that shows page 1 text; the Box direct-download link returned 403 and the Wayback copy returned 502, so I did not go further. Page 1 of the file titled 2025-2026 reads 'Common Data Set 2024-2025'."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null,
+   "note": "CDS unreadable."
+  },
+  "c21_c22": {
+   "ed_offered": "NOT FOUND",
+   "ed2_offered": "NOT FOUND",
+   "ea_offered": "NOT FOUND",
+   "ea_restrictive": "NOT FOUND",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "ed_admit_rate": null,
+   "note": "CDS unreadable. Soka's own page shows non-binding Early Action only, no ED."
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": "CDS unreadable."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "coa": null,
+   "gap": null,
+   "note": "CDS unreadable."
+  },
+  "policy": {
+   "need_status": "need-blind",
+   "meets_full_need_intl": "PARTIAL",
+   "quotes": [
+    {
+     "text": "Need-blind admission for all students. Your financial need does not affect your admission decision.",
+     "url": "https://www.soka.edu/financial-aid"
+    },
+    {
+     "text": "For families with total income* of $200,000 or less, the Soka Opportunity Plan guarantees 100% tuition coverage.",
+     "url": "https://www.soka.edu/financial-aid/soka-opportunity-plan"
+    }
+   ],
+   "note": "Guarantee is for tuition only, by family income, from 2027-28; other costs depend on demonstrated need. Applies to internationals, who use Soka's own aid application (no CSS Profile)."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "Early Action",
+    "Regular Admission"
+   ],
+   "ed2_specific": false,
+   "applies_to": "all internationals",
+   "quotes": [
+    {
+     "text": "Early Action is non-binding and most applicants choosing the Early Action option have high academic qualifications.",
+     "url": "https://www.soka.edu/admissions-aid/how-apply"
+    }
+   ],
+   "summary": "No ED round exists; need-blind and no round-specific aid statement. Internationals apply for aid with Soka's own form by Feb 15 (priority Mar 2) regardless of admission round."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "None",
+   "ed2": "None",
+   "ea": "November 1",
+   "rd": "January 15",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "Soka International Student Financial Aid Application"
+   ],
+   "css_code": "Not required",
+   "quotes": [
+    {
+     "text": "Regular Admission ... Jan 15",
+     "url": "https://www.soka.edu/admissions-aid/how-apply"
+    },
+    {
+     "text": "You are encouraged to apply by February 15 to receive an aid offer in March.",
+     "url": "https://www.soka.edu/node/2466"
+    }
+   ],
+   "note": "Year of the admission table not printed; aid page refers to the 2027-2028 application. EA (Nov 1, 2026) has passed."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.soka.edu/aboutinstitutional-research-assessment/common-data-set",
+   "https://soka.box.com/s/mftw5w4m97uccmsolzra4wd4frs8acpf",
+   "https://www.soka.edu/financial-aid",
+   "https://www.soka.edu/financial-aid/soka-opportunity-plan",
+   "https://www.soka.edu/node/2466",
+   "https://www.soka.edu/admissions-aid/how-apply"
+  ],
+  "flags": [
+   "CDS unreadable (Box viewer)",
+   "No ED; only non-binding EA (Nov 1) and RD (Jan 15)"
+  ]
  }
 ]
