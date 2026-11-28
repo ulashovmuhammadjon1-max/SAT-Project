@@ -127,5 +127,304 @@
    }
   ],
   "notes": "All CDS numbers confirmed in the section PDFs (template header says 2024-2025 but content is Fall 2025 / 2026-27 costs): residency columns In-State/Out-of-State/International 958/212/35; ED 98/73 with no 'other ED' date; H6 126/$53,236/$6,707,712; G1 70,657/434/16,892. Both round quotes are live and say what the record claims, but neither page mentions internationals; need is 'determined using the information provided on your FAFSA', which internationals cannot file (they use the ISAFA; CSS not accepted). Cannot settle from official pages whether internationals get the 100%/$35K guarantee or can even use ED 2, so FLAGGED; category AID_GUARANTEE_ONLY_IN_CERTAIN_ROUNDS stays right for domestic FAFSA filers, recommends_rd_over_ed2=false stands. Fact sheet is stale (2021-22 figures, Jan 15 2024 deadline)."
+ },
+ {
+  "unitid": 164580,
+  "name": "Babson College",
+  "picked_because": "round statement: AID_GUARANTEE_ONLY_IN_CERTAIN_ROUNDS",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "CDS readability (re-fetched; still no extractable answers)",
+   "visual check of rendered CDS pages 14, 23, 29, 35 against cds.note",
+   "round quote + category + context",
+   "Global Scholars page",
+   "aid deadline table",
+   "admission deadline table"
+  ],
+  "notes": "Round restriction confirmed on both the international-aid page and the Global Scholars page: 'Students interested in the Global Scholars Program must apply for admission through either Early Decision or Regular Decision', with CSS Profile due Nov 15 for ED and Feb 1 for RD. So the only restriction is NO Early Action for need-based internationals; Global Scholars (full tuition, plus need-based grants for higher need) is the only need-based route, admission need-aware. ED II is not named on either Global Scholars page, but it is a binding Early Decision plan and the general aid table puts 'Early Decision II and Regular Decision Candidates' at a Feb 1 CSS deadline, so ED II is presumably allowed with Feb 1 aid forms (rounds_covered ['ED (unspecified)','RD'] is accurate). ED II Jan 4 confirmed on how-to-apply. CDS answers are still drawn text (checker cannot read them), but I rendered the pages and the visual readings in cds.note are correct: International 3,745/426/179, totals 10,552/1,705; ED closing 11/1 and other ED 1/2, 1,339/340; G1 $60,288/$0/$23,218 (2026-27 marked pending Feb 2026); H6 170 aided, $46,246 avg. Minor inconsistency: the aid page prose says CSS is due 'November 15 for Early Decision and Early Action candidates' while its own table gives ED II Feb 1."
+ },
+ {
+  "unitid": 212577,
+  "name": "Franklin and Marshall College",
+  "picked_because": "round statement: ED_NO_ADVANTAGE",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "Spanish round quote in full context",
+   "Chinese-language version",
+   "English international page",
+   "search for an English source",
+   "catalog admission page",
+   "deadlines"
+  ],
+  "corrections": [
+   {
+    "path": "round_guidance.rounds_covered",
+    "old": [
+     "ED I",
+     "ED II"
+    ],
+    "new": [
+     "ED I",
+     "ED II",
+     "RD"
+    ],
+    "evidence": "The same Spanish page's FAQ ends 'Las consideraciones de asistencia financiera son las mismas en las rondas de DT que en la ronda de decisión regular.' (aid considerations are the same in the ED rounds as in Regular Decision)."
+   },
+   {
+    "path": "round_guidance.summary",
+    "old": "F&M's Spanish international page says ED I and ED II are treated with the same consideration and no preference is given for scholarships or need-based aid in ED. English international page says aid is limited so apply early. Mixed signal: ED is valued in admission but not for aid.",
+    "new": "F&M's Spanish (and identical Chinese) international pages say ED I and ED II applications are evaluated with the same consideration, ED gets no preference for scholarships or need-based aid, and aid considerations in the ED rounds are the same as in RD; they also say early applicants are given exceptional value in admission. No English equivalent exists; the English international page only says ED is 'your best option' if F&M is your top choice and that aid is limited, 'so we encourage you to apply early'.",
+    "evidence": "Re-read both quoted sentences in context on es/international-admission.html (lines 24-31 and FAQ) and the cn/ version (lines 23-24, 79)."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "round_guidance.quotes",
+    "text": "Las consideraciones de asistencia financiera son las mismas en las rondas de DT que en la ronda de decisión regular.",
+    "url": "https://www.fandm.edu/apply/international-student-admission/es/international-admission.html"
+   },
+   {
+    "path": "round_guidance.quotes",
+    "text": "ED 轮次的助学金评定标准与常规决定轮次相同。",
+    "url": "https://www.fandm.edu/apply/international-student-admission/cn/international-admission.html"
+   },
+   {
+    "path": "round_guidance.quotes",
+    "text": "If F&M is your top-choice school, applying Early Decision is your best option.",
+    "url": "https://www.fandm.edu/apply/international-student-admission/"
+   }
+  ],
+  "category_change": {
+   "from": "ED_NO_ADVANTAGE",
+   "to": "AID_SAME_ALL_ROUNDS",
+   "recommends_rd_over_ed2": false,
+   "why": "In context the Spanish sentence is about parity between the two ED rounds and no aid preference for ED; the page's own FAQ then says aid considerations are the same in the ED rounds as in RD, and the paragraph opens by saying early applicants get 'un valor excepcional' (an admission plus). So ED does carry an admission advantage, while aid is the same in every round: AID_SAME_ALL_ROUNDS, not ED_NO_ADVANTAGE."
+  },
+  "notes": "No English source exists: the English international page (fandm.edu/apply/international-student-admission/) and the catalog have no round-parity sentence, and a site search finds it only on the Spanish and Chinese translations (same wording in both, so not a translation slip). CDS 2025-26 confirmed: residency columns In-State/Out-of-State/International 4658/627/130; ED 11/15 and 1/15, 860/254; H6 276/$56,601/$15,621,833; G1 72,950/470/16,710 (CDS labels these 2025-26 costs). ED II Jan 15 confirmed; aid documents are due with the application (Spanish FAQ)."
+ },
+ {
+  "unitid": 139658,
+  "name": "Emory University",
+  "picked_because": "round statement: RECOMMENDS_RD; random 20% sample",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote + category + context",
+   "admissions FAQ",
+   "international admissions page",
+   "ED page and plans-deadlines table"
+  ],
+  "new_quotes": [
+   {
+    "path": "round_guidance.quotes",
+    "text": "If your ability to enroll depends on receiving a specific amount of merit scholarships or need-based financial aid, we strongly encourage you to apply Regular Decision.",
+    "url": "https://apply.emory.edu/apply/faqs"
+   },
+   {
+    "path": "policy.quotes",
+    "text": "Emory meets 100 percent of demonstrated need for all admitted domestic students.",
+    "url": "https://apply.emory.edu/apply/faqs"
+   }
+  ],
+  "notes": "The quote is live on the international aid page and reads as an instruction, not a myth or aside: 'To be considered for need-based financial aid, please apply under our Regular Decision plan', directly after 'Each year we offer need-based financial aid packages to a select group of international students'. It is aimed at internationals and covers every binding round (ED I and ED II); RECOMMENDS_RD and recommends_rd_over_ed2=true are right. The admissions FAQ adds a general (all-applicant) 'strongly encourage you to apply Regular Decision' if aid decides enrollment, and limits the 100%-of-need promise to domestic students, so meets_full_need_intl NOT STATED is right. No contradicting current page found. CDS 2025-26: International column 9207/576/198, ED 11/1 and 1/1 with 4728/1049, H6 101/$62,950/$6,357,902, G1 70,300/1,148/22,406. ED II deadline Jan 1; ED II aid deadline Jan 7 on the ED page vs Jan 6 on plans-deadlines (already flagged)."
+ },
+ {
+  "unitid": 487092,
+  "name": "Emory University-Oxford College",
+  "picked_because": "round statement: RECOMMENDS_RD",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "CDS (shared university-wide file, same numbers as Emory 139658)",
+   "round quotes + category + context",
+   "Oxford admission page",
+   "Oxford 2025-26 catalog",
+   "deadlines"
+  ],
+  "new_quotes": [
+   {
+    "path": "policy.quotes",
+    "text": "That’s why we’re committed to meeting 100 percent of demonstrated financial need for all accepted domestic students.",
+    "url": "https://oxford.emory.edu/admission/index.html"
+   }
+  ],
+  "notes": "Both quotes are live: the Emory Office of Financial Aid international page ('To be considered for need-based financial aid, please apply under our Regular Decision plan') and the admissions FAQ (general, all-applicant 'strongly encourage you to apply Regular Decision'). Oxford has no separate international aid page; its admission page and its 2025-26 catalog say nothing about international aid rounds, and Oxford applicants use the same Emory application, ED I/ED II plans and Office of Financial Aid, so the Emory-wide RD instruction governs Oxford too. It covers both ED rounds; RECOMMENDS_RD with recommends_rd_over_ed2=true is right. Oxford's own page also limits the 100%-of-need promise to domestic students and still lists last cycle's aid dates (FAFSA January 8, 2025), so the record's use of the Emory plans-deadlines table (ED II Jan 1, aid Jan 6) is correct. CDS numbers are university-wide, correctly flagged; they match the Emory record I re-checked."
+ },
+ {
+  "unitid": 173258,
+  "name": "Carleton College",
+  "picked_because": "round statement: RECOMMENDS_RD",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quotes + category + context",
+   "admissions international page",
+   "aid page",
+   "materials/deadlines page"
+  ],
+  "corrections": [
+   {
+    "path": "round_guidance.rounds_covered",
+    "old": [
+     "ED (unspecified)"
+    ],
+    "new": [
+     "ED I",
+     "ED II"
+    ],
+    "evidence": "Carleton's only ED plans are 'Fall Early Decision' (Nov 15) and 'Winter Early Decision' (Jan 15) on the materials page; both international statements speak of 'Early Decision' without distinguishing them, so they cover Winter ED (= ED II) too."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "round_guidance.quotes",
+    "text": "We may choose to admit a few exceptionally qualified international scholarship applicants for Early Decision. Our offer of admission is binding. You must withdraw all other applications when you accept our offer of admission. During Early Decision, we award a very limited number of international scholarships.",
+    "url": "https://www.carleton.edu/admissions/apply/steps/international/"
+   },
+   {
+    "path": "round_guidance.quotes",
+    "text": "We defer many highly-qualified candidates to Regular Decision.",
+    "url": "https://www.carleton.edu/admissions/apply/steps/international/"
+   }
+  ],
+  "notes": "Both quoted sentences are live and in context (a 'Notice to International First-Year Applicants' on the Office of International Student Life page): ED is welcomed for non-aided internationals, aided ones are 'traditionally asked' to use RD, and only a few exceptional scholarship applicants are considered in ED. The admissions office's own international page (current) says the same in softer words without the 'use Regular Decision' line, so RECOMMENDS_RD / recommends_rd_over_ed2=true stand, no conflict. CDS 2025-26 confirmed: residency columns 3290/132/54, ED 11/15 and 1/15, 760/263 (CDS labels the ED counts 'Fall 2024 entering class', apparently a stale template label), H6 need-based only, 63/$81,596/$5,140,528, H7 own form + CSS, G1 75,186/486/19,314. Winter ED deadline and aid deadline both Jan 15; CSS code 6081 on the aid page (updated 10 Nov 2026)."
+ },
+ {
+  "unitid": 126678,
+  "name": "Colorado College",
+  "picked_because": "round statement: FAVORS_EA_OR_RD",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quotes + category + context",
+   "international admission page (full)",
+   "aid deadlines page",
+   "search for contradicting statement"
+  ],
+  "new_quotes": [
+   {
+    "path": "round_guidance.quotes",
+    "text": "Admission criteria are the same across all rounds. Admit rates vary because each round draws a different applicant pool.",
+    "url": "https://www.coloradocollege.edu/admission/for-students/admission-requirements/first-year-students/early.html"
+   }
+  ],
+  "notes": "Both quotes are live, in a 'Financial Aid and Early Decision' section that opens 'Early Decision students can qualify for both need-based financial aid and merit scholarships'; the EA/RA recommendation is conditional on 'concerns about affordability' after the Net Price Calculator or an SFS meeting, and is addressed to all applicants, so FAVORS_EA_OR_RD with applies_to 'all aid applicants' is right. It covers the 'binding Early Decision route' (ED I and ED II); the same page's table marks ED II 'Financial Aid Eligibility: Yes'. EA (Nov 1) has passed, so for this applicant the advice means Regular Action over ED II; recommends_rd_over_ed2=true is defensible because the applicant plainly has affordability concerns, but it is general advice, not an international rule. The international page (last updated 08/20/2026) has no round statement, only that aided internationals are the 'most competitive group'. A search snippet claims CC said aid 'methodology will remain the same for all applicants', but the only page carrying it (m.coloradocollege.edu) returned 502, so it is not recorded. CDS confirmed: International 2370/164/38, ED 11/1 and 1/15, 764/272 (labelled Fall 2024 class), H6 73/$52,713/$5,113,171, G1 75,702/528/9,616+7,744. ED II and aid deadline Jan 15 confirmed (2027-28 timeline)."
+ },
+ {
+  "unitid": 135726,
+  "name": "University of Miami",
+  "picked_because": "round statement: RECOMMENDS_RD",
+  "verdict": "CORRECTED",
+  "checked": [
+   "CDS re-fetch (still no extractable numbers)",
+   "visual check of rendered CDS pages 16 and 37 against cds.note",
+   "round quotes + category + context",
+   "international FAQ",
+   "finaid need-aware statement",
+   "Fall 2027 plans-and-deadlines table"
+  ],
+  "corrections": [
+   {
+    "path": "deadlines.rd",
+    "old": "January 5, 2027 (aid deadline; RD application date not captured)",
+    "new": "January 5, 2027",
+    "evidence": "Fall 2027 First-Year: Admission Plans & Deadlines table: REGULAR DECISION Application Deadline January 5, Financial Aid Deadline January 5; definitions: 'The deadline to apply for Regular Decision is January 5.'"
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "deadlines.quotes",
+    "text": "The deadline to apply for Regular Decision is January 5.",
+    "url": "https://admissions.miami.edu/undergraduate/application-process/options-and-deadlines/index.html"
+   },
+   {
+    "path": "round_guidance.quotes",
+    "text": "Students applying EDII are considered for merit scholarships.",
+    "url": "https://admissions.miami.edu/undergraduate/application-process/options-and-deadlines/index.html"
+   }
+  ],
+  "notes": "Round quote is live in a 2026 admissions article and is plain advice to every applicant (not a myth): 'If financial aid is a factor, apply Regular Decision' for the ED II vs RD choice, and EA over ED I. RECOMMENDS_RD, applies_to 'all aid applicants', ed2_specific=true, recommends_rd_over_ed2=true all stand; finaid separately says UM is need-aware for internationals. Same article notes most admits come from ED I, EA or ED II. Scholarships: ED I and EA applicants get Premier Scholarship consideration, ED II and RD only 'merit scholarships', so ED II carries no scholarship edge over RD. CDS still unreadable as text, but rendered pages confirm the visual readings: International 8552/808/205, totals 58167/10245; H6 595 aided, $44,190 avg. Minor: the international FAQ still says ED II/RD deadline 'January 6' while the Fall 2027 table says January 5 (ED II aid deadline also Jan 5)."
+ },
+ {
+  "unitid": 183239,
+  "name": "Saint Anselm College",
+  "picked_because": "round statement: AIDED_INTL_NOT_CONSIDERED_IN_ED",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "search for a CDS (none public; only 2011-12 on anselm.edu)",
+   "round quote + category + context in current catalog",
+   "international first-year applicant page",
+   "deadlines (ED/EA/no ED II)"
+  ],
+  "notes": "The catoid=13 catalogue page is live and the sentence sits in its 'International Student Admission' paragraph, right after 'Financial aid is limited for international students' and 'International applicants are reviewed for need-based aid and/or merit-based scholarships': 'International applicants who need financial aid are not eligible to apply using the Early Decision plan.' Plain rule, aimed at aided internationals, so AIDED_INTL_NOT_CONSIDERED_IN_ED and recommends_rd_over_ed2=true are right. Same page lists only Early Action Nov 15 and Early Decision Dec 1, confirming there is no ED II (moot for the applicant's ED II choice). The admissions international page has no round statement. No public CDS found (search again turned up only a 2011-12 file), so the NOT FOUND numbers stand."
+ },
+ {
+  "unitid": 233295,
+  "name": "Randolph-Macon College",
+  "picked_because": "round statement: AIDED_INTL_NOT_CONSIDERED_IN_ED",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "round quotes + category + context",
+   "how-to-apply page",
+   "search for a newer CDS"
+  ],
+  "notes": "Both quotes are live and are plain rules, not asides: the international page says 'First year applicants may choose between our Early Action or Regular Decision application plans. International students are not eligible to apply under our Early Decision application plan.' and the how-to-apply page's ED section ends 'This plan is not available to international students.' The bar covers ALL internationals (aided or not), so applies_to 'all internationals' is right; AIDED_INTL_NOT_CONSIDERED_IN_ED is the nearest category and recommends_rd_over_ed2=true stands. There is no ED II anyway. C section of the 2024-25 CDS re-read: International 125/67/8, one ED date (11/5), 64/59. The consumer-information page now returns 403 to the fetch tool, and a search finds no 2025-26 CDS (only the 2026 Fact Book), so the 2024-25 edition is still the newest."
+ },
+ {
+  "unitid": 156408,
+  "name": "Centre College",
+  "picked_because": "round statement: FAVORS_EA_OR_RD; random 20% sample",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "CDS (re-fetch still blocked by WAF, 202 empty)",
+   "round quote + category + context",
+   "international aid FAQ (answers load dynamically; not readable even rendered)",
+   "ED page",
+   "Lincoln Scholars page",
+   "deadlines page"
+  ],
+  "new_quotes": [
+   {
+    "path": "round_guidance.quotes",
+    "text": "Applicants may select any application plan (an early plan isn’t required) but all application materials must be submitted by December 1 to be eligible.",
+    "url": "https://www.centre.edu/admission-aid/scholarships-fellowships/lincoln-scholars-program"
+   },
+   {
+    "path": "round_guidance.quotes",
+    "text": "International students should be prepared to contribute approximately $25,000 per year toward the cost of attendance. If that is not possible, applying for the Lincoln Scholars Program is your best path forward.",
+    "url": "https://www.centre.edu/admission-aid/international-applicants/international-student-financial-aid"
+   }
+  ],
+  "notes": "Quote is live and is real advice aimed at internationals needing 'significant financial aid': apply EA or RD 'to allow appropriate time to apply separately for scholarship programs'. It covers both ED rounds by implication; FAVORS_EA_OR_RD and recommends_rd_over_ed2=true stand, and EA (Nov 15) has passed, so for this applicant it means RD (Feb 1). The reason is the full-cost Lincoln Scholars Program, which the same page calls the best path for families who cannot pay ~$25,000/yr: Lincoln needs a separate scholarship application and ALL admission materials by December 1, 2026 (any plan), with finalists notified in early February, after an ED II commitment would be made. This is time-critical for the applicant (deadline in 3 days). The general ED page (ED gives a higher admit chance, a $5,000 Front and Centre Scholarship, 'equal consideration' to ED I/ED II, '100% of demonstrated need') is not international-specific and does not contradict. ED II Jan 15 and its aid deadline Jan 15 confirmed. CDS still unreadable; no numbers to check."
+ },
+ {
+  "unitid": 230816,
+  "name": "Bennington College",
+  "picked_because": "round statement: AID_SAME_ALL_ROUNDS; random 20% sample",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quotes + category + context",
+   "international aid page (need-aware, $30K, Global Scholars)",
+   "ED II deadlines"
+  ],
+  "notes": "Both quotes are live on the international applicant page, in the 'Scholarships and Financial Aid for International Students' section: aid 'is available to applicants in all decision rounds: Early Decision I, Early Decision II, Early Action, and Regular Decision' and aid deadlines equal admission deadlines. Strictly this says aid is AVAILABLE in every round (including ED II, named), not that the odds are identical, but no page favours any round, so AID_SAME_ALL_ROUNDS, ed2_specific=true and recommends_rd_over_ed2=false stand. The need-aware statement, the 'at least $30,000 per year' expectation and automatic Global Scholars consideration (no round restriction stated) are live on the international aid page, whose URL now redirects to .../apply-financial-aid-0. CDS 2025-26 confirmed: International 1431/111/30, totals 2709/1008, ED 11/1 and 1/10, 272/47 (labelled Fall 2024 class), H6 87/$70,598/$6,141,999, G1 first-year 71,700/1,700/20,100. ED II admission Jan 10 and aid Jan 20 confirmed on understanding-finaid."
  }
 ]

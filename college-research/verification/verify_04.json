@@ -1,0 +1,242 @@
+[
+ {
+  "unitid": 137546,
+  "name": "Stetson University",
+  "picked_because": "random 20% sample",
+  "verdict": "FLAGGED",
+  "checked": [
+   "cds re-fetch (blocked)",
+   "wayback (502)",
+   "newer CDS search",
+   "international page (blocked)"
+  ],
+  "notes": "Could not verify anything: stetson.edu still returns HTTP 403 'Performing security verification' to fetch.py (curl and browser) for the recorded CDS URL, the AY2025 CDS URL search lists (media/cds_ay2025.pdf) and the international page; Wayback returned 502. Per rule 7 I did not work around it. The record's all-NOT FOUND / UNREADABLE status and its flag ('needs a manual look by a human') are accurate. Note the recorded CDS URL (cds_2024_2025.pdf) differs from the file names search shows (cds_ay2025.pdf, CDS_AY2024.pdf), and a factbook-ay26 exists, so whether a 2025-26 CDS exists is unsettled; a human should check the IR common-data-set page."
+ },
+ {
+  "unitid": 216597,
+  "name": "Villanova University",
+  "picked_because": "random 20% sample",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quote + category + context",
+   "policy quotes",
+   "deadlines (admission dates page + aid priority dates)",
+   "search for contradicting FAQ"
+  ],
+  "corrections": [
+   {
+    "path": "policy.meets_full_need_intl",
+    "old": "NOT STATED",
+    "new": "NO",
+    "evidence": "Villanova's first-year aid process page says 'Villanova does not currently meet 100% of demonstrated financial need.' This is university-wide; the international aid page adds that 'not all students will be awarded financial aid due to the limited availability of funding', so internationals are not promised full need either."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "policy.quotes",
+    "text": "Villanova does not currently meet 100% of demonstrated financial need.",
+    "url": "https://www.villanova.edu/university/office-of-financial-assistance/financial-aid-process/first-year-students.html"
+   }
+  ],
+  "notes": "CDS 2025-26 (re-fetched) is right row/column throughout: C1 International column 1542/174/39 of total 25841/7272; ED 1680/1005 with Other ED closing 1/15; H6 nonresidents 82 / $67,815 / $5,560,824; G1 first-year 72,990 / 1,024 / 19,354 for 2026-27. Both policy quotes and 'International students are encouraged to apply early' are live; NEUTRAL_NO_STATEMENT is right (the 'apply early' line is not about aid). ED II Jan 15 with Financial Assistance Deadline Jan 15 confirmed on the admission dates-and-deadlines page; CSS code 2959."
+ },
+ {
+  "unitid": 168546,
+  "name": "Albion College",
+  "picked_because": "round statement: FAVORS_EA_OR_RD",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers (XLSX row codes)",
+   "c21-c22",
+   "h6",
+   "g1",
+   "round quotes in context",
+   "international aid page",
+   "international FAQ",
+   "deadlines"
+  ],
+  "corrections": [
+   {
+    "path": "round_guidance.applies_to",
+    "old": "all applicants",
+    "new": "all internationals",
+    "evidence": "Both round quotes sit under 'Admission Processes: Early Decision, Early Action, and Rolling Admission' on albion.edu/admission/international/, directly above 'Application Deadlines for International Students'; they are written for international applicants (aid for internationals at Albion is merit scholarship only)."
+   },
+   {
+    "path": "deadlines.note",
+    "old": "No ED II. The page gives dates without a year. The aid page says the Statement of Financial Support is due June 1 for fall entry.",
+    "new": "No ED II. The page gives dates without a year. The live international aid page no longer mentions a June 1 Statement of Financial Support; it asks for the I-20 Request Form 'no later than July 1 for Fall/August entry'. The Statement of Financial Support appears only in the old catalog.",
+    "evidence": "Re-fetched albion.edu/admission/international-students/financial-aid: no 'June 1' or 'Statement of Financial Support'; text reads 'Please complete the I-20 Request Form, located on your Briton Bound account, no later than July 1 for Fall/August entry'. 'Statement of Financial Support for International Students' is only in catalog.albion.edu (catoid=15)."
+   }
+  ],
+  "category_change": {
+   "from": "FAVORS_EA_OR_RD",
+   "to": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "why": "Read in context, the page does not recommend EA or RD over ED. It gives BOTH early rounds a scholarship benefit (ED: 'automatically considered for merit based scholarships'; EA: 'priority consideration for admission and scholarships') and says nothing comparable for Rolling Admission, Albion's only later round. So, if anything, ED and EA are both favored over rolling; labelling it FAVORS_EA_OR_RD lumps the disfavored round (rolling/RD) in with EA. No category fits 'early rounds favored, ED and EA alike', so NEUTRAL with the quotes kept is the honest label. Albion has no ED II, so this does not affect the ED II choice."
+  },
+  "notes": "CDS 2025-26 XLSX re-fetched: C.125-127 carry AP_RECD_INTL/AP_ADMT_INTL/EN_TOT_INTL codes (1063/507/22; the 'Nonresidents' label is the International column), totals 8048/5985, ED 324/160 with no other-ED date, EA 12/1 non-restrictive; H.601 need-based unmarked, H.602 non-need X, H.604-606 74/46849/3466800; G.101/111/112 first-year 59620/825/13210 for 2026-27 (FY fees include a one-time $185 matriculation fee). Policy and min-contribution quotes are live. The international FAQ adds 'We do not provide full scholarship support... Most students contribute $25,000-$35,000 per year', a slightly different range from the aid page's 'up to $30,000'."
+ },
+ {
+  "unitid": 166018,
+  "name": "Hampshire College",
+  "picked_because": "round statement: AID_SAME_ALL_ROUNDS",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "newer CDS search",
+   "round quote + context",
+   "deadlines",
+   "closure notice"
+  ],
+  "corrections": [
+   {
+    "path": "flags",
+    "old": [
+     "CDS is 2021-22 (newest posted); data stale",
+     "International aid page: aid only available if awarded at admission"
+    ],
+    "new": [
+     "HAMPSHIRE IS CLOSING: the Board voted to permanently close the college following the fall 2026 semester (announced 5.12.26; MA DHE revocation notice 11.4.26). There is no Fall 2027 entry; drop it from the list.",
+     "CDS is 2021-22 (newest posted); data stale",
+     "International aid page: aid only available if awarded at admission"
+    ],
+    "evidence": "Every Hampshire page carries a 'Hampshire College Closure Announcement' banner linking to hampshire.edu/closure-information, which says the Board of Trustees voted to permanently close Hampshire College following the fall 2026 semester, and (updated 11.4.26) that the Massachusetts DHE has opened a comment period on revoking its degree-granting authority. The apply page shows only Spring 2026 and Fall 2026 deadlines."
+   },
+   {
+    "path": "deadlines.cycle",
+    "old": "Fall 2026 (2027 dates not yet posted)",
+    "new": "NONE: college closes after fall 2026; no Fall 2027 cycle",
+    "evidence": "Closure information page (above); the apply page's deadline table lists Spring 2026 and Fall 2026 only."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "deadlines.quotes",
+    "text": "As a result, the Board of Trustees voted to permanently close Hampshire College following the fall 2026 semester.",
+    "url": "https://www.hampshire.edu/closure-information"
+   },
+   {
+    "path": "deadlines.quotes",
+    "text": "The Massachusetts Department of Higher Education has opened a public comment period relative to the revocation of the degree-granting authority of Hampshire College.",
+    "url": "https://www.hampshire.edu/closure-information"
+   }
+  ],
+  "notes": "Everything else in the record is read correctly: 2021-22 CDS (still the newest on the IR page) gives 548+789=1337 applied, 370+635=1005 admitted, no residency table, ED 11/15 and 1/1 with 15/13, EA 12/1 non-restrictive, H6 28/$39,833/$1,115,331, G1 2022-23 first-year 52,714/2,098/8,520+5,912; the FAQ quote ('best possible financial aid package, no matter what application deadline you use') is live and follows a sentence naming ED I, ED II and EA, so AID_SAME_ALL_ROUNDS with ed2_specific true is right. But none of this matters: the college is closing and will not enroll a Fall 2027 class."
+ },
+ {
+  "unitid": 238333,
+  "name": "Beloit College",
+  "picked_because": "round statement: AID_SAME_ALL_ROUNDS",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1 (2026-27 column)",
+   "round quote + context",
+   "international aid page",
+   "international applicants page",
+   "deadlines"
+  ],
+  "new_quotes": [
+   {
+    "path": "round_guidance.quotes",
+    "text": "Students will be given equal consideration for both admission and financial aid regardless of when they apply.",
+    "url": "https://www.beloit.edu/admission/apply/application-deadlines/"
+   }
+  ],
+  "notes": "CDS 2025-26 re-fetched: C1 International column 1880/735/27 of 4674/3290; C21 ED = No; EA closing 12/1 non-restrictive; H6 123/$49,714/$6,114,821; G1 2026-27 lines 63,792/544/13,196. The recorded quote is live and is preceded by the stronger sentence added above, which names financial aid explicitly, so AID_SAME_ALL_ROUNDS (all applicants, EA I/EA II/RD) is right. Deadline table: EA I Nov 1, EA II Dec 1, RD Jan 15, no year printed; internationals submit the International Student Financial Aid Application 'as part of the requirements for admission'. No ED of any kind, so not an ED II candidate."
+ },
+ {
+  "unitid": 262129,
+  "name": "New College of Florida",
+  "picked_because": "random 20% sample",
+  "verdict": "CONFIRMED",
+  "checked": [
+   "fact book C1 (hand-read values)",
+   "c21-c22",
+   "h6",
+   "g1/g7/g8",
+   "policy quotes",
+   "international scholarships page",
+   "international deadlines page + catalog"
+  ],
+  "new_quotes": [
+   {
+    "path": "policy.quotes",
+    "text": "International students applying to enter New College on an F-1 student visa may be eligible for scholarship funding.",
+    "url": "https://www.ncf.edu/admissions/international-students/scholarships/"
+   }
+  ],
+  "notes": "Re-fetched the 2025-26 Fact Book (no separate CDS is posted): every hand-read value in the notes is right (C1 1674/1070, no residency table; C21 ED = '-' i.e. none; EA Dec 1st, 646/412; H6 only non-need box checked, 132 / $21,231 / $2,802,500; H7 Certification of Finances only; nonresident tuition $29,113 and room and board $13,912 for 2025-26; G7 2026-27 tuition incl. fees $32,471, and G8 adds 2026-27 room and board $15,395, not mentioned in the record). The general scholarship page's 'must be a U.S. citizen...' line is not the whole story: a separate international scholarships page offers a merit Presidential Honors Scholarship to F-1 students 'Automatically considered upon admission', hence the added quote. No ED; internationals have one Final Deadline of April 1, 2027 (catalog and international page); NEUTRAL_NO_STATEMENT is right."
+ },
+ {
+  "unitid": 216667,
+  "name": "Washington & Jefferson College",
+  "picked_because": "random 20% sample",
+  "verdict": "CORRECTED",
+  "checked": [
+   "c1 numbers",
+   "c21-c22",
+   "h6",
+   "g1",
+   "newer CDS search (none)",
+   "policy quotes",
+   "round quote + category",
+   "current admission-deadlines page",
+   "international FAQ + international application page"
+  ],
+  "corrections": [
+   {
+    "path": "deadlines.ed1",
+    "old": "December 1 (CDS) / December 15 (2021 FAQ)",
+    "new": "December 15",
+    "evidence": "The current washjeff.edu/future-students/apply/admission-deadlines/ page reads 'Early Decision (binding) Application Deadline: December 15th', and the current International Student FAQ repeats it. The CDS 2024-25 '12/1' is the older cycle's date."
+   },
+   {
+    "path": "deadlines.ea",
+    "old": "January 15",
+    "new": "None listed (current deadlines page lists only ED and RD; CDS 2024-25 showed EA 1/15)",
+    "evidence": "The admission-deadlines page lists only 'Early Decision (binding) Application Deadline: December 15th', 'Early Decision Notification: December 21st', 'Regular Decision (non-binding) Priority Application Date: April 1st'. No Early Action."
+   },
+   {
+    "path": "deadlines.rd",
+    "old": "April 1 (2021 FAQ)",
+    "new": "April 1 (priority application date); the international application page says 'our deadline is March 1'",
+    "evidence": "Admission-deadlines page: 'Regular Decision (non-binding) Priority Application Date: April 1st'. Applying-as-an-international-student page: 'Even though our deadline is March 1, we encourage you to complete your application as soon as possible.'"
+   },
+   {
+    "path": "flags",
+    "old": [
+     "ED deadline CONFLICT between CDS 2024-25 (12/1) and 2021 FAQ (Dec 15); no ED II"
+    ],
+    "new": [
+     "No ED II; ED Dec 15 per current deadlines page (CDS 2024-25 said 12/1, an older cycle)",
+     "International page gives a March 1 deadline vs the general April 1 RD priority date"
+    ],
+    "evidence": "See the deadline corrections above."
+   }
+  ],
+  "new_quotes": [
+   {
+    "path": "deadlines.quotes",
+    "text": "Early Decision (binding) Application Deadline: December 15th",
+    "url": "https://www.washjeff.edu/future-students/apply/admission-deadlines/"
+   },
+   {
+    "path": "deadlines.quotes",
+    "text": "Even though our deadline is March 1, we encourage you to complete your application as soon as possible.",
+    "url": "https://www.washjeff.edu/future-students/international-admission/applying-as-an-international-student/"
+   }
+  ],
+  "notes": "CDS 2024-25 is still the newest (no 2025-26 found). Rows check out: C1 residency International column 422/68/6 (In-State 1752, Out-of-State 1766, Unknown 7 sum to 3947); ED 55/30, one ED date; H6 only non-need box, 19 / $17,166 / $309,000; G1 first-year 29,430 / 850 / 15,151 for 2025-26 (W&J's reset tuition; fees differ for undergraduates, $750). The $17,000 grant and no-need-aid quotes are live, and also appear on the undated current International Student FAQ, so they are not just a 2021 artifact. NEUTRAL_NO_STATEMENT is right: the ED line is generic and every admitted international gets the same flat grant."
+ }
+]

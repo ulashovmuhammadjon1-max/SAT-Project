@@ -938,5 +938,737 @@
   "flags": [
    "No ED plan; international aid appears to be merit-only on school pages"
   ]
+ },
+ {
+  "name": "Case Western Reserve University",
+  "unitid": 201645,
+  "state": "OH",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://case.edu/ir/sites/default/files/2026-02/CDS%202025-26%20Adjusted%20Final.pdf",
+   "status": "PARTIAL",
+   "section_urls": [],
+   "note": "2025-26 CDS (adjusted final, Feb 2026). G1 required fees and food and housing rows are blank in the PDF. Costs listed are 2026-27. CDS shows only one ED closing date (11/1); 'other ED' blank although the school site lists ED II."
+  },
+  "c1": {
+   "total_applied": 39332,
+   "total_admitted": 13890,
+   "total_applied_parts": [
+    19890,
+    19442
+   ],
+   "total_admitted_parts": [
+    7257,
+    6633
+   ],
+   "intl_applied": 11112,
+   "intl_admitted": 2360,
+   "intl_enrolled": 120,
+   "note": "Fall 2025; residency table (in-state, out-of-state, international).",
+   "intl_admit_rate": 0.2124,
+   "overall_admit_rate": 0.3531
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": 1053,
+   "ed_admits": 263,
+   "note": "CDS lists one ED closing date (11/1) and leaves 'other ED' blank; ED II (Jan 15) is on the school's deadlines page, so ED counts may or may not include ED II. EA 11/1, non-restrictive.",
+   "ed_admit_rate": 0.2498
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 275,
+   "avg_award": 43200,
+   "total_aid": 11880036,
+   "h7_forms": [
+    "Institution's own financial aid form",
+    "CSS Profile"
+   ],
+   "note": "H6 covers all degree-seeking nonresident undergraduates."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 71410,
+   "fees": "BLANK IN CDS",
+   "room_board": "BLANK IN CDS",
+   "note": "Only tuition is filled in G1.",
+   "coa": "NOT FOUND",
+   "gap": "NOT FOUND"
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "All students who would like to be considered for need-based financial aid, including students who are not U.S. Citizens or Permanent Residents of the United States, must complete the CSS Profile.",
+     "url": "https://case.edu/financialaid/undergraduates/applying-undergraduate-aid/first-year-students"
+    },
+    {
+     "text": "We also offer need-based financial aid and meet 100% of demonstrated financial need for admitted students",
+     "url": "https://case.edu/admission/cost-and-aid/scholarships"
+    }
+   ],
+   "note": "The pages read do not say whether admission is need-blind or need-aware for internationals. The 100% claim is general for admitted students and not specific to internationals."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "aided internationals",
+   "quotes": [
+    {
+     "text": "International applicants to Case Western Reserve follow the same deadlines and process as domestic students",
+     "url": "https://case.edu/admission/apply/international-applicants"
+    }
+   ],
+   "summary": "No statement on which round aided internationals should use. International page says the same deadlines and process as domestic students apply. Applications that request aid are incomplete until aid documents are in; aid offer arrives with the admission decision."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1",
+   "ed2": "January 15",
+   "ea": "November 1",
+   "rd": "January 15",
+   "aid_deadline_ed2": "January 22",
+   "aid_forms": [
+    "CSS Profile"
+   ],
+   "css_code": "1105",
+   "quotes": [
+    {
+     "text": "Early Decision II\n\nJanuary 15\n\nJanuary 22",
+     "url": "https://case.edu/admission/apply/deadlines-and-requirements"
+    }
+   ],
+   "note": "Deadlines page gives months/days with no year; columns are Application Deadline, Financial Aid Documents Deadline, Notification, Enroll. ED I Nov 1 with aid documents Nov 15; EA Nov 1 / Nov 15; RD Jan 15 / Feb 1."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://case.edu/ir/sites/default/files/2026-02/CDS%202025-26%20Adjusted%20Final.pdf",
+   "https://case.edu/admission/apply/international-applicants",
+   "https://case.edu/admission/apply/deadlines-and-requirements",
+   "https://case.edu/financialaid/undergraduates/applying-undergraduate-aid/first-year-students",
+   "https://case.edu/admission/cost-and-aid/scholarships",
+   "https://case.edu/admission/cost-and-aid/apply-financial-aid",
+   "https://case.edu/admission/cost-and-aid",
+   "https://case.edu/financialaid/undergraduates/financial-aid-timeline-incoming-first-year-students"
+  ],
+  "flags": [
+   "Need-aware vs need-blind for internationals not stated on pages read; CDS G1 mostly blank"
+  ]
+ },
+ {
+  "name": "Alfred University",
+  "unitid": 188641,
+  "state": "NY",
+  "cds": {
+   "year": "2023-24",
+   "url": "https://www.alfred.edu/_docs/about/alfred-university-all-completed-20240212-3.pdf",
+   "status": "PARTIAL",
+   "section_urls": [],
+   "note": "Newest CDS on alfred.edu/about/institutional-research/common-data-sets.cfm is 2023-24 (Fall 2023 data; file dated 2024-02-12); no 2024-25 or 2025-26 CDS posted. The PDF text has garbled letter-spaced fonts; numbers read from it. This CDS predates the residency table, and the C21/C22 early decision section was not recoverable from the text. G1 costs are the 2024-25 year as printed in that file."
+  },
+  "c1": {
+   "total_applied": 7775,
+   "total_admitted": 3755,
+   "intl_applied": "NOT REPORTED",
+   "intl_admitted": "NOT REPORTED",
+   "intl_enrolled": "NOT REPORTED",
+   "note": "Fall 2023 first-year applicants and admits, taken from the '(degree-seeking)' total rows. No residency/international breakdown in this CDS edition.",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.483
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "note": "C21/C22 values not recoverable from the CDS text. ED I (Nov 1, binding) and EA (Dec 1, non-binding) are from the school's first-year page; no ED II is listed there.",
+   "ed_admit_rate": null
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": 129,
+   "avg_award": 25387,
+   "total_aid": 3274900,
+   "h7_forms": [
+    "Other: Certified Bank Statement",
+    "Other: Financial Certification Form"
+   ],
+   "note": "Checkbox marks are not visible in the text; the school's own page describes only merit scholarships for internationals, so need-based vs non-need-based availability could not be read."
+  },
+  "g1": {
+   "year_of_costs": "2024-25",
+   "tuition": 40180,
+   "fees": 1320,
+   "room_board": 15136,
+   "note": "Nonresident alien tuition row equals the private tuition row. Costs are as printed in the 2023-24 CDS.",
+   "coa": 56636,
+   "gap": 31249
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "International students do not qualify for federal financial aid, this program is only available to US Citizens and some immigrant populations.",
+     "url": "https://www.alfred.edu/admissions/undergraduate/international/faqs.cfm"
+    },
+    {
+     "text": "We currently offer scholarships which cover 50-75% of tuition, but these scholarships do not cover full-tuition nor do they cover housing meals or fees.",
+     "url": "https://www.alfred.edu/admissions/undergraduate/international/faqs.cfm"
+    }
+   ],
+   "note": "School pages describe merit scholarships only (50-75% of tuition per the FAQ, which still quotes 2021-22 costs); no need-based aid policy is stated for internationals."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I"
+   ],
+   "ed2_specific": false,
+   "applies_to": "aided internationals",
+   "quotes": [
+    {
+     "text": "Fall Early Decision is a binding agreement, so it's designed for students who are confident Alfred is the right fit.",
+     "url": "https://www.alfred.edu/admissions/undergraduate/first-year.cfm"
+    }
+   ],
+   "summary": "Alfred has only one ED round (Nov 1), no ED II. No statement about rounds for aided internationals; international aid appears merit-only."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "November 1",
+   "ed2": "None",
+   "ea": "December 1",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "Certified bank statement",
+    "Financial Certification Form"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [
+    {
+     "text": "Fall Early Decision: November 1 (Binding)",
+     "url": "https://www.alfred.edu/admissions/undergraduate/first-year.cfm"
+    },
+    {
+     "text": "Fall Early Action: December 1 (Non-Binding)",
+     "url": "https://www.alfred.edu/admissions/undergraduate/first-year.cfm"
+    }
+   ],
+   "note": "Page shows no year. No ED II."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.alfred.edu/_docs/about/alfred-university-all-completed-20240212-3.pdf",
+   "https://www.alfred.edu/about/institutional-research/common-data-sets.cfm",
+   "https://aura.alfred.edu/bitstreams/3deff219-6866-431a-a09c-3f3f8747ce4a/download",
+   "https://www.alfred.edu/admissions/undergraduate/international/faqs.cfm",
+   "https://www.alfred.edu/admissions/undergraduate/first-year.cfm",
+   "https://www.alfred.edu/admissions/financial-aid/application-procedures.cfm"
+  ],
+  "flags": [
+   "Only 2023-24 CDS available",
+   "No ED II; international aid appears merit-only"
+  ]
+ },
+ {
+  "name": "Clark University",
+  "unitid": 165334,
+  "state": "MA",
+  "cds": {
+   "year": "2024-25",
+   "url": "https://cdn.clarku.edu/stair/wp-content/uploads/sites/95/Clark-CDS-2024-25.pdf",
+   "status": "PARTIAL",
+   "section_urls": [],
+   "note": "Newest CDS found (2024-25) on clarku.edu/stair; the 2025-26 file URL guesses returned 404 and the STAIR page lists no link. In this file the residency table values, ED counts and G1 values are empty in the text."
+  },
+  "c1": {
+   "total_applied": 11452,
+   "total_admitted": 4528,
+   "total_applied_parts": [
+    5087,
+    6339,
+    26
+   ],
+   "total_admitted_parts": [
+    1737,
+    2776,
+    15
+   ],
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "note": "Fall 2024. Residency table only filled in the Total column (11,452 / 4,528 / 486).",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.3954
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "BLANK IN CDS",
+   "ed_admits": "BLANK IN CDS",
+   "note": "X marks Yes for ED and EA, No for restrictive. ED closing 11/1 and other ED closing 1/15.",
+   "ed_admit_rate": null
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 113,
+   "avg_award": 31085,
+   "total_aid": 3503433,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": "The CDS shows X on all three H6 boxes (including 'not available'), which is self-contradictory; counts and dollar amounts are filled. Clark's own international page says it does NOT use the CSS Profile for internationals (it uses its own Certification of Finances form), so H7 here may be stale."
+  },
+  "g1": {
+   "year_of_costs": "2025-26",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "note": "G1 values are blank in the text of the 2024-25 CDS. School page gives total cost of attendance of about $85,000.",
+   "coa": "NOT FOUNDNOT FOUNDNOT FOUND",
+   "gap": "NOT FOUND"
+  },
+  "policy": {
+   "need_status": "need-aware",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "Our admissions process is need-aware, meaning that we will deny an application on financial grounds if the International Student Certification of Finances and Financial Assistance Application Form indicates greater need than we will be able to provide through merit scholarships.",
+     "url": "https://www.clarku.edu/financial-aid/apply/international-students/"
+    },
+    {
+     "text": "We are not able to offer financial assistance to cover the full cost of attendance.",
+     "url": "https://www.clarku.edu/financial-aid/apply/international-students/"
+    },
+    {
+     "text": "we can’t offer admission to international students who require full funding",
+     "url": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/"
+    }
+   ],
+   "note": "Clark cannot admit internationals who need full funding."
+  },
+  "round_guidance": {
+   "category": "AID_SAME_ALL_ROUNDS",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I",
+    "ED II"
+   ],
+   "ed2_specific": false,
+   "applies_to": "all applicants",
+   "quotes": [
+    {
+     "text": "If I apply Early Decision, will I get less aid?\n\nNo – you will receive the same amount of aid.",
+     "url": "https://www.clarku.edu/undergraduate-admissions/apply/early-decision/"
+    },
+    {
+     "text": "International students may choose to apply as a Regular Decision, Early Action or Early Decision candidate, following the same application deadlines as other applicants.",
+     "url": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/"
+    }
+   ],
+   "summary": "Clark says applying ED does not reduce aid and international applicants follow the same deadlines. The general ED page says need-based aid forms are due with the application and a preliminary award comes with acceptance. No round advantage stated for aided internationals; need-aware admission still applies."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1",
+   "ed2": "January 15",
+   "ea": "November 1",
+   "rd": "January 15",
+   "aid_deadline_ed2": "January 15 (aid forms due at the same time as the ED application)",
+   "aid_forms": [
+    "International Student Certification of Finances and Financial Assistance Application Form"
+   ],
+   "css_code": "NOT USED FOR INTERNATIONALS",
+   "quotes": [
+    {
+     "text": "You must also apply by one of our two deadlines: Nov. 1 and Jan. 15.",
+     "url": "https://www.clarku.edu/undergraduate-admissions/apply/early-decision/"
+    },
+    {
+     "text": "When you apply Early Decision, your need-based financial aid forms are due at the same time.",
+     "url": "https://www.clarku.edu/undergraduate-admissions/apply/early-decision/"
+    }
+   ],
+   "note": "Pages give month/day only. Clark does not accept the ISFAA."
+  },
+  "min_family_contribution": {
+   "amount": "Typically about $40,000 per year after scholarships and aid (not a stated minimum)",
+   "quotes": [
+    {
+     "text": "Typically, international students pay around $40,000 per year after considering scholarships and aid.",
+     "url": "https://www.clarku.edu/undergraduate-admissions/apply/international-students/"
+    }
+   ]
+  },
+  "sources_checked": [
+   "https://cdn.clarku.edu/stair/wp-content/uploads/sites/95/Clark-CDS-2024-25.pdf",
+   "https://www.clarku.edu/stair/common-data-set-cds/",
+   "https://www.clarku.edu/financial-aid/apply/international-students/",
+   "https://www.clarku.edu/undergraduate-admissions/apply/early-decision/",
+   "https://www.clarku.edu/undergraduate-admissions/apply/international-students/"
+  ],
+  "flags": [
+   "Clark cannot admit internationals needing full funding; typical international family pays about $40,000 per year",
+   "Old search result suggested CSS Profile; current page says Clark uses its own form"
+  ]
+ },
+ {
+  "name": "George Washington University",
+  "unitid": 131469,
+  "state": "DC",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://irp.gwu.edu/sites/g/files/zaxdzs6056/files/2026-04/CDS-PDF-2025-2026.pdf",
+   "status": "FOUND",
+   "section_urls": [],
+   "note": "Costs are 2026-27. ED counts are blank in the CDS. The CDS H6 shows 157 nonresidents with institutional aid averaging $39,344, which is consistent with merit awards given GW's statement that internationals get no need-based aid."
+  },
+  "c1": {
+   "total_applied": 27034,
+   "total_admitted": 12741,
+   "total_applied_parts": [
+    9746,
+    17288
+   ],
+   "total_admitted_parts": [
+    4603,
+    8138
+   ],
+   "intl_applied": 3804,
+   "intl_admitted": 1380,
+   "intl_enrolled": 173,
+   "note": "Fall 2025; residency table International column.",
+   "intl_admit_rate": 0.3628,
+   "overall_admit_rate": 0.4713
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": "BLANK IN CDS",
+   "ed_admits": "BLANK IN CDS",
+   "note": "ED closing 11/1 and other ED closing 1/5; counts blank; no early action.",
+   "ed_admit_rate": null
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 157,
+   "avg_award": 39344,
+   "total_aid": 6177003,
+   "h7_forms": [],
+   "note": "H6 boxes show need-based and non-need-based available, but GW's pages say internationals are not eligible for need-based aid (see policy). H7 boxes not checked."
+  },
+  "g1": {
+   "year_of_costs": "2026-27",
+   "tuition": 72000,
+   "fees": 770,
+   "room_board": 18160,
+   "note": "First-year column; fees $770, food and housing $18,160.",
+   "coa": 90930,
+   "gap": 51586
+  },
+  "policy": {
+   "need_status": "no need-based aid for internationals",
+   "meets_full_need_intl": "NO",
+   "quotes": [
+    {
+     "text": "International students are not eligible for need-based financial assistance, but they are eligible for merit scholarships, for which there is no additional application.",
+     "url": "https://undergraduate.admissions.gwu.edu/faqs"
+    },
+    {
+     "text": "GW is unable to offer need-based or U.S. government aid to international applicants.",
+     "url": "https://undergraduate.admissions.gwu.edu/financial-aid/international-student-aid"
+    }
+   ],
+   "note": "GW's financial aid office page lets internationals with 30+ GW credits apply for a need-based grant up to $10,000 (continuing students only). Only the Davis UWC Scholars program and the You Are Welcome Here full-tuition scholarship (CSS Profile required) offer need-linked support to incoming internationals."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "aided internationals",
+   "quotes": [],
+   "summary": "No round statement for aided internationals; there is no need-based aid for them at all, so ED II offers no aid advantage. Merit scholarships are considered automatically for all applicants."
+  },
+  "deadlines": {
+   "cycle": "Fall 2027",
+   "ed1": "November 1",
+   "ed2": "January 5",
+   "ea": "None",
+   "rd": "January 5",
+   "aid_deadline_ed2": "January 5 (CSS Profile for the You Are Welcome Here scholarship applicants)",
+   "aid_forms": [
+    "CSS Profile (only for You Are Welcome Here Scholarship or Davis UWC consideration)"
+   ],
+   "css_code": "5246",
+   "quotes": [
+    {
+     "text": "Jan. 5\n\nFirst Year\n\nFall Admission\n\nEarly Decision II* & Regular Decision",
+     "url": "https://undergraduate.admissions.gwu.edu/apply"
+    }
+   ],
+   "note": "Page gives month/day with no year; ED II and RD share the Jan. 5 deadline. Same page shows Financial Aid Deadline: Jan. 5 for that group."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://irp.gwu.edu/sites/g/files/zaxdzs6056/files/2026-04/CDS-PDF-2025-2026.pdf",
+   "https://irp.gwu.edu/common-data-set",
+   "https://undergraduate.admissions.gwu.edu/financial-aid/international-student-aid",
+   "https://undergraduate.admissions.gwu.edu/faqs",
+   "https://undergraduate.admissions.gwu.edu/apply",
+   "https://financialaid.gwu.edu/policy-international-student-aid",
+   "https://undergraduate.admissions.gwu.edu/apply/international-applicants"
+  ],
+  "flags": [
+   "No need-based aid for incoming internationals; not a fit for an aid-dependent applicant"
+  ]
+ },
+ {
+  "name": "Salve Regina University",
+  "unitid": 217536,
+  "state": "RI",
+  "cds": {
+   "year": "NOT FOUND",
+   "url": "https://salve.edu/institutional-research-and-effectiveness",
+   "status": "NOT FOUND",
+   "section_urls": [],
+   "note": "Salve's Institutional Research and Effectiveness page publishes annual 'University Profile' fact sheets but no Common Data Set; web searches found none. Profile figures were not used because they are not CDS data."
+  },
+  "c1": {
+   "total_applied": "NOT FOUND",
+   "total_admitted": "NOT FOUND",
+   "intl_applied": "NOT FOUND",
+   "intl_admitted": "NOT FOUND",
+   "intl_enrolled": "NOT FOUND",
+   "note": "No CDS published.",
+   "intl_admit_rate": null,
+   "overall_admit_rate": null
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "NO",
+   "ea_offered": "YES",
+   "ea_restrictive": "NO",
+   "ed_applicants": "NOT FOUND",
+   "ed_admits": "NOT FOUND",
+   "note": "No CDS. From the school's pages: one binding ED round (Nov 1); Early Action I (Nov 1) and Early Action II (Jan 5), non-binding.",
+   "ed_admit_rate": null
+  },
+  "h6": {
+   "need_based_available": "NOT FOUND",
+   "non_need_available": "NOT FOUND",
+   "aided_count": "NOT FOUND",
+   "avg_award": "NOT FOUND",
+   "total_aid": "NOT FOUND",
+   "h7_forms": [],
+   "note": "No CDS."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "note": "No CDS.",
+   "coa": "NOT FOUNDNOT FOUNDNOT FOUND",
+   "gap": "NOT FOUND"
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [
+    {
+     "text": "This is the only financial aid application that Salve requires. We do not require the CSS Profile or any other supplemental financial aid application.",
+     "url": "https://salve.edu/admissions/financial-aid/frequently-asked-questions"
+    }
+   ],
+   "note": "Salve's aid pages are FAFSA-based and do not describe need-based aid for non-citizen internationals. The international page and catalog only mention a Financial Certification of resources after the enrollment deposit."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [
+    "ED I"
+   ],
+   "ed2_specific": false,
+   "applies_to": "all internationals",
+   "quotes": [
+    {
+     "text": "International students apply for admission by following the same instructions, deadlines and required supporting documents as first-year and transfer applicants",
+     "url": "https://catalog.salve.edu/undergraduate/admissions/"
+    }
+   ],
+   "summary": "Salve has only one ED round (Nov 1, binding), no ED II. Internationals follow the same deadlines; no statement about aid by round for aided internationals."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "November 1",
+   "ed2": "None",
+   "ea": "November 1 (EA I) and January 5 (EA II)",
+   "rd": "February 1",
+   "aid_deadline_ed2": "N/A",
+   "aid_forms": [
+    "FAFSA (U.S. students)"
+   ],
+   "css_code": "NOT REQUIRED",
+   "quotes": [
+    {
+     "text": "Nov. 1 - Early action I (non-binding) and early decision (binding)",
+     "url": "https://salve.edu/admissions/first-year-applicants"
+    },
+    {
+     "text": "Jan. 5 - Early action II (non-binding)",
+     "url": "https://salve.edu/admissions/first-year-applicants"
+    }
+   ],
+   "note": "Pages give month/day only. Only one binding ED round."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://salve.edu/institutional-research-and-effectiveness",
+   "https://salve.edu/admissions/first-year-applicants",
+   "https://salve.edu/admissions/financial-aid/frequently-asked-questions",
+   "https://catalog.salve.edu/undergraduate/admissions/",
+   "https://salve.edu/admissions/international-applicants",
+   "https://salve.edu/financial-aid"
+  ],
+  "flags": [
+   "No Common Data Set published; no ED II; aid pages are FAFSA-based"
+  ]
+ },
+ {
+  "name": "New York University",
+  "unitid": 193900,
+  "state": "NY",
+  "cds": {
+   "year": "2025-26",
+   "url": "https://www.nyu.edu/content/dam/nyu/institutionalResearch/documents/cds-2025-2026/CDS%202025-2026%20FINAL%20(no%20G).pdf",
+   "status": "PARTIAL",
+   "section_urls": [],
+   "note": "The 'FINAL (including G July_2026)' CDS file returned 403 (bot block) and was not worked around; the sibling 'FINAL (no G)' file on the same official page was readable (data is Fall 2025; headers still say 2024-2025). It omits Section G and leaves the residency table, ED counts blank except totals."
+  },
+  "c1": {
+   "total_applied": 114125,
+   "total_admitted": 10340,
+   "total_applied_parts": [
+    46307,
+    67818
+   ],
+   "total_admitted_parts": [
+    4231,
+    6109
+   ],
+   "intl_applied": "BLANK IN CDS",
+   "intl_admitted": "BLANK IN CDS",
+   "intl_enrolled": "BLANK IN CDS",
+   "note": "Fall 2025. Residency table only shows the Total column (114,125 / 10,340 / 5,662); International column blank.",
+   "intl_admit_rate": null,
+   "overall_admit_rate": 0.0906
+  },
+  "c21_c22": {
+   "ed_offered": "YES",
+   "ed2_offered": "YES",
+   "ea_offered": "NO",
+   "ea_restrictive": "N/A",
+   "ed_applicants": "BLANK IN CDS",
+   "ed_admits": "BLANK IN CDS",
+   "note": "CDS lists first ED closing 11/1 and other ED closing 1/1; ED counts blank.",
+   "ed_admit_rate": null
+  },
+  "h6": {
+   "need_based_available": true,
+   "non_need_available": true,
+   "aided_count": 342,
+   "avg_award": 36562,
+   "total_aid": 12504141,
+   "h7_forms": [
+    "CSS Profile"
+   ],
+   "note": "H6 covers all degree-seeking nonresident undergraduates."
+  },
+  "g1": {
+   "year_of_costs": "NOT FOUND",
+   "tuition": "NOT FOUND",
+   "fees": "NOT FOUND",
+   "room_board": "NOT FOUND",
+   "note": "The readable CDS file excludes Section G; the file that includes G was blocked (403).",
+   "coa": "NOT FOUNDNOT FOUNDNOT FOUND",
+   "gap": "NOT FOUND"
+  },
+  "policy": {
+   "need_status": "NOT FOUND",
+   "meets_full_need_intl": "NOT STATED",
+   "quotes": [],
+   "note": "nyu.edu admissions and aid pages returned 403 to tools/fetch.py (also in browser mode); Wayback attempts returned 502. Search-result snippets suggested NYU says all first-years including internationals can apply for aid with the CSS Profile, and that it gives consideration to its ability to meet full need for a small number of applicants, but these are not quotable evidence."
+  },
+  "round_guidance": {
+   "category": "NEUTRAL_NO_STATEMENT",
+   "recommends_rd_over_ed2": false,
+   "rounds_covered": [],
+   "ed2_specific": false,
+   "applies_to": "aided internationals",
+   "quotes": [],
+   "summary": "Could not read NYU's international or aid pages (403), so no round statement could be verified. Not a finding that none exists."
+  },
+  "deadlines": {
+   "cycle": "NOT FOUND",
+   "ed1": "NOT FOUND",
+   "ed2": "NOT FOUND",
+   "ea": "None",
+   "rd": "NOT FOUND",
+   "aid_deadline_ed2": "NOT FOUND",
+   "aid_forms": [
+    "CSS Profile"
+   ],
+   "css_code": "NOT FOUND",
+   "quotes": [],
+   "note": "School pages blocked. CDS shows ED closing 11/1 and 1/1. Unverifiable search snippets suggested ED II Jan 5 with CSS Profile Jan 10; confirm on nyu.edu."
+  },
+  "min_family_contribution": {
+   "amount": "NOT STATED",
+   "quotes": []
+  },
+  "sources_checked": [
+   "https://www.nyu.edu/content/dam/nyu/institutionalResearch/documents/cds-2025-2026/CDS%202025-2026%20FINAL%20(no%20G).pdf",
+   "https://www.nyu.edu/content/dam/nyu/institutionalResearch/documents/cds-2025-2026/CDS%202025-2026%20FINAL(including%20G%20July_2026).pdf",
+   "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/international-applicants.html",
+   "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/first-year-applicants.html",
+   "https://www.nyu.edu/admissions/financial-aid-and-scholarships/undergraduate-financial-aid.html",
+   "https://bulletins.nyu.edu/nyu/cost-attendance/financial-aid/financial-aid.pdf"
+  ],
+  "flags": [
+   "nyu.edu pages blocked (403): policy, round guidance and deadlines unverified; needs a manual check",
+   "CDS G1 and international columns unavailable"
+  ]
  }
 ]
