@@ -1,8 +1,8 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
-import { createContext, useContext } from "react";
+import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
+import { createContext, useContext, useRef } from "react";
 import {
   ArrowRight,
   Award,
@@ -135,45 +135,83 @@ function SectionHeading({
 
 function Hero() {
   const { live } = useAp();
+  const ref = useRef<HTMLDivElement>(null);
+  const reduced = useReducedMotion();
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
+  const mockY = useTransform(scrollYProgress, [0, 1], [0, 56]);
 
   return (
-    <section className="relative isolate overflow-hidden pb-14 pt-28 sm:pt-36 lg:pb-16 lg:pt-40">
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
-        <Image src="/scholarly-study.webp" alt="" fill priority unoptimized className="object-cover object-[55%_50%]" />
-        <div className="absolute inset-0 bg-background/80 lg:bg-gradient-to-r lg:from-background/95 lg:via-background/75 lg:to-background/20 lg:bg-transparent" />
-        <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-background via-background/90 to-transparent" />
+    <section ref={ref} className="relative isolate overflow-hidden pb-14 pt-28 sm:pt-32 lg:pb-16 lg:pt-32">
+      {/* Background: campus plate (dark theme only), wash, soft colour fields. */}
+      <div className="pointer-events-none absolute inset-0 -z-10">
+        <div className="hero-plate absolute inset-0 hidden dark:block" />
+        <div className="hero-wash absolute inset-0 hidden dark:block" />
+        <div className="absolute inset-0 bg-[radial-gradient(70%_50%_at_50%_0%,hsl(226_84%_56%/0.10),transparent_70%)]" />
+        <FloatingBlob className="absolute -top-24 left-[8%] h-[380px] w-[380px] rounded-full bg-primary/20 blur-[110px]" />
+        <FloatingBlob
+          className="absolute right-[6%] top-10 h-[420px] w-[420px] rounded-full bg-[hsl(190_84%_42%)]/15 blur-[120px]"
+          duration={22}
+          delay={1.5}
+        />
+        <FloatingBlob
+          className="absolute left-[38%] top-[42%] h-[300px] w-[300px] rounded-full bg-success/10 blur-[100px]"
+          duration={26}
+          delay={3}
+        />
+        <div className="absolute inset-0 bg-[linear-gradient(to_right,hsl(var(--border))_1px,transparent_1px),linear-gradient(to_bottom,hsl(var(--border))_1px,transparent_1px)] bg-[size:56px_56px] opacity-[0.35] [mask-image:radial-gradient(70%_50%_at_50%_0%,black,transparent)]" />
       </div>
+
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
+        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:gap-10">
           <div className="text-center lg:text-left">
-            <p className="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.14em] text-primary">
-              <span aria-hidden="true" className="h-px w-8 bg-current" />
-              Scholarly Research
-            </p>
-            <h1 className="mt-5 font-display text-[clamp(2.25rem,6vw,4.5rem)] font-semibold leading-[1.06] tracking-[-0.035em] text-balance">
-              Turn a question into <span className="text-primary">a research paper.</span>
-            </h1>
-            <p className="mx-auto mt-6 max-w-lg text-base leading-relaxed text-foreground sm:text-lg lg:mx-0">
-              Work with a mentor to refine your question, analyze evidence and write your first paper.
-              You can also study {live.length} AP subjects, prepare for IELTS and explore personal finance.
-            </p>
+            <Reveal direction="none" scale={0.96}>
+              <span className="inline-flex items-center gap-2 rounded-full border border-border/70 bg-card/70 px-3.5 py-1.5 text-[10px] font-semibold uppercase leading-tight tracking-[0.08em] text-muted-foreground shadow-soft backdrop-blur sm:text-[11.5px] sm:tracking-[0.1em]">
+                <span className="flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-success/15">
+                  <span className="h-1.5 w-1.5 rounded-full bg-success" />
+                </span>
+                <span className="text-left">
+                  Free academic community
+                  {/* Two lines on a phone: the second half never wraps, so
+                      sharing a line with the first pushed it off screen. */}
+                  <span className="mx-1.5 hidden text-border min-[400px]:inline">•</span>
+                  <span className="block whitespace-nowrap min-[400px]:inline">For students who want more</span>
+                </span>
+              </span>
+            </Reveal>
+
+            <Reveal delay={0.08}>
+              <h1 className="mt-6 font-display text-[2.7rem] font-bold leading-[0.98] tracking-[-0.02em] text-balance sm:text-[3.5rem] lg:text-[3.5rem] xl:text-[4rem]">
+                Learn like a scholar.
+                <br />
+                <span className="text-gradient-animated bg-gradient-to-r from-primary via-[hsl(190_84%_42%)] to-[hsl(152_60%_42%)] bg-[length:200%_auto] bg-clip-text text-transparent">
+                  Research, mentors &amp; real courses.
+                </span>
+              </h1>
+            </Reveal>
+
+            <Reveal delay={0.16}>
+              <p className="mx-auto mt-6 max-w-xl text-[17px] leading-relaxed text-muted-foreground text-balance lg:mx-0 lg:text-lg">
+                Investigate your own research question with a mentor, study AP subjects unit by unit, prepare for
+                IELTS, and learn how money actually works — in one free community.
+              </p>
+            </Reveal>
 
             <Reveal delay={0.24}>
               <div className="mt-9 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:justify-center lg:justify-start">
                 <Button
                   size="lg"
-                  className="group h-12 rounded-xl px-5 text-[15px] shadow-card transition-shadow hover:shadow-panel"
+                  className="group h-12 rounded-full px-7 text-[15px] shadow-card transition-shadow hover:shadow-panel"
                   asChild
                 >
                   <Link href="/onboarding">
-                    Join for free
+                    Join Scholarly — Free
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                   </Link>
                 </Button>
                 <Button
                   size="lg"
                   variant="outline"
-                  className="h-12 rounded-xl border-border/80 px-5 text-[15px] backdrop-blur"
+                  className="h-12 rounded-full border-border/80 px-7 text-[15px] backdrop-blur"
                   asChild
                 >
                   <a href="#research">How research works</a>
@@ -181,9 +219,22 @@ function Hero() {
               </div>
             </Reveal>
 
+            <Reveal delay={0.32}>
+              <ul className="mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[13px] text-muted-foreground lg:justify-start">
+                {["Free to join", "Research programme open", `${live.length} AP subjects live`].map((t) => (
+                  <li key={t} className="flex items-center gap-1.5">
+                    <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-success" />
+                    {t}
+                  </li>
+                ))}
+              </ul>
+            </Reveal>
           </div>
 
-          <HeroPathways />
+          <motion.div style={reduced ? undefined : { y: mockY }} className="relative">
+            <div className="absolute -inset-8 -z-10 rounded-[2.5rem] bg-gradient-to-br from-primary/20 via-[hsl(190_84%_42%)]/5 to-transparent blur-3xl" />
+            <HeroPathways />
+          </motion.div>
         </div>
 
         <ValueStrip />
@@ -202,12 +253,12 @@ function HeroPathways() {
   const stages = [
     { label: "Proposal accepted", state: "done" },
     { label: "Mentor paired", state: "done" },
-    { label: "Analyzing evidence", state: "current" },
+    { label: "Doing the research", state: "current" },
     { label: "Paper finished", state: "next" },
   ] as const;
 
   return (
-    <div className="relative mx-auto w-full max-w-[560px]">
+    <div className="relative mx-auto max-w-[560px]">
       <Reveal direction="none" scale={0.97} duration={0.7}>
         <div className="rounded-2xl border border-border/70 bg-card/95 p-5 shadow-panel backdrop-blur sm:p-6">
           <div className="flex items-center justify-between gap-3">
@@ -219,10 +270,10 @@ function HeroPathways() {
             </span>
           </div>
           <p className="mt-4 text-xs font-medium uppercase tracking-[0.12em] text-muted-foreground">
-            Sample research question
+            Your research question
           </p>
-          <p className="mt-2 font-display text-xl sm:text-2xl font-semibold leading-snug text-balance">
-            How does sleep affect next-day recall?
+          <p className="mt-1.5 font-display text-lg font-semibold leading-snug text-balance">
+            How does a full night of sleep change what you remember the next day?
           </p>
           <ol className="mt-5 space-y-2.5">
             {stages.map((s) => (
@@ -295,7 +346,7 @@ const valueStrip = (apCount: number) => [
 function ValueStrip() {
   return (
     <Reveal delay={0.5}>
-      <ul className="mt-16 grid grid-cols-1 gap-x-8 gap-y-6 border-t border-border/60 pt-8 sm:grid-cols-2 lg:mt-20 lg:grid-cols-3 xl:grid-cols-5">
+      <ul className="mt-16 grid grid-cols-1 gap-x-8 gap-y-6 border-t border-border/60 pt-8 sm:grid-cols-2 lg:mt-20 lg:grid-cols-5">
         {valueStrip(useAp().live.length).map((v) => (
           <li key={v.title} className="flex items-start gap-3">
             <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
@@ -517,12 +568,7 @@ const COURSE_POINTS = [
 function Courses() {
   const { live, plannedCount } = useAp();
   return (
-    <section id="courses" className="relative isolate scroll-mt-20 py-20 sm:py-28">
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
-        <Image src="/scholarly-writing.webp" alt="" fill unoptimized className="object-cover object-[50%_55%]" />
-        <div className="absolute inset-0 bg-gradient-to-r from-background/65 via-background/95 to-background/65" />
-        <div className="absolute inset-0 bg-gradient-to-b from-background via-transparent to-background" />
-      </div>
+    <section id="courses" className="scroll-mt-20 py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
           label="AP courses"
@@ -925,10 +971,6 @@ function Footer() {
             <a href="mailto:scholarlyhub.space@gmail.com" className="text-muted-foreground hover:text-foreground">
               Contact
             </a>
-          </p>
-          <p className="text-xs leading-relaxed text-muted-foreground">
-            Photos from Unsplash · <a className="underline" href="https://images.unsplash.com/photo-1523240795612-9a054b0db644">Study group</a>
-            {" · "}<a className="underline" href="https://images.unsplash.com/photo-1455390582262-044cdead277a">Writing</a>
           </p>
           <p className="text-xs leading-relaxed text-muted-foreground">
             &copy; {new Date().getFullYear()} Scholarly. SAT&reg; is a trademark registered by the College Board, which
