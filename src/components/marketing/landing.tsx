@@ -65,7 +65,7 @@ const shortName = (name: string) => name.replace(/^AP /, "");
 export function Landing({ ap }: { ap: ApSummary }) {
   return (
     <ApContext.Provider value={ap}>
-    <div className="min-h-screen overflow-x-clip bg-background scholarly-paper">
+    <div className="min-h-screen overflow-x-clip bg-background">
       <SiteNav />
       <main>
         <Hero />
@@ -137,7 +137,12 @@ function Hero() {
   const { live } = useAp();
 
   return (
-    <section className="relative isolate overflow-hidden  pb-14 pt-28 sm:pt-36 lg:pb-16 lg:pt-40">
+    <section className="relative isolate overflow-hidden pb-14 pt-28 sm:pt-36 lg:pb-16 lg:pt-40">
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
+        <Image src="/scholarly-study.webp" alt="" fill priority unoptimized className="object-cover object-[55%_50%]" />
+        <div className="absolute inset-0 bg-background/80 lg:bg-gradient-to-r lg:from-background/95 lg:via-background/75 lg:to-background/20 lg:bg-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-background via-background/90 to-transparent" />
+      </div>
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
           <div className="text-center lg:text-left">
@@ -148,7 +153,7 @@ function Hero() {
             <h1 className="mt-5 font-display text-[clamp(2.25rem,6vw,4.5rem)] font-semibold leading-[1.06] tracking-[-0.035em] text-balance">
               Turn a question into <span className="text-primary">a research paper.</span>
             </h1>
-            <p className="mx-auto mt-6 max-w-lg text-base leading-relaxed text-muted-foreground sm:text-lg lg:mx-0">
+            <p className="mx-auto mt-6 max-w-lg text-base leading-relaxed text-foreground sm:text-lg lg:mx-0">
               Work with a mentor to refine your question, analyze evidence and write your first paper.
               You can also study {live.length} AP subjects, prepare for IELTS and explore personal finance.
             </p>
@@ -205,15 +210,6 @@ function HeroPathways() {
     <div className="relative mx-auto w-full max-w-[560px]">
       <Reveal direction="none" scale={0.97} duration={0.7}>
         <div className="rounded-2xl border border-border/70 bg-card/95 p-5 shadow-panel backdrop-blur sm:p-6">
-          <Image
-            src="/scholarly-study.webp"
-            width={1200}
-            height={800}
-            priority
-            unoptimized
-            alt="Students working together around a library table"
-            className="mb-5 aspect-[2.1] h-auto w-full rounded-xl object-cover"
-          />
           <div className="flex items-center justify-between gap-3">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-[hsl(190_84%_42%)]/10 px-2.5 py-1 text-[11px] font-semibold text-[hsl(190_84%_42%)]">
               <FlaskConical className="h-3.5 w-3.5" /> Research project
@@ -521,16 +517,13 @@ const COURSE_POINTS = [
 function Courses() {
   const { live, plannedCount } = useAp();
   return (
-    <section id="courses" className="scroll-mt-20 py-20 sm:py-28">
+    <section id="courses" className="relative isolate scroll-mt-20 py-20 sm:py-28">
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
+        <Image src="/scholarly-writing.webp" alt="" fill unoptimized className="object-cover object-[50%_55%]" />
+        <div className="absolute inset-0 bg-gradient-to-r from-background/65 via-background/95 to-background/65" />
+        <div className="absolute inset-0 bg-gradient-to-b from-background via-transparent to-background" />
+      </div>
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        <Image
-          src="/scholarly-writing.webp"
-          width={1200}
-          height={901}
-          unoptimized
-          alt="A fountain pen writing on lined paper"
-          className="mx-auto mb-10 aspect-[3] h-auto w-full max-w-4xl rounded-2xl object-cover object-[50%_55%]"
-        />
         <SectionHeading
           label="AP courses"
           icon={Award}
