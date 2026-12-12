@@ -65,7 +65,7 @@ const shortName = (name: string) => name.replace(/^AP /, "");
 export function Landing({ ap }: { ap: ApSummary }) {
   return (
     <ApContext.Provider value={ap}>
-    <div className="min-h-screen overflow-x-clip bg-background">
+    <div className="min-h-screen overflow-x-clip bg-background scholarly-paper">
       <SiteNav />
       <main>
         <Hero />
@@ -137,7 +137,7 @@ function Hero() {
   const { live } = useAp();
 
   return (
-    <section className="relative isolate overflow-hidden bg-gradient-to-b from-primary/5 to-background pb-14 pt-28 sm:pt-36 lg:pb-16 lg:pt-40">
+    <section className="relative isolate overflow-hidden  pb-14 pt-28 sm:pt-36 lg:pb-16 lg:pt-40">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
           <div className="text-center lg:text-left">
@@ -207,12 +207,12 @@ function HeroPathways() {
         <div className="rounded-2xl border border-border/70 bg-card/95 p-5 shadow-panel backdrop-blur sm:p-6">
           <Image
             src="/scholarly-study.webp"
-            width={1536}
-            height={1024}
-            unoptimized
+            width={1200}
+            height={800}
             priority
-            alt="Two students and a mentor reviewing a graph in a library"
-            className="mb-5 aspect-[2.95] h-auto w-full rounded-xl object-cover object-top"
+            unoptimized
+            alt="Students working together around a library table"
+            className="mb-5 aspect-[2.1] h-auto w-full rounded-xl object-cover"
           />
           <div className="flex items-center justify-between gap-3">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-[hsl(190_84%_42%)]/10 px-2.5 py-1 text-[11px] font-semibold text-[hsl(190_84%_42%)]">
@@ -524,12 +524,12 @@ function Courses() {
     <section id="courses" className="scroll-mt-20 py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <Image
-          src="/scholarly-study.webp"
-          width={1536}
-          height={1024}
+          src="/scholarly-writing.webp"
+          width={1200}
+          height={901}
           unoptimized
-          alt="A sunlit study desk with calculus notes and an open textbook"
-          className="mx-auto mb-10 aspect-[2.95] h-auto w-full max-w-4xl rounded-2xl object-cover object-bottom sm:aspect-[4]"
+          alt="A fountain pen writing on lined paper"
+          className="mx-auto mb-10 aspect-[3] h-auto w-full max-w-4xl rounded-2xl object-cover object-[50%_55%]"
         />
         <SectionHeading
           label="AP courses"
@@ -932,6 +932,10 @@ function Footer() {
             <a href="mailto:scholarlyhub.space@gmail.com" className="text-muted-foreground hover:text-foreground">
               Contact
             </a>
+          </p>
+          <p className="text-xs leading-relaxed text-muted-foreground">
+            Photos from Unsplash · <a className="underline" href="https://images.unsplash.com/photo-1523240795612-9a054b0db644">Study group</a>
+            {" · "}<a className="underline" href="https://images.unsplash.com/photo-1455390582262-044cdead277a">Writing</a>
           </p>
           <p className="text-xs leading-relaxed text-muted-foreground">
             &copy; {new Date().getFullYear()} Scholarly. SAT&reg; is a trademark registered by the College Board, which
