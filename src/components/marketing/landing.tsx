@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { createContext, useContext } from "react";
 import {
@@ -204,6 +205,15 @@ function HeroPathways() {
     <div className="relative mx-auto w-full max-w-[560px]">
       <Reveal direction="none" scale={0.97} duration={0.7}>
         <div className="rounded-2xl border border-border/70 bg-card/95 p-5 shadow-panel backdrop-blur sm:p-6">
+          <Image
+            src="/scholarly-study.webp"
+            width={1536}
+            height={1024}
+            unoptimized
+            priority
+            alt="Two students and a mentor reviewing a graph in a library"
+            className="mb-5 aspect-[2.95] h-auto w-full rounded-xl object-cover object-top"
+          />
           <div className="flex items-center justify-between gap-3">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-[hsl(190_84%_42%)]/10 px-2.5 py-1 text-[11px] font-semibold text-[hsl(190_84%_42%)]">
               <FlaskConical className="h-3.5 w-3.5" /> Research project
@@ -513,6 +523,14 @@ function Courses() {
   return (
     <section id="courses" className="scroll-mt-20 py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
+        <Image
+          src="/scholarly-study.webp"
+          width={1536}
+          height={1024}
+          unoptimized
+          alt="A sunlit study desk with calculus notes and an open textbook"
+          className="mx-auto mb-10 aspect-[2.95] h-auto w-full max-w-4xl rounded-2xl object-cover object-bottom sm:aspect-[4]"
+        />
         <SectionHeading
           label="AP courses"
           icon={Award}
